@@ -5,7 +5,7 @@
 |**13/03/17**|  Leonardo Arthur     | 1.0  | Criação do Plano de Treinamento                  |  
 |**13/03/17**|  Victor Hugo         | 1.1  | Adição do Plano de Treinamentos para MDS           |  
 |**14/03/17**| Matheus Figueiredo   |  1.2 | Preenchimento do cronograma do Plano de Treinamento  | 
-|**14/03/17**|Matheus Figueiredo    |1.3   | Adição dos tópicos **3** ao **7**                |   
+|**14/03/17**|Matheus Figueiredo e Leonardo Arthur    |1.3   | Preenchimento dos tópicos **2** ao **7**                |   
 |            |                      |   |                                                    |      
 
 ### 1 - Sumário
