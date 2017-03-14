@@ -66,17 +66,5 @@ Os treinamentos serão realizados para capacitar os alunos em ferramentas primor
 |**UML**     | Demonstrar à equipe de MDS a linguagem de modelagem usada durante o desenvolvimento da primeira etapa do projeto.                            | Matheus Figueiredo|  A designar        |1hr                      |
 
 
-## Histórico de revisão do documento  
-  
-| Data       | Responsável          |Versão   | Mudança realizada                                  |  
-|------------|----------------------|---|--------------------------------------------------- |
-|**13/03/17**|  Leonardo Arthur     | 1.0  | Criação do Plano de Planejamento                   |  
-|**13/03/17**|  Victor Hugo         | 1.1  | Adição do plano de treinamentos para MDS           |  
-|**14/03/17**| Matheus Figueiredo   |  1.2 | Preenchimento do plano de treinamento para MDS  | 
-|            |                      |   |                                                    |   
-|            |                      |   |                                                    |      
-
-
-
 
 
