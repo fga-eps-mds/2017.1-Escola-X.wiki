@@ -1,4 +1,4 @@
-##Histórico de revisão do documento  
+## Histórico de revisão do documento  
   
 | Data       | Responsável          |Versão   | Mudança realizada                                  |  
 |------------|----------------------|---|--------------------------------------------------- |
