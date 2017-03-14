@@ -1,15 +1,8 @@
 # Plano de planejamento  
-Histórico de revisão do documento  
+##Histórico de revisão do documento  
   
-{| class="wikitable"
-|+Food complements
-|-
-|Orange
-|Apple
-|-
-|Bread
-|Pie
-|-
-|Butter
-|Ice cream 
-|}
+| Data       | Responsável          |   | Mudança realizada                                  |  
+|------------|----------------------|---|--------------------------------------------------- |
+|**13/03/17**|  Leonardo Arthur     |   | Criação do Plano de Planejamento                   |  
+|            |                      |   |                                                    |  
+|            |                      |   |                                                    |  
