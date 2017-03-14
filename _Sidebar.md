@@ -1,4 +1,4 @@
-## **Release 1**  
+h1. Release 1  
 ### GPP
 [Plano de Treinamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento)
 
