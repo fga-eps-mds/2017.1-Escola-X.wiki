@@ -1,1 +1,21 @@
 Bem vindo à Wiki do Projeto do Centro de Ensino Médio Gama!
+
+##Equipe
+
+| Nome |  Disciplina  |  E-mail  |   Github  |  
+|---|:---:|---|--- |
+|Leonardo Arthur|GPP|leodegolim@yahoo.com.br|[@LeonardoRk](https://github.com/LeonardoRk)|  
+|Lucas Mattioli|GPP|lucas.mattioli7@gmail.com|[@Mattioli](https://github.com/Mattioli)|  
+|Matheus Figueiredo|GPP|ultra10vascaino@gmail.com|[@Matheusss03](https://github.com/Matheusss03)| 
+|Naiara Andrade|GPP|camelonaiara@gmail.com|[@naiieandrade](https://github.com/naiieandrade)|   
+|Victor Hugo|GPP|guin-hu@hotmail.com|[@MrVictor42](https://github.com/MrVictor42)|  
+
+| Nome |  Disciplina  |  E-mail  |   Github  |  
+|---|:---:|---|--- |
+|André de Sousa|MDS|tensazangetsusword@gmail.com|[@andre-filho](https://github.com/andre-filho)|  
+|Emanuel Belchior|MDS|belchior.emanoel@gmail.com|[@nukdown](https://github.com/nukdown)|  
+|Filipe Coelho|MDS|FilipeKN4@gmail.com|[@FilipeKN4](https://github.com/FilipeKN4)| 
+|Guilherme Willer|MDS|guilhermewiller@hotmail.com|[@guigawiller](https://github.com/guigawiller)|   
+|Igor Araujo|MDS|igotaraujo97@gmail.com|[@IgorAraujo10](https://github.com/IgorAraujo10)|
+|Matheus Batista|MDS|matheusbattista@hotmail.com|[@matheusbsilva](https://github.com/matheusbsilva)|   
+|Vinicius Oliveira|MDS|vinio.oliveira@gmail.com|[@viniciuscarv](https://github.com/viniciuscarv)|  
