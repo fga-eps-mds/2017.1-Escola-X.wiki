@@ -33,13 +33,9 @@ Os treinamentos serão dados por pessoas capacitadas para ensinar determinada fe
 Os treinamentos ocorrerão durante algum horário livre em comum da equipe de MDS, como também poderá ocorrer durante a reunião semanal da equipe. 
 A definição das datas dos treinamentos serão feitas durante o semestre.
 
-### <a id="sera">6 - Por que será feito?</a></h2>
-Haverá treinamentos durante o desenvolvimento do projeto, no semestre, para poder suprir possíveis dúvidas das equipes de desenvolvimento e de gerência.  
-  
-  
+### <a id="sera">6 - Por que será feito?</a></h2>  
 O planejamento do treinamento foi feito para que todos os integrantes estejam cientes dos treinamentos que serão ministrados e para dar transparência à equipe sobre quais atividades serão feitas, para que seja possível se programar para as seguintes.  
-Os treinamentos serão realizados para capacitar os alunos em ferramentas primordiais de um Engenheiro de Software, como o Git. Ensinar arquiteturas que serão utilizadas no decorrer do semetres 
-
+Os treinamentos serão realizados para capacitar os alunos em ferramentas primordiais de um Engenheiro de Software, como o Git e para poder suprir possíveis dúvidas das equipes de desenvolvimento e de gerência.  
 
 ### <a id="como">7 - Como será feito?</a></h2>
  Será ministrada em uma sala de aula disponível, ou em um ambiente apto para o mesmo, por um instrutor capacitado e com duração aproximada de 1h30. 
