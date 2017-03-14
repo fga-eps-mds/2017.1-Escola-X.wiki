@@ -14,7 +14,7 @@
   <li><a href="#quando">Quando será feito?</a></li>
   <li><a href="#sera">Por que será feito?</a></li>
   <li><a href="#como">Como será feito?</a></li>
-  <li><a href="#ref">Cronograma de treinamentos</a></li>
+  <li><a href="#further">Cronograma de treinamentos</a></li>
 </ul>
 
 ### <a id="int">2 Introdução</a></h2>
@@ -35,4 +35,4 @@ Será feito um planejamento para dar treinamentos para os alunos de MDS
 ### <a id="como">7 Como será feito?</a></h2>
 
 
-### <a id="ref">8 Cronograma de treinamentos</a></h2>
+### <a id="further">8 Cronograma de treinamentos</a></h2>
