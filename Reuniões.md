@@ -29,5 +29,3 @@ Naiara Andrade | :+1:
 Vinicius Carvalho | :+1:
 
 ***
-
-# 2ª Reunião
