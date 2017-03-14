@@ -1,6 +1,6 @@
 ## **Release 1**  
 ### GPP
-[Plano de Planejamento](http://blog.da2k.com.br)
+[Plano de Planejamento](https://github.com/fga-gpp-mds/2017.1---Escola-X/wiki/Plano-de-Planejamento)
 
 
 
