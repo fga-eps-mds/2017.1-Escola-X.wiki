@@ -17,22 +17,22 @@
   <li><a href="#ref">Cronograma de treinamentos</a></li>
 </ul>
 
-<a id="int">### 2 Introdução</a></h2>
+### <a id="int">2 Introdução</a></h2>
 
 
-<a id="feito">### 3 O que será feito?</a></h2>
+### <a id="feito">3 O que será feito?</a></h2>
 Será feito um planejamento para dar treinamentos para os alunos de MDS
 
-<a id="ira">### 4 Quem irá fazer?</a></h2>
+### <a id="ira">4 Quem irá fazer?</a></h2>
 
 
-<a id="quando">### 5 Quando será feito?</a></h2>
+### <a id="quando">5 Quando será feito?</a></h2>
 
 
-<a id="sera">### 6 Por que será feito?</a></h2>
+###<a id="sera">6 Por que será feito?</a></h2>
 
 
-<a id="como">### 7 Como será feito?</a></h2>
+### <a id="como">7 Como será feito?</a></h2>
 
 
-<a id="ref">### 8 Cronograma de treinamentos</a></h2>
+### <a id="ref">8 Cronograma de treinamentos</a></h2>
