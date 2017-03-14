@@ -1,6 +1,6 @@
 Bem vindo à Wiki do Projeto do Centro de Ensino Médio Gama!
 
-##Equipe
+## Equipe
 
 | Nome |  Disciplina  |  E-mail  |   Github  |  
 |---|:---:|---|--- |
