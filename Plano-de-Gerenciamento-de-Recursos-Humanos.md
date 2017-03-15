@@ -52,18 +52,11 @@
 
 # 4. Treinamentos
 
-<p align="justify">Com o objetivo que o conhecimento das tecnologias fossem nivelados para o projeto
-alguns treinamentos foram realizados por parte da equipe de gerenciamento para
-a equipe de desenvolvimento.</p>
+<p align="justify">.</p>
 
-<p align="justify">Estes treinamentos focaram em todas as tecnologias que foram planejadas para
-se utilizar durante o projeto e conhecimentos necessários para produção dos artefatos, envolvendo os seguintes temas: Programação
-para plataforma Android, Gerenciamento de configuração de software e Documentação.</p>
+<p align="justify">.</p>
 
-<p align="justify">O <a href="#">Plano de Treinamentos</a> detalha todo o procedimento e planejamento para a
-execução dos treinamentos.</p>
+<p align="justify"></p>
 
 # 5. Gerenciamento da Equipe
-A alocação da equipe em tarefas será feita abordando os pontos estabelecidos no
-<a href="#">Cronograma</a>.  As reuniões oficiais da equipe serão realizadas de acordo com o
-estabelecido no <a href="#">Plano de gerenciamento de comunicações</a>.
+</a>.
