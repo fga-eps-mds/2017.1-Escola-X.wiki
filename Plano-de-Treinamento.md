@@ -44,7 +44,8 @@ Os treinamentos serão realizados para capacitar os alunos em ferramentas primor
 
 | Assunto    | Objetivo                   | Instrutor         |Data       | Expectativa de Duração |
 |------------|-------------------         |-------------------|-----------|------------------------| 
-|**GIT**     | Capacitar todos os integrantes de MDS a usarem o sistema de versionamento GIT durante o desenvolvimento do software.                         | Lucas Matiolli    |16/03/2017 |1hr                     | 
+|**RUP**     | Dar uma iniciação da metodologia de desenvolvimento tradicional, juntamente das etapas nele existentes, além da inserção da equipe de desenvolvimento nela.| Naiara Andreade|15/03/2017 |1hr| 
+|**GIT**     | Capacitar todos os integrantes de MDS a usarem o sistema de versionamento GIT durante o desenvolvimento do software.| Lucas Matiolli    |15/03/2017 |1hr  | 
 |**MVC**     | Introduzir os conceitos básicos da arquitetura **Model - View - Controller** para a equipe de MDS.                            | Victor Hugo       |18/03/2017 |1h30                 |
 |**Testes**  | Mostrar os tipos de testes de software existentes, além de exemplificar os principais utilizados durante o desenvolvimento do projeto.                           | A designar        |  A designar         |1h30                 |
 |**Banco de Dados** | Mostrar conceitos iniciais de modelagem de banco de dados à equipe de MDS.    | Lucas Brilhante       |      A designar     |1h30                 |
