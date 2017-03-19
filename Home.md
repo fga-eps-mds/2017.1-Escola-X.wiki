@@ -16,6 +16,6 @@ Bem vindo à Wiki do Projeto do Centro de Ensino Médio Gama!
 |Emanuel Belchior|MDS|belchior.emanoel@gmail.com|[@nukdown](https://github.com/nukdown)|  
 |Filipe Coelho|MDS|FilipeKN4@gmail.com|[@FilipeKN4](https://github.com/FilipeKN4)| 
 |Guilherme Willer|MDS|guilhermewiller@hotmail.com|[@guigawiller](https://github.com/guigawiller)|   
-|Igor Araujo|MDS|igotaraujo97@gmail.com|[@IgorAraujo10](https://github.com/IgorAraujo10)|
+|Igor Araujo|MDS|igotaraujo97@gmail.com|[@IgorAraujo10](https://github.com/zero101010)|
 |Matheus Batista|MDS|matheusbattista@hotmail.com|[@matheusbsilva](https://github.com/matheusbsilva)|   
 |Vinicius Oliveira|MDS|vinio.oliveira@gmail.com|[@viniciuscarv](https://github.com/viniciuscarv)|  
