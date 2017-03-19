@@ -11,13 +11,13 @@
 
 ### Sumário
 
-1. [Introdução]()
-2. [O que será feito?]()
-3. [Quem irá fazer?]()
-4. [Quando será feito?]()
-5. [Por que será feito?]()
-6. [Como será feito?]()
-7. [Cronograma de treinamentos]()
+1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#1-introdu%C3%A7%C3%A3o)
+2. [O que será feito?](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#2-o-que-ser%C3%A1-feito)
+3. [Quem irá fazer?](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#3-quem-ir%C3%A1-fazer)
+4. [Quando será feito?](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#4-quando-ser%C3%A1-feito)
+5. [Por que será feito?](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#5-por-que-ser%C3%A1-feito)
+6. [Como será feito?](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#6-como-ser%C3%A1-feito)
+7. [Cronograma de treinamentos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#7-cronograma-de-treinamentos)
 
 # 1. Introdução  
 O plano de treinamento realizado pela equipe de Gestão de Portifólios e Projetos de Software (GPP), tem por objetivo planejar os treinamentos que serão oferecidos ao grupo de Métodos de Desenvolvimento de Software (MDS). Os tópicos que se seguem irão tratar a respeito dos treinamentos, o que será feito, quem irá fazer, quando irá fazer, por que será feito, como será feito e o cronograma criado para a organização dos instrutores e dos interessados no treinamento.  
