@@ -27,5 +27,5 @@ Bem vindo à Wiki do Projeto do Centro de Ensino Médio 01 do Gama (CG) !
 
 | Nome |   E-mail  |   Github  |  
 |---|:---:|--- |
-|Daniel Henrique|-|-|  
+|Daniel Henrique|danielhmarinho@gmail.com|[@danielhmarinho](https://github.com/danielhmarinho)|  
 |Pedro Ivo|andradepedroivo@gmail.com|[@freemanpivo](https://github.com/freemanpivo)|  
