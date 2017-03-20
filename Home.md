@@ -19,3 +19,11 @@ Bem vindo à Wiki do Projeto do Centro de Ensino Médio 01 do Gama (CG) !
 |Igor Araujo|MDS|igotaraujo97@gmail.com|[@IgorAraujo10](https://github.com/zero101010)|
 |Matheus Batista|MDS|matheusbattista@hotmail.com|[@matheusbsilva](https://github.com/matheusbsilva)|   
 |Vinicius Oliveira|MDS|vinio.oliveira@gmail.com|[@viniciuscarv](https://github.com/viniciuscarv)|  
+
+## Coaches 
+
+
+| Nome |   E-mail  |   Github  |  
+|---|:---:|--- |
+|Daniel Henrique|-|-|  
+|Pedro Ivo|andradepedroivo@gmail.com|[@freemanpivo](https://github.com/freemanpivo)|  
