@@ -1,6 +1,6 @@
 Bem vindo à Wiki do Projeto do Centro de Ensino Médio 01 do Gama (CG) !
 
-## Equipe
+## Equipe de Gerência
 
 | Nome |  Disciplina  |  E-mail  |   Github  |  
 |---|:---:|---|--- |
@@ -9,6 +9,8 @@ Bem vindo à Wiki do Projeto do Centro de Ensino Médio 01 do Gama (CG) !
 |Matheus Figueiredo|GPP|ultra10vascaino@gmail.com|[@Matheusss03](https://github.com/Matheusss03)| 
 |Naiara Andrade|GPP|camelonaiara@gmail.com|[@naiieandrade](https://github.com/naiieandrade)|   
 |Victor Hugo|GPP|guin-hu@hotmail.com|[@MrVictor42](https://github.com/MrVictor42)|  
+
+## Equipe de Desenvolvimento
 
 | Nome |  Disciplina  |  E-mail  |   Github  |  
 |---|:---:|---|--- |
