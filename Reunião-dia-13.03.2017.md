@@ -1,5 +1,5 @@
 ## Local
-Centro de Ensino Médio 1 do Gama - CEM 01 (CG)
+Universidade de Brasília - FGA - Campus Gama
 
 ## Data e Duração
 A reunião ocorreu no dia 13/03/2017, das 12h às 13h30.
