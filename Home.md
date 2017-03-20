@@ -1,4 +1,4 @@
-Bem vindo à Wiki do Projeto do Centro de Ensino Médio Gama!
+Bem vindo à Wiki do Projeto do Centro de Ensino Médio 01 do Gama (CG) !
 
 ## Equipe
 
