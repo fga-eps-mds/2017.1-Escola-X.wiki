@@ -20,6 +20,8 @@
 9. [Custo Estimado do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#9-custo-estimado-do-projeto)
     * [9.1 Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#91-recursos-humanos)
     * [9.2 Equipamentos e Serviços](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#92-equipamentos-e-serviços)
+    * [9.3 Custo Total](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#93-custo-total)
+10. [Stakeholders (Partes interessadas)](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#10-stakeholders-partes-interessadas)
 
 # 1. Introdução
 
