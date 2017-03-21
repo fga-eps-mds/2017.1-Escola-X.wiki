@@ -20,14 +20,22 @@
    
 # 1. Introdução
 
-
+O presente de plano de gerenciamento de projeto descreve como o projeto será executado, monitorado e controlado. Também integra e consolida planos de gerenciamento auxiliares e linhas de bases dos processos de planejamento. As linhas de base definem o aspecto planejado que será comparado posteriormente com o que foi realizado. (pmbok p.76) 
 
 # 2. Ciclo de Vida do Projeto
+História
 
+## 2.1 Metodologia Tradicional
+
+Iniciação
+Elaboração
+Construção 
+Transição
+
+## 2.2 Metodologia Ágil
 
 
 # 3. Plano de Gerenciamento de Mudanças
-
 
 
 # 4. Plano de Gerenciamento de Configuração
@@ -48,3 +56,5 @@
 
 
 # 9. Referência Bibliográfica
+
+PMBoK 5ª Edição 
