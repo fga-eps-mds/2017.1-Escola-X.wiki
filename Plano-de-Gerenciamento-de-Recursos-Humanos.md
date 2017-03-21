@@ -52,11 +52,9 @@
 
 # 4. Treinamentos
 
-<p align="justify">.</p>
+Os treinamentos serão realizados afim de que tanto a equipe de desenvolvimento quanto a equipe de gerenciamento possuam o conhecimento das tecnologias necessárias para que o projeto seja realizado com sucesso.
 
-<p align="justify">.</p>
-
-<p align="justify"></p>
+<p align="justify"> <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento">Plano de Treinamento</a> detalha todo o procedimento e planejamento para a execução dos treinamentos.
 
 # 5. Gerenciamento da Equipe
 </a>.
