@@ -10,6 +10,9 @@
 
 # Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
+2. [Descrição do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#2-descri%C3%A7%C3%A3o-do-projeto)
+3. [Justificativa](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#3-justificativa)
+4. [Objetivo do Projeto (SMART)](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#4-objetivo-do-projeto-(smart))
 
 # 1. Introdução
 
@@ -27,11 +30,11 @@ Além do dito problema acima, o acompanhamento escolar do aluno por parte do res
 
 A aplicação **Escola X** proporcionará soluções para os problemas levantados, dando aos responsáveis acesso às presenças, notas e outras informações dos alunos por meio de uma aplicação web (site).
 
-# 3. Objetivo do Projeto (SMART)
+# 4. Objetivo do Projeto (SMART)
 
 O objetivo do projeto é criar um sistema de gerenciamento (aplicação web (site) e um aplicativo) dos alunos nas escolas, até o fim do semestre (data entrega r2). Como critérios de sucesso deve estar testado 90% do sistema e funcionando integrado ao leitor da carteirinha do aluno por meio de código de barra.
 
-# 4. Produto do Projeto
+# 5. Produto do Projeto
 A. **Escopo**
 - Que uma vez feito o cadastro dos alunos este seja mantido ao decorrer dos anos;
 - Gerenciar aluno, responsável e diretor;
@@ -53,14 +56,14 @@ Os requisitos de maior prioridade ao cliente são:
 - Notificar responsáveis 
 - Armazenar notas
 
-# 5. Restrições
+# 6. Restrições
 
 As restrições do projeto são:
 - O projeto deve ser realizado em 4 meses (data início - data fim);
 - O projeto está restrito a alunos das matérias de MDS/GPP;
 - Não pode haver acréscimo de membro durante o projeto.
 
-# 6. Riscos Iniciais
+# 7. Riscos Iniciais
 
 Os principais riscos do projeto envolvem a equipe e a tecnologia a ser utilizada. Esses riscos exigem um plano de ação para se obter o sucesso do projeto, que são:
 
@@ -71,7 +74,7 @@ O fato da tecnologia ser nova para a maioria dos membros | Realizar treinamentos
 A desistência de algum membro | Adequar os horários e redistribuir as tarefas entre os membros restantes sem sobrecarregar nenhum membro
 Um membro da equipe não possuir notebook | Organizar reuniões onde tenha a possibilidade de usar um desktop e um notebook para que todos trabalhem, ou pegar emprestado um notebook que atenda as necessidades das reuniões 
 
-# 7. Cronograma e Marcos
+# 8. Cronograma e Marcos
 
 O cronograma do projeto se dá início ao semestre letivo das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Projetos e Portfólios de Software, de maneira que teve seu marco inicial no dia 07/03/2017 e a data de finalização dia XX/06/2017. Entre essas datas acontece uma primeira entrega parcial, onde devem ser apresentados os casos de uso priorizados, além de 30% de cobertura de testes sobre o sistema e a entrega final, com uma cobertura de testes maior ou igual a 90%, como segue o quadro:
 
@@ -80,8 +83,8 @@ O cronograma do projeto se dá início ao semestre letivo das disciplinas de Mé
 Release 01                   |                   |              | Entrega dos documentos de gerenciamento e entrega parcial do sistema
 Release 02                   |                   |              | Entrega total do sistema
 
-# 8. Custo estimado do projeto
-## 8.1. Recursos Humanos
+# 9. Custo estimado do projeto
+## 9.1. Recursos Humanos
 
 O custo existente no projeto relativo aos recursos humanos refere-se ao valor gasto com toda equipe presente em seu desenvolvimento e gestão.
 
@@ -97,7 +100,7 @@ Membro        |            12             |          10          |      16     |
 Coach         |            2              |          4           |      16     |      R$ 15,30    |   R$ 1.958,40
 Custo Estimado|                           |                      |             |                  |
 
-## 8.2. Equipamentos e Serviços
+## 9.2. Equipamentos e Serviços
 
 O custo existente no projeto relativo aos equipamentos e serviços refere-se à todo e qualquer equipamento ou serviço utilizado para o desenvolvimento do mesmo.
 
@@ -118,7 +121,7 @@ Banda Larga 20 MB       | R$ 99,90     | 12 por 4 meses | R$ 4.795,20  |
 Energia Elétrica        | R$ 1,8848    | 12 por 4 meses | R$ 90,47     | 
 Custo Estimado          |              |                | R$ 28.885,67 |
 
-## 8.3. Custo Total
+## 9.3. Custo Total
 
 O custo total é representado pela soma dos custos de Recursos Humanos e o custo total dos equipamentos e serviços:
 
@@ -126,13 +129,13 @@ O custo total é representado pela soma dos custos de Recursos Humanos e o custo
 ------------------------------|--------------------------------------|--------------------------|
 R$ 31.334,40                  |              R$ 28.885,67            |       R$ 60.220,07       |
 
-# 9. Stakeholders (Partes interessadas)
+# 10. Stakeholders (Partes interessadas)
 
-## 9.1. Cliente
+## 10.1. Cliente
 
 Centro de Ensino Médio 01 Gama - CEM 01, vice-diretor e professor Macário Dos Santos Neto.
 
-## 9.2.  Equipe de Gerência
+## 10.2.  Equipe de Gerência
 
 Os alunos da disciplina de Gerência de Projeto de Portfólio (GPP) tem o objetivo de planejar,controlar e tomar decisões importantes para que o projeto seja concluído com êxito.
 
@@ -144,7 +147,7 @@ Os alunos da disciplina de Gerência de Projeto de Portfólio (GPP) tem o objeti
 |Naiara Andrade|GPP|camelonaiara@gmail.com|[@naiieandrade](https://github.com/naiieandrade)|   
 |Victor Hugo|GPP|guin-hu@hotmail.com|[@MrVictor42](https://github.com/MrVictor42)|  
 
-## 9.3. Equipe de Desenvolvimento
+## 10.3. Equipe de Desenvolvimento
 
 A equipe de desenvolvimento são os membros da disciplina de MDS (métodos de desenvolvimento de software), que possuem a responsabilidade de construir o projeto Escola-X, além de documentar os artefatos da metodologia seguida na primeira fase da disciplina (RUP - Rational Unified Process).
 
@@ -158,7 +161,7 @@ A equipe de desenvolvimento são os membros da disciplina de MDS (métodos de de
 |Matheus Batista|MDS|matheusbattista@hotmail.com|[@matheusbsilva](https://github.com/matheusbsilva)|   
 |Vinicius Oliveira|MDS|vinio.oliveira@gmail.com|[@viniciuscarv](https://github.com/viniciuscarv)|
 
-## 9.4. Coaches
+## 10.4. Coaches
 
 Os coaches são aqueles membros que irão auxiliar tanto os membros de GPP quanto de MDS para que o produto seja entregue com a melhor qualidade possível.
 
