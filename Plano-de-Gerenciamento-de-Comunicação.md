@@ -17,7 +17,7 @@ Este plano tem como principal objetivo especificar as ferramentas e as estratég
 # 2. Ferramentas
   **Ferramenta**  |                           **Propósito**                               |
 :----------------:|:---------------------------------------------------------------------:|
-_WhatsApp_        | Comunicação principal entre o time                                    | 
+_WhatsApp_        | Meio de comunicação textual principal                                 | 
 _Google Drive_    | Armazenamento de arquivos e documentos utilizados/produzidos pelo time| 
 _Google Hangouts_ | Meio de comunicação de reuniões não presenciais principal             | 
 _Skype_           | Meio de comunicação de reuniões não presenciais secundário            | 
