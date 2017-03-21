@@ -15,6 +15,7 @@
 4. [Objetivo do Projeto (SMART)](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#4-objetivo-do-projeto-smart)
 5. [Produto do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#5-produto-do-projeto)
 6. [Restrições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#6-restrições)
+7. [Riscos Iniciais](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#7-riscos-iniciais)
 
 # 1. Introdução
 
