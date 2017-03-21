@@ -18,7 +18,7 @@ Este plano tem como principal objetivo especificar as ferramentas e as estratég
   **Ferramenta**  |                           **Propósito**                               |
 :----------------:|:---------------------------------------------------------------------:|
 _WhatsApp_        | Meio de comunicação textual principal                                 | 
-_Google Drive_    | Armazenamento de arquivos e documentos produzidos pelo time| 
+_Google Drive_    | Armazenamento de arquivos e documentos produzidos pelo time           | 
 _Google Hangouts_ | Meio de comunicação de reuniões não presenciais principal             | 
 _Skype_           | Meio de comunicação de reuniões não presenciais secundário            | 
 _GitHub_          | Versionamento do código e apresentação da Wiki                        | 
