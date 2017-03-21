@@ -6,7 +6,7 @@
 19/03/2017 | 1.1      | Adição da Equipe | Victor Hugo
 19/03/2017 | 1.2      | Objetivo do projeto, produto do projeto, restrições, riscos, cronograma e marcos | Naiara Andrade
 19/03/2017 | 1.3      | Custos        | Matheus Figueiredo
-20/03/2017 | 2.0      | Revisão e Finalização do Documento | Matheus Figueiredo Leonardo Arthur Naiara Andrade
+20/03/2017 | 2.0      | Revisão e Finalização do Documento | Matheus Figueiredo Leonardo Arthur Naiara Andrade Victor Hugo
 
 # Sumário
 
@@ -70,8 +70,98 @@ O fato da tecnologia ser nova para a maioria dos membros | Realizar treinamentos
 A desistência de algum membro | Adequar os horários e redistribuir as tarefas entre os membros restantes sem sobrecarregar nenhum membro
 Um membro da equipe não possuir notebook | Organizar reuniões onde tenha a possibilidade de usar um desktop e um notebook para que todos trabalhem, ou pegar emprestado um notebook que atenda as necessidades das reuniões 
 
+# 7. Cronograma e Marcos
 
+O cronograma do projeto se dá início ao semestre letivo das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Projetos e Portfólios de Software, de maneira que teve seu marco inicial no dia 07/03/2017 e a data de finalização dia XX/06/2017. Entre essas datas acontece uma primeira entrega parcial, onde devem ser apresentados os casos de uso priorizados, além de 30% de cobertura de testes sobre o sistema e a entrega final, com uma cobertura de testes maior ou igual a 90%, como segue o quadro:
 
+ **Pontos de Controles**     | **Data**          | **Dias**     | **Resumo** 
+-----------------------------|-------------------|--------------|-----------
+Release 01                   |                   |              | Entrega dos documentos de gerenciamento e entrega parcial do sistema
+Release 02                   |                   |              | Entrega total do sistema
 
+# 8. Custo estimado do projeto
+## 8.1. Recursos Humanos
 
+O custo existente no projeto relativo aos recursos humanos refere-se ao valor gasto com toda equipe presente em seu desenvolvimento e gestão.
 
+O valor médio de um aluno de Engenharia de Software da UnB, de acordo com o Relatório de Gestão 2015, é R$ 11.020,00. Levando em consideração o tempo de curso de 5 anos (10 semestres) e a necessidade da obtenção de 250 créditos para a graduação, estima-se que cada aluno pegue 24 créditos por semestre,e, por isso, 48 por ano. Como cada crédito é estimado em 15 horas por aula tem-se o seguinte custo por hora de cada aluno:
+
+11.020 / (15 * 48) ≅  R$ 15,30
+
+A equipe conta com 12 membros e 2 coaches (todos estudantes de Engenharia de Software da UnB). Considerando que cada membro irá trabalhar 10 horas por semana, cada coach irá auxiliar a equipe por 4 horas por semana e que a duração do projeto é de 16 semanas teremos o custo:
+
+ **           | **Quantidade de Pessoas** | **Horas Por Semana** | **Semanas** | Preço Por Pessoa | Custo Final 
+--------------|---------------------------|----------------------|-------------|------------------|------------
+Membro        |            12             |          10          |      16     |      R$ 15,30    |   R$ 29.376,00
+Coach         |            2              |          4           |      16     |      R$ 15,30    |   R$ 1.958,40
+Custo Estimado|                           |                      |             |                  |
+
+## 8.2. Equipamentos e Serviços
+
+O custo existente no projeto relativo aos equipamentos e serviços refere-se à todo e qualquer equipamento ou serviço utilizado para o desenvolvimento do mesmo.
+
+Fora estimado que cada membro irá utilizar um Notebook com todas as ferramentas necessárias para o desenvolvimento do projeto, que custa R$ 2.000,00. Fora estimado também que haveria um plano de Banda Larga de 10Mb por integrante durante 16 semanas (4 meses).
+
+Há também o custo mensal de energia elétrica gasta. Para o seu cálculo foi considerado que o preço do kWh seria de aproximadamente R$ 0,589. Como cada Notebook tem potência em torno de 80W e cada integrante irá trabalhar por 10 horas semanais, o gasto individual com energia elétrica mensal fica da seguinte forma:
+
+(1 Notebook * 80W *  10 horas/semana * 4 semanas) / 1000 = 3,2 kWh/mês
+ 
+3,2 kWh/mês * 0,589 = R$ 1,8848
+
+Os custos totais podem ser observados na tabela abaixo:
+
+ **Descrição**| **Preço Unitários** | **Quantidade** | **Preço Final** |  
+--------------|---------------------|----------------|-----------------|
+Notebook Acer Aspire E5 | R$ 2.000,00  |          12 |    R$ 24.000,00 |      
+Banda Larga 20 MB       | R$ 99,90     | 12 por 4 meses | R$ 4.795,20  |      
+Energia Elétrica        | R$ 1,8848    | 12 por 4 meses | R$ 90,47     | 
+Custo Estimado          |              |                | R$ 28.885,67 |
+
+## 8.3. Custo Total
+
+O custo total é representado pela soma dos custos de Recursos Humanos e o custo total dos equipamentos e serviços:
+
+ **Custo de Recursos Humanos**| **Custo de Equipamentos e Serviços** | **Custo Total Estimado** |  
+------------------------------|--------------------------------------|--------------------------|
+R$ 31.334,40                  |              R$ 28.885,67            |       R$ 60.220,07       |
+
+# 9. Stakeholders (Partes interessadas)
+
+## 9.1. Cliente
+
+Centro de Ensino Médio 01 Gama - CEM 01, vice-diretor e professor Macário Dos Santos Neto.
+
+## 9.2.  Equipe de Gerência
+
+Os alunos da disciplina de Gerência de Projeto de Portfólio (GPP) tem o objetivo de planejar,controlar e tomar decisões importantes para que o projeto seja concluído com êxito.
+
+| Nome |  Disciplina  |  E-mail  |   Github  |  
+|---|:---:|---|--- |
+|Leonardo Arthur|GPP|leodegolim@yahoo.com.br|[@LeonardoRk](https://github.com/LeonardoRk)|  
+|Lucas Mattioli|GPP|lucas.mattioli7@gmail.com|[@Mattioli](https://github.com/Mattioli)|  
+|Matheus Figueiredo|GPP|ultra10vascaino@gmail.com|[@Matheusss03](https://github.com/Matheusss03)| 
+|Naiara Andrade|GPP|camelonaiara@gmail.com|[@naiieandrade](https://github.com/naiieandrade)|   
+|Victor Hugo|GPP|guin-hu@hotmail.com|[@MrVictor42](https://github.com/MrVictor42)|  
+
+## 9.3. Equipe de Desenvolvimento
+
+A equipe de desenvolvimento são os membros da disciplina de MDS (métodos de desenvolvimento de software), que possuem a responsabilidade de construir o projeto Escola-X, além de documentar os artefatos da metodologia seguida na primeira fase da disciplina (RUP - Rational Unified Process).
+
+| Nome |  Disciplina  |  E-mail  |   Github  |  
+|---|:---:|---|--- |
+|André de Sousa|MDS|andre.filho001@outlook.com|[@andre-filho](https://github.com/andre-filho)|  
+|Emanuel Belchior|MDS|belchior.emanoel@gmail.com|[@nukdown](https://github.com/nukdown)|  
+|Filipe Coelho|MDS|FilipeKN4@gmail.com|[@FilipeKN4](https://github.com/FilipeKN4)| 
+|Guilherme Willer|MDS|guilhermewiller@hotmail.com|[@guigawiller](https://github.com/guigawiller)|   
+|Igor Araujo|MDS|igotaraujo97@gmail.com|[@IgorAraujo10](https://github.com/zero101010)|
+|Matheus Batista|MDS|matheusbattista@hotmail.com|[@matheusbsilva](https://github.com/matheusbsilva)|   
+|Vinicius Oliveira|MDS|vinio.oliveira@gmail.com|[@viniciuscarv](https://github.com/viniciuscarv)|
+
+## 9.4. Coaches
+
+Os coaches são aqueles membros que irão auxiliar tanto os membros de GPP quanto de MDS para que o produto seja entregue com a melhor qualidade possível.
+
+| Nome | Disciplina |  E-mail  |   Github  |  
+|---|:---:| ---|--- |
+|Daniel Henrique|MDS|danielhmarinho@gmail.com|[@danielhmarinho](https://github.com/danielhmarinho)|  
+|Pedro Ivo|GPP|andradepedroivo@gmail.com|[@freemanpivo](https://github.com/freemanpivo)|  
