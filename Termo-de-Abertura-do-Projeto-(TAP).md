@@ -22,6 +22,10 @@
     * [9.2 Equipamentos e Serviços](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#92-equipamentos-e-serviços)
     * [9.3 Custo Total](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#93-custo-total)
 10. [Stakeholders (Partes interessadas)](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#10-stakeholders-partes-interessadas)
+    * [10.1 Cliente](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#101-cliente)
+    * [10.2 Equipe de Gerência](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#102-equipe-de-gerencia)
+    * [10.3 Equipe de Desenvolvimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#103-equipe-de-desenvolvimento)
+    * [10.4 Coaches](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#104-coaches)
 
 # 1. Introdução
 
