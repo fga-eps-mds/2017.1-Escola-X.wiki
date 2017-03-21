@@ -22,9 +22,8 @@
 <p align="justify">Este presente documento irá discorrer sobre a alocação de cada recurso humano da equipe para ser empregado no projeto. Cada recurso terá seu papel e suas funções que serão detalhadas nas sessões seguintes.</p>
 
 # 2. Origem dos recursos
-<p align="justify"></p>
 
-<p align="justify"></p>
+Para a elaboração deste projeto, ao todo serão 12 alunos que participarão diretamente em sua elaboração. Estes alunos, todos da Universidade de Brasília - Faculdade Gama, possuem tarefas diferentes, pois este projeto possui a equipe de desenvolvimento e a equipe de gerenciamento.
 
 # 3. Equipe e Responsabilidades
 
