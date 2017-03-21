@@ -2,11 +2,11 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-18/03/2017 | 1.0      | Inicio do TAP | Leonardo Arthur Lucas Mattioli Matheus Figueiredo Naraia Andrade Victor Hugo
+18/03/2017 | 1.0      | Inicio do TAP | Leonardo Arthur, Lucas Mattioli, Matheus Figueiredo, Naraia Andrade, Victor Hugo
 19/03/2017 | 1.1      | Adição da Equipe | Victor Hugo
 19/03/2017 | 1.2      | Objetivo do projeto, produto do projeto, restrições, riscos, cronograma e marcos | Naiara Andrade
 19/03/2017 | 1.3      | Custos        | Matheus Figueiredo
-20/03/2017 | 2.0      | Revisão e Finalização do Documento | Matheus Figueiredo Leonardo Arthur Naiara Andrade Victor Hugo
+20/03/2017 | 2.0      | Revisão e Finalização do Documento | Matheus Figueiredo, Leonardo Arthu,r Naiara Andrade, Victor Hugo
 
 # Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
