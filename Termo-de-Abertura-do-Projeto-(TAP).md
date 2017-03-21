@@ -111,7 +111,7 @@ A equipe conta com 12 membros e 2 coaches (todos estudantes de Engenharia de Sof
 --------------|---------------------------|----------------------|-------------|------------------|------------
 Membro        |            12             |          10          |      16     |      R$ 15,30    |   R$ 29.376,00
 Coach         |            2              |          4           |      16     |      R$ 15,30    |   R$ 1.958,40
-Custo Estimado|                           |                      |             |                  |
+Custo Estimado|                           |                      |             |                  |   R$ 31.334,40
 
 ## 9.2. Equipamentos e Serviços
 
