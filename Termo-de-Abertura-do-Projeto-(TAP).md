@@ -18,6 +18,7 @@
 7. [Riscos Iniciais](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#7-riscos-iniciais)
 8. [Cronograma e Marcos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#8-cronograma-e-marcos)
 9. [Custo Estimado do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#9-custo-estimado-do-projeto)
+    * [9.1 Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#91-recursos-humanos)
 
 # 1. Introdução
 
