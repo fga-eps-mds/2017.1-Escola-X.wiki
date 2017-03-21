@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 14/03/2017 | 1.0 | Template,Introdução,Equipes de desenvolvimento e gerenciamento | Victor |
-| xx/xx/xxxx | 1.1 | Descrição | Autor |
+| 21/03/2017 | 1.1 | Origem dos recursos  | Victor |
 | xx/xx/xxxx | 1.2 | Descrição | Autor |
 | xx/xx/xxxx | 1.3 | Descrição | Autor |
 | xx/xx/xxxx | 1.4 | Descrição | Autor |
