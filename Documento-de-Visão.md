@@ -1,0 +1,324 @@
+# Documento de Visão
+### Histórico de revisão TODO
+-------
+# 1.Introdução
+## 1.1 Propósito
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
+## 1.2 Escopo
+Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
+A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
+O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
+## 1.3 Definições, acrônimos e abreviações
+Alguns dos acrônimos, definições e abreviações usados neste documento são:
++ CEM 01 - Centro de Ensino Médio 01 do Gama (CG).
++ DF - Distrito Federal.
++ SMS - Short Message Service.
++ MDS - disciplina Métodos de Desenvolvimento de Software.
++ GPP - disciplina Gestão de Portfólios e Projetos de Software.
+## 1.4 Referências
+Este documento usa das informações disponíveis sobre as unidades escolares, através do portal online do governo acessado pelo seguinte link: http://www.se.df.gov.br/informacoes-da-rede/unidades-escolares.html
+## 1.5 Visão geral
+Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
+# 2. Posição
+## 2.1 Oportunidade de Negócios
+A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades  das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
+Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
+## 2.2 Instrução do problema
+table
+O problema seria
+a dificuldade no controle das informações quanto a vida acadêmica dos alunos.
+que afeta
+a diretoria, professores, alunos e responsáveis.
+cujo impacto é
+evasão escolar, falta de controle dos responsáveis e da direção.
+e uma boa solução seria
+um controle informatizado da vida acadêmica dos alunos com maior integração dos responsáveis.
+
+## 2.3 Instrução de posição do produto
+
+Para
+Corpo docente e responsáveis.
+que
+necessitam de uma ferramenta para o controle da vida acadêmica dos alunos.
+o
+Escola X é uma aplicação web.
+que
+faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção.
+diferente do
+método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos.
+nosso produto
+é um alternativa gratuita e funcional para o problema existente.
+
+# 3. Descrições da parte interessada e do usuário
+Para fornecer produtos e serviços que atendam às necessidades das partes interessadas e dos usuários, você deve identificar e envolver todas as partes interessadas como parte do processo de definição dos requisitos. Você deve também identificar os usuários do sistema e assegurar que a comunidade das partes interessadas os represente adequadamente.
+Esta seção fornece um perfil das partes interessadas e usuários que estão envolvidos no projeto. Esta seção também identifica os principais problemas que as partes interessadas e os usuários consideram que a solução proposta deva tratar. Esta seção não descreve as solicitações ou requisitos específicos; um artefato separado de solicitações da parte interessada captura esses itens. A descrição do principal problema fornece o plano de fundo e a justificação para os requisitos.
+
+## 3.1 Demográficos de mercado
+Atualmente no DF, as instituições de ensino sofrem com a criminalidade e a evasão escolar, e o método usado por essas escolas é obsoleto e arcaico, não se adaptando às novas forma de comunicação e integração. Apenas no DF, são mais de 667 escolas públicas que podem utilizar o nosso produto, e obter um real impacto na vida dos estudantes e responsáveis, que atualmente clamam por uma escola mais integrada e segura, de modo que nosso sistema ficará em destaque por seguir as regras de código aberto, e será disponibilizado para todas as escolas que desejarem usá-lo.    
+
+## 3.2 Resumo da parte interessada
+
+Nome
+Descrição
+Responsabilidade
+Equipe de desenvolvimento
+Estudantes da Universidade de Brasília da disciplina de MDS.
+Desenvolver e Implementar o software.
+Equipe de Gestão de Projeto
+Estudantes da Universidade de Brasília da disciplina de GPP.
+Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.
+Equipe de avaliação e suporte
+Professor e Coaches das disciplinas GPP e MDS.
+Auxiliar as equipes durante o desenvolvimento do projeto.
+Clientes
+Centro de Ensino Médio 01 do Gama.
+Disponibilizar informações sobre os alunos .
+
+## 3.3 Resumo do usuário
+
+Nome
+Descrição
+Aluno
+utilizará o software para validação de entrada e saída.
+Responsáveis
+Serão notificados sobre a frequência dos alunos e comunicados em geral da direção.
+Diretoria
+Poderá comunicar os responsáveis sobre alterações na entrada/saída, advertências, suspensões e boletim dos alunos.
+## 3.4 Ambiente de usuário
+O software será usado em todos os navegadores, tendo seu uso otimizado para o google chrome versão 56.0.2924.87 devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.
+## 3.5 Perfis das partes interessadas
+### 3.5.1 Equipe de Gestão de Projeto
+
+
+
+Representantes 
+Victor Hugo
+Naiara Andrade
+Matheus Figueiredo
+Lucas Mattioli
+Leonardo Arthur
+Descrição
+Gerentes de Projeto.
+Tipo
+Estudantes da Universidade de Brasília da disciplina Gestão de Portfólios e Projetos de Software.
+Responsabilidades 
+Estabelecer prazos e metas, organizar a equipe de desenvolvimento e completar os objetivos propostos.
+Critérios de Sucesso
+Manter a equipe focada no projeto, contribuir com a evolução profissional da equipe de desenvolvimento, estabelecer um processo de desenvolvimento de software bem definido e entregar o produto dentro do prazo, custo e nível de qualidade.
+Envolvimento
+Alto.
+Comentários/Problemas
+
+
+
+### 3.5.2 Equipe de Desenvolvimento
+
+
+
+
+Representantes
+Vinícius Oliveira Carvalho
+Guilherme Willer Dias Araujo
+Emanoel Belchior Elias de França
+Igor Araújo de Sousa
+Matheus Batista Silva
+André de Sousa Costa Filho
+Filipe Coelho Hilário Barcelos
+Descrição
+Desenvolvedores.
+Tipo
+Estudantes da Universidade de Brasília da disciplina Métodos de Desenvolvimento de Software.
+Responsabilidades
+Desenvolvimento, implementação e realização de testes da aplicação.
+Critérios de sucesso
+Entregar o software com as funções requisitadas funcionando e dentro do prazo.
+Envolvimento
+Alto.
+
+
+Comentários/Problemas
+Ter a oportunidade de criar um software a partir de uma necessidade e passar por todas as etapas de desenvolvimento que um projeto necessita para ficar coeso e bem estruturado.
+
+
+### 3.5.3 Corpo docente 
+
+Representantes
+Macário dos Santos Neto
+Descrição
+Representante do CEM 01 que busca uma forma eficiente de gerir a vida acadêmica dos alunos da instituição e manter os responsáveis informados.
+Tipo
+Diretor do CEM 01.
+Responsabilidades
+Fornecer as informações dos alunos matriculados na instituição.
+Critérios de sucesso 
+Diminuir a evasão escolar, gerir e informar os responsáveis sobre a vida acadêmica dos alunos.
+Envolvimento
+Alto
+Comentários/Problemas
+
+
+
+### 3.5.4 Equipe de avaliação e suporte
+
+Representantes
+Dra. Carla Rocha
+Pedro Ivo de Andrade
+Daniel
+Descrição
+Equipe de avaliação e direcionamento das equipes de gestão e desenvolvimento.
+Tipo
+Professor e Coaches das disciplinas.
+Responsabilidades
+Guiar os alunos durante o semestre quanto aos assuntos relacionados à disciplina de Métodos de Desenvolvimento de Software e referidos projetos.
+Critérios de sucesso
+A entrega do projeto e sua referente documentação de forma completa e correta para o cliente.
+Envolvimento
+Alto.
+Comentários/Problemas
+
+
+
+
+## 3.6 Perfis dos usuários
+### 3.6.1 Corpo docente 
+
+Representantes
+Macário dos Santos Neto
+Descrição
+Representante do CEM 01 que busca uma forma eficiente de gerir a vida acadêmica dos alunos da instituição e manter os responsáveis informados.
+Tipo
+Diretor do CEM 01.
+Responsabilidades
+Fornecer as informações dos alunos matriculados na instituição.
+Critérios de sucesso 
+Diminuir a evasão escolar, gerir e informar os responsáveis sobre a vida acadêmica dos alunos.
+Envolvimento
+Alto.
+Comentário/Problemas
+
+
+
+### 3.6.2 Alunos
+
+
+Representantes
+Alunos
+Descrição
+Estudante matriculado regularmente no CEM 01 do Gama
+Tipo
+Alunos do CEM 01 do Gama
+Responsabilidades
+Utilizar a carteirinha da escola para validar sua entrada/saída
+Critérios de sucesso 
+Manter o sistema de frequência funcionando sem maiores dificuldades
+Envolvimento
+Baixo
+Comentário/Problemas
+Por não ser uma obrigatoriedade, alguns alunos podem não usar o software e diminuir a adesão do sistema.
+### 3.6.3 Responsáveis
+
+Representantes
+Responsáveis
+Descrição
+Responsáveis pelos estudantes matriculados regularmente no CEM 01 do Gama
+Tipo
+Responsáveis por alunos do CEM 01 do Gama
+Responsabilidades
+Utilizar a aplicação para verificar as informações pertinentes a entrada/saída, advertências, suspensões e boletim dos alunos. 
+Critérios de sucesso 
+Receber com sucesso notificações referentes a entrada/saída, advertências, suspensões e boletim dos alunos.  
+Envolvimento
+Baixo
+Comentário/Problemas
+Os responsáveis podem não ter a tecnologia necessária para o correto uso do sistema.
+
+
+## 3.7 Principais necessidades da parte interessada ou do Usuário
+
+
+Necessidade
+Prioridade
+Interesses
+Solução atual
+Solução proposta
+Gerir a vida acadêmica dos alunos.
+Alta.
+Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas.
+Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos.
+Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.
+Notificar os responsáveis.
+Alta.
+Informar os responsáveis sobre entrada/saída e vida acadêmica dos alunos
+Os responsáveis recebem um SMS sobre a entrada dos alunos, mas não possuem uma forma digital de acessar o histórico do alunos.
+Os responsáveis receberão um SMS informando a entrada e saída do aluno, além de uma plataforma web para acessar o histórico escolar do estudante.
+
+## 3.8 Alternativas e Concorrência
+### 3.8.1 Método tradicional de controle de entrada e saída de alunos
+O método usual que está em prática na maioria das escolas é simples e não requer custos extras, ele se sustenta através do serviço prestado pelos vigias de escolas que fiscalizam a entrada e saída dos alunos e também pela frequência registrada em sala de aula pelos professores, e os responsáveis são informados sobre a vida acadêmica dos alunos no fim de cada semestre com a entrega do boletim.
+### 3.8.2 Acadêmico Total Pais e Filhos
+O Acadêmico Total Pais e Filhos é um software usado em algumas escolas do DF e possui um sistema funcional que desempenha algumas das funções que buscamos implementar em nosso sistema. Ele possui uma taxa de adesão que deve ser renovada anualmente, e somente implementa seu sistema em uma escola quando há mais de 70% de alunos dispostos a usar o sistema.
+
+#4. Visão geral do produto
+## 4.1 Perspectiva do Produto
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões. 
+
+
+
+## 4.2 Resumo das capacidades
+
+Benefício para o Cliente
+Recursos de suporte
+Possuir um controle da entrada/saída dos alunos. 
+A entrada/saída serão verificadas pelo Leitor Físico Solaris MS 7820(MK 7820) após a apresentação da carteirinha pelo aluno.
+Mantém os responsáveis sempre informados sobre os horários de entrada e saída dos estudantes na escola.
+Envio de SMS para o(s) responsável(is) após o aluno utilizar a carteirinha na leitora de código de barras durante a entrada e saída na escola.
+Obtenção de informações referentes às atividades acadêmicas dos alunos, como: número de faltas, advertências, suspensões e boletim.
+Uma aplicação WEB onde alunos e responsáveis podem se registrar e obter todo um histórico acadêmico dos estudantes.
+
+# 5. Recursos do produto
+# 5.1 Manter Aluno, Pais, Professores e Direção
+O sistema vai manter o cadastro dos alunos, responsáveis, professores e direção
+## 5.2 Controlar Entrada/Saída dos alunos
+Controlar entrada e saída dos alunos, utilizando-se de cartão identificador e leitor de código de barras, e manter essa informação no sistema.
+## 5.3 Notificar os responsáveis
+Notifica os responsáveis sobre a entrada e saída dos alunos e também advertências e suspensões.
+## 5.4 Armazenar notas
+O sistema armazenará a nota de cada aluno nas determinadas disciplinas.
+## 5.5 Consultar aluno
+Os responsáveis terão acesso ao histórico escolar do aluno, que fornecerá as seguintes informações: número de faltas, boletim escolar, advertências e suspensões.
+## 5.6 Fórum escolar
+ Fórum de dúvidas e atividades para auxílio do aluno na vida acadêmica.
+# 6. Restrições
+## 6.1 Restrição de escopo
+O tempo de desenvolvimento é curto, logo algumas funcionalidades que foram sugeridas na reunião com o cliente foram deixadas em segundo plano, como a implementação de um sistema de aluguel e controle do acervo da biblioteca escolar, um blog personalizado para servir como um canal de comunicação entre professores e alunos e um canal de comunicação com os pais, onde os pais teriam um meio de se expressar diretamente com os professores e direção.
+
+## 6.2 Restrição de recursos financeiros
+Como estamos lidando com uma escola pública, a direção não possui os recursos necessários para a aquisição de aparelhos eletrônicos que controlam com uma maior eficácia a entrada e saída dos alunos, deixando-nos com apenas os equipamentos previamente instalados na escola.
+
+## 6.3 Restrição de desenvolvimento e implantação
+O CEM 01 do Gama possui um leitor de código de barras modelo Honeywell Solaris série ms7820 instalado, que nos obriga a realizar constantes testes no local, e como é uma tecnologia que ainda não foi completamente dominada pelos integrantes do time de desenvolvimento, há um preparo a ser tomado antes que possamos começar a desenvolver o sistema.
+# 7. Faixas de qualidade
+O sistema deve ser utilizado de forma eficiente e estável em qualquer dispositivo com suporte o navegador Google Chrome versão 56.0.2924.87 e acesso à internet. A escola necessitará de um leitor de código de barras modelo Honeywell Solaris série ms7820 instalado e os alunos deverão usar uma carteirinha com o código de barras impresso.
+# 8. Precedência e prioridade
+O sistema a ser desenvolvido possui a seguinte classificação de prioridades quanto às funcionalidades nele implementadas:
+
+Manter os dados referentes aos alunos e seu histórico acadêmico, dados dos responsáveis e professores do colégio.
+Controle da entrada e saída dos alunos no colégio, feito na portaria do colégio e realizado a partir da leitura do código de barras no cartão identificador do aluno pelo leitor da instituição de ensino.
+A partir da leitura do cartão identificador do aluno, o responsável do mesmo deverá ser notificado via SMS sobre a atividade de entrada ou saída do aluno na instituição.
+Gerar dados relacionados à presença dos alunos nas disciplinas de sala de aula.
+Armazenar notas obtidas pelos alunos nas disciplinas.
+Consultar o histórico escolar do aluno.
+Gerar dentro do sistema notificações relacionadas à vida acadêmica, para serem vistas por diferentes usuários.
+Um fórum escolar com páginas para cada disciplina ministrada na instituição.
+# 9. Outros requisitos do produto
+## 9.1 Requisitos de usabilidade
+A interface do sistema deve ser intuitiva e agradável para que qualquer usuário tenha acesso a todas as funcionalidades de forma fluida, não comprometendo dessa forma a usabilidade do sistema para diversos tipos de usuários.
+## 9.2 Requisitos do sistema
+O software deve ser acessado de forma rápida e segura pelo usuário através do navegador com um conexão com a internet, de preferência de qualidade, e ter um sistema operacional que tenha suporte para o navegador.
+## 9.3 Requisitos de desempenho
+O servidor deve ser capaz de suportar um volume de dados intenso em momentos específicos, como por exemplo na entrada e saída dos alunos.
+
+## 9.4 Requisitos confiabilidade
+O sistema deve manter todas as informações referentes ao corpo docente, responsáveis e alunos cadastrados, de modo que não seja necessário um recadastramento dos membros que permanecerem ligados à instituição ao término de um ano e início de outro. Além disso à direção do colégio deve ter acesso aos dados antigos que foram mantidos. 
+
+
