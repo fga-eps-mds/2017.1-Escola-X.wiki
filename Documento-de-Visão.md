@@ -22,8 +22,7 @@ HISTÓRICO DE VERSÂO
 5. [Recursos do Produto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#5-recursos-do-produto)
 6. [Restrições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#6-restri%C3%A7%C3%B5es)
 7. [Faixas de Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#7-faixas-de-qualidade)
-8. [Precedência e Prioridade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#8-preced%C3%AAncia-e-prioridade)
-9. [Outros Requisitos do Produto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#9-outros-requisitos-do-produto)
+8. [Outros Requisitos do Produto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#9-outros-requisitos-do-produto)
 
 ***
 
@@ -250,33 +249,21 @@ O CEM 01 do Gama possui um leitor de código de barras modelo Honeywell Solaris 
 
 O sistema deve ser utilizado de forma eficiente e estável em qualquer dispositivo com suporte o navegador Google Chrome versão 56.0.2924.87 e acesso à internet. A escola necessitará de um leitor de código de barras modelo Honeywell Solaris série ms7820 instalado e os alunos deverão usar uma carteirinha com o código de barras impresso.
 
-# 8. Precedência e prioridade
+# 8. Outros requisitos do produto
 
-O sistema a ser desenvolvido possui a seguinte classificação de prioridades quanto às funcionalidades nele implementadas:
-
-1. Manter os dados referentes aos alunos e seu histórico acadêmico, dados dos responsáveis e professores do colégio.
-2. Controle da entrada e saída dos alunos no colégio, feito na portaria do colégio e realizado a partir da leitura do código de barras no cartão identificador do aluno pelo leitor da instituição de ensino.
-3. A partir da leitura do cartão identificador do aluno, o responsável do mesmo deverá ser notificado via SMS sobre a atividade de entrada ou saída do aluno na instituição.
-4. Armazenar notas obtidas pelos alunos nas disciplinas.
-5. Consultar o histórico escolar do aluno.
-6. Gerar dentro do sistema notificações relacionadas à vida acadêmica, para serem vistas por diferentes usuários.
-7. Um fórum escolar com páginas para cada disciplina ministrada na instituição.
-
-# 9. Outros requisitos do produto
-
-## 9.1 Requisitos de usabilidade
+## 8.1 Requisitos de usabilidade
 
 A interface do sistema deve ser intuitiva e agradável para que qualquer usuário tenha acesso a todas as funcionalidades de forma fluida, não comprometendo dessa forma a usabilidade do sistema para diversos tipos de usuários.
 
-## 9.2 Requisitos do sistema
+## 8.2 Requisitos do sistema
 
 O _software_ deve ser acessado de forma rápida e segura pelo usuário através do navegador com um conexão com a internet, de preferência de qualidade, e ter um sistema operacional que tenha suporte para o navegador.
 
-## 9.3 Requisitos de desempenho
+## 8.3 Requisitos de desempenho
 
 O servidor deve ser capaz de suportar um volume de dados intenso em momentos específicos, como por exemplo na entrada e saída dos alunos.
 
-## 9.4 Requisitos de confiabilidade
+## 8.4 Requisitos de confiabilidade
 
 O sistema deve manter todas as informações referentes ao corpo docente, responsáveis e alunos cadastrados, de modo que não seja necessário um recadastramento dos membros que permanecerem ligados à instituição ao término de um ano e início de outro. Além disso à direção do colégio deve ter acesso aos dados antigos que foram mantidos.
 
