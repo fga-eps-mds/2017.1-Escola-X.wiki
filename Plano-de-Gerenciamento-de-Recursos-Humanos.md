@@ -4,9 +4,6 @@
 | :---: | :---: | --- | :---: |
 | 14/03/2017 | 1.0 | Template,Introdução,Equipes de desenvolvimento e gerenciamento | Victor |
 | 21/03/2017 | 1.1 | Origem dos recursos  | Victor |
-| xx/xx/xxxx | 1.2 | Descrição | Autor |
-| xx/xx/xxxx | 1.3 | Descrição | Autor |
-| xx/xx/xxxx | 1.4 | Descrição | Autor |
 
 ### Sumário
 
@@ -54,6 +51,3 @@ Para a elaboração deste projeto, ao todo serão 12 alunos que participarão di
 Os treinamentos serão realizados afim de que tanto a equipe de desenvolvimento quanto a equipe de gerenciamento possuam o conhecimento das tecnologias necessárias para que o projeto seja realizado com sucesso.
 
 <p align="justify"> <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento">Plano de Treinamento</a> detalha todo o procedimento e planejamento para a execução dos treinamentos.
-
-# 5. Gerenciamento da Equipe
-</a>.
