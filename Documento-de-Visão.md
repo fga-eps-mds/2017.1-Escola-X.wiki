@@ -22,7 +22,7 @@ HISTÓRICO DE VERSÂO
 5. [Recursos do Produto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#5-recursos-do-produto)
 6. [Restrições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#6-restri%C3%A7%C3%B5es)
 7. [Faixas de Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#7-faixas-de-qualidade)
-8. [Outros Requisitos do Produto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#9-outros-requisitos-do-produto)
+8. [Outros Requisitos do Produto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#8-outros-requisitos-do-produto)
 
 ***
 
