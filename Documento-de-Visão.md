@@ -7,10 +7,10 @@ HISTÓRICO DE VERSÂO
 | 15/03/2017 | 0.2 | Início da estruturação do documento. | André de Sousa |
 | 16/03/2017 | 0.25 | Continuação da estruturação. | André de Sousa |
 | 16/03/2017 | 0.3 | Inserção e formatação de textos guias. | André de Sousa |
-| 18/03/2017 | 0.4 | Feitas seções 1.1, 1.2, 2.1, 2.2. | André de Sousa Emanoel Belchior Matheus Batista Guilherme Willer Vinícius Oliveira Igor Araújo Filipe Barcelos |
-| 19/03/2017 | 0.5 | Feitas seções 2.3 à 6.1. | Matheus Batista Igor Araújo Guilherme Willer Vinícius Oliveira Filipe Barcelos Emanoel Belchior André de Sousa |
-| 20/03/2017 | 1.0 | Liberação baseline. | Matheus Batista Igor Araújo Guilherme Willer Vinícius Oliveira Filipe Barcelos André de Sousa |
-| 21/03/2017 | 1.1 | Adicionada nova seção 3.5.4 e correções na estrutura do documento. |   Matheus Batista Emanoel Belchior Igor Araújo Guilherme Willer Vinícius Oliveira Filipe Barcelos |
+| 18/03/2017 | 0.4 | Feitas seções 1.1, 1.2, 2.1, 2.2. | André de Sousa, Emanoel Belchior, Matheus Batista, Guilherme Willer, Vinícius Oliveira, Igor Araújo e Filipe Barcelos |
+| 19/03/2017 | 0.5 | Feitas seções 2.3 à 6.1. | Matheus Batista, Igor Araújo, Guilherme Willer, Vinícius Oliveira, Filipe Barcelos, Emanoel Belchior e André de Sousa |
+| 20/03/2017 | 1.0 | Liberação baseline. | Matheus Batista, Igor Araújo, Guilherme Willer, Vinícius Oliveira, Filipe Barcelos e André de Sousa |
+| 21/03/2017 | 1.1 | Adicionada nova seção 3.5.4 e correções na estrutura do documento. |   Matheus Batista, Emanoel Belchior, Igor Araújo, Guilherme Willer, Vinícius Oliveira, André de Sousa e Filipe Barcelos |
 
 
 ***
