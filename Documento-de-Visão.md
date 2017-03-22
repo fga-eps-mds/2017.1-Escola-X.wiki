@@ -51,7 +51,7 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
 ## 2.2 Instrução do problema
 | **O problema seria** | a dificuldade no controle das informações quanto a vida acadêmica dos alunos. |
-| --- | --- |
+| :--- | :--- |
 | **que afeta** | a diretoria, professores, alunos e responsáveis. |
 | **cujo impacto é** | evasão escolar, falta de controle dos responsáveis e da direção. |
 | **e uma boa solução seria** | um controle informatizado da vida acadêmica dos alunos com maior integração dos responsáveis. |
@@ -59,7 +59,7 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 ## 2.3 Instrução de posição do produto
 
 | **Para** | Corpo docente e responsáveis. |
-| --- | --- |
+| :--- | :--- |
 | **que** | necessitam de uma ferramenta para o controle da vida acadêmica dos alunos. |
 | **o** | Escola X é uma aplicação web. |
 | **que** | faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção. |
@@ -76,7 +76,7 @@ Atualmente no DF, as instituições de ensino sofrem com a criminalidade e a eva
 ## 3.2 Resumo da parte interessada
 
 | **Nome** | **Descrição** | **Responsabilidade** |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | Equipe de desenvolvimento | Estudantes da Universidade de Brasília da disciplina de MDS. | Desenvolver e Implementar o _software_. |
 | Equipe de Gestão de Projeto | Estudantes da Universidade de Brasília da disciplina de GPP. | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções. |
 | Equipe de avaliação e suporte | Professor e _Coaches_ das disciplinas GPP e MDS. | Auxiliar as equipes durante o desenvolvimento do projeto. |
@@ -85,7 +85,7 @@ Atualmente no DF, as instituições de ensino sofrem com a criminalidade e a eva
 ## 3.3 Resumo do usuário
 
 | **Nome** | **Descrição** |
-| --- | --- |
+| :--- | :--- |
 | Aluno | utilizará o _software_ para validação de entrada e saída. |
 | Responsáveis | Serão notificados sobre a frequência dos alunos e comunicados em geral da direção. |
 | Diretoria | Poderá comunicar os responsáveis sobre alterações na entrada/saída, advertências, suspensões e boletim dos alunos. |
@@ -98,8 +98,8 @@ O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o
 
 ### 3.5.1 Equipe de Gestão de Projeto
 
-|    **Representantes** | Victor HugoNaiara AndradeMatheus FigueiredoLucas MattioliLeonardo Arthur |
-| --- | --- |
+|    **Representantes** | Victor Hugo <br> Naiara Andrade <br> Matheus Figueiredo <br> Lucas Mattioli <br> Leonardo Arthur |
+| :--- | :--- |
 | **Descrição** | Gerentes de Projeto. |
 | **Tipo** | Estudantes da Universidade de Brasília da disciplina Gestão de Portfólios e Projetos de _Software_. |
 | **Responsabilidades** | Estabelecer prazos e metas, organizar a equipe de desenvolvimento e completar os objetivos propostos. |
@@ -109,8 +109,8 @@ O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o
 
 ### 3.5.2 Equipe de Desenvolvimento
 
-|     **Representantes** | Vinícius Oliveira CarvalhoGuilherme Willer Dias AraujoEmanoel Belchior Elias de FrançaIgor Araújo de SousaMatheus Batista SilvaAndré de Sousa Costa FilhoFilipe Coelho Hilário Barcelos |
-| --- | --- |
+| **Representantes** | Vinícius Oliveira Carvalho <br> Guilherme Willer Dias Araujo <br> Emanoel Belchior Elias de França <br> Igor Araújo de Sousa <br> Matheus Batista Silva <br> André de Sousa Costa Filho <br> Filipe Coelho Hilário Barcelos |
+| :--- | :--- |
 | **Descrição** | Desenvolvedores. |
 | **Tipo** | Estudantes da Universidade de Brasília da disciplina Métodos de Desenvolvimento de _Software_. |
 | **Responsabilidades** | Desenvolvimento, implementação e realização de testes da aplicação. |
@@ -121,7 +121,7 @@ O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o
 ### 3.5.3 Corpo docente
 
 | **Representantes** | Macário dos Santos Neto |
-| --- | --- |
+| :--- | :--- |
 | **Descrição** | Representante do CEM 01 que busca uma forma eficiente de gerir a vida acadêmica dos alunos da instituição e manter os responsáveis informados. |
 | **Tipo** | Diretor do CEM 01. |
 | **Responsabilidades** | Fornecer as informações dos alunos matriculados na instituição. |
@@ -131,8 +131,8 @@ O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o
 
 ### 3.5.4 Equipe de avaliação e suporte
 
-| **Representantes** | Dra. Carla RochaPedro Ivo de AndradeDaniel |
-| --- | --- |
+| **Representantes** | Dra. Carla Rocha <br> Pedro Ivo de Andrade <br> Daniel Henrique |
+| :--- | :--- |
 | **Descrição** | Equipe de avaliação e direcionamento das equipes de gestão e desenvolvimento. |
 | **Tipo** | Professor e _Coaches_ das disciplinas. |
 | **Responsabilidades** | Guiar os alunos durante o semestre quanto aos assuntos relacionados à disciplina de Métodos de Desenvolvimento de Software e referidos projetos. |
@@ -145,7 +145,7 @@ O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o
 ### 3.6.1 Corpo docente
 
 | **Representantes** | Macário dos Santos Neto |
-| --- | --- |
+| :--- | :--- |
 | **Descrição** | Representante do CEM 01 que busca uma forma eficiente de gerir a vida acadêmica dos alunos da instituição e manter os responsáveis informados. |
 | **Tipo** | Diretor do CEM 01. |
 | **Responsabilidades** | Fornecer as informações dos alunos matriculados na instituição. |
@@ -156,7 +156,7 @@ O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o
 ### 3.6.2 Alunos
 
 | **Representantes** | Alunos |
-| --- | --- |
+| :--- | :--- |
 | **Descrição** | Estudante matriculado regularmente no CEM 01 do Gama |
 | **Tipo** | Alunos do CEM 01 do Gama |
 | **Responsabilidades** | Utilizar a carteirinha da escola para validar sua entrada/saída |
@@ -167,7 +167,7 @@ O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o
 ### 3.6.3 Responsáveis
 
 | **Representantes** | Responsáveis |
-| --- | --- |
+| :--- | :--- |
 | **Descrição** | Responsáveis pelos estudantes matriculados regularmente no CEM 01 do Gama |
 | **Tipo** | Responsáveis por alunos do CEM 01 do Gama |
 | **Responsabilidades** | Utilizar a aplicação para verificar as informações pertinentes a entrada/saída, advertências, suspensões e boletim dos alunos. |
@@ -250,18 +250,17 @@ O CEM 01 do Gama possui um leitor de código de barras modelo Honeywell Solaris 
 
 O sistema deve ser utilizado de forma eficiente e estável em qualquer dispositivo com suporte o navegador Google Chrome versão 56.0.2924.87 e acesso à internet. A escola necessitará de um leitor de código de barras modelo Honeywell Solaris série ms7820 instalado e os alunos deverão usar uma carteirinha com o código de barras impresso.
 
-### **8. Precedência e prioridade**
+# 8. Precedência e prioridade
 
 O sistema a ser desenvolvido possui a seguinte classificação de prioridades quanto às funcionalidades nele implementadas:
 
 1. Manter os dados referentes aos alunos e seu histórico acadêmico, dados dos responsáveis e professores do colégio.
 2. Controle da entrada e saída dos alunos no colégio, feito na portaria do colégio e realizado a partir da leitura do código de barras no cartão identificador do aluno pelo leitor da instituição de ensino.
 3. A partir da leitura do cartão identificador do aluno, o responsável do mesmo deverá ser notificado via SMS sobre a atividade de entrada ou saída do aluno na instituição.
-4. Gerar dados relacionados à presença dos alunos nas disciplinas de sala de aula.
-5. Armazenar notas obtidas pelos alunos nas disciplinas.
-6. Consultar o histórico escolar do aluno.
-7. Gerar dentro do sistema notificações relacionadas à vida acadêmica, para serem vistas por diferentes usuários.
-8. Um fórum escolar com páginas para cada disciplina ministrada na instituição.
+4. Armazenar notas obtidas pelos alunos nas disciplinas.
+5. Consultar o histórico escolar do aluno.
+6. Gerar dentro do sistema notificações relacionadas à vida acadêmica, para serem vistas por diferentes usuários.
+7. Um fórum escolar com páginas para cada disciplina ministrada na instituição.
 
 # 9. Outros requisitos do produto
 
@@ -281,3 +280,5 @@ O servidor deve ser capaz de suportar um volume de dados intenso em momentos esp
 
 O sistema deve manter todas as informações referentes ao corpo docente, responsáveis e alunos cadastrados, de modo que não seja necessário um recadastramento dos membros que permanecerem ligados à instituição ao término de um ano e início de outro. Além disso à direção do colégio deve ter acesso aos dados antigos que foram mantidos.
 
+
+***
