@@ -19,7 +19,7 @@ h3. Release 01
 # "Plano de Gerenciamento de Custos":
 ## "Relatório de Desempenho das iterações":
 # "Plano de Gerenciamento de Aquisicões":
-# "Plano de Gerenciamento de Qualidade":
+# "Plano de Gerenciamento de Qualidade":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade
 ## "Acompanhamento das métricas":
 # "Plano de Gerenciamento de Integração":
 # "Plano de Gerenciamento das Partes Interessadas":
