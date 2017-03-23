@@ -23,7 +23,7 @@
 
 <p align="justify">Para a elaboração deste projeto, ao todo serão 12 alunos que participarão diretamente em sua elaboração. São alunos das disciplinas de Métodos de Desenvolvimento de Software (MDS) e Gestão de Projetos e Portfólios (GPP) da Universidade de Brasília - Faculdade Gama, e possuem tarefas distintas. Cada disciplina tem um foco, o desenvolvimento do software, que conta com 7 alunos, e o gerenciamento do projeto, que contabiliza 5 alunos.</p>
 
-Ciclo de vida 
+# 3. Ciclo de vida 
 
 O projeto contará com 2 marcos principais e respectivamente duas fases, explicado no (Plano de gerenciamento de Projetos). A primeira fase realizada por meio de metodologia tradicional terá seus recursos humanos divididos em equipe de desenvolvimento e equipe de gerência de projetos, contando respectivamente com os 7 e 5 alunos em cada equipe. Na segunda fase embasada em metodologia ágil, os planos realizados na primeira fase continuam a ser executados pela equipe de gerência, entretanto, pelo que a metodologia segue todos passam a ser desenvolvedores, contando com os 12 alunos neste papel e a permanência da equipe de gerência. 
 
@@ -57,6 +57,6 @@ Os treinamentos serão realizados a fim de que tanto a equipe de desenvolvimento
 
 <p align="justify"> <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento">Plano de Treinamento</a> detalha todo o procedimento e planejamento para a execução dos treinamentos.
 
-Reconhecimento e recompensas
+# 5. Reconhecimento e recompensas
  
 Cada membro deve trabalhar 10 horas semanais, para que todos os artefatos sejam entregues no prazo e se obtenha o sucesso do projeto. A integração entre os membros é uma questão importante para que se tenha uma maior produtividade, além da minimização dos riscos de comunicação que geralmente é um dos mais citados nos trabalhos anteriores.
