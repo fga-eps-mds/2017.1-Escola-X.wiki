@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 14/03/2017 | 1.0 | Template,Introdução,Equipes de desenvolvimento e gerenciamento | Victor |
+| 14/03/2017 | 1.0 | Template, Introdução, Equipes de desenvolvimento e gerenciamento | Victor |
 | 21/03/2017 | 1.1 | Origem dos recursos  | Victor |
 
 ### Sumário
@@ -16,11 +16,15 @@
 5. [Gerenciamento da Equipe](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#5-gerenciamento-da-equipe)
 
 # 1. Introdução
-<p align="justify">Este presente documento irá discorrer sobre a alocação de cada recurso humano da equipe para ser empregado no projeto. Cada recurso terá seu papel e suas funções que serão detalhadas nas sessões seguintes.</p>
+<p align="justify">Este documento fornece orientação sobre como os recursos humanos do projeto devem ser alocados, definidos, gerenciados e monitorados. Além de identificar o papel e as funções de cada recurso.</p>
 
 # 2. Origem dos recursos
 
-Para a elaboração deste projeto, ao todo serão 12 alunos que participarão diretamente em sua elaboração. Estes alunos, todos da Universidade de Brasília - Faculdade Gama, possuem tarefas diferentes, pois este projeto possui a equipe de desenvolvimento e a equipe de gerenciamento.
+<p align="justify">Para a elaboração deste projeto, ao todo serão 12 alunos que participarão diretamente em sua elaboração. São alunos das disciplinas de Métodos de Desenvolvimento de Software (MDS) e Gestão de Projetos e Portfólios (GPP) da Universidade de Brasília - Faculdade Gama, e possuem tarefas distintas. Cada disciplina tem um foco, o desenvolvimento do software, que conta com 7 alunos, e o gerenciamento do projeto, que contabiliza 5 alunos.</p>
+
+Ciclo de vida 
+
+O projeto contará com 2 marcos principais e respectivamente duas fases, explicado no (Plano de gerenciamento de Projetos). A primeira fase realizada por meio de metodologia tradicional terá seus recursos humanos divididos em equipe de desenvolvimento e equipe de gerência de projetos, contando respectivamente com os 7 e 5 alunos em cada equipe. Na segunda fase embasada em metodologia ágil, os planos realizados na primeira fase continuam a ser executados pela equipe de gerência, entretanto, pelo que a metodologia segue todos passam a ser desenvolvedores, contando com os 12 alunos neste papel e a permanência da equipe de gerência. 
 
 # 3. Equipe e Responsabilidades
 
@@ -28,11 +32,11 @@ Para a elaboração deste projeto, ao todo serão 12 alunos que participarão di
 
 | Nome  | Papel  | Responsabilidade  |
 |-------|--------|-------------------|
-| Leonardo Arthur Degolim Oliveira  | Gerente  | Planejamento, monitoramento e controlo do projeto |
-| Lucas V. Mattioli  | Gerente  | Planejamento, monitoramento e controlo do projeto  |
-| Matheus Figueiredo Pimenta  | Gerente  |  Planejamento, monitoramento e controlo do projeto |
-| Naiara Andrade Camelo  | Gerente  | Planejamento, monitoramento e controlo do projeto  |
-| Victor Hugo Lopes Mota  | Gerente  | Planejamento, monitoramento e controlo do projeto  |
+| Leonardo Arthur Degolim Oliveira  | Gerente  | Planejamento, monitoramento e controle do projeto |
+| Lucas V. Mattioli  | Gerente  | Planejamento, monitoramento e controle do projeto  |
+| Matheus Figueiredo Pimenta  | Gerente  |  Planejamento, monitoramento e controle do projeto |
+| Naiara Andrade Camelo  | Gerente  | Planejamento, monitoramento e controle do projeto  |
+| Victor Hugo Lopes Mota  | Gerente  | Planejamento, monitoramento e controle do projeto  |
 
 ## 3.2. Equipe de Desenvolvimento 
 
@@ -42,12 +46,16 @@ Para a elaboração deste projeto, ao todo serão 12 alunos que participarão di
 | Emanoel Belchior Elias de França  | Desenvolvedor  | Desenvolvimento e documentação do projeto  |
 | Filipe Coelho Hilário Barcelos  | Desenvolvedor  | Desenvolvimento e documentação do projeto  |
 | Guilherme Willer Dias Araujo  | Desenvolvedor  | Desenvolvimento e documentação do projeto  |
-| Igor araujo de sousa  | Desenvolvedor  | Desenvolvimento e documentação do projeto  |
+| Igor Araújo de Sousa  | Desenvolvedor  | Desenvolvimento e documentação do projeto  |
 | Matheus Batista Silva  | Desenvolvedor  | Desenvolvimento e documentação do projeto  |
 | Vinicius Oliveira Carvalho  | Desenvolvedor  | Desenvolvimento e documentação do projeto  |
 
 # 4. Treinamentos
 
-Os treinamentos serão realizados afim de que tanto a equipe de desenvolvimento quanto a equipe de gerenciamento possuam o conhecimento das tecnologias necessárias para que o projeto seja realizado com sucesso.
+Os treinamentos serão realizados a fim de que tanto a equipe de desenvolvimento quanto a equipe de gerenciamento possuam o conhecimento das tecnologias necessárias para que o projeto seja realizado com sucesso.
+
+Reconhecimento e recompensas
+
+
 
 <p align="justify"> <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento">Plano de Treinamento</a> detalha todo o procedimento e planejamento para a execução dos treinamentos.
