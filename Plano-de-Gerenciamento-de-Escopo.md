@@ -2,12 +2,11 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 22/03/20176 | 1.0 | Inicio do documento | Victor |
+| 22/03/20176 | 1.0 | Definição,EAP,Gerencia de mudança de escopo | Victor |
 
-1. [Introdução](https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Plano-de-Gerenciamento-de-Escopo#1-introdu%C3%A7%C3%A3o)
-2. [Definição e Validação do Escopo](https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Plano-de-Gerenciamento-de-Escopo#2-defini%C3%A7%C3%A3o-e-valida%C3%A7%C3%A3o-do-escopo)
-3. [Desenvolvimento e Manutenção da Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Plano-de-Gerenciamento-de-Escopo#3-desenvolvimento-e-manuten%C3%A7%C3%A3o-da-estrutura-anal%C3%ADtica-do-projeto---eap)
-4. [Gestão de Mudanças do Escopo](https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Plano-de-Gerenciamento-de-Escopo#4-gest%C3%A3o-de-mudan%C3%A7as-do-escopo)
+1. [Definição e Validação do Escopo](https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Plano-de-Gerenciamento-de-Escopo#2-defini%C3%A7%C3%A3o-e-valida%C3%A7%C3%A3o-do-escopo)
+2. [Desenvolvimento e Manutenção da Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Plano-de-Gerenciamento-de-Escopo#3-desenvolvimento-e-manuten%C3%A7%C3%A3o-da-estrutura-anal%C3%ADtica-do-projeto---eap)
+3. [Gestão de Mudanças do Escopo](https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Plano-de-Gerenciamento-de-Escopo#4-gest%C3%A3o-de-mudan%C3%A7as-do-escopo)
 
 # 1. Definição e validação do Escopo
 
