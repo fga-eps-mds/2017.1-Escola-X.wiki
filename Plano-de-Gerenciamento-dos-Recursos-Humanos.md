@@ -4,6 +4,7 @@
 | :---: | :---: | --- | :---: |
 | 14/03/2017 | 1.0 | Template, Introdução, Equipes de desenvolvimento e gerenciamento | Victor |
 | 21/03/2017 | 1.1 | Origem dos recursos  | Victor |
+| 23/03/2017 | 1.2 | Revisão, ciclo, recompensa  | Naiara |
 
 ### Sumário
 
@@ -54,8 +55,8 @@ O projeto contará com 2 marcos principais e respectivamente duas fases, explica
 
 Os treinamentos serão realizados a fim de que tanto a equipe de desenvolvimento quanto a equipe de gerenciamento possuam o conhecimento das tecnologias necessárias para que o projeto seja realizado com sucesso.
 
-Reconhecimento e recompensas
-
-
-
 <p align="justify"> <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento">Plano de Treinamento</a> detalha todo o procedimento e planejamento para a execução dos treinamentos.
+
+Reconhecimento e recompensas
+ 
+Cada membro deve trabalhar 10 horas semanais, para que todos os artefatos sejam entregues no prazo e se obtenha o sucesso do projeto. A integração entre os membros é uma questão importante para que se tenha uma maior produtividade, além da minimização dos riscos de comunicação que geralmente é um dos mais citados nos trabalhos anteriores.
