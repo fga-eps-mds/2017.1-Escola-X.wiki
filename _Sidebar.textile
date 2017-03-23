@@ -23,7 +23,7 @@ h3. Release 01
 ## "Acompanhamento das métricas":
 # "Plano de Gerenciamento de Integração":
 # "Plano de Gerenciamento das Partes Interessadas":
-# "Plano de Gerenciamento de Recursos Humanos":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos
+# "Plano de Gerenciamento dos Recursos Humanos":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos
 ## "Planejamento dos Treinamentos":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento
 # "Planos das Iterações":
 # "Relatórios de Desempenho das Iterações":
