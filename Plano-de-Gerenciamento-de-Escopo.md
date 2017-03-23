@@ -4,9 +4,11 @@
 | :---: | :---: | --- | :---: |
 | 22/03/20176 | 1.0 | Definição,EAP,Gerencia de mudança de escopo | Victor |
 
-1. [Definição e Validação do Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#2-defini%C3%A7%C3%A3o-e-valida%C3%A7%C3%A3o-do-escopo)
-2. [Desenvolvimento e Manutenção da Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#3-desenvolvimento-e-manuten%C3%A7%C3%A3o-da-estrutura-anal%C3%ADtica-do-projeto---eap)
-3. [Gestão de Mudanças do Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#4-gest%C3%A3o-de-mudan%C3%A7as-do-escopo)
+#Sumário 
+1. [Definição e Validação do Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#1-defini%C3%A7%C3%A3o-e-valida%C3%A7%C3%A3o-do-escopo)
+2. [Desenvolvimento e Manutenção da Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#2-desenvolvimento-e-manuten%C3%A7%C3%A3o-da-estrutura-anal%C3%ADtica-do-projeto---eap)
+3. [Gestão de Mudanças do Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#
+34-gest%C3%A3o-de-mudan%C3%A7as-do-escopo)
 
 # 1. Definição e validação do Escopo
 
