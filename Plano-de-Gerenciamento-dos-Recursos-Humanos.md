@@ -59,11 +59,18 @@ ser informadas e consultadas. Popularmente conhecida como matriz RACI. Onde as l
 
 | Letra | Definição | 
 | :---: | :---: | 
-| **R** | Responsável: responsável por realizar o trabalho | 
-| **A** | Aprovador: tem a responsabilidade pelo trabalho executado, aprova o trabalho | 
+| **R** | Responsável: Responsável por realizar o trabalho | 
+| **A** | Aprovador: Tem a responsabilidade pelo trabalho executado, aprova o trabalho | 
 | **C** | Consultado: Especialista no assunto, fornece informações para a execução do trabalho  |
 | **I** | Informado: Precisa ser informado dos resultados da entrega | 
 
+
+Observação: Para a matriz de responsabilidade do projeto, a mesma foi adaptada com o acréscimo da letra **T** , que significa o responsável por testar as funcionalidades, pois as mesmas só são aprovadas e completadas com o teste.
+
+
+<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/matrizresponsabilidade1.png"  width="450">
+
+ Matriz de Responsabilidade RACI
 
 # 5. Treinamentos
 
