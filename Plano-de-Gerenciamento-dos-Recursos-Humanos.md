@@ -5,6 +5,7 @@
 | 14/03/2017 | 1.0 | Template, Introdução, Equipes de desenvolvimento e gerenciamento | Victor |
 | 21/03/2017 | 1.1 | Origem dos recursos  | Victor |
 | 23/03/2017 | 1.2 | Revisão, ciclo, recompensa  | Naiara |
+| 24/03/2017 | 1.3 | Matriz de responsabilidades | Naiara |
 
 ### Sumário
 
@@ -27,9 +28,9 @@
 
 O projeto contará com 2 marcos principais e respectivamente duas fases, explicado no (Plano de gerenciamento de Projetos). A primeira fase realizada por meio de metodologia tradicional terá seus recursos humanos divididos em equipe de desenvolvimento e equipe de gerência de projetos, contando respectivamente com os 7 e 5 alunos em cada equipe. Na segunda fase embasada em metodologia ágil, os planos realizados na primeira fase continuam a ser executados pela equipe de gerência, entretanto, pelo que a metodologia segue todos passam a ser desenvolvedores, contando com os 12 alunos neste papel e a permanência da equipe de gerência. 
 
-# 3. Equipe e Responsabilidades
+# 4. Equipe e Responsabilidades
 
-## 3.1. Equipe de Gerenciamento 
+## 4.1. Equipe de Gerenciamento 
 
 | Nome  | Papel  | Responsabilidade  |
 |-------|--------|-------------------|
@@ -39,7 +40,7 @@ O projeto contará com 2 marcos principais e respectivamente duas fases, explica
 | Naiara Andrade Camelo  | Gerente  | Planejamento, monitoramento e controle do projeto  |
 | Victor Hugo Lopes Mota  | Gerente  | Planejamento, monitoramento e controle do projeto  |
 
-## 3.2. Equipe de Desenvolvimento 
+## 4.2. Equipe de Desenvolvimento 
 
 | Nome  | Papel  | Responsabilidade  |
 |-------|--------|-------------------|
@@ -51,12 +52,31 @@ O projeto contará com 2 marcos principais e respectivamente duas fases, explica
 | Matheus Batista Silva  | Desenvolvedor  | Desenvolvimento e documentação do projeto  |
 | Vinicius Oliveira Carvalho  | Desenvolvedor  | Desenvolvimento e documentação do projeto  |
 
-# 4. Treinamentos
+## 4.3 Matriz de Responsabilidade
+
+Matriz de responsabilidade define as responsabilidades dentro do projeto. Relaciona as entregas e/ou grandes blocos da EAP com os recursos humanos responsáveis pela execução e aprovação dos trabalhos, bem como as partes interessadas que devem
+ser informadas e consultadas. Popularmente conhecida como matriz RACI. Onde as letras tem o seguinte significado:
+
+| Letra | Definição | 
+| :---: | :---: | 
+| **R** | Responsável: responsável por realizar o trabalho | 
+| **A** | Aprovador: tem a responsabilidade pelo trabalho executado, aprova o trabalho | 
+| **C** | Consultado: Especialista no assunto, fornece informações para a execução do trabalho  |
+| **I** | Informado: Precisa ser informado dos resultados da entrega | 
+
+
+# 5. Treinamentos
 
 Os treinamentos serão realizados a fim de que tanto a equipe de desenvolvimento quanto a equipe de gerenciamento possuam o conhecimento das tecnologias necessárias para que o projeto seja realizado com sucesso.
 
 <p align="justify"> <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento">Plano de Treinamento</a> detalha todo o procedimento e planejamento para a execução dos treinamentos.
 
-# 5. Reconhecimento e recompensas
+# 6. Reconhecimento e recompensas
  
 Cada membro deve trabalhar 10 horas semanais, para que todos os artefatos sejam entregues no prazo e se obtenha o sucesso do projeto. A integração entre os membros é uma questão importante para que se tenha uma maior produtividade, além da minimização dos riscos de comunicação que geralmente é um dos mais citados nos trabalhos anteriores.
+
+# 7. Referência Bibliográfica
+
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+
+* Vargas, R.(2011). _Urgência: Um fator crítico no planejamento do projeto_. Dallas: PMI Global Congress North America.
