@@ -2,7 +2,7 @@
 
 |Autor|Descrição|Data|
 |-----|---------|----|
-|Victor | Fazendo o documento | 25/03/2017 |
+|Victor | Criando todo o documento | 25/03/2017 |
 
 # 1. Quem são as partes interessadas ?
 
