@@ -29,6 +29,3 @@ Como definidas as partes interessadas, agora é possível nivelar essas pessoas 
 | Cliente (CEM 01) | Apoiar | Apoiar | Realizar reuniões periódicas afim de verificar e validar os documentos |
 | Professora da Disciplina | Apoiar | Apoiar | Verificar e validar os documentos produzidos |
 | Coaches | Apoiar | Apoiar | Avaliar e auxiliar as equipes de desenvolvimento e gerenciamento |
-
-# 3. Controle e Monitoramento
-
