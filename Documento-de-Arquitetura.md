@@ -68,7 +68,7 @@ Este documento faz referência aos seguintes links e/ou documentos:
 
 - Linguagem Ruby
 
-      -   [https://www.ruby-lang.org/pt/](https://www.ruby-lang.org/pt/)
+- -- [https://www.ruby-lang.org/pt/](https://www.ruby-lang.org/pt/)
 
 - Bootstrap
 
