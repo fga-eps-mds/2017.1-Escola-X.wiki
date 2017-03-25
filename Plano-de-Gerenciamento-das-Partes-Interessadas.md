@@ -17,3 +17,15 @@ A seguinte tabela mostra o grau de poder/interesse e a ação a ser tomada em re
 |Cliente (CEM 01)| Avalia e aprova/rejeita a documentação elaborada | Alta| Alto| Gerenciar com cautela e manter informado|
 |Professora da Disciplina | Avalia o projeto |Alto|Alto|Gerenciar com cautela e manter informado|
 |Coaches | Ajudam na avaliação do projeto, além de contribuir com a experiência para as equipes de desenvolvimento e gerenciamento |Baixo|Alto|Manter informado|
+
+# 2. Gererenciamento das partes interessadas
+
+Como definidas as partes interessadas, agora é possível nivelar essas pessoas de acordo com o seu grau de poder, grau de interesse e a estratégia a ser tomada em relação a cada parte. A ideia é mostrar como é o quanto essas estão em relação ao projeto como o quanto elas estão por dentro ou se precisam ser mais informados sobre.
+
+| Parte Interessada | Engajamento Atual | Engajamento Planejado | Estratégia |
+|-------------------|-------------------|-----------------------|------------|
+| Equipe de Desenvolvimento |  |  | Realizar reuniões semanais para elaboração do projeto |
+| Equipe de Gerenciamento |  |  | Realizar reuniões semanais para gerenciar a equipe de desenvolvimento, identificar os pontos fortes e fracos de cada equipe, e tentar diminuir os riscos do projeto|
+| Cliente (CEM 01) |  |  | Realizar reuniões periódicas afim de verificar e validar os documentos |
+| Professora da Disciplina |  |  | Verificar e validar os documentos produzidos |
+| Coaches |  |  | Avaliar e auxiliar as equipes de desenvolvimento e gerenciamento |
