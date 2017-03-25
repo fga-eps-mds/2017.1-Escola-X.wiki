@@ -46,10 +46,12 @@ Os treinamentos serão realizados para capacitar os alunos em ferramentas primor
 |------------|-------------------         |-------------------|-----------|------------------------| 
 |**RUP**     | Dar uma iniciação da metodologia de desenvolvimento tradicional, juntamente das etapas nele existentes, além da inserção da equipe de desenvolvimento nela.| Naiara Andrade|15/03/2017 |1hr| 
 |**GIT**     | Capacitar todos os integrantes de MDS a usarem o sistema de versionamento GIT durante o desenvolvimento do software.| Lucas Matiolli    |15/03/2017 |1hr  | 
-|**MVC**     | Introduzir os conceitos básicos da arquitetura **Model - View - Controller** para a equipe de MDS.                            | Victor Hugo       |18/03/2017 |1h30                 |
+|**MVC**     | Introduzir os conceitos básicos da arquitetura **Model - View - Controller** para a equipe de MDS.                            | Victor Hugo       |20/03/2017 |1hr                 |
+|**UML**     | Demonstrar à equipe de MDS a linguagem de modelagem usada durante o desenvolvimento da primeira etapa do projeto.                            | Matheus Figueiredo|  20/03/2017        |1hr                      |
+|**MVC RAILS**     | Compreender o modelo **Model - View - Controller** para o Rails para a equipe de MDS/GPP.                            | Daniel Henrique       |27/03/2017 |1h30                 |
 |**Testes**  | Mostrar os tipos de testes de software existentes, além de exemplificar os principais utilizados durante o desenvolvimento do projeto.                           | A designar        |  A designar         |1h30                 |
 |**Banco de Dados** | Mostrar conceitos iniciais de modelagem de banco de dados à equipe de MDS.    | Lucas Brilhante       |      A designar     |1h30                 |
-|**UML**     | Demonstrar à equipe de MDS a linguagem de modelagem usada durante o desenvolvimento da primeira etapa do projeto.                            | Matheus Figueiredo|  A designar        |1hr                      |
+
 
 
 
