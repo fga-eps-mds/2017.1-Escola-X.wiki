@@ -1,8 +1,11 @@
 ## Histórico de Versões
 
-|Autor|Descrição|Data|
-|-----|---------|----|
-|Victor | Criando todo o documento | 25/03/2017 |
+
+**Data** | **Versão** | **Descrição** | **Autor(es)**
+---------|------------|---------------|---------------
+25/03/2017 | 1.0      | Criando todo o documento | Victor
+
+
 
 # 1. Quem são as partes interessadas ?
 
