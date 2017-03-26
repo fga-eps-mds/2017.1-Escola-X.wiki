@@ -94,7 +94,7 @@ O MVC em RoR segue o mesmo padrão da arquitetura MVC que outras linguagens util
  
 fonte: [http://blog.ifuturz.com/ruby-on-rails/ruby-on-rails-mvc-learn-with-fun.html](http://blog.ifuturz.com/ruby-on-rails/ruby-on-rails-mvc-learn-with-fun.html)
 
- ![RAILS ACTIVE RECORD](http://guides.rubyonrails.org/active\_record\_basics.html)
+ ![RAILS ACTIVE RECORD](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/clip-image0045.jpg)
   fonte : [http://guides.rubyonrails.org/active\_record\_basics.html](http://guides.rubyonrails.org/active_record_basics.html)
 
 View é a representação dos dados em formato específico, gerada a partir da controller, esse subsistema é implementado pela biblioteca _ActionView,_ que é um sistema embutido em Ruby.
