@@ -1,0 +1,30 @@
+**Histórico de Revisão**
+
+**Data** | **Versão** | **Descrição** | **Autor(es)**
+---------|------------|---------------|---------------
+26/03/2017 | 1.0      | Iniciação | Lucas Mattioli
+
+
+# Sumário
+1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
+   
+# 1. Introdução
+Este plano tem como objetivo especificar como o gerenciamento de configuração e mudança de _software_ no projeto **Escola X** acontecerá. Basicamente, serão especificados os métodos de virtualização/padronização de ambiente, a metodologia de versionamento e o método de integração contínua.
+
+# 2. Virtualização de Ambiente
+Com o objetivo de padronizar o ambiente de todos os desenvolvedores do projeto, a prática de virtualização de ambiente será utilizada. Para tal feito, as duas ferramentas utilizadas serão: **Vagrant 1.9.3** e  **VirtualBox 5.1.18**, este que servirá como _container_ virtual para o **Vagrant**.
+
+A configuração da virtualização é feita pelo arquivo **Vagrantfile** na raiz do projeto. Quando o repositório do projeto for clonado, o simples comando `vagrant up` criará uma _box_ (ambiente virtual) contendo a distro **Ubuntu 14.04**; dentro dessa _box_ serão instaladas, com o auxílio de _scripts_, as tecnologias necessárias para desenvolvimento: **Ruby 2.3.1** e **Rails 5.0.1**.
+
+# 3. Versionamento
+A ferramenta **Git** será utilizada para versionamento do código, aliada ao **GitHub**, que servirá como repositório remoto. 
+
+## 3.1. Política de Branches e Integração Contínua
+A política de _branches_ utilizada será a _**master-slave**_, contando com o auxílio da ferramenta de integração contínua **Travis CI**. Na estratégia _**master-slave**_, uma _branch_ é escolhida como mestre (**development** no nosso caso) e as outras são ditas escravas dessa _branch_.
+
+Quando alguma modificação de código precisar ser feita, o desenvolvedor criará uma _branch_ **X** (escrava) a partir da _branch_ mestre; após a modificação ser feita, o desenvolvedor realiza um _commit_ na _branch_ **X** e a ferramenta **Travis CI** executará todos os testes da aplicação considerando essa nova modificação feita. Se todos os testes passarem, a _branch_ **X** é automaticamente fundida pelo **Travis CI** com a _branch_ mestre. Caso existam conflitos na fusão de _branches_ o desenvolvedor deve resolver o conflito para que, então, a fusão possa ser feita.
+
+De tempos em tempos, a _branch_ **development** será fundida pelos responsáveis pelo repositório com a _branch_ **master**, após revisões das alterações feitas. No caso, os únicos que têm acesso à _branch_ **master** são os ditos responsáveis. Em caso de complicações na aplicação, a _branch_ **master** será utilizada como a válvula de escape, já que, teoricamente, ela só receberá modificações fortemente revisadas.
+
+## 3.2. Commits
+Os _commits_ devem ser feitos utilizando a língua inglesa, com o objetivo principal de internacionalização do código. Devem, também, conter mensagens sucintas e claras do que a modificação feita faz. As modificações feitas devem seguir a folha de estilo adotada pelo projeto
