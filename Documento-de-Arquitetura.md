@@ -148,6 +148,8 @@ _Diagrama de casos de uso._
 
 # 5. Visão Lógica
 
+## 5.1 Visão Geral
+
 O projeto Escola X utilizará a arquitetura MVC, que organiza o sistema em três partes distintas: Modelo, controle e visão.
 
 A camada de modelo é o lugar onde os dados são estruturados, consultados e validados. Ela se conecta diretamente com a camada de controle pois a camada de controle que, através do _input_ da camada de visão, irá definir quais dados serão consultados para que a camada de modelo faça conexão com a base de dados, e retorne sua resposta baseando-se nos dados analisados ou alterados. Um exemplo de classe da camada de modelo é a verificação de login, pois é uma ação requisitada por um ator que passa pela camada de visão, controle e, por fim, chega na camada de modelo para ser validada ou não.
@@ -155,8 +157,6 @@ A camada de modelo é o lugar onde os dados são estruturados, consultados e val
 A camada de visão é a responsável por todas as interações com o usuário e também fará contato com a camada de controle para definir quais informações serão mostradas para o usuário. As principais funções da camada de visão são mostrar a _interface_ gráfica para os usuários e fazer a comunicação com a camada de controle. Um exemplo de classe é notificação de responsáveis via SMS.
 
 A camada de controle é a camada que faz a ligação entre usuário e os dados, tendo vital importância dentro da arquitetura de nosso sistema. Os principais métodos que serão implementados estão na camada de controle. Para que essa camada execute os métodos ela recebe os comandos passados pelo usuário através da camada de visão e manipula os dados recebidos da camada de modelo.
-
-## 5.1 Visão Geral
 
 
 ## 5.2 Pacotes de design Significativos do Ponto de Vista da Arquitetura
