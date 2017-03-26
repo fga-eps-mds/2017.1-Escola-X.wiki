@@ -11,7 +11,7 @@ h3. Release 01
 # "Termo de Abertura do Projeto":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)
 # "Plano de Gerenciamento do Projeto":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto
 ## "EAP":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP
-# "Plano de Gerenciamento de Configuração":
+# "Plano de Gerenciamento de Configuração":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o
 # "Plano de Gerenciamento de Comunicação":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o
 # "Plano de Gerenciamento de Tempo":
 # "Plano de Gerenciamento de Escopo":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo
