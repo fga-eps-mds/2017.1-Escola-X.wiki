@@ -90,7 +90,7 @@ Fonte: http://abap101.com/wp-content/uploads/2011/08/mvc.png
 
 O MVC em RoR segue o mesmo padrão da arquitetura MVC que outras linguagens utilizam, apesar de possuir outras funcionalidades. A _model_ mantém a relação entre os objetos e o banco de dados e manipula validação associação, transação e muito mais. Esse subsistema é implementado na biblioteca _ActiveRecord_, que fornece uma interface de vinculação entre as tabelas em um banco de dados relacional e o código de programa em Ruby que manipula registros do Banco de dados. Por padrão o _ActiveRecords_ usa algumas convenções para nomenclatura para descobrir como o mapeamento entre os modelos e tabelas do banco de dados devem ser criados, o _Rails_ pluraliza os nomes das classes para encontrar as tabelas nos respectivos bancos de dados
 
-![RAILS MVC](http://blog.ifuturz.com/ruby-on-rails/ruby-on-rails-mvc-learn-with-fun.html)
+![RAILS MVC](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/railsmvc.png)
  
 fonte: [http://blog.ifuturz.com/ruby-on-rails/ruby-on-rails-mvc-learn-with-fun.html](http://blog.ifuturz.com/ruby-on-rails/ruby-on-rails-mvc-learn-with-fun.html)
 
