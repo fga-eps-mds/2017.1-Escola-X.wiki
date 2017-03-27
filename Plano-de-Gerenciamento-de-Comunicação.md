@@ -15,13 +15,13 @@
 Este plano tem como principal objetivo especificar as ferramentas e as estratégias de comunicação utilizadas pelo time responsável pelo desenvolvimento da aplicação **Escola X**. 
 
 # 2. Ferramentas
-  **Ferramenta**  |                           **Propósito**                               |
-:----------------:|:---------------------------------------------------------------------:|
-_WhatsApp_        | Meio de comunicação textual principal                                 | 
-_Google Drive_    | Armazenamento de arquivos e documentos produzidos pelo time           | 
-_Google Hangouts_ | Meio de comunicação de reuniões não presenciais principal             | 
-_Skype_           | Meio de comunicação de reuniões não presenciais secundário            | 
-_GitHub_          | Versionamento do código e apresentação da Wiki                        | 
+**Logo** |  **Ferramenta**  |                           **Propósito**                               |
+:----:|:----------------:|:---------------------------------------------------------------------:|
+<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/wpplogo.png"  width="50">| _WhatsApp_        | Meio de comunicação textual principal                                 | 
+<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/drivelogo.png"  width="50">| _Google Drive_    | Armazenamento de arquivos e documentos produzidos pelo time           | 
+<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/hangoutslogo.png"  width="50">| _Google Hangouts_ | Meio de comunicação de reuniões não presenciais principal             | 
+<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/skypelogo.png"  width="50">| _Skype_           | Meio de comunicação de reuniões não presenciais secundário            | 
+<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/github.png"  width="50">| _GitHub_          | Versionamento do código e apresentação da Wiki                        | 
 
 # 3. Estratégias de Comunicação
 ## 3.1. Comunicação Interna
