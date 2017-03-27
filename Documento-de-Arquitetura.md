@@ -75,8 +75,7 @@ Este documento faz referência aos seguintes links e/ou documentos:
 - -- [http://getbootstrap.com/](http://getbootstrap.com/)
 
 ## 1.5 Visão Geral
-
-Este documento descreve os detalhes sobre as características arquiteturais do _software_ Escola X a ser desenvolvido, especificando os problemas relacionados a arquitetura da solução em _software_. O documento é dividido da seguinte maneira: inicialmente é apresentada a arquitetura da solução, em seguida as metas e restrições desta arquitetura são descritas, depois são apresentadas diversas visões sobre elementos da arquitetura e por fim todos os recursos referentes ao tamanho, desempenho e qualidade do _software_.
+Este documento descreve os detalhes sobre as características arquiteturais do software Escola X a ser desenvolvido, especificando os problemas relacionados a arquitetura da solução em software. O documento é dividido da seguinte maneira: inicialmente é apresentada a arquitetura da solução, em seguida as metas e restrições desta arquitetura são descritas, depois são apresentadas diversas visões sobre elementos da arquitetura e por fim todos os recursos referentes ao tamanho, desempenho e qualidade do software. Durante o documento serão apresentados os diagramas de casos de uso, pacotes, classes e a representação diagramada da modelagem do banco de dados.
 
 # 2. Representação da Arquitetura
 
