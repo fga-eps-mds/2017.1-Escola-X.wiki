@@ -51,8 +51,7 @@ HISTÓRICO DE VERSÂO
   5.2. [Controlar Entrada/Saída dos alunos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#52-controlar-entradasa%C3%ADda-dos-alunos)   
   5.3. [Notificar os responsáveis](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#53-notificar-os-respons%C3%A1veis)    
   5.4. [Armazenar notas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#54-armazenar-notas)   
-  5.5. [Consultar aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#55-consultar-aluno)    
-  5.6. [Fórum escolar](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#56-f%C3%B3rum-escolar)   
+  5.5. [Consultar aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#55-consultar-aluno)      
 6. [Restrições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#6-restri%C3%A7%C3%B5es)     
   6.1. [Restrição de escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#61-restri%C3%A7%C3%A3o-de-escopo)    
   6.2. [Restrição de recursos financeiros](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#62-restri%C3%A7%C3%A3o-de-recursos-financeiros)   
@@ -266,10 +265,6 @@ O sistema armazenará a nota de cada aluno nas determinadas disciplinas.
 ## 5.5 Consultar aluno
 
 Os responsáveis terão acesso ao histórico escolar do aluno, que fornecerá as seguintes informações: número de faltas, boletim escolar, advertências e suspensões.
-
-## 5.6 Fórum escolar
-
- Fórum de dúvidas e atividades para auxílio do aluno na vida acadêmica.
 
 # 6. Restrições
 
