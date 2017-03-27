@@ -4,10 +4,14 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 25/03/2017 | 1.0      | Criando todo o documento | Victor
+27/03/2017 | 1.1      | Sumário | Naiara
+
+# Sumário
+1. [Quem são as partes interessadas?]()
+2. [Gererenciamento das partes interessadas]()
 
 
-
-# 1. Quem são as partes interessadas ?
+# 1. Quem são as partes interessadas?
 
 Nesse projeto as pessoas que trabalham diretamente ou indiretamente com o projeto. Essas pessoas foram compostas por toda a equipe de desenvolvimento, equipe de gerenciamento, cliente (CEM 01), professora da disciplina de GPP/MDS e os coaches destas disciplinas. Cada parte deste todo será classificada pelo o seu "Grau de poder/interesse".
 
