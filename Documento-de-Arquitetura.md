@@ -105,7 +105,7 @@ A Controller é utilizada para que seja possível realizar a conexão entre a te
 
 O sistema a ser desenvolvido será suportado por navegadores web como _Mozilla Firefox_, _Microsoft Edge_ e _Google Chrome_, sendo otimizado para este último por conta de possuir recursos, em sua maioria, superiores aos outros navegadores disponíveis no mercado, além de abranger a maior parte dos usuários de navegadores _mobile_ e _desktop_.
 
-O projeto será implementado usando a linguagem de programação _Ruby_, versão 2.4.1, no _framework_ de desenvolvimento _Rails_ na versão 5.1.0 e terá comportamento responsivo, ou seja, o mesmo site da aplicação será otimizado para uso tanto em dispositivos móveis, quanto _desktops_, utilizando o _framework_ de desenvolvimento _front-end Bootstrap__3_.
+O projeto será implementado usando a linguagem de programação _Ruby_, versão 2.4.1, no _framework_ de desenvolvimento _Rails_ na versão 5.0.2 e terá comportamento responsivo, ou seja, o mesmo site da aplicação será otimizado para uso tanto em dispositivos móveis, quanto _desktops_, utilizando o _framework_ de desenvolvimento _front-end Bootstrap__3_.
 
 Para que o software funcione será necessária conexão com a internet e, para os responsáveis, será necessária a recepção de sinal de telefone para notificações via _SMS_.
 
