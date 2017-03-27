@@ -7,8 +7,8 @@
 # Sumário
 1. [Introdução]()
 2. [Identificar Riscos]()
-   * [2.1. Estrutura Analítica dos Riscos]()
-   * [2.2. Análise SWOT]()
+   * [2.1. Análise SWOT]()
+   * [2.2. Estrutura Analítica dos Riscos]()
 3. [Análise Qualitativa]()
 4. [Análise Quantitativa]()
 5. Planejar respostas
@@ -19,13 +19,15 @@
 <p align="justify">Este plano tem o objetivo de identificar os riscos internos e externos do projeto visando aumentar a probabilidade e o impacto dos eventos positivos e reduzir dos eventos negativos. Possui o benefício da documentação destes riscos e do conhecimento e a capacidade que ele oferece à equipe do projeto de antecipar os eventos. 
 # 2. Identificar Riscos
 
-## 2.1. Estrutura Analítica dos Riscos - EAR
 
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/ear1.png"  width="540">
-
-## 2.2 Análise SWOT
+## 2.1 Análise SWOT
 
 <img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/SWOT1.0.png"  width="700">
 
+## 2.2. Estrutura Analítica dos Riscos - EAR
+
+<p align="justify">A estrutura analítica dos riscos (EAR) ajuda a equipe do projeto a considerar muitas fontes a partir das quais os riscos podem surgir em um exercício de identificação dos riscos. (PMBoK, pg 317)
+
+<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/ear1.png"  width="540">
 
 # 3. Identificar Riscos
