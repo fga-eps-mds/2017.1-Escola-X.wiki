@@ -1,4 +1,4 @@
-![](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/Logo%20Escola%20X.png)
+<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/Logo%20Escola%20X.png"  width="700">
 
 Bem vindo à Wiki do Projeto do Centro de Ensino Médio 01 do Gama (CG) !
 
