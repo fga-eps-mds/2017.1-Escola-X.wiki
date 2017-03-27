@@ -117,7 +117,7 @@ _Ela também captura as restrições especiais que podem ser aplicáveis: estrat
 
 # 4. Visão dos Casos de Uso
 
- ![UseCaseDiagram](casos de uso)
+ ![UseCaseDiagram](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/Casos_de_usov3.jpg)
 
 _Diagrama de casos de uso._
 
