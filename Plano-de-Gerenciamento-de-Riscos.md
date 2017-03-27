@@ -22,12 +22,16 @@
 
 ## 2.1 Análise SWOT
 
+<p align="justify">
+
 <img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/SWOT1.0.png"  width="700">
 
 ## 2.2. Estrutura Analítica dos Riscos - EAR
 
-<p align="justify">A estrutura analítica dos riscos (EAR) ajuda a equipe do projeto a considerar muitas fontes a partir das quais os riscos podem surgir em um exercício de identificação dos riscos. (PMBoK, pg 317)
+A estrutura analítica dos riscos (EAR) ajuda a equipe do projeto a considerar muitas fontes a partir das quais os riscos podem surgir em um exercício de identificação dos riscos. (PMBoK, pg 317)
 
 <img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/ear1.png"  width="540">
+
+### 2.2.1 Descrição da EAR
 
 # 3. Identificar Riscos
