@@ -7,6 +7,7 @@
 | 23/03/2017 | 0.3 | início da secção 2e secção 3 | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
 | 23/03/2017 | 0.4 | seções 2, 3, 4, 5, 11 | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
 | 24/03/2017 | 0.5 | reestruturação documento, revisão e alteração das seções 4, 5, 8 | André de Sousa, Filipe Coelho, Guilherme willer, Igor Araujo, Matheus Batista |
+| 27/03/2017 | 0.6 | reestruturação e correções na seção 1.5 | André de Sousa |
 |   |   |   |   |
 
 # Sumário
