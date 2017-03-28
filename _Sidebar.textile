@@ -26,7 +26,7 @@ h3. Release 01
 # "Plano de Gerenciamento dos Recursos Humanos":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos
 ## "Planejamento dos Treinamentos":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento
 # "Planos das Iterações":
-# "Relatórios de Desempenho das Iterações":
+
 
 *Métodos de Desenvolvimento de Software*
 # "Documento de Visão":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o
