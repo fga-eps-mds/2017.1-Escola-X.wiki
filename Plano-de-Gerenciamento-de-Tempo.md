@@ -8,9 +8,9 @@
   
   
 ## **Sumário**  
-1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo/_edit#1-introdução)  
+1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo #1-introdu%C3%A7%C3%A3o)  
   
   
-# Introdução
+# 1. Introdução
 Aqui tem a introdução do projeto
 
