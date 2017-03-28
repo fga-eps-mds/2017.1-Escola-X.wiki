@@ -1,9 +1,9 @@
 ![Escola X Logo](http://i.imgur.com/BCzME0P.png)
 
-h3. Release 01
+### Release 01
 
-# "Folha de Estilo":
-# "Atas de Reuniões":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Reuni%C3%B5es
+* [[Folha de Estilo]]
+* [Atas de Reuniões](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Reuni%C3%B5es)
 # "Apresentação R01": 
 # "Rastreabilidade de Requisitos: " 
 # "Postmortem" 
