@@ -10,9 +10,9 @@
 # **Sumário**  
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#1-objetivo)  
 2. [Processo de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2-processo-de-gerenciamento-de-tempo)    
-3. [Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#1-cronograma)   
-4. [Gráfico de Gantt](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#1-grafico-de-gantt)     
-5. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#1-referencias)  
+3. [Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#3-cronograma)   
+4. [Gráfico de Gantt](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#4-grafico-de-gantt)     
+5. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#5-referencias)  
   
   
 # 1. Objetivo
