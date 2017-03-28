@@ -1,10 +1,9 @@
 **Histórico de Versão**   
 
-| Data   | Versão | Descrição da alteração | Autor         | 
-|--------|--------|------------------------|---------------|
-|27/03/17|   1.0  |  Criação do documento  |Leonardo Arthur|
-|        |        |                        |               | 
-|        |        |                        |               |   
+| Data   | Versão | Descrição da alteração           | Autor         | 
+|--------|--------|----------------------------------|---------------|
+|27/03/17|   1.0  |  Criação do documento            |Leonardo Arthur|
+|28/03/17|   1.1  |Finalização e revisão do documento|Leonardo Arthur|    
   
   
 # **Sumário**  
@@ -41,13 +40,30 @@ Consiste em pensar e documentar todas as atividades que serão realizadas no dec
 Após realizar a definição das atividades, coloca-se em ordem com relação ao tempo. As tarefas são colocadas em ordem de execução de acordo com a prioridade.
   
 ## 2.3  Estimativa de Recursos das Atividades  
-O time de gerência 
+O time de gerência estipula as quais serão as pessoas que se envolverão com cada atividade e os deixa ciente de onde eles estarão alocados para que haja o planejamento das atividades.
   
-## 2.4  Estimativa de Duração da Atividade
+## 2.4  Estimativa de Duração da Atividade  
+O time de gerência estima o tempo ideal, otimista e o pessimista para a realização de cada atividade para planejar onde haverá paralelismos de execução de atividades e qual o tempo e recurso que estará disponível caso ocorram imprevistos
   
-## 2.5  Desenvolvimento do Cronograma
+## 2.5  Desenvolvimento do Cronograma  
+A realização de todas as atividades citadas determinam a formação do cronograma, após esse planejamento a equipe deve gerenciar o cronograma para que o mesmo seja cumprido e alterações sejam realizadas sempre que as atividades se alterarem.
   
-### 2.5.1  Principais Marcos
+### 2.5.1  Principais Marcos   
+
+| Data   |Iteração|                          Atividade                                   | 
+|--------|--------| ---------------------------------------------------------------------|
+|   07/03/17     |  0     |      Apresentar a equipe                                             | 
+| 13/03/17       |   0    |Elaborar plano de treinamento                                         | 
+| 20/03/17| 1 | Termo de Abertura do Projeto (TAP) |  
+| 22/03/17| 1 | Validação do Documento de Visão|  
+|         | 2 | Plano de planejamento do projeto|  
+| 25/03/17| 2 | Validação dos casos e USO|  
+| 29/03/17 |2 | Prototipação de baixa fidelidade|  
+| 31/03/17| 2| Validação do documento de Arquitetura|  
+|         | 3 | Prototipação de alta fidelidade |  
+| 02/04/17| 3 | Iniciar implementação |   
+| 22/04/17| 3 | Release 1|  
+|         |   | Release 2|
   
 ### 2.5.2  Linha de Base
   
