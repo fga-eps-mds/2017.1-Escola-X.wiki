@@ -13,6 +13,7 @@
 4. [Análise Quantitativa]()
 5. Planejar respostas
 6. Controlar riscos
+7. Referência Bibliográfica
    
 # 1. Introdução
 
@@ -22,7 +23,7 @@
 
 ## 2.1 Análise SWOT
 
-<p align="justify">
+<p align="justify">A análise SWOT examina o projeto do ponto de vista de suas forças e fraquezas, oportunidades e ameaças, conhecida também por análise ou matriz FOFA. Possui a finalidade de aumentar a abrangência dos riscos identificados, incluindo os riscos gerados internamente (PMBok, pg 326). 
 
 <img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/SWOT1.0.png"  width="700">
 
