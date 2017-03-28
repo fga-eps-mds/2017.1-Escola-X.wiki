@@ -28,7 +28,7 @@
   
   
 # 1. Objetivo
-Aqui tem a introdução do projeto  
+O plano de gerenciamento de tempo tem por objetivo de planejar os procedimentos, atividades, desenvolver, controlar e gerenciar as atividades que os integrantes do projeto irão realizar. O plano pretende dar visão ao projeto sobre quais atividades realizar, os tempos de início e término de cada atividade, além de indicar quais atividades dependem de outras para serem realizadas.
   
 # 2. Processo de Gerenciamento de Tempo  
 numero 2  
