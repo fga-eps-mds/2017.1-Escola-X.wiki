@@ -66,9 +66,13 @@ A realização de todas as atividades citadas determinam a formação do cronogr
 | 26/06/17 a 30/06/17        |   | **Release 2** |
   
 ### 2.5.2  Linha de Base  
-No projeto ocorrerão duas linhas de base, que serão as duas apresentações que as equipes realizarão para os professores avaliadores e os monitores.  
-| Data | Evento |    
-| -----| -------|
+No projeto ocorrerão duas linhas de base, que serão as duas apresentações que as equipes realizarão para os professores avaliadores e os monitores.    
+  
+| Data                | Evento    | 
+|---------------------|-----------|
+| 22/04/17 e 23/04/17 | Release 1 | 
+| 26/06/17 a 30/06/17 | Release 2 | 
+
 
   
 ## 2.6  Controle do Cronograma
