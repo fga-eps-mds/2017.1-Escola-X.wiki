@@ -24,7 +24,7 @@ numero 2
 # 3. Cronograma  
 crono  
   
-# 4. Gráfico de Gantt  
+# 4. Gráfico de Gantter  
 numero 3  
   
 # 5. Referências  
