@@ -91,10 +91,11 @@ Um membro da equipe não possuir notebook | Organizar reuniões onde tenha a pos
 
 O cronograma do projeto se dá início ao semestre letivo das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Projetos e Portfólios de Software, de maneira que teve seu marco inicial no dia 07/03/2017 e a data de finalização dia XX/06/2017. Entre essas datas acontece uma primeira entrega parcial, onde devem ser apresentados os casos de uso priorizados, além de 30% de cobertura de testes sobre o sistema e a entrega final, com uma cobertura de testes maior ou igual a 90%, como segue o quadro:
 
- **Pontos de Controles**     | **Data**          | **Dias**     | **Resumo** 
------------------------------|-------------------|--------------|-----------
-Release 01                   |                   |              | Entrega dos documentos de gerenciamento e entrega parcial do sistema
-Release 02                   |                   |              | Entrega total do sistema
+ **Pontos de Controles**     | **Data**          |  **Resumo** 
+-----------------------------|-------------------|-----------
+Release 01                   | 22/04/17 e 23/04/17 | Entrega dos documentos de gerenciamento e entrega parcial do sistema
+Release 02                   | 26/06/17 a 30/06/17 | Entrega total do sistema
+ 
 
 # 9. Custo estimado do projeto
 ## 9.1. Recursos Humanos
