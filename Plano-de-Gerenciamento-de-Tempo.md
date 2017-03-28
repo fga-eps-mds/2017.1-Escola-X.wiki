@@ -14,7 +14,11 @@
 * 2.1 [Definição das Atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.1-definição-das-atividades)    
 * 2.2 [Sequenciamento das Atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.2-sequenciamento-das-atividades)    
 * 2.3 [Estimativa de Recursos das Atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2-estimativa-de-recursos-das-atividades)  
-* 2.4 [Estimativa de Duração da Atividade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.4-estimativa-de-duração-da-atividade)
+* 2.4 [Estimativa de Duração da Atividade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.4-estimativa-de-duração-da-atividade)  
+* 2.5 [Desenvolvimento do Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.5-desenvolvimento-do-cronograma)  
+  *2.5.1 [Principais Marcos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.5.1-principais-marcos)  
+  *2.5.2 [Linha de base](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.5.2-linha-de-base)  
+2.6 [Controle do Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.6-controle-do-cronograma)
 
 3. [Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#3-cronograma)   
 4. [Gráfico de Gantter](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#4-gráfico-de-gantter)     
