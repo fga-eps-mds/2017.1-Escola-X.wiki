@@ -18,7 +18,9 @@
 * 2.5 [Desenvolvimento do Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.5-desenvolvimento-do-cronograma)  
   *2.5.1 [Principais Marcos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.5.1-principais-marcos)  
   *2.5.2 [Linha de base](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.5.2-linha-de-base)  
-2.6 [Controle do Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.6-controle-do-cronograma)
+* 2.6 [Controle do Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.6-controle-do-cronograma)  
+    *2.6.1 [Avanço Físico](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.6.1-avanço-físico)  
+    *2.6.2 [Tarefas Atrasadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2.6.2-tarefas-atrasadas)
 
 3. [Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#3-cronograma)   
 4. [Gráfico de Gantter](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#4-gráfico-de-gantter)     
