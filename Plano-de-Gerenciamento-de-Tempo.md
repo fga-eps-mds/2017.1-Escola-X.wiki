@@ -50,10 +50,10 @@ A realização de todas as atividades citadas determinam a formação do cronogr
   
 ### 2.5.1  Principais Marcos   
 
-| Data   |Iteração|                          Atividade                                   | 
-|--------|--------| ---------------------------------------------------------------------|
-|   07/03/17     |  0     |      Apresentar a equipe                                             | 
-| 13/03/17       |   0    |Elaborar plano de treinamento                                         | 
+| Data   |Iteração|  Atividade | 
+|--------|--------| ------------|
+|   07/03/17     |  0     |      Apresentar a equipe     | 
+| 13/03/17       |   0    |Elaborar plano de treinamento  | 
 | 20/03/17| 1 | Termo de Abertura do Projeto (TAP) |  
 | 22/03/17| 1 | Validação do Documento de Visão|  
 |         | 2 | Plano de planejamento do projeto|  
@@ -68,7 +68,7 @@ A realização de todas as atividades citadas determinam a formação do cronogr
 ### 2.5.2  Linha de Base  
 No projeto ocorrerão duas linhas de base, que serão as duas apresentações que as equipes realizarão para os professores avaliadores e os monitores.  
 |Data                | Evento |  
-|--------------------| --------|  
+|--------------------|--------|  
 | 22/04/17 e 23/04/17 | Release 1|  
 | 26/06/17 a 30/06/17| Release 2 |
   
