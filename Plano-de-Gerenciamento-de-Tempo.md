@@ -31,13 +31,17 @@
 O plano de gerenciamento de tempo tem por objetivo de planejar os procedimentos, atividades, desenvolver, controlar e gerenciar as atividades que os integrantes do projeto irão realizar. O plano pretende dar visão ao projeto sobre quais atividades realizar, os tempos de início e término de cada atividade, além de indicar quais atividades dependem de outras para serem realizadas.
   
 # 2. Processo de Gerenciamento de Tempo  
-processo aqui  
+O processo de gerenciamento de tempo consiste de 6 etapas segundo o PMBOK a quinta edição. As etapas são as seguintes:
+
+## 2.1  Definição das Atividades  
+Consiste em pensar e documentar todas as atividades que serão realizadas no decorrer do projeto, tanto para o time de desenvolvimento quanto para o time de gerência. Todos os integrantes do grupo tem que estar de acordo com as atividades.
   
-## 2.1  Definição das Atividades
   
-## 2.2  Sequenciamento das Atividades
+## 2.2  Sequenciamento das Atividades  
+Após realizar a definição das atividades, coloca-se em ordem com relação ao tempo. As tarefas são colocadas em ordem de execução de acordo com a prioridade.
   
-## 2.3  Estimativa de Recursos das Atividades
+## 2.3  Estimativa de Recursos das Atividades  
+O time de gerência 
   
 ## 2.4  Estimativa de Duração da Atividade
   
