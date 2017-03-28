@@ -1,3 +1,5 @@
+![Escola X Logo](http://i.imgur.com/BCzME0P.png)
+
 h3. Release 01
 
 # "Folha de Estilo":
