@@ -21,7 +21,7 @@ A seguinte tabela mostra o grau de poder/interesse e a ação a ser tomada em re
 |-------------------||-----------|---------------|-------------------|-------------------|
 |Equipe de Desenvolvimento || Constroem a solução computacional do projeto|Alto|Alto|Gerenciar com cautela|
 |Equipe de Gerenciamento   || Gerenciar o projeto |Alto|Alto|Gerenciar com cautela|
-|Cliente (CEM 01)|| Avalia e aprova/rejeita a documentação elaborada | Alta| Alto| Gerenciar com cautela e manter informado||
+|Cliente (CEM 01)|| Avalia e aprova/rejeita a documentação elaborada | Alta| Alto| Gerenciar com cautela e manter informado|
 |Professora da Disciplina || Avalia o projeto |Alto|Alto|Gerenciar com cautela e manter informado|
 |Coaches || Ajudam na avaliação do projeto, além de contribuir com a experiência para as equipes de desenvolvimento e gerenciamento |Baixo|Alto|Manter informado|
 
