@@ -101,7 +101,7 @@ Release 02                   |                   |              | Entrega total 
 
 O custo existente no projeto relativo aos recursos humanos refere-se ao valor gasto com toda equipe presente em seu desenvolvimento e gestão.
 
-O valor médio de um aluno de Engenharia de Software da UnB, de acordo com o Relatório de Gestão 2015, é R$ 11.020,00. Levando em consideração o tempo de curso de 5 anos (10 semestres) e a necessidade da obtenção de 250 créditos para a graduação, estima-se que cada aluno pegue 24 créditos por semestre,e, por isso, 48 por ano. Como cada crédito é estimado em 15 horas por aula tem-se o seguinte custo por hora de cada aluno:
+O valor médio de um aluno de Engenharia de Software da UnB, de acordo com o Relatório de Gestão 2015, é R$ 11.020,00. Levando em consideração o tempo de curso de 5 anos (10 semestres) e a necessidade da obtenção de 240 créditos para a graduação, estima-se que cada aluno pegue 24 créditos por semestre,e, por isso, 48 por ano. Como cada crédito é estimado em 15 horas por aula tem-se o seguinte custo por hora de cada aluno:
 
 11.020 / (15 * 48) ≅  R$ 15,30
 
