@@ -33,25 +33,25 @@ O plano de gerenciamento de tempo tem por objetivo de planejar os procedimentos,
 # 2. Processo de Gerenciamento de Tempo  
 processo aqui  
   
-# 2.1  
+# 2.1  Definição das Atividades
   
-# 2.2  
+# 2.2  Sequenciamento das Atividades
   
-# 2.3  
+# 2.3  Estimatica de Recursos das Atividades
   
-# 2.4  
+# 2.4  Estimativa de Duração da Atividade
   
-# 2.5  
+# 2.5  Desenvolvimento do Cronograma
   
-# 2.5.1  
+# 2.5.1  Principais Marcos
   
-# 2.5.2
+# 2.5.2  Linha de Base
   
-# 2.6  
+# 2.6  Controle do Cronograma
   
-# 2.6.1  
+# 2.6.1  Avanço Físico
   
-# 2.6.2
+# 2.6.2  Tarefas Atrasadas
 
   
 # 3. Cronograma  
