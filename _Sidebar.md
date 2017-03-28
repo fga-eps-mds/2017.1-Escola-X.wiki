@@ -4,37 +4,38 @@
 
 * [[Folha de Estilo]]
 * [Atas de Reuniões](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Reuni%C3%B5es)
-# "Apresentação R01": 
-# "Rastreabilidade de Requisitos: " 
-# "Postmortem" 
+* [[Apresentação R01]] 
+* [[Rastreabilidade de Requisitos]]
+* [[Postmortem]] 
 
-*Gestão de Portfólios e Projetos*
+## Gestão de Portfólios e Projetos
 
-# "Termo de Abertura do Projeto":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)
-# "Plano de Gerenciamento do Projeto":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto
-## "EAP":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP
-# "Plano de Gerenciamento de Configuração":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o
-# "Plano de Gerenciamento de Comunicação":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o
-# "Plano de Gerenciamento de Tempo":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo
-# "Plano de Gerenciamento de Escopo":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo
-# "Plano de Gerenciamento de Riscos":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos
-# "Plano de Gerenciamento de Custos":
-## "Relatório de Desempenho das iterações":
-# "Plano de Gerenciamento de Aquisicões":
-# "Plano de Gerenciamento de Qualidade":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade
-## "Acompanhamento das métricas":
-# "Plano de Gerenciamento de Integração":
-# "Plano de Gerenciamento das Partes Interessadas":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas
-# "Plano de Gerenciamento dos Recursos Humanos":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos
-## "Planejamento dos Treinamentos":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento
-# "Planos das Iterações":
+* [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP))
+* [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto)
+  - [EAP](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP)
+* [Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
+* [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
+* [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo)
+* [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo)
+* [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos)
+* [[Plano de Gerenciamento de Custos]]
+  - [[Relatório de Desempenho das iterações]]
+* [[Plano de Gerenciamento de Aquisicões]]
+* [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade)
+  - [[Acompanhamento das métricas]]
+* [[Plano de Gerenciamento de Integração]]
+* [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
+* [Plano de Gerenciamento dos Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos)
+  - [Planejamento dos Treinamentos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento)
+* [[Planos das Iterações]]
 
 
-*Métodos de Desenvolvimento de Software*
-# "Documento de Visão":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o
-# "Documento de Arquitetura":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura
-# "Especificação dos Casos de Uso":https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso
-# "Especificação dos Casos de Teste":
-# "Relatório de Execução dos Testes":
-# "Especificação Suplementar":
-# "Protótipo de alta fidelidade":
+## Métodos de Desenvolvimento de Software
+
+* [Documento de Visão](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o)
+* [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura)
+* [Especificação dos Casos de Uso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
+* [[Especificação dos Casos de Teste]]
+* [[Relatório de Execução dos Testes]]
+* [[Especificação Suplementar]]
+* [[Protótipo de Alta Fidelidade]]
