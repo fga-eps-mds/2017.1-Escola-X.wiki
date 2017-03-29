@@ -47,6 +47,25 @@ TESTE
 
 ### 3.3.1. Descrição da EAR
 
+### **Técnico**
+
+**Requisitos**: Faz referência aos riscos do projeto que envolvem todo o ciclo de vida, nas versões inicial e final. Como explicitado na EAP, na documentação do software na definição do escopo.
+
+**Tecnologia**: Se
+
+**Complexidade**
+
+**Desempenho**
+
+**Qualidade**
+
+### **Externo**
+
+## **Organizacional**
+
+## **Gerenciamento de Projetos**
+
+
 # 4. Análise Quantitativa
 
 # 5. Respostas aos Riscos
