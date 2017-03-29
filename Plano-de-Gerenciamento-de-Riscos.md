@@ -79,9 +79,9 @@ Para este projeto será realizado lista dos riscos quantificados priorizados (..
 
 # 6. Respostas aos Riscos
 
-<p align="justify"> Com a identificação dos riscos é realizado o planejamento das respostas aos riscos, com a finalidade de desenvolver opções e ações para aumentar assim as oportunidades e reduzir as ameaças aos objetivos do projeto.
+<p align="justify"> Com a identificação dos riscos é realizado o planejamento das respostas aos riscos, com a finalidade de desenvolver opções e ações para aumentar assim as oportunidades e reduzir as ameaças aos objetivos do projeto. Será utilizado as ferramentas de estratégias para riscos negativos ou ameaças e para riscos positivos ou oportunidades e suas respectivas ações.
 
-# 7.
+# 7. Controlar os Riscos
 
 # Referência Bibliográfica
 
