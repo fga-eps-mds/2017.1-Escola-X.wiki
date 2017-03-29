@@ -30,9 +30,11 @@ por ter a possibilidade de por em ação uma resposta que não prejudique muito 
 
 <p align="justify">A análise SWOT examina o projeto do ponto de vista de suas forças e fraquezas, oportunidades e ameaças, conhecida também por análise ou matriz FOFA. Possui a finalidade de aumentar a abrangência dos riscos identificados, incluindo os riscos gerados internamente (PMBok, pg 326). 
 
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/SWOT1.0.png"  width="700">
+## 2.2 Análise de listas de verificação
 
-## 2.2. Estrutura Analítica dos Riscos - EAR
+<p align="justify">Essa análise envolve uma pesquisa em trabalhos anteriores e similares, quanto aos seus riscos identificados no trabalho e suas lições aprendidas para que sejam adequadas ao projeto atual. Resume a uma lista simples dos possíveis riscos que não foram detectados com a análise SWOT.
+
+## 2.3. Estrutura Analítica dos Riscos - EAR
 
 A estrutura analítica dos riscos (EAR) ajuda a equipe do projeto a considerar muitas fontes a partir das quais os riscos podem surgir em um exercício de identificação dos riscos. (PMBoK, pg 317)
 
