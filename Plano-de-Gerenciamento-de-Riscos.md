@@ -20,6 +20,21 @@
 
 <p align="justify">Este plano tem o objetivo de identificar os riscos internos e externos do projeto visando aumentar a probabilidade e o impacto dos eventos positivos e reduzir dos eventos negativos. Antecipar possíveis oportunidades e ameaças, e assim, realizar um plano de ação caso aconteça. É de suma importância para o acompanhamento do projeto, considerando que ainda possa acontecer riscos não identificados. Serão utilizados algumas ferramentas que auxilie nesse plano, além do monitoramento durante o projeto.
 
+# 2. Processo de gerenciamento dos riscos
+
+## 2.1 Metodologia  (?)
+
+
+
+## 2.2 Papéis e responsabilidades
+
+<p align="justify"> Define quem estará responsável por monitorar os riscos durante o projeto. Quem estará a frente da equipe de gerência, quanto aos riscos, e a divisão dos riscos entre toda a equipe. 
+
+## 2.3 Frequência de gerenciamento
+
+<p align="justify"> Define quando e com que frequência será realizado o gerenciamento e monitoramento dos riscos durante o ciclo de vida do projeto.
+
+
 # 2. Identificar Riscos
 
 <p align="justify"> A identificação dos riscos é o primeiro passo e tem como insumo os outros planos. E quanto maior a identificação destes riscos melhor para a equipe de gerência agir de forma efetiva. E para a identificação dos riscos do projeto primeiramente será utilizado a análise SWOT, seguido da categorização deste risco.......
@@ -40,6 +55,6 @@ A estrutura analítica dos riscos (EAR) ajuda a equipe do projeto a considerar m
 
 
 
-### 2.2.1 Descrição da EAR
+
 
 # 3. Identificar Riscos
