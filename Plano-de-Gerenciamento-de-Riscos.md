@@ -66,7 +66,9 @@
 
 <p align="justify"> É de importância para o projeto a qualidade dos riscos, e para isso será realizada uma avaliação com a equipe de gerência. Pois dados de riscos de baixa qualidade pode resultar em uma análise qualitativa de riscos de pouco uso para o projeto, estimulando assim a qualidade da coleta dos riscos.
 
-## 4.1 Estrutura Analítica dos Riscos - EAR
+## Categorização dos riscos 
 
-A estrutura analítica dos riscos (EAR) ajuda a equipe do projeto a considerar muitas fontes a partir das quais os riscos podem surgir em um exercício de identificação dos riscos. (PMBoK, pg 317)
+### 4.1 Estrutura Analítica dos Riscos - EAR
+
+<p align="justify"> A estrutura analítica dos riscos (EAR) ajuda a equipe do projeto a considerar muitas fontes a partir das quais os riscos podem surgir em um exercício de identificação dos riscos. (PMBoK, pg 317) Com o apoio da EAR, será descrito cada categoria por área afetada com base na EAP.
 
