@@ -14,20 +14,29 @@
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto)
   - [EAP](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP)
 * [Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)
+  - [[Relatório de Execução de Configuração]]
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
+  - [[Relatório de Comunicação]]
 * [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo)
+  - [[Relatório de Administração do Tempo]]
 * [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos)
+  - [[Relatório de Acompanhamento de Riscos]]
 * [[Plano de Gerenciamento de Custos]]
+  - [[Relatório de Custos]]
   - [[Relatório de Desempenho das iterações]]
 * [[Plano de Gerenciamento de Aquisicões]]
+  - [[Relatório de Aquisições]]
 * [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade)
   - [[Acompanhamento das métricas]]
 * [[Plano de Gerenciamento de Integração]]
+  - [[Relatório de Integração]]
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
+  - [[Relatório de Descrição das Partes Interessadas]]
 * [Plano de Gerenciamento dos Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos)
   - [Planejamento dos Treinamentos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento)
 * [[Planos das Iterações]]
+  - [[Relatório das Iterações]]
 
 
 ## Métodos de Desenvolvimento de Software
