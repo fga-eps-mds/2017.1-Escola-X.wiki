@@ -5,12 +5,19 @@
 | 27/03/2017 | 1.0 | Elaboração Inicial | Naiara |
 
 # Sumário
-1. [Identificação dos Riscos]()
-   * [1.1. Análise SWOT]()
-   * [1.2. Análise de listas de verificação]()
-   * [1.3. Estrutura Analítica dos Riscos]()
+1. [Processo de gerenciamento dos riscos]()
+   * [1.1. Papéis e responsabilidades]()
+2. [Identificação dos Riscos]()
+   * [2.1. Análise SWOT]()
+   * [2.2. Análise de listas de verificação]()
 3. [Análise Qualitativa]()
+   * [3.1. Matriz de probabilidade e impacto]()
+   * [3.2. Avaliação de qualidade dos dados sobre riscos]()
+   * [3.3. Estrutura Analítica dos Riscos - EAR]()
+   ** [3.3.1. Descrição da EAR]()
 4. [Análise Quantitativa]()
+5. [Respostas aos Riscos]()
+6. [Controlar os Riscos]()
 
 
 # 1. Identificação dos Riscos
