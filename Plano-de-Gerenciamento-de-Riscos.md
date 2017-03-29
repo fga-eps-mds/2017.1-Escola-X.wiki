@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 27/03/2017 | 1.0 | Elaboração Inicial | Naiara |
-| 29/03/2017 | 1.0 | Elaboração Inicial | Naiara |
+| 29/03/2017 | 1.1 | Estrutura e tópicos | Naiara |
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#1-introdu%C3%A7%C3%A3o)
@@ -89,4 +89,4 @@ Para este projeto será realizado lista dos riscos quantificados priorizados (..
 
 # 8. Referência Bibliográfica
 
-PMBoK , 5a Edição, 2015, PMI
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
