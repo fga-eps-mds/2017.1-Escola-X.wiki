@@ -14,7 +14,7 @@
    * [3.1. Matriz de probabilidade e impacto]()
    * [3.2. Avaliação de qualidade dos dados sobre riscos]()
    * [3.3. Estrutura Analítica dos Riscos - EAR]()
-   ** [3.3.1. Descrição da EAR]()
+     * [3.3.1. Descrição da EAR]()
 4. [Análise Quantitativa]()
 5. [Respostas aos Riscos]()
 6. [Controlar os Riscos]()
