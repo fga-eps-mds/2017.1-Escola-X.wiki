@@ -43,9 +43,7 @@
 
 # 3. Identificar Riscos
 
-<p align="justify"> A identificação dos riscos é o primeiro passo e tem como insumo os outros planos. E quanto maior a identificação destes riscos melhor para a equipe de gerência agir de forma efetiva. E para a identificação dos riscos do projeto primeiramente será utilizado a análise SWOT, seguido da categorização deste risco.......
-
-por ter a possibilidade de por em ação uma resposta que não prejudique muito o projeto ou que aproveite determinada situação.
+<p align="justify"> A identificação dos riscos é o primeiro passo e tem como insumo os outros planos. E quanto maior a identificação destes riscos melhor para a equipe de gerência agir de forma efetiva. E para a identificação dos riscos do projeto primeiramente será utilizado a análise SWOT, seguido da análise de listas de verificação.
 
 ## 3.1 Análise SWOT
 
