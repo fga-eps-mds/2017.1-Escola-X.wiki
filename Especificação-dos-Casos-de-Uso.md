@@ -2,7 +2,8 @@
 
 | **Data** || **Versão** | **Descrição** | **Autor(es)** |
 | --- |---| --- | --- | --- |
-| 21/03/2017 || 0.1 | Criação do documento de acordo com o template do modelo RUP. | André de Sousa |
+| 21/03/2017 | 0.1 | Criação do documento de acordo com o template do modelo RUP. | André de Sousa |
+|  |  |  |  |
 
 
 
