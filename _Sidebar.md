@@ -14,8 +14,8 @@
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto)
   - [EAP](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP)
 * [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo)
-* [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo)
-  - [[Relatório de Administração do Tempo]]
+* [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo)  
+  - [Relatório de Administração do Tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo)
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos)
   - [[Relatório de Acompanhamento de Riscos]]
 * [[Plano de Gerenciamento de Custos]]
