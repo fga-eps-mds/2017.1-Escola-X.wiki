@@ -7,7 +7,7 @@
 | 23/03/2017 | 1.2 | Revisão, ciclo, recompensa  | Naiara |
 | 24/03/2017 | 1.3 | Matriz de responsabilidades | Naiara |
 
-### Sumário
+## Sumário
 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#1-introdu%C3%A7%C3%A3o)
 2. [Origem dos recursos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#2-origem-dos-recursos)
