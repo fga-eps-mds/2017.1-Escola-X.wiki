@@ -36,7 +36,7 @@
 * [[Plano de Gerenciamento de Aquisicões]]
   - [[Relatório de Aquisições]]
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
-  - [[Relatório de Descrição das Partes Interessadas]]
+  
 
 
 ## Métodos de Desenvolvimento de Software
