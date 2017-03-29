@@ -73,6 +73,16 @@
 
 # 5. Análise Quantitativa
 
-<p align="justify"> Realizar a análise quantitativa dos riscos é o processo de analisar numericamente o efeito dos riscos
-identificados nos objetivos gerais do projeto. O principal benefício desse processo é a produção de informações
-quantitativas dos riscos para respaldar a tomada de decisões, a fim de reduzir o grau de incerteza dos projetos. 
+<p align="justify"> Realizar a análise quantitativa dos riscos é o processo de analisar numericamente o efeito dos riscos identificados nos objetivos gerais do projeto. O principal benefício desse processo é a produção de informações quantitativas dos riscos para respaldar a tomada de decisões, a fim de reduzir o grau de incerteza dos projetos. (PMBoK, pg 333)
+
+Para este projeto será realizado lista dos riscos quantificados priorizados (.....), ferramentas?
+
+# 6. Respostas aos Riscos
+
+<p align="justify"> Com a identificação dos riscos é realizado o planejamento das respostas aos riscos, com a finalidade de desenvolver opções e ações para aumentar assim as oportunidades e reduzir as ameaças aos objetivos do projeto.
+
+# 7.
+
+# Referência Bibliográfica
+
+PMBoK , 5a Edição, 2015, PMI
