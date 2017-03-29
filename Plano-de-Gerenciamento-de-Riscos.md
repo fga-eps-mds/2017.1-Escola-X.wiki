@@ -13,7 +13,7 @@
    * [2.3 Frequência de gerenciamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#23-frequ%C3%AAncia-de-gerenciamento)
 3. [Identificar Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#3-identificar-riscos)
    * [3.1. Análise SWOT](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#31-an%C3%A1lise-swot)
-   * [3.2. Estrutura Analítica dos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#32-an%C3%A1lise-de-listas-de-verifica%C3%A7%C3%A3o)
+   * [3.2. Análise de listas de verificação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#32-an%C3%A1lise-de-listas-de-verifica%C3%A7%C3%A3o)
 4. [Análise Qualitativa](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#4-an%C3%A1lise-qualitativa)
    * [4.1. Matriz de probabilidade e impacto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#41-matriz-de-probabilidade-e-impacto)
    * [4.2. Avaliação de qualidade dos dados dos riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#42-avalia%C3%A7%C3%A3o-de-qualidade-dos-dados-sobre-riscos)
