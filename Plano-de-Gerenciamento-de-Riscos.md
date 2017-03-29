@@ -7,14 +7,19 @@
 
 # Sumário
 1. [Introdução]()
-2. [Identificar Riscos]()
-   * [2.1. Análise SWOT]()
-   * [2.2. Estrutura Analítica dos Riscos]()
-3. [Análise Qualitativa]()
-4. [Análise Quantitativa]()
-5. Planejar respostas
-6. Controlar riscos
-7. Referência Bibliográfica
+2. [Processo de gerenciamento dos riscos]()
+   * [2.1 Metodologia]()
+   * [2.2 Papéis e responsabilidades]()
+   * [2.3 Frequência de gerenciamento]()
+3. [Identificar Riscos]()
+   * [3.1. Análise SWOT]()
+   * [3.2. Estrutura Analítica dos Riscos]()
+4. [Análise Qualitativa]()
+   * [4.1. Estrutura Analítica dos Riscos]()
+5. [Análise Quantitativa]()
+6. Planejar respostas
+7. Controlar riscos
+8. Referência Bibliográfica
    
 # 1. Introdução
 
@@ -36,24 +41,24 @@
 <p align="justify"> Define quando e com que frequência será realizado o gerenciamento e monitoramento dos riscos durante o ciclo de vida do projeto.
 
 
-# 2. Identificar Riscos
+# 3. Identificar Riscos
 
 <p align="justify"> A identificação dos riscos é o primeiro passo e tem como insumo os outros planos. E quanto maior a identificação destes riscos melhor para a equipe de gerência agir de forma efetiva. E para a identificação dos riscos do projeto primeiramente será utilizado a análise SWOT, seguido da categorização deste risco.......
 
 por ter a possibilidade de por em ação uma resposta que não prejudique muito o projeto ou que aproveite determinada situação.
 
-## 2.1 Análise SWOT
+## 3.1 Análise SWOT
 
 <p align="justify">A análise SWOT examina o projeto do ponto de vista de suas forças e fraquezas, oportunidades e ameaças, conhecida também por análise ou matriz FOFA. Possui a finalidade de aumentar a abrangência dos riscos identificados, incluindo os riscos gerados internamente (PMBok, pg 326). 
 
-## 2.2 Análise de listas de verificação
+## 3.2 Análise de listas de verificação
 
 <p align="justify">Essa análise envolve uma pesquisa em trabalhos anteriores e similares, quanto aos seus riscos identificados no trabalho e suas lições aprendidas para que sejam adequadas ao projeto atual. Resume a uma lista simples dos possíveis riscos que não foram detectados com a análise SWOT.
 
-## 2.3. Estrutura Analítica dos Riscos - EAR
+
+# 4. Análise Qualitativa
+
+## 4.1 Estrutura Analítica dos Riscos - EAR
 
 A estrutura analítica dos riscos (EAR) ajuda a equipe do projeto a considerar muitas fontes a partir das quais os riscos podem surgir em um exercício de identificação dos riscos. (PMBoK, pg 317)
 
-
-
-# 3. Identificar Riscos
