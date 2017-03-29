@@ -17,9 +17,9 @@
 4. [Análise Qualitativa]()
    * [4.1. Estrutura Analítica dos Riscos]()
 5. [Análise Quantitativa]()
-6. Planejar respostas
-7. Controlar riscos
-8. Referência Bibliográfica
+6. [Planejar Respostas aos Riscos]()
+7. [Controlar riscos]()
+8. [Referência Bibliográfica]()
    
 # 1. Introdução
 
@@ -77,7 +77,7 @@
 
 Para este projeto será realizado lista dos riscos quantificados priorizados (.....), ferramentas?
 
-# 6. Respostas aos Riscos
+# 6. Planejar Respostas aos Riscos
 
 <p align="justify"> Com a identificação dos riscos é realizado o planejamento das respostas aos riscos, com a finalidade de desenvolver opções e ações para aumentar assim as oportunidades e reduzir as ameaças aos objetivos do projeto. Será utilizado as ferramentas de estratégias para riscos negativos ou ameaças e para riscos positivos ou oportunidades e suas respectivas ações.
 
