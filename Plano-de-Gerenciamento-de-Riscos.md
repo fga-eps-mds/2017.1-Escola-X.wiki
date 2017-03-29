@@ -58,17 +58,21 @@
 
 <p align="justify"> Realizar a análise qualitativa dos riscos é o processo de priorização de riscos para análise ou ação adicional através da avaliação e combinação de sua probabilidade de ocorrência e impacto. O principal benefício deste processo é habilitar os gerentes de projetos a reduzir o nível de incerteza e focar os riscos de alta prioridade. (PMBoK, pg 328)
 
-## Matriz de probabilidade e impacto
+## 4.1 Matriz de probabilidade e impacto
 
 <p align="justify"> Na matriz de probabilidade e impacto cada risco será classificado segundo sua probabilidade de ocorrência e seu impacto em um respectivo objetivo. 
 
-##  Avaliação de qualidade dos dados sobre riscos
+## 4.2 Avaliação de qualidade dos dados sobre riscos
 
 <p align="justify"> É de importância para o projeto a qualidade dos riscos, e para isso será realizada uma avaliação com a equipe de gerência. Pois dados de riscos de baixa qualidade pode resultar em uma análise qualitativa de riscos de pouco uso para o projeto, estimulando assim a qualidade da coleta dos riscos.
 
-## Categorização dos riscos 
+## 4.3 Estrutura Analítica dos Riscos - EAR
 
-### 4.1 Estrutura Analítica dos Riscos - EAR
+<p align="justify"> A estrutura analítica dos riscos (EAR) é uma forma de categorização de riscos que ajuda a equipe do projeto a considerar muitas fontes a partir das quais os riscos podem surgir em um exercício de identificação dos riscos. (PMBoK, pg 317) Com o apoio da EAR, será descrito cada categoria por área afetada com base na EAP.
 
-<p align="justify"> A estrutura analítica dos riscos (EAR) ajuda a equipe do projeto a considerar muitas fontes a partir das quais os riscos podem surgir em um exercício de identificação dos riscos. (PMBoK, pg 317) Com o apoio da EAR, será descrito cada categoria por área afetada com base na EAP.
 
+# 5. Análise Quantitativa
+
+<p align="justify"> Realizar a análise quantitativa dos riscos é o processo de analisar numericamente o efeito dos riscos
+identificados nos objetivos gerais do projeto. O principal benefício desse processo é a produção de informações
+quantitativas dos riscos para respaldar a tomada de decisões, a fim de reduzir o grau de incerteza dos projetos. 
