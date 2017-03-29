@@ -56,6 +56,16 @@
 
 # 4. Análise Qualitativa
 
+<p align="justify"> Realizar a análise qualitativa dos riscos é o processo de priorização de riscos para análise ou ação adicional através da avaliação e combinação de sua probabilidade de ocorrência e impacto. O principal benefício deste processo é habilitar os gerentes de projetos a reduzir o nível de incerteza e focar os riscos de alta prioridade. (PMBoK, pg 328)
+
+## Matriz de probabilidade e impacto
+
+<p align="justify"> Na matriz de probabilidade e impacto cada risco será classificado segundo sua probabilidade de ocorrência e seu impacto em um respectivo objetivo. 
+
+##  Avaliação de qualidade dos dados sobre riscos
+
+<p align="justify"> É de importância para o projeto a qualidade dos riscos, e para isso será realizada uma avaliação com a equipe de gerência. Pois dados de riscos de baixa qualidade pode resultar em uma análise qualitativa de riscos de pouco uso para o projeto, estimulando assim a qualidade da coleta dos riscos.
+
 ## 4.1 Estrutura Analítica dos Riscos - EAR
 
 A estrutura analítica dos riscos (EAR) ajuda a equipe do projeto a considerar muitas fontes a partir das quais os riscos podem surgir em um exercício de identificação dos riscos. (PMBoK, pg 317)
