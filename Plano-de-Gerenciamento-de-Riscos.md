@@ -83,6 +83,8 @@ Para este projeto será realizado lista dos riscos quantificados priorizados (..
 
 # 7. Controlar os Riscos
 
+<p align="justify"> Além das respostas dos riscos, é necessário que tenha um controle durante o projeto. Para este trabalho as ferramentas utilizadas serão principalmente as reuniões periódicas, que envolve toda a equipe de gerência para verificação e atualização dos riscos durante o projeto. 
+
 # Referência Bibliográfica
 
 PMBoK , 5a Edição, 2015, PMI
