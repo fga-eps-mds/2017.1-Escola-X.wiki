@@ -22,8 +22,9 @@
 
 # 2. Processo de gerenciamento dos riscos
 
-## 2.1 Metodologia  (?)
+## 2.1 Metodologia 
 
+<p align="justify"> Este projeto tem a abordagem baseada do PMBoK e terá como ferramentas a análise SWOT, análise de listas de verificação, estrutura analítica dos riscos, entre outros. As fontes de dados, como de projetos anteriores também serão informados.
 
 
 ## 2.2 Papéis e responsabilidades
@@ -52,8 +53,6 @@ por ter a possibilidade de por em ação uma resposta que não prejudique muito 
 ## 2.3. Estrutura Analítica dos Riscos - EAR
 
 A estrutura analítica dos riscos (EAR) ajuda a equipe do projeto a considerar muitas fontes a partir das quais os riscos podem surgir em um exercício de identificação dos riscos. (PMBoK, pg 317)
-
-
 
 
 
