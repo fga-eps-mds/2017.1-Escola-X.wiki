@@ -10,7 +10,7 @@
 
 2. [Referências Bibliográficas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es#2-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
-3. [Produtos,Serviços e Resultados Externos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es#2-produtos-servi%C3%A7os-e-resultados-externos) 
+3. [Produtos,Serviços e Resultados Externos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es#3-produtos-servi%C3%A7os-e-resultados-externos) 
 
 4. [Aquisições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es#4-aquisi%C3%A7%C3%B5es)
 
