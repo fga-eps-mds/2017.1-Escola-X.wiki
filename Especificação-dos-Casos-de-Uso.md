@@ -17,3 +17,5 @@
 ***
 
 # 1. Introdução
+Este artefato possui como finalidade a documentação das especificações de caso de uso, ou *use cases*relacionados ao projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software no primeiro semestre do ano de 2017, que possui principal cliente a coordenação da escola CEM 01 do Gama.
+ 
