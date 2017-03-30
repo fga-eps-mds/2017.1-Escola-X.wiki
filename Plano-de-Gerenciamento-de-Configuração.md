@@ -3,6 +3,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 26/03/2017 | 1.0      | Iniciação | Lucas Mattioli
+29/03/2017 | 1.1      | Code Climate | Lucas Mattioli
 
 
 # Sumário
@@ -32,3 +33,6 @@ De tempos em tempos, a _branch_ **development** será fundida pelos responsávei
 
 ## 3.2. Commits
 Os _commits_ devem ser feitos utilizando a língua inglesa, com o objetivo principal de internacionalização do código. Devem, também, conter mensagens sucintas e claras do que a modificação feita faz. As modificações feitas devem seguir a folha de estilo adotada pelo projeto
+
+# 4. Análise Estática de Código
+A ferramenta **Code Climate** será utilizada para realizar a análise estática de código. O **Code Climate** mantém uma nota, que varia de 0.0 até 4.0, que representa a qualidade do código do projeto. Essa nota é baseada em atributos do código, como: complexidade, duplicação, segurança e estilo. Além disso, uma lista de pendências a serem melhoradas é mantida pela ferramenta, a qual é atualizada a cada _commit_ feito. Com base nessa nota e na lista de pendências, a equipe tomará medidas para resolver tais situações. Para verificar a nota do código do projeto, basta checar a _badge_ na descrição do repositório.
