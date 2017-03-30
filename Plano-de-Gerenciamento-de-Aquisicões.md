@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 29/03/2017 | 1.0 | Introdução | Victor |
-| 29/03/2017 | 1.1 | Processo de aquisições | Victor |
+| 30/03/2017 | 1.1 | Processo de Aquisições | Victor |
 
 ### Sumário
 
@@ -14,6 +14,10 @@
 O objetivo deste plano é deixar explícito o que será comprado ou requisitado ao longo do projeto. Também será mostrado em base de que foi escolhida a aquisição e o por que dessa aquisição.
 
 # 2. Processo de Aquisições
+
+![Processo Aquisição](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/processoDeAquisi%C3%A7%C3%A3o.png)
+
+O processo acima foi feito para que fique mais visível como será o processo das aquisições feita pela equipe de desenvolvimento e gerência em prol do projeto.
 
 ## 2.1. Solicitar Aquisição
 
