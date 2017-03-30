@@ -13,12 +13,24 @@
 
 O objetivo deste plano é deixar explícito o que será comprado ou requisitado ao longo do projeto. Também será mostrado em base de que foi escolhida a aquisição e o por que dessa aquisição.
 
-# 2. Processo de aquisições
+# 2. Processo de Aquisições
 
-## 2.1. Solicitar a aquisição
+## 2.1. Solicitar Aquisição
 
-Este é o primeiro passo desse processo. Todos os membros, seja de desenvolvimento ou de gerência poderá solicitar algo que dê suporte para o desenvolvimento do projeto. O membro que desejar realizar solicitar uma aquisição deverá escrever um documento que detalhe as informações sobre o(s) produto(s) e explicitar a necessidade está compra.
+Este é o primeiro passo desse processo. Todos os membros, seja de desenvolvimento ou de gerência poderá solicitar algo que dê suporte para o desenvolvimento do projeto. O membro que desejar realizar solicitar uma aquisição deverá escrever um documento que detalhe as informações sobre o(s) produto(s) e explicitar a necessidade está compra. Após feito este documento irá iniciar a segunda parte deste processo, iniciando no processo 2.2 deste documento.
 
-## 2.2. Verificar disponibilidade
+## 2.2. Verificar Disponibilidade
 
-Após a solicitar uma compra no passo anterior, o documento escrito será avaliado pela equipe de gerência. Essa equipe irá avaliar o documento e a necessidade da compra. Caso seja aprovada a aquisição pela equipe de gerência, irá para o passo 3 que é escolher o produto.
+Após a solicitar uma compra no passo anterior, o documento escrito será avaliado pela equipe de gerência. Essa equipe irá avaliar o documento e a necessidade da compra. Caso seja aprovada a aquisição pela equipe de gerência, irá para o passo 2.3 que é escolher o produto. Para o comprimento desse passo será utilizando os seguintes critérios: atender todas as necessidades requisitas e melhor custo benefício. Caso aprovado irá para o processo 2.3.
+
+Caso não seja aprovado este passo, a equipe de gerência deverá escrever um documento explicando o por que não será possível realizar a aquisição.
+
+## 2.3. Procurar Fornecedor
+
+Este passo se resume em procurar um fornecedor que consiga atender da melhor forma possível as necessidades do projeto com o melhor custo benefício. A equipe de gerência deverá procurar um fornecedor que atenda as especificações requisitada, juntamente com os critérios. Encontrando um fornecedor que atenda ao que foi especificado anteriormente, então irá para o próximo passo.
+
+Caso não seja encontrado um fornecedor que atenda as especificações com o melhor custo benefício, a equipe de gerência deverá procurar um novo fornecedor.
+
+## 2.4. Realizar Compra
+
+Este é o último passo deste processo de aquisição, onde apenas será realizada a compra do produto desejado.
