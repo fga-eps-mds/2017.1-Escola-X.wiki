@@ -4,6 +4,7 @@
 | :---: | :---: | --- | :---: |
 | 29/03/2017 | 1.0 | Introdução | Victor |
 | 30/03/2017 | 1.1 | Processo de Aquisições | Victor |
+| 30/03/2017 | 1.2 | Sumário | Victor |
 
 ### Sumário
 
@@ -11,8 +12,17 @@
 
 2. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#2-refer%C3%AAncias)
 
-3.[Processo de Aquisições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#3-processo-de-aquisi%C3%A7%C3%B5es)
+3. [Processo de Aquisições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#3-processo-de-aquisi%C3%A7%C3%B5es)
 
+3.1 [Solicitar Aquisição](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#31-solicitar-aquisi%C3%A7%C3%A3o)
+
+3.2 [Verificar Disponibilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#32-verificar-disponibilidade)
+
+3.3 [Procurar Fornecedor](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#33-procurar-fornecedor)
+
+3.4 [Realizar Compra](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#34-realizar-compra)
+
+4. [Relatório de Aquisições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#4-relat%C3%B3rio-de-aquisi%C3%A7%C3%B5es)
 
 # 1. Introdução
 
