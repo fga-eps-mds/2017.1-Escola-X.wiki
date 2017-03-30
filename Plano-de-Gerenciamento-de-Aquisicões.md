@@ -21,4 +21,4 @@ Este é o primeiro passo desse processo. Todos os membros, seja de desenvolvimen
 
 ## 2.2. Verificar disponibilidade
 
-
+Após a solicitar uma compra no passo anterior, o documento escrito será avaliado pela equipe de gerência. Essa equipe irá avaliar o documento e a necessidade da compra. Caso seja aprovada a aquisição pela equipe de gerência, irá para o passo 3 que é escolher o produto.
