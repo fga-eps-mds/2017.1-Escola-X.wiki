@@ -16,6 +16,7 @@ O objetivo deste plano é deixar explícito o que será comprado ou requisitado 
 # 2. Processo de Aquisições
 
 ![Processo Aquisição](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/processoDeAquisi%C3%A7%C3%A3o.png)
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/master/resources/images/processoDeAquisi%C3%A7%C3%A3o.png)
 
 O processo acima foi feito para que fique mais visível como será o processo das aquisições feita pela equipe de desenvolvimento e gerência em prol do projeto.
 
