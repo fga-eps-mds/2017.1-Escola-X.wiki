@@ -112,10 +112,6 @@ Para que o software funcione será necessária conexão com a internet e, para o
 
 O _software_ por possuir uma base de dados pessoais bastante pertinente dos alunos deverá manter estes dados em segurança dentro da base de dados do sistema, assim como as credenciais de usuários se tornam necessárias para a filtragem de recursos dentro do aplicativo.
 
-_[Esta seção descreve os requisitos de software e os objetivos que têm um impacto significativo na arquitetura, como proteção, segurança, privacidade, uso de um produto desenvolvido internamente e adquirido pronto para ser usado, portabilidade, distribuição e reutilização._
-
-_Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.]_
-
 # 4. Visão dos Casos de Uso
 
  ![UseCaseDiagram](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/Casos_de_usov3.jpg)
