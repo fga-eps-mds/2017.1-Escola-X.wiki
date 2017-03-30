@@ -7,6 +7,7 @@
 19/03/2017 | 1.2      | Objetivo do projeto, produto do projeto, restrições, riscos, cronograma e marcos | Naiara Andrade
 19/03/2017 | 1.3      | Custos        | Matheus Figueiredo
 20/03/2017 | 2.0      | Revisão e Finalização do Documento | Matheus Figueiredo, Leonardo Arthur, Naiara Andrade, Victor Hugo
+30/03/2017 | 3.0      | Atualização dos Custos e Revisão do Documento       | Matheus Figueiredo
 
 # Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
@@ -106,13 +107,14 @@ O valor médio de um aluno de Engenharia de Software da UnB, de acordo com o Rel
 
 11.020 / (15 * 48) ≅  R$ 15,30
 
-A equipe conta com 12 membros e 2 coaches (todos estudantes de Engenharia de Software da UnB). Considerando que cada membro irá trabalhar 10 horas por semana, cada coach irá auxiliar a equipe por 4 horas por semana e que a duração do projeto é de 16 semanas teremos o custo:
+A equipe conta com 12 membros e 2 coaches (todos estudantes de Engenharia de Software da UnB). Considerando que cada membro irá trabalhar 13 horas por semana nessa primeira etapa do desenvolvimento, 15 horas na segunda etapa, cada coach irá auxiliar a equipe por 4 horas por semana e que a duração do projeto é de 15 semanas, sendo 5 semanas para a primeira etapa e 10 semana para a segunda, teremos o custo:
 
- **           | **Quantidade de Pessoas** | **Horas Por Semana** | **Semanas** | Preço Por Pessoa | Custo Final     |
+              | **Quantidade de Pessoas** | **Horas Por Semana** | **Semanas** | Preço Por Pessoa | Custo Final     |
 --------------|---------------------------|----------------------|-------------|------------------|-----------------|
-Membro        |            12             |          10          |      16     |      R$ 15,30    |   R$ 29.376,00  |
-Coach         |            2              |          4           |      16     |      R$ 15,30    |   R$ 1.958,40   |
-Custo Estimado|                           |                      |             |                  |   R$ 31.334,40  |
+Membro (Metodologia Tradicional)|12       |          13          |      5      |      R$ 15,30    |   R$ 11.934,00  |
+Membro (Metodologia Ágil)|       12       |          15          |      10     |      R$ 15,30    |   R$ 27.540,00  |
+Coach         |            2              |          4           |      15     |      R$ 15,30    |   R$ 1.836,00   |
+Custo Estimado|                           |                      |             |                  |   R$ 41.310,00  |
 
 ## 9.2. Equipamentos e Serviços
 
@@ -141,7 +143,7 @@ O custo total é representado pela soma dos custos de Recursos Humanos e o custo
 
  **Custo de Recursos Humanos**| **Custo de Equipamentos e Serviços** | **Custo Total Estimado** |  
 ------------------------------|--------------------------------------|--------------------------|
-R$ 31.334,40                  |              R$ 28.885,67            |       R$ 60.220,07       |
+R$ 41.310,00                  |              R$ 28.885,67            |       R$ 70.195,67       |
 
 # 10. Stakeholders (Partes interessadas)
 
