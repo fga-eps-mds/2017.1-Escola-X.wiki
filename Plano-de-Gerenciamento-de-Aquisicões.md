@@ -39,3 +39,11 @@ Caso não seja encontrado um fornecedor que atenda as especificações com o mel
 ## 2.4. Realizar Compra
 
 Este é o último passo deste processo de aquisição, onde apenas será realizada a compra do produto desejado.
+
+## 3. Relatório de Aquisições
+
+O relatório das aquisições deste projeto poderão ser encontradas quando clicadas no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es">Relatório de Aquisições</a>
+
+## 4. Referências
+
+PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
