@@ -12,17 +12,17 @@
 
 # Índice
 
-1. [Introdução]()
-2. [UC01]()
-3. [UC02]()
+1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso#1-introdu%C3%A7%C3%A3o)
+2. [UC01 - Manter Aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno)
+3. [UC02 - Login Usuário](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC-02-Login-Usu%C3%A1rio)
 
 ***
 
 # 1. Introdução
 Este artefato possui como finalidade a documentação das especificações de caso de uso, ou *use cases*relacionados ao projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software no primeiro semestre do ano de 2017, que possui principal cliente a coordenação da escola CEM 01 do Gama.
 
-# 2. [UC01 - Manter Aluno]()
+# 2. [UC01 - Manter Aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno)
 
-# 3. [UC02 - Login Usuário]()
+# 3. [UC02 - Login Usuário](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC-02-Login-Usu%C3%A1rio)
 
  
