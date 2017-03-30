@@ -37,6 +37,8 @@ Todos os custos estimados anteriormente, tem como base os entregáveis de valor 
 
 Estimar os custos é o processo de desenvolvimento de uma estimativa dos recursos monetários necessários para executar as atividades do projeto ([PMBOK](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias), pág. 200).
 
+Para poder fazer a estimativa de custos de um projeto, existem diversas ferramentas disponíveis; para realizar as estimações necessárias fora escolhida a *Estimativa de 3 Pontos*, pois a mesma permite que as horas sejam estimadas e com isso os custos do projeto calculados.
+
 ## 4.1 Estimativa de 3 Pontos 
 
 A estimativa de 3 pontos é uma técnica que permite aperfeiçoar as estimativas considerando as incertezas e riscos. Conforme o próprio nome sugere, nesta estimativa, três valores são produzidos inicialmente para cada atividade, baseados no conhecimento e experiência da equipe de projeto:
