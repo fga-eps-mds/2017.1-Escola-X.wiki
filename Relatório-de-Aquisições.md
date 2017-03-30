@@ -8,11 +8,13 @@
 ### Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
 
-2. [Referências Bibliográficas]()
+2. [Referências Bibliográficas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es#2-refer%C3%AAncias-bibliogr%C3%A1ficas)
 
 3. [Produtos,Serviços e Resultados Externos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es#2-produtos-servi%C3%A7os-e-resultados-externos) 
 
-# 1. Introdução
+4. [Aquisições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es#4-aquisi%C3%A7%C3%B5es)
+
+## 1. Introdução
 
 Este documento tem o objetivo de deixar detalhado o que foi requisitado para a elaboração deste projeto, sendo aprovado a aquisição pela equipe de gerência.
 
