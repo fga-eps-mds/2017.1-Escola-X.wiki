@@ -89,6 +89,6 @@ crono
 numero 3  
   
 # 5. Referências  
-refref  
+* **Rafael Castanhagi** , 17 de outrubro de 2014. Disponível em <[http://blog.mundopm.com.br/2014/10/17/plano-de-gerenciamento-do-tempo-e-cronogrma-do-projeto-exemplo/](http://blog.mundopm.com.br/2014/10/17/plano-de-gerenciamento-do-tempo-e-cronogrma-do-projeto-exemplo/)>.
 
 
