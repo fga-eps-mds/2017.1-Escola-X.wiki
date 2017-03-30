@@ -11,7 +11,9 @@
 
 2. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#2-refer%C3%AAncias)
 
-3.[Processo de Aquisições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#3-)
+3.[Processo de Aquisições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#3-processo-de-aquisi%C3%A7%C3%B5es)
+
+
 # 1. Introdução
 
 O objetivo deste plano é deixar explícito o que será comprado ou requisitado ao longo do projeto. Também será mostrado em base de que foi escolhida a aquisição e o por que dessa aquisição.
