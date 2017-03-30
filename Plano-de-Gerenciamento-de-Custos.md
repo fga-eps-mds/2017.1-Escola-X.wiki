@@ -41,7 +41,15 @@ Estimar os custos é o processo de desenvolvimento de uma estimativa dos recurso
 
 A estimativa de 3 pontos é uma técnica que permite aperfeiçoar as estimativas considerando as incertezas e riscos. Conforme o próprio nome sugere, nesta estimativa, três valores são produzidos inicialmente para cada atividade, baseados no conhecimento e experiência da equipe de projeto:
 
-# 5. Gestão de Mudanças do Escopo
+*  **O** - Estimativa Otimista
+*  **R** - Estimativa Mais Provável (Realista)
+*  **P** - Estimativa Pessimista
 
+As estimativas serão baseadas no *tempo* (horas) que as atividades serão feitas. Logo a *estimativa otimista* será o tempo da atividade baseada no melhor cenário para a atividade, a *estimativa pessimista* será do pior cenário e a *estimativa mais provável* será do cenário realista. 
+
+# 5. Controlar os Custos
+
+É o processo de monitoramento do progresso do projeto para atualização do seu orçamento e gerenciamento das mudanças feitas na linha de base dos custos ([PMBOK](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias), pág. 215).
 
 https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias
+https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos
