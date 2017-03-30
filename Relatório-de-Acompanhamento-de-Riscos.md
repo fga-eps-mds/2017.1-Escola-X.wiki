@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 27/03/2017 | 1.0 | Elaboração Inicial | Naiara |
+| 30/03/2017 | 1.0 | Elaboração Inicial | Naiara |
 
 ## Sumário
 
@@ -33,7 +34,7 @@
 
 ## 2.2 Análise de listas de verificação
 
-TESTE
+Para uma maior abrangência dos riscos e sabendo da importância da qualidade da identificação dos mesmos, teve como base os trabalhos anteriores realizados na disciplina [GPP/MDS](https://github.com/fga-gpp-mds). Foram analisados os riscos no planejamento de riscos e nos postmortem. Os trabalhos foram [Emergo](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki), 
 
 # 3. Análise Qualitativa
 
