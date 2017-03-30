@@ -109,9 +109,9 @@ O valor médio de um aluno de Engenharia de Software da UnB, de acordo com o Rel
 
 A equipe conta com 12 membros e 2 coaches (todos estudantes de Engenharia de Software da UnB). Considerando que cada membro irá trabalhar 13 horas por semana nessa primeira etapa do desenvolvimento, 15 horas na segunda etapa, cada coach irá auxiliar a equipe por 4 horas por semana e que a duração do projeto é de 15 semanas, sendo 5 semanas para a primeira etapa e 10 semana para a segunda, teremos o custo:
 
-              | **Quantidade de Pessoas** | **Horas Por Semana** | **Semanas** | Preço Por Pessoa | Custo Final     |
---------------|---------------------------|----------------------|-------------|------------------|-----------------|
-Membro (Metodologia Tradicional)|12       |          13          |      5      |      R$ 15,30    |   R$ 11.934,00  |
+|            | **Quantidade de Pessoas** | **Horas Por Semana** | **Semanas** | Preço Por Pessoa | Custo Final     |
+|---|:---:|:---:|:---:|:---:|-----------------|
+Membro (Metodologia Tradicional)|   12    |          13          |      5      |      R$ 15,30    |   R$ 11.934,00  |
 Membro (Metodologia Ágil)|       12       |          15          |      10     |      R$ 15,30    |   R$ 27.540,00  |
 Coach         |            2              |          4           |      15     |      R$ 15,30    |   R$ 1.836,00   |
 Custo Estimado|                           |                      |             |                  |   R$ 41.310,00  |
