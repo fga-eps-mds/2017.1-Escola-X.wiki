@@ -5,7 +5,7 @@
 | 31/03/17|   1.0  |  Criação do relatório de administração de tempo|Leonardo Arthur|
  
 # **Sumário**   
-1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo/_edit#1-objetivo)  
+1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#1-objetivo)  
 2. [Processo de gerenciamento de tempo]()  
   * 2.1 [Planejar o gerenciamento do cronograma]()  
   * 2.2 [Definição das atividades]()  
