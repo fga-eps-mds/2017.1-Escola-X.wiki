@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 29/03/2017 | 1.0 | Criação do documento, preenchimento dos tópicos *1* ao *4*| Matheus Figueiredo |
+| 30/03/2017 | 2.0 | Atualização do tópico *4.1* e finalização do documento| Matheus Figueiredo |
 
 
 # Sumário
@@ -14,6 +15,10 @@
 4. [Estimar Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#4-estimar-os-custos)
    1. [Estimativa de 3 Pontos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#41-estimativa-de-3-pontos)
 5. [Controlar Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#5-controlar-os-custos)
+   1. [Variação de Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos/_edit#i-varia%C3%A7%C3%A3o-de-custos)
+   1. [Variação de Prazos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos/_edit#ii-varia%C3%A7%C3%A3o-de-prazos)
+   1. [Índice de Desempenho de Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos/_edit#iii-%C3%8Dndice-de-desempenho-de-custos)
+   1. [Índice de Desempenho de Prazos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos/_edit#iv-%C3%8Dndice-de-desempenho-de-prazos)
 
 # 1. Objetivo
 
@@ -40,7 +45,7 @@ Estimar os custos é o processo de desenvolvimento de uma estimativa dos recurso
 
 Para poder fazer a estimativa de custos de um projeto, existem diversas ferramentas disponíveis; para realizar as estimações necessárias fora escolhida a *Estimativa de 3 Pontos*, pois a mesma permite que as horas sejam estimadas com uma boa precisão e com isso os custos do projeto calculados.
 
-## 4.1 Estimativa de 3 Pontos 
+## i. Estimativa de 3 Pontos 
 
 A estimativa de 3 pontos é uma técnica que permite aperfeiçoar as estimativas considerando as incertezas e riscos. Conforme o próprio nome sugere, nesta estimativa, três valores são produzidos inicialmente para cada atividade, baseados no conhecimento e experiência da equipe de projeto:
 
@@ -66,3 +71,44 @@ Para começar a analisar um projeto usando o *GVA* é preciso ter 3 elementos de
 
 ![GVA](http://i.imgur.com/gWrRUxt.jpg)    
 [PM4NGOS](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias)
+
+Com os 3 fatores calculados e bem definidos, serão utilizados indicadores que mostram, em um certo momento, como está a situação do projeto:
+
+| Sigla | Significado | 
+| :---: | :---: | 
+| **VC** | Variação de Custos |
+| **VP** |Variação de Prazos | 
+| **IDC** | Índice de Desempenho de Custos |
+| **IDP** | Índice de Desempenho de Prazos |
+
+## i. Variação de Custos
+
+A quantidade de défcit ou excedente orçamentário em um determinado momento, expressa como a diferença entre o valor agregado e o custo real ([PMBOK](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias), pág. 224).
+
+Fórmula: **VC = VA – CR**
+
+### Interpretação
+
+| Resultado | Interpretação do Resultado | 
+| :---: | :---: | 
+| **VC** | Variação de Custos |
+| **VP** |Variação de Prazos | 
+| **IDC** | Índice de Desempenho de Custos |
+
+## ii. Variação de Prazos
+
+A quantidade de tempo em que o projeto está adiantado ou atrasado em relação à data de entrega planejada, em um determinado momento, expressa como a diferença entre o valor agregado e o valor planejado ([PMBOK](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias), pág. 224).
+
+Fórmula: **VP = VA – VP**
+
+## iii. Índice de Desempenho de Custos
+
+Uma medida da eficiência de custos dos recursos orçados expressa como a relação valor agregado/custo real ([PMBOK](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias), pág. 224).
+
+Fórmula: **IDC = VA/CR**
+
+## iv. Índice de Desempenho de Prazos
+
+Uma medida de eficiência do cronograma expressa como a relação do valor agregado/valor planejado ([PMBOK](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias), pág. 224).
+
+Fórmula: **IDP= VA/VP**
