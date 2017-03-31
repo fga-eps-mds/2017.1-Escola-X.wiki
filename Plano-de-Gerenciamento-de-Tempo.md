@@ -3,7 +3,8 @@
 | Data   | Versão | Descrição da alteração           | Autor         | 
 |--------|--------|----------------------------------|---------------|
 |27/03/17|   1.0  |  Criação do documento            |Leonardo Arthur|
-|28/03/17|   1.1  |Finalização e revisão do documento|Leonardo Arthur|    
+|28/03/17|   1.1  |Preenchimento parcial do documento|Leonardo Arthur|  
+|31/03/17| 1.2 | Finalização do documento de gerenciamento de tempo | Leonardo Arthur|   
   
   
 # **Sumário**  
