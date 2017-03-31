@@ -7,7 +7,7 @@
 
 # Sumário
 
-1. [UC01 - Manter Aluno]()
+1. [UC01 - Manter Aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#uc-01--manter-aluno)
 
 # UC 01- Manter Aluno
 
