@@ -73,7 +73,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 ### 3.3.1. Descrição da EAR
 
-Todos os riscos fazem referência aos riscos do projeto que envolvem todo o ciclo de vida, nas versões inicial e final. Com base na EAP, foi feito a EAR.
+Todos os riscos fazem referência aos riscos do projeto que envolvem todo o ciclo de vida, nas versões inicial e final. Com base na [EAP](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP), foi feito a EAR.
 
 
 ### **Técnico**
@@ -97,19 +97,19 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 
 |  | **Organizacional** | 
 | :---: | --- | 
-| **Requisitos** | Inclui os riscos da documentação do software na definição do escopo, levantamento de requisitos.  | 
-| **Tecnologia** | Inclui os riscos que envolvem a tecnologia a ser utilizada, assim como as ferramentas e o ambiente.  | 
-| **Complexidade** | Inclui os riscos que envolvem a complexidade de desenvolvimento do produto, escopo do projeto, o estudo de viabilidade do projeto de tecnologia. | 
+| **Dependências** | Inclui os riscos da documentação do software na definição do escopo, levantamento de requisitos.  | 
+| **Recursos** | Inclui os riscos que envolvem a tecnologia a ser utilizada, assim como as ferramentas e o ambiente.  | 
+| **Priorização** | Inclui os riscos que envolvem a complexidade de desenvolvimento do produto, escopo do projeto, o estudo de viabilidade do projeto de tecnologia. | 
 
 
 ### **Gerenciamento de Projetos**
 
 |  | **Gerenciamento de Projetos** | 
 | :---: | --- | 
-| **Requisitos** | Inclui os riscos da documentação do software na definição do escopo, levantamento de requisitos.  | 
-| **Tecnologia** | Inclui os riscos que envolvem a tecnologia a ser utilizada, assim como as ferramentas e o ambiente.  | 
-| **Complexidade** | Inclui os riscos que envolvem a complexidade de desenvolvimento do produto, escopo do projeto, o estudo de viabilidade do projeto de tecnologia. | 
-| **Desempenho** | Inclui os riscos que envolvem uma implementação correta do produto com um bom desempenho.  | 
+| **Estimativa** | Inclui os riscos da documentação do software na definição do escopo, levantamento de requisitos.  | 
+| **Planejamento** | Inclui os riscos que envolvem a tecnologia a ser utilizada, assim como as ferramentas e o ambiente.  | 
+| **Controle** | Inclui os riscos que envolvem a complexidade de desenvolvimento do produto, escopo do projeto, o estudo de viabilidade do projeto de tecnologia. | 
+| **Comunicação** | Inclui os riscos que envolvem uma implementação correta do produto com um bom desempenho.  | 
 
 
 # 4. Análise Quantitativa
