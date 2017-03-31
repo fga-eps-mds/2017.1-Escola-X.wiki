@@ -122,65 +122,7 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 
 ## ~~ Registro dos riscos
 
-| **Identificador** | **Evento que pode ocorrer** | **Causando o impacto** | **Levando ao efeito** |
-| :---: | :---: | :---: | :---: |
-| R01 | A equipe possui muitos membros | Na gestão do grupo | |
-| R02 | Uso de uma nova tecnologia para a maioria dos membros | 2 | |
-| R03 | Membro não possuir notebook | 3 | |
-| R04 | Membro da equipe ficar sem computador | 5 | | 
-| R05 | Desistência de membro | 4 | | 
-| R06 | Membro ocioso | 5 | |
-| R07 | Falta de integração entre a equipe | 5 | | 
-| R08 | Alteração no calendário acadêmico | 5 | | 
-| R09 | Aumento do escopo do projeto | 5 | | 
-| R10 | Mudança do escopo do projeto | 5 | | 
-| R11 | Dificuldade na integração do sistema e do código leitor | 5 | | 
-| R12 | Falta de comunicação na equipe | 5 | | 
-| R13 | Produto não atender a expectativa do cliente | 5 | | 
-| R14 | Atraso na entrega das funcionalidades | 5 | | 
-| R15 | Possibilidade de greve na UnB | 5 | | 
-| R16 | Desmotivação de membros | 5 | | 
-| R17 | Ambiente instável | 5 | | 
-| R18 | Aderência do cliente ao sistema | 5 | | 
-| R19 | O sistema ser utilizado por outras escolas | 5 | | 
-| R20 | Entrega antecipada de funcionalidades | 5 | | 
-| R21 | Baixa produtividade da equipe | 5 | | 
-| R22 | Alta produtividade da equipe | 5 | | 
-| R23 | Levantamento falho de requisitos | 5 | | 
-| R24 | Falha no planejamento | 5 | | 
-
----------------
-
-| **Identificador** | **Evento que pode ocorrer** | **Causando o impacto** | **Cuja causa principal é** |
-
-| **Causa** | **Risco** | **Descrição** | **Cuja impacto é** |
-| :---: | :---: | :---: | :---: |
-| R01 | O tamanho da equipe |  | Na gestão da equipe |
-| R02 | Inexperiência da equipe | Para a maioria dos membros é o primeiro contato com a tecnologia | A entrega do sistema |
-| R03 | Membro não possuir notebook | Membro não possuir ou ficar sem computador durante o projeto | Na produtividade da equipe |
-| R05 | Desistência de membro | Membro trancar ou desistir da matéria | Sobrecarga de trabalho | 
-| --R06 | Membro ocioso | Ter membro com pouca atividade | Na p |
-| R07 | Falta de integração entre a equipe | Membros não se sentirem parte da equipe | Falha na comunicação | 
-| R08 | Alteração no calendário acadêmico |  | | 
-| R09 | Aumento do escopo do projeto | 5 | | 
-| R10 | Mudança do escopo do projeto | 5 | | 
-| R11 | Dificuldade na integração do sistema e do código leitor | 5 | | 
-| R12 | Falta de comunicação na equipe | 5 | | 
-| R13 | Produto não atender a expectativa do cliente | 5 | | 
-| R14 | Atraso na entrega das funcionalidades | 5 | | 
-| R15 | Possibilidade de greve na UnB | 5 | | 
-| R16 | Desmotivação de membros | 5 | | 
-| R17 | Ambiente instável | 5 | | 
-| R18 | Aderência do cliente ao sistema | 5 | | 
-| R19 | O sistema ser utilizado por outras escolas | 5 | | 
-| R20 | Entrega antecipada de funcionalidades | 5 | | 
-| R21 | Baixa produtividade da equipe | 5 | | 
-| R22 | Alta produtividade da equipe | 5 | | 
-| R23 | Levantamento falho de requisitos | 5 | | 
-| R24 | Falha no planejamento | 5 | | 
-
-
-------------------------------
+Riscos Negativos 
 
 | **Causa** | **Risco** | **Descrição** | **Cuja impacto é** |
 | :---: | :---: | :---: | :---: |
@@ -194,11 +136,11 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 | Acréscimo de funcionalidade | R09 | Cliente solicitar outras funcionalidades antes da entrega | Replanejamento | 
 | Mudança do escopo do projeto | R10 | Cliente solicitar mudança das funcionalidades | Replanejamento | 
 | Dificuldade na integração do sistema e do código leitor | R11 | Não conseguir fazer a integração para o sistema funcione | Satisfação do cliente | 
-| Falha na comunicação na equipe | R12 |  | | 
-| R13 | Produto não atender a expectativa do cliente | 5 | | 
-| R14 | Atraso na entrega das funcionalidades | 5 | | 
-| R15 | Possibilidade de greve na UnB | 5 | | 
-| R16 | Desmotivação de membros | 5 | | 
+| Falha na comunicação na equipe | R12 |  | Baixa produtividade | 
+| Requisitos não compreendidos corretamente | R13 | Produto não atender a expectativa do cliente | Cliente não utilizar o sistema | 
+| Atraso no cronograma | R14 | Atraso na entrega das funcionalidades |  | 
+| Professores/técnicos insatisfeitos| R15 | Possibilidade de greve na UnB | Interrupção do projeto | 
+| R16 | Desmotivação de membros | 5 |  | 
 | R17 | Ambiente instável | 5 | | 
 | R18 | Aderência do cliente ao sistema | 5 | | 
 | R19 | O sistema ser utilizado por outras escolas | 5 | | 
