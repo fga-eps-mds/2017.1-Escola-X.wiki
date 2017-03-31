@@ -24,6 +24,7 @@ Portanto,o Plano de Gerenciamento de Custos é um documento que visa descrever o
 
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 * SANTOS. Cleber Roberto dos. **ESTIMATIVA DE 3 PONTOS, UM PONTO FORTE**. Disponível em <[http://pmpath.com.br/estimativa-de-3-pontos-um-ponto-forte/](http://pmpath.com.br/estimativa-de-3-pontos-um-ponto-forte/)>. Acesso em 22/03/2017.
+* PM4NGOS. Um guia para o PMD Pro – Gerenciamento de projetos para profissionais de desenvolvimento, revisão 1.3, LINGOS: 2013.
 
 # 3. Planejar o Gerenciamento dos Custos
 
@@ -37,7 +38,7 @@ Todos os custos estimados anteriormente, tem como base os entregáveis de valor 
 
 Estimar os custos é o processo de desenvolvimento de uma estimativa dos recursos monetários necessários para executar as atividades do projeto ([PMBOK](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias), pág. 200).
 
-Para poder fazer a estimativa de custos de um projeto, existem diversas ferramentas disponíveis; para realizar as estimações necessárias fora escolhida a *Estimativa de 3 Pontos*, pois a mesma permite que as horas sejam estimadas e com isso os custos do projeto calculados.
+Para poder fazer a estimativa de custos de um projeto, existem diversas ferramentas disponíveis; para realizar as estimações necessárias fora escolhida a *Estimativa de 3 Pontos*, pois a mesma permite que as horas sejam estimadas com uma boa precisão e com isso os custos do projeto calculados.
 
 ## 4.1 Estimativa de 3 Pontos 
 
@@ -53,8 +54,15 @@ O cálculo será baseado na distribuição beta da **PERT** (Técnica de Revisã
 
 ![PERT](http://i.imgur.com/MW2tZZh.png)
 
+O cálculo da *PERT* será realizado individualmente para todas as atividades da primeira etapa do projeto; isso para que o tempo fosse calculado e avaliado com o custo das pessoas envolvidas naquela atividade. As horas e custos do projeto podem ser observados [aqui](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos).
+
 # 5. Controlar Custos
 
 É o processo de monitoramento do progresso do projeto para atualização do seu orçamento e gerenciamento das mudanças feitas na linha de base dos custos ([PMBOK](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias), pág. 215).
 
-https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos
+Para o controle de custos será utilizada o **GVA**(*Gerenciamento de Valor Agregado*), que é uma poderosa ferramenta de auxílio para o monitoramento e controle financeiro de projetos.
+
+Para começar a analisar um projeto usando o *GVA* é preciso ter 3 elementos definidos, como mostra na imagem abaixo:
+
+![GVA](http://i.imgur.com/gWrRUxt.jpg)    
+[PM4NGOS](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias)
