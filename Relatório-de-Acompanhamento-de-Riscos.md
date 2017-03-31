@@ -127,13 +127,13 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 
 | **Probabilidade** | **Intervalo** | **Peso** | 
 | :---: | :---: | :---: | 
-| Muito Baixa | Menor que 10%  | 1 |
-| Baixa | De 11% a 30% | 2 |
-| Moderada | De 31% a 50% | 3 |
-| Alta | De 51% a 70% | 4
-| Muito Alta | Acima de 71% | 5 |
+| Muito Baixa | Menor que 20%  | 1 |
+| Baixa | De 21% a 40% | 2 |
+| Moderada | De 41% a 60% | 3 |
+| Alta | De 61% a 80% | 4
+| Muito Alta | Acima de 81% | 5 |
 
-### 3.2.2 Matriz de probabilidade
+### 3.2.2 Matriz de impacto
 
 | **Impacto** | **Descrição** | **Peso** | 
 | :---: | :---: | :---: | 
