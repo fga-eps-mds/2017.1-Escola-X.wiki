@@ -81,7 +81,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 ## 3.1 Matriz de probabilidade e impacto
 
 | **Probabilidade** | **Intervalo** | **Peso** | 
-| :---: | --- | --- | 
+| :---: | :---: | :---: | 
 | Muito Baixa | Menor que 10%  | 1 |
 | Baixa | De 11% a 30% | 2 |
 | Moderada | De 31% a 50% | 3 |
@@ -90,7 +90,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 
 | **Impacto** | **Descrição** | **Peso** | 
-| :---: | --- | --- | 
+| :---: | :---: | :---: | 
 | Muito Baixo | Impacto não significativo ao projeto | 1 |
 | Baixo | Impacto de pouca influência no projeto | 2 |
 | Moderado | Impacto notável com poucas consequências | 3 |
