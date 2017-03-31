@@ -32,6 +32,7 @@
 ## 2.1 Análise SWOT
 
 Versão 2.0
+
 <img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/swot1.1.png"  width="800">
 
 [SWOT 1.0](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/master/resources/images/SWOT1.0.png)
