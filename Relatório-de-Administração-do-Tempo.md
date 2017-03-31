@@ -22,5 +22,7 @@ No projeto ocorrerão duas linhas de base, que serão as duas apresentações qu
 | Data                | Evento    | 
 |---------------------|-----------|
 | 22/04/17 e 23/04/17 | Release 1 | 
-| 26/06/17 a 30/06/17 | Release 2 | 
+| 26/06/17 a 30/06/17 | Release 2 |   
+
+
 
