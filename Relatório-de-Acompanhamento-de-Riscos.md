@@ -86,19 +86,30 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 | **Desempenho** | Inclui os riscos que envolvem uma implementação correta do produto com um bom desempenho.  | 
 | **Qualidade** | Inclui a qualidade do produto, como a usabilidade e interface não amigável do produto.  | 
 
+### **Externo**
 
 |  | **Externo** | 
+| :---: | --- | 
+| **Mercado** | Inclui os riscos da documentação do software na definição do escopo, levantamento de requisitos.  | 
+| **Cliente** | Inclui os riscos que envolvem a tecnologia a ser utilizada, assim como as ferramentas e o ambiente.  | 
+
+### **Organizacional**
+
+|  | **Organizacional** | 
+| :---: | --- | 
+| **Requisitos** | Inclui os riscos da documentação do software na definição do escopo, levantamento de requisitos.  | 
+| **Tecnologia** | Inclui os riscos que envolvem a tecnologia a ser utilizada, assim como as ferramentas e o ambiente.  | 
+| **Complexidade** | Inclui os riscos que envolvem a complexidade de desenvolvimento do produto, escopo do projeto, o estudo de viabilidade do projeto de tecnologia. | 
+
+
+### **Gerenciamento de Projetos**
+
+|  | **Gerenciamento de Projetos** | 
 | :---: | --- | 
 | **Requisitos** | Inclui os riscos da documentação do software na definição do escopo, levantamento de requisitos.  | 
 | **Tecnologia** | Inclui os riscos que envolvem a tecnologia a ser utilizada, assim como as ferramentas e o ambiente.  | 
 | **Complexidade** | Inclui os riscos que envolvem a complexidade de desenvolvimento do produto, escopo do projeto, o estudo de viabilidade do projeto de tecnologia. | 
 | **Desempenho** | Inclui os riscos que envolvem uma implementação correta do produto com um bom desempenho.  | 
-| **Qualidade** | Inclui a qualidade do produto, como a usabilidade e interface não amigável do produto.  | 
-
-
-## **Organizacional**
-
-## **Gerenciamento de Projetos**
 
 
 # 4. Análise Quantitativa
