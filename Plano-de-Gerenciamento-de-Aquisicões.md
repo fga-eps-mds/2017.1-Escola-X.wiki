@@ -30,7 +30,7 @@ O objetivo deste plano é deixar explícito o que será comprado ou requisitado 
 
 ## 2. Referências
 
-PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 
 # 3. Processo de Aquisições
 
