@@ -19,6 +19,7 @@
    1. [Variação de Prazos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos/_edit#ii-varia%C3%A7%C3%A3o-de-prazos)
    1. [Índice de Desempenho de Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos/_edit#iii-%C3%8Dndice-de-desempenho-de-custos)
    1. [Índice de Desempenho de Prazos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos/_edit#iv-%C3%8Dndice-de-desempenho-de-prazos)
+6. [Análise Tempo X Orçamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos/_edit#6-an%C3%A1lise-tempo-x-or%C3%A7amento)
 
 # 1. Objetivo
 
@@ -136,3 +137,10 @@ Fórmula: **IDP= VA/VP**
 | *IDP > 1* | Adiantado |
 | *IDP < 1* | Atrasado | 
 | *IDP = 1* | No prazo |
+
+# 6. Análise Tempo X Orçamento
+
+Com a obtenção dos índices de *Desempenho de Custos* e de *Desempenho de Prazos* é possível fazer a relação deles e, consequentemente, avaliar o projeto perante isso, como pode ser observado no quadro abaixo:
+
+![Analise](http://i.imgur.com/AuofktS.png)    
+[PM4NGOS](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias)
