@@ -44,24 +44,21 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 * Gráfico de commits instável
 * Membro ocioso
 * Uso correto de ferramentas
-* Tecnologia nova motivar () AMEACA TB?
 * Motivar grupo grande por meio de concorrência
 * Coaches presentes
 * Monitores com conhecimento da tecnologia escolhida
-* Metodologia da disciplina (auxilia no amadurecimento pra fase2)
-* TREINAMENTOOS ????????
-
-* Aprender Linguagem nova
-* Escopo mal definido, requisitos (?!)
-* Falha no planejamento ou baixa produtividade da equipe ou desmotivação dos integrantes
-* Falta de recursos -Não confeccionar os QRCodes ??
-* Baixa qualidade no desenvolvimento do produto[
-* //O plano de qualidade não ser seguido
-* Atraso na entrega de funcionalidades
+* O plano de qualidade não ser seguido
 * Não haver imóveis disponíveis para realizar as reuniões semanais
 * Atividades requererem mais tempo que o previsto
 * Incompatibilidade de horários para reuniões
-* Alta produtividade da equipe ++
+* Alta produtividade da equipe
+* Baixa produtividade da equipe
+* Metodologia da disciplina
+* Falha no planejamento
+* Falta de recursos
+* Escopo mal definido
+* Levantamento falho de requisitos
+
 
 # 3. Análise Qualitativa
 
