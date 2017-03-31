@@ -34,7 +34,25 @@
 
 ## 2.2 Análise de listas de verificação
 
-Para uma maior abrangência dos riscos e sabendo da importância da qualidade da identificação dos mesmos, teve como base os trabalhos anteriores realizados na disciplina [GPP/MDS](https://github.com/fga-gpp-mds). Foram analisados os riscos no planejamento de riscos e nos postmortem. Os trabalhos foram [Emergo](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki), [WikiLegis](https://github.com/fga-gpp-mds/2016.2-WikiLegis), [Missão Nascente](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki), [SAAP](https://github.com/fga-gpp-mds/2016.2-SAAP/wiki), 
+Para uma maior abrangência dos riscos e sabendo da importância da qualidade da identificação dos mesmos, teve como base os trabalhos anteriores realizados na disciplina [GPP/MDS](https://github.com/fga-gpp-mds). Foram analisados os riscos no planejamento de riscos e nos postmortem. Os trabalhos foram [Emergo](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki), [WikiLegis](https://github.com/fga-gpp-mds/2016.2-WikiLegis), [Missão Nascente](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki), [SAAP](https://github.com/fga-gpp-mds/2016.2-SAAP/wiki), [Jardim Botânico](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki), [SAS](https://github.com/fga-gpp-mds/2016.2-SAS_FGA/wiki)
+
+
+Desmotivação
+Ambiente instável
+Gráfico de commits instável
+Membro ocioso
+Uso correto de ferramentas
+Cronograma
+Tecnologia nova motivar () AMEACA TB?
+Grupo grande, motivar por meio de “concorrencia?”
+Equipe motivada com o projeto (tecnologia)
+Gerencia (receptiva)
+Coaches presentes
+Monitores com conhecimento da tecnologia escolhida
+
+TREINAMENTOOS ????????
+Metodologia da disciplina (auxilia no amadurecimento pra fase2)
+Aprender Linguagem nova
 
 # 3. Análise Qualitativa
 
