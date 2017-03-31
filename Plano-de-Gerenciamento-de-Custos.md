@@ -13,13 +13,13 @@
 2. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias)
 3. [Planejar o Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#3-planejar-o-gerenciamento-dos-custos)
 4. [Estimar Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#4-estimar-os-custos)
-   1. [Estimativa de 3 Pontos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#41-estimativa-de-3-pontos)
-5. [Controlar Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#5-controlar-os-custos)
-   1. [Variação de Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos/_edit#i-varia%C3%A7%C3%A3o-de-custos)
-   1. [Variação de Prazos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos/_edit#ii-varia%C3%A7%C3%A3o-de-prazos)
-   1. [Índice de Desempenho de Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos/_edit#iii-%C3%8Dndice-de-desempenho-de-custos)
-   1. [Índice de Desempenho de Prazos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos/_edit#iv-%C3%8Dndice-de-desempenho-de-prazos)
-6. [Análise Tempo X Orçamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos/_edit#6-an%C3%A1lise-tempo-x-or%C3%A7amento)
+   1. [Estimativa de 3 Pontos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#i-estimativa-de-3-pontos)
+5. [Controlar Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#5-controlar-custos)
+   1. [Variação de Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#i-varia%C3%A7%C3%A3o-de-custos)
+   1. [Variação de Prazos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#ii-varia%C3%A7%C3%A3o-de-prazos)
+   1. [Índice de Desempenho de Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#iii-%C3%8Dndice-de-desempenho-de-custos)
+   1. [Índice de Desempenho de Prazos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#iv-%C3%8Dndice-de-desempenho-de-prazos)
+6. [Análise Tempo X Orçamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#6-an%C3%A1lise-tempo-x-or%C3%A7amento)
 
 # 1. Objetivo
 
