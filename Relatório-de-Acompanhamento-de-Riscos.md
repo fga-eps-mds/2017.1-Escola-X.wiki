@@ -76,36 +76,11 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 # 3. Análise Qualitativa
 
-## ~~ Registro dos Riscos 
-
-## 3.1 Matriz de probabilidade e impacto
-
-| **Probabilidade** | **Intervalo** | **Peso** | 
-| :---: | :---: | :---: | 
-| Muito Baixa | Menor que 10%  | 1 |
-| Baixa | De 11% a 30% | 2 |
-| Moderada | De 31% a 50% | 3 |
-| Alta | De 51% a 70% | 4
-| Muito Alta | Acima de 71% | 5 |
-
-
-| **Impacto** | **Descrição** | **Peso** | 
-| :---: | :---: | :---: | 
-| Muito Baixo | Impacto não significativo ao projeto | 1 |
-| Baixo | Impacto de pouca influência no projeto | 2 |
-| Moderado | Impacto notável com poucas consequências | 3 |
-| Alto | Impacto crítico, compromete o andamento do projeto | 4
-| Muito Alto | Impacto extremo, impossibilita a continuação do projeto | 5 |
-
-
-
-## 3.2. Avaliação de qualidade dos dados sobre riscos
-
-## 3.3. Estrutura Analítica dos Riscos - EAR
+## 3.1. Estrutura Analítica dos Riscos - EAR
 
 <img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/ear1.png"  width="540">
 
-### 3.3.1. Descrição da EAR
+### 3.1.1. Descrição da EAR
 
 Todos os riscos fazem referência aos riscos do projeto que envolvem todo o ciclo de vida, nas versões inicial e final. Com base na [EAP](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP), foi feito a EAR.
 
@@ -144,6 +119,33 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 | **Planejamento** | Inclui os riscos que envolvem o planejamento, como por exemplo o mal ou bom planejamento dos recursos e dos riscos, caso tenham sido bem feitos.  | 
 | **Controle** | Inclui os riscos que envolvem o controle e monitoramento da equipe durante o projeto e seus respectivos planos de resposta. | 
 | **Comunicação** | Inclui os riscos decorrentes da falha ou sucesso da comunicação.  | 
+
+
+## 3.2 Matriz de probabilidade e impacto
+
+### 3.2.1 Matriz de probabilidade
+
+| **Probabilidade** | **Intervalo** | **Peso** | 
+| :---: | :---: | :---: | 
+| Muito Baixa | Menor que 10%  | 1 |
+| Baixa | De 11% a 30% | 2 |
+| Moderada | De 31% a 50% | 3 |
+| Alta | De 51% a 70% | 4
+| Muito Alta | Acima de 71% | 5 |
+
+### 3.2.2 Matriz de probabilidade
+
+| **Impacto** | **Descrição** | **Peso** | 
+| :---: | :---: | :---: | 
+| Muito Baixo | Impacto não significativo ao projeto | 1 |
+| Baixo | Impacto de pouca influência no projeto | 2 |
+| Moderado | Impacto notável com poucas consequências | 3 |
+| Alto | Impacto crítico, compromete o andamento do projeto | 4
+| Muito Alto | Impacto extremo, impossibilita a continuação do projeto | 5 |
+
+### 3.2.3 Matriz de prioridade 
+
+## 3.3. Avaliação de qualidade dos dados sobre riscos
 
 
 # 4. Análise Quantitativa
