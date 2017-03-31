@@ -140,7 +140,7 @@ Riscos Negativos
 | Requisitos não compreendidos corretamente | R13 | Produto não atender a expectativa do cliente | Cliente não utilizar o sistema | 
 | Atraso no cronograma | R14 | Atraso na entrega das funcionalidades |  | 
 | Professores/técnicos insatisfeitos| R15 | Possibilidade de greve na UnB | Interrupção do projeto | 
-| R16 | Desmotivação de membros | 5 |  | 
+| Desmotivação de membros | R16 |  | 5 |  | 
 | R17 | Ambiente instável | 5 | | 
 | R18 | Aderência do cliente ao sistema | 5 | | 
 | R19 | O sistema ser utilizado por outras escolas | 5 | | 
