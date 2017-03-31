@@ -124,7 +124,7 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 
 Riscos Negativos 
 
-| **Causa** | **Risco** | **Descrição** | **Cuja impacto é** |
+| **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
 | :---: | :---: | :---: | :---: |
 | Equipe de trabalho | R01 | A equipe tem muitos membros | Na gestão da equipe |
 | Inexperiência da equipe | R02 | Para a maioria dos membros é o primeiro contato com a tecnologia | Entrega do sistema |
@@ -141,14 +141,14 @@ Riscos Negativos
 | Atraso no cronograma | R14 | Atraso na entrega das funcionalidades |  | 
 | Professores/técnicos insatisfeitos| R15 | Possibilidade de greve na UnB | Interrupção do projeto | 
 | Desmotivação de membros | R16 |  | 5 |  | 
-| R17 | Ambiente instável | 5 | | 
-| R18 | Aderência do cliente ao sistema | 5 | | 
-| R19 | O sistema ser utilizado por outras escolas | 5 | | 
-| R20 | Entrega antecipada de funcionalidades | 5 | | 
-| R21 | Baixa produtividade da equipe | 5 | | 
-| R22 | Alta produtividade da equipe | 5 | | 
-| R23 | Levantamento falho de requisitos | 5 | | 
-| R24 | Falha no planejamento | 5 | | 
+|  | R17 | Ambiente instável | | 
+|  | R18 | Aderência do cliente ao sistema | | 
+|  | R19 | O sistema ser utilizado por outras escolas | | 
+|  | R20 | Entrega antecipada de funcionalidades | | 
+|  | R21 | Baixa produtividade da equipe | | 
+|  | R22 | Alta produtividade da equipe | | 
+|  | R23 | Levantamento falho de requisitos | | 
+|  | R24 | Falha no planejamento | | 
 
 
 ## 3.2 Matriz de probabilidade e impacto
