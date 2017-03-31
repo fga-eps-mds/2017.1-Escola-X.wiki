@@ -73,17 +73,27 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 ### 3.3.1. Descrição da EAR
 
+Todos os riscos fazem referência aos riscos do projeto que envolvem todo o ciclo de vida, nas versões inicial e final. Com base na EAP, foi feito a EAR.
+
+
 ### **Técnico**
 
-**Requisitos**: Faz referência aos riscos do projeto que envolvem todo o ciclo de vida, nas versões inicial e final. Como explicitado na EAP, na documentação do software na definição do escopo.
+|  | **Técnico** | 
+| :---: | --- | 
+| **Requisitos** | Inclui os riscos da documentação do software na definição do escopo, levantamento de requisitos.  | 
+| **Tecnologia** | Inclui os riscos que envolvem a tecnologia a ser utilizada, assim como as ferramentas e o ambiente.  | 
+| **Complexidade** | Inclui os riscos que envolvem a complexidade do escopo do projeto, o estudo de viabilidade do projeto de tecnologia.  | 
+| **Desempenho** | sa | 
+| **Qualidade** | sa | 
 
-**Tecnologia**: Se
 
-**Complexidade**
+: Se
 
-**Desempenho**
 
-**Qualidade**
+
+
+
+
 
 ### **Externo**
 
