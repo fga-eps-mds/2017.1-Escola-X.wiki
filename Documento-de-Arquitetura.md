@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | 21/03/2017 | 0.1 | Criação do documento de acordo com o template do modelo RUP. | André de Sousa |
 | 22/03/2017 | 0.2 | seção 1 | André de Sousa |
-| 23/03/2017 | 0.3 | início da secção 2e secção 3 | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
+| 23/03/2017 | 0.3 | início da secção 2 e secção 3 | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
 | 23/03/2017 | 0.4 | seções 2, 3, 4, 5, 11 | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
 | 24/03/2017 | 0.5 | reestruturação documento, revisão e alteração das seções 4, 5, 8 | André de Sousa, Filipe Coelho, Guilherme willer, Igor Araujo, Matheus Batista |
 | 27/03/2017 | 0.6 | reestruturação e correções na seção 1.5 | André de Sousa |
@@ -25,10 +25,10 @@
 5. [Visão Lógica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#5-vis%C3%A3o-l%C3%B3gica)     
   5.1. [Visão Geral](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#51-vis%C3%A3o-geral)  
   5.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura
-](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)  
-  &nbsp;&nbsp;&nbsp;&nbsp;5.2.1 [Controller](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#521-controller)   
-  &nbsp;&nbsp;&nbsp;&nbsp;5.2.2 [Model](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#522-model)  
-  &nbsp;&nbsp;&nbsp;&nbsp;5.2.3 [Pacotes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#523-pacotes)  
+](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)    
+  &nbsp;&nbsp;&nbsp;&nbsp;5.2.1. [Controller](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#521-controller)   
+  &nbsp;&nbsp;&nbsp;&nbsp;5.2.2. [Model](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#522-model)  
+  &nbsp;&nbsp;&nbsp;&nbsp;5.2.3. [Pacotes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#523-pacotes)  
 6. [Visão de Implementação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#6-vis%C3%A3o-de-implementa%C3%A7%C3%A3o)      
 7. [Visão de Dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#7-vis%C3%A3o-de-dados)
 8. [Tamanho e Desempenho](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#8-tamanho-e-desempenho)  
