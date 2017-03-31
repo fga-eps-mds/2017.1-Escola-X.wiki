@@ -13,7 +13,7 @@
 
 * 2.1 [Planejar o gerenciamento do cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#21-planejar-o-gerenciamento-do-cronograma) 
 
-* 2.2 [Definição das atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#22-definição-das-atividades)    
+* 2.2 [Definição das atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#22-defini%C3%A7%C3%A3o-das-atividades)    
 * 2.3 [Sequenciamento das atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#23-sequenciamento-das-atividades)    
 * 2.4 [Estimativa de recursos das atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#24-estimativa-de-recursos-das-atividades)  
 * 2.5 [Estimativa de Duração da Atividade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#25-estimativa-de-duração-da-atividade)  
