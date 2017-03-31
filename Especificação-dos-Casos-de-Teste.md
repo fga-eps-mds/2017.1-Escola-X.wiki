@@ -1,0 +1,124 @@
+## Histórico de Revisão
+
+| **Data** | **Versão** | **Descrição** | **Autor(es)** |
+| --- | --- | --- | --- |
+| 30/03/2017 | 0.1 | Criação do Documento | Filipe Barcelos |
+| 30/03/2017 | 0.2 | Criação das seções 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 2, 2.1, 2.2 | Filipe Barcelos, Guilherme Willer, Matheus Batista, André de Sousa, Emanoel Belchior, Vinícius Oliveira, Igor Araújo |
+
+# Sumário
+
+
+# UC 01- Manter Aluno
+
+## TC 01 - Cadastrar aluno com sucesso
+
+1. Descrição:
+Esse caso de teste verificará se o aluno foi cadastrado corretamente.
+
+2. Pré-Condições:
+O diretor deve estar logado no sistema, selecionar a opção de cadastrar aluno e preencher todos os campos requeridos de forma válida.
+
+3. Pós-Condições:
+O diretor, professores, responsáveis do aluno e o próprio aluno poderão visualizar as informações do aluno, porém, apenas o diretor poderá fazer alterações e deletar o cadastro.
+
+4. Dados Necessários:
+Matrícula, nome, sexo, endereço e telefone.
+
+## TC 02 - Falha ao cadastrar aluno
+1. Descrição:
+Esse caso de teste verificará se não foi possível realizar o cadastro do aluno.
+
+2. Pré-Condições:
+O diretor deve estar logado no sistema, selecionar a opção de cadastrar aluno e confirmar o cadastro do estudante com algum campo não preenchido ou preenchido de maneira inválida. **       **
+
+3. Pós-Condições:
+O sistema indica o(s) campo(s) inválido(s) mantendo o diretor na página de cadastro do estudante.
+
+4. Dados Necessários:
+Matrícula, nome, sexo, endereço e telefone.
+
+## TC 03 - Alterar cadastro do aluno com sucesso
+
+1. Descrição:
+Esse caso de teste verificará se foi possível alterar o cadastro do aluno selecionado.
+
+2. Pré-Condições:
+O diretor deve estar logado no sistema, pesquisar o aluno desejado, selecionar a opção de alterar o cadastro e alterar os campos desejados de forma válida.
+
+3. Pós-Condições:
+O cadastro do estudante é alterado com sucesso e o diretor é redirecionado para a página do aluno.
+
+4. Dados Necessários:
+Nome.
+
+## TC 04 -Falha na alteração de cadastro do aluno
+
+1. Descrição:
+Esse caso de teste verificará se não foi possível alterar o cadastro do aluno selecionado.
+
+2. Pré-Condições:
+O diretor deve estar logado no sistema, pesquisar o aluno desejado, selecionar a opção de alterar o cadastro e alterar os campos desejados de forma inválida.
+
+3. Pós-Condições:
+O sistema informa que o cadastro do estudante não foi alterado, indica o(s) campo(s) inválido(s) e mantém o diretor na página de alteração de cadastro.
+
+4. Dados Necessários:
+Nome.
+
+## TC 05 -Deletar cadastro do aluno com sucesso
+
+1. Descrição:
+Esse caso de teste verificará se foi possível excluir o cadastro do aluno selecionado.
+
+2. Pré-Condições:
+O diretor deve estar logado no sistema, pesquisar o aluno desejado, selecionar a opção de deletar o cadastro e confirmar a exclusão.
+
+3. Pós-Condições:
+O sistema informa que o cadastro do estudante foi deletado com sucesso e redireciona o professor para a página inicial.
+
+4. Dados Necessários:
+Nome.
+
+## TC 06 - Falha ao deletar cadastro do aluno
+
+1. Descrição:
+Esse caso de teste verificará se não foi possível excluir o cadastro do aluno selecionado.
+
+2. Pré-Condições:
+O diretor estar logado no sistema, pesquisar o aluno desejado, selecionar a opção de deletar o cadastro e ocorrer uma falha durante o processo de exclusão.
+
+3. Pós-Condições:
+O sistema informa que não foi possível deletar o cadastro do estudante e mantém o diretor na página do aluno.
+
+4. Dados Necessários:
+Nome.
+
+# UC 02 - Login do Aluno
+
+## TC 01 - Realizar login do aluno com sucesso
+
+1. Descrição:
+Esse caso de teste verificará se o login do aluno foi efetuado corretamente.
+
+2. Pré-Condições:
+O aluno deve acessar o site e preencher os campos de verificação de usuário corretamente.
+
+3. Pós-Condições:
+O login é efetuado e o estudante é redirecionado para a página de acompanhamento pessoal.
+
+4. Dados Necessários:
+Matrícula e senha.
+
+## TC 02 - Falha ao realizar login do aluno
+
+1. Descrição:
+Esse caso de teste verificará se não foi possível efetuar o login do aluno corretamente.
+
+2. Pré-Condições:
+O aluno deve acessar o site e preencher os campos de verificação de usuário incorretamente.
+
+3. Pós-Condições:
+O sistema indica o(s) campo(s) inválido(s) e mantém o aluno na página inicial.
+
+4. Dados Necessários:
+Matrícula e senha.
