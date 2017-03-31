@@ -1,4 +1,50 @@
-### 2.6.1  Principais Marcos   
+**Histórico de Versão**   
+
+| Data   | Versão | Descrição da alteração                         | Autor         | 
+|--------|--------|------------------------------------------------|---------------|
+| 31/03/17|   1.0  |  Criação do relatório de administração de tempo|Leonardo Arthur|
+ 
+# **Sumário**   
+1. [Objetivo]()  
+2. [Processo de gerenciamento de tempo]()  
+  * 2.1 [Planejar o gerenciamento do cronograma]()  
+  * 2.2 [Definição das atividades]()  
+  * 2.3 [Sequenciamento das atividades]()   
+  * 2.4 [Estimativa de recursos das atividades]()  
+  * 2.5 [Estimativa de duração da atividade]()    
+  * 2.6 [Desenvolvimento do cronograma]()  
+       * 2.6.1 [Principais marcos]()
+       * 2.6.2 [Linha de base]()
+  * 2.7 [Controlar o cronograma]()      
+       * 2.7.1 [Avanço físico]()
+       * 2.7.2 [Tarefas atrasadas]()    
+3. [Cronograma]()
+4. [Gráfico do gantter]()
+5. [Referências]()    
+
+  
+
+# 1. Objetivo    
+Descrever o planejamento das atividades, recursos e tempo que a equipe de gerência elaborou para pode alcançar a máxima produtividade dos integrantes. 
+  
+# 2. Processo de gerenciamento de tempo 
+## 2.1 Planejar o gerenciamento do cronograma    
+Nesta atividade o termo de abertura de projeto (tap) é artefato de entrada. 
+ 
+
+## 2.2  Definição das atividades   
+  
+
+## 2.3  Sequenciar das atividades  
+  
+## 2.4  Estimar recursos das atividades    
+  
+## 2.5  Estimar duração da atividade   
+  
+
+## 2.6  Desenvolvimento do cronograma   
+  
+### 2.6.1  Principais marcos   
 
 | Data   |Iteração|  Atividade | 
 |--------|--------| ------------|
@@ -14,15 +60,54 @@
 | 01/04/2017 | 3 | Término de configuração do ambiente |
 | 02/04/17| 3 | Iniciar implementação |   
 | 22/04/17 e 23/04/17 | 3 | **Release 1** |  
-| 26/06/17 a 30/06/17 |   | **Release 2** |
+| 26/06/17 a 30/06/17 | - | **Release 2** |
   
-### 2.6.2  Linha de Base  
+### 2.6.2  Linha de base  
 No projeto ocorrerão duas linhas de base, que serão as duas apresentações que as equipes realizarão para os professores avaliadores e os monitores. Elas são chamadas de release 1 e 2.    
   
 | Data                | Evento    | 
 |---------------------|-----------|
 | 22/04/17 e 23/04/17 | Release 1 | 
-| 26/06/17 a 30/06/17 | Release 2 |   
+| 26/06/17 a 30/06/17 | Release 2 |     
+  
+## 2.7  Controlar o cronograma     
+  
+  
+### 2.7.1  Avanço físico    
+  
+### 2.7.2  Tarefas atrasadas  
+  
+  
+# 3. Cronograma    
+Abaixo segue a imagem do cronograma com os 3 pacotes de entregáveis dentro da versão inicial e a versão final de software. 
+ ![pacotes de nível 1 da eap](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/1nivel.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/1nivel.png)
+  
+Abaixo segue a imagem do cronograma com as atividades separadas por iteração até a data da release 1 (22/04/17)  
+![cronograma separado por iterações](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/ateR1.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/ateR1.png)
+  
+Abaixo segue a imagem do cronograma expandido completamente    
+![cronograma expandido pt1](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/exp1.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/exp1.png)
+
+![cronograma expandido pt2](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/exp2.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/exp2.png)
+
+![cronograma expandido pt3](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/exp3.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/exp3.png)
+
+![cronograma expandido pt4](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/exp4.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/exp4.png)
+
+![cronograma expandido pt5](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/exp5.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/exp5.png)
+
+
+  
+  
+
+  
+
+  
+
+# 4. Gráfico do gantter     
+  
+# 5. Referências  
+  
 
 
 
