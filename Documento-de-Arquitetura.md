@@ -3,7 +3,7 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
 | 21/03/2017 | 0.1 | Criação do documento de acordo com o template do modelo RUP. | André de Sousa |
-| 22/03/2017 | 0.2 | secção 1 | André de Sousa |
+| 22/03/2017 | 0.2 | seção 1 | André de Sousa |
 | 23/03/2017 | 0.3 | início da secção 2e secção 3 | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
 | 23/03/2017 | 0.4 | seções 2, 3, 4, 5, 11 | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
 | 24/03/2017 | 0.5 | reestruturação documento, revisão e alteração das seções 4, 5, 8 | André de Sousa, Filipe Coelho, Guilherme willer, Igor Araujo, Matheus Batista |
