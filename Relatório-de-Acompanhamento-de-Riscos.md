@@ -184,17 +184,17 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 
 | **Causa** | **Risco** | **Descrição** | **Cuja impacto é** |
 | :---: | :---: | :---: | :---: |
-| R01 | O tamanho da equipe |  | Na gestão da equipe |
-| R02 | Inexperiência da equipe | Para a maioria dos membros é o primeiro contato com a tecnologia | A entrega do sistema |
-| R03 | Membro não possuir notebook | Membro não possuir ou ficar sem computador durante o projeto | Na produtividade da equipe |
-| R05 | Desistência de membro | Membro trancar ou desistir da matéria | Sobrecarga de trabalho | 
-| --R06 | Membro ocioso | Ter membro com pouca atividade | Na p |
-| R07 | Falta de integração entre a equipe | Membros não se sentirem parte da equipe | Falha na comunicação | 
-| R08 | Alteração no calendário acadêmico |  | | 
-| R09 | Aumento do escopo do projeto | 5 | | 
-| R10 | Mudança do escopo do projeto | 5 | | 
-| R11 | Dificuldade na integração do sistema e do código leitor | 5 | | 
-| R12 | Falta de comunicação na equipe | 5 | | 
+| Equipe de trabalho | R01 | A equipe tem muitos membros | Na gestão da equipe |
+| Inexperiência da equipe | R02 | Para a maioria dos membros é o primeiro contato com a tecnologia | Entrega do sistema |
+| Falta de recurso para trabalho | R03 | Membro não possuir notebook | Baixa produtividade da equipe |
+| Desistência de membro | R05 | Membro trancar ou desistir da matéria | Sobrecarga de trabalho | 
+| Membro ocioso | R06 | Membro com pouca atividade | Baixa produtividade da equipe |
+| Falta de integração entre a equipe | R07 | Membros não se sentirem parte da equipe | Falha na comunicação | 
+| Alteração no calendário acadêmico | R08 | Adiantamento das datas de entrega | Atraso da entrega do sistema | 
+| Acréscimo de funcionalidade | R09 | Cliente solicitar outras funcionalidades antes da entrega | Replanejamento | 
+| Mudança do escopo do projeto | R10 | Cliente solicitar mudança das funcionalidades | Replanejamento | 
+| Dificuldade na integração do sistema e do código leitor | R11 | Não conseguir fazer a integração para o sistema funcione | Satisfação do cliente | 
+| Falha na comunicação na equipe | R12 |  | | 
 | R13 | Produto não atender a expectativa do cliente | 5 | | 
 | R14 | Atraso na entrega das funcionalidades | 5 | | 
 | R15 | Possibilidade de greve na UnB | 5 | | 
