@@ -108,8 +108,8 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 | :---: | --- | 
 | **Estimativa** | Inclui os riscos que envolvem as estimativas do projeto, como cronograma, custos e esforços.  | 
 | **Planejamento** | Inclui os riscos que envolvem o planejamento, como por exemplo o mal ou bom planejamento dos recursos e dos riscos, caso tenham sido bem feitos.  | 
-| **Controle** | Inclui os riscos que envolvem a complexidade de desenvolvimento do produto, escopo do projeto, o estudo de viabilidade do projeto de tecnologia. | 
-| **Comunicação** | Inclui os riscos que envolvem uma implementação correta do produto com um bom desempenho.  | 
+| **Controle** | Inclui os riscos que envolvem o controle e monitoramento da equipe durante o projeto e seus respectivos planos de resposta. | 
+| **Comunicação** | Inclui os riscos decorrentes da falha ou sucesso da comunicação.  | 
 
 
 # 4. Análise Quantitativa
