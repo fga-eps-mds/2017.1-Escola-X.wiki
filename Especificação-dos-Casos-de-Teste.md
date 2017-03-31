@@ -7,16 +7,16 @@
 
 # Sumário
 
-1. [UC01 - Manter Aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#uc-01--manter-aluno)
- 1.1[TC 01 - Cadastrar aluno com sucesso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-01---cadastrar-aluno-com-sucesso)
- 1.2[TC 02 - Falha ao cadastrar aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-02---falha-ao-cadastrar-aluno)
- 1.3[TC 03 - Alterar cadastro do aluno com sucesso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-03---alterar-cadastro-do-aluno-com-sucesso)
- 1.4[TC 04 -Falha na alteração de cadastro do aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-04--falha-na-altera%C3%A7%C3%A3o-de-cadastro-do-aluno)
- 1.5[TC 05 -Deletar cadastro do aluno com sucesso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-05--deletar-cadastro-do-aluno-com-sucesso)
- 1.6[TC 06 - Falha ao deletar cadastro do aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-06---falha-ao-deletar-cadastro-do-aluno)
-2.[UC 02 - Login do Aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#uc-02---login-do-aluno)
- 2.1[TC 01 - Realizar login do aluno com sucesso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-01---realizar-login-do-aluno-com-sucesso)
- 2.2[TC 02 - Falha ao realizar login do aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-02---falha-ao-realizar-login-do-aluno)
+1. [UC01 - Manter Aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#uc-01--manter-aluno)  
+ 1.1[TC 01 - Cadastrar aluno com sucesso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-01---cadastrar-aluno-com-sucesso)  
+ 1.2[TC 02 - Falha ao cadastrar aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-02---falha-ao-cadastrar-aluno)  
+ 1.3[TC 03 - Alterar cadastro do aluno com sucesso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-03---alterar-cadastro-do-aluno-com-sucesso)  
+ 1.4[TC 04 -Falha na alteração de cadastro do aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-04--falha-na-altera%C3%A7%C3%A3o-de-cadastro-do-aluno)  
+ 1.5[TC 05 -Deletar cadastro do aluno com sucesso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-05--deletar-cadastro-do-aluno-com-sucesso)  
+ 1.6[TC 06 - Falha ao deletar cadastro do aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-06---falha-ao-deletar-cadastro-do-aluno)  
+2.[UC 02 - Login do Aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#uc-02---login-do-aluno)  
+ 2.1[TC 01 - Realizar login do aluno com sucesso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-01---realizar-login-do-aluno-com-sucesso)  
+ 2.2[TC 02 - Falha ao realizar login do aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste#tc-02---falha-ao-realizar-login-do-aluno)  
 
 # UC 01- Manter Aluno
 
