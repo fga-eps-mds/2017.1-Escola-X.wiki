@@ -27,6 +27,8 @@
 
 ## 1.1 Papéis e responsabilidades
 
+Todos os integrantes do grupo estão responsáveis por acompanhar os riscos do projeto, entretanto, por cada um ter uma afinidade maior com determinadas áreas, o grupo foi subdividido de maneira a contemplar o máximo de riscos possíveis para que sejam controlados eficientemente. A descrição dos responsáveis está baseada na EAR [3.3.1]() de maneira a facilitar o entendimento de todo a equipe.
+
 | **Responsável** | **Descrição** | 
 | :---: | --- | 
 | Leonardo | Responsável por acompanhar os riscos de desempenho, mercado, cliente, dependências, controle | 
