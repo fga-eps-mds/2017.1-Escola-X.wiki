@@ -7,7 +7,7 @@
 # **Sumário**   
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#1-objetivo)  
 2. [Processo de gerenciamento de tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#2-processo-de-gerenciamento-de-tempo)  
-  * 2.1 [Planejar o gerenciamento do cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#2-1-planejar-o-gerenciamento)  
+  * 2.1 [Planejar o gerenciamento do cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#21-planejar-o-gerenciamento)  
   * 2.2 [Definição das atividades]()  
   * 2.3 [Sequencia das atividades]()   
   * 2.4 [Estimar recursos das atividades]()  
@@ -26,16 +26,18 @@ Descrever o planejamento das atividades, recursos e tempo que a equipe de gerên
 Nesta atividade o termo de abertura de projeto (tap) é um artefato de entrada. O TAP realiza o planejamento inicial do cronograma e marcos. O cronograma é revisado e analisado nas reuniões de sábado. A equipe se baseia nas atividades do cronograma, mas algumas atividades acabaram sendo cumpridas fora do prazo e o cronograma é atualizado para poder replanejar as atividades seguintes e refinar a capacidade de estimar.
 
 ## 2.2  Definição das atividades   
-As atividades definidas estão sendo mostradas abaixo na seção 3.cronograma[3. cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#26-Desenvolvimento-do-cronograma)
+As atividades definidas estão sendo mostradas abaixo na seção do cronograma. 
 
 ## 2.3  Sequencia das atividades  
   
 ## 2.4  Estimar recursos das atividades    
   
 ## 2.5  Estimar duração da atividade   
-  
+  Para estimar a duração das atividades todos os gerentes estimaram um valor pessimista, otimista e ideal para cada atividade.  
 
-## 2.6  Desenvolvimento do cronograma   
+
+## 2.6  Desenvolvimento do cronograma     
+Após ter a duração estimada de cada atividade deve-se construir em alguma ferramenta o cronograma. A ferramenta escolhida foi o gantter pois supre com as necessidades de mostrar as atividades, datas de início e término das atividades, quantidade porcentual que já está realizada e dependência das atividades.  
   
 ### 2.6.1  Principais marcos   
 
