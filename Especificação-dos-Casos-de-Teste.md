@@ -29,7 +29,7 @@ Matrícula, nome, sexo, endereço e telefone.
 Esse caso de teste verificará se não foi possível realizar o cadastro do aluno.
 
 2. Pré-Condições:
-O diretor deve estar logado no sistema, selecionar a opção de cadastrar aluno e confirmar o cadastro do estudante com algum campo não preenchido ou preenchido de maneira inválida. **       **
+O diretor deve estar logado no sistema, selecionar a opção de cadastrar aluno e confirmar o cadastro do estudante com algum campo não preenchido ou preenchido de maneira inválida.
 
 3. Pós-Condições:
 O sistema indica o(s) campo(s) inválido(s) mantendo o diretor na página de cadastro do estudante.
