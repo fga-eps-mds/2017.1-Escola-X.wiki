@@ -14,10 +14,7 @@
   * 2.5 [Estimativa de duração da atividade]()    
   * 2.6 [Desenvolvimento do cronograma]()  
        * 2.6.1 [Principais marcos]()
-       * 2.6.2 [Linha de base]()
-  * 2.7 [Controlar o cronograma]()      
-       * 2.7.1 [Avanço físico]()
-       * 2.7.2 [Tarefas atrasadas]()    
+       * 2.6.2 [Linha de base]() 
 3. [Cronograma]()
 4. [Gráfico do gantter]()  
 
@@ -66,13 +63,6 @@ No projeto ocorrerão duas linhas de base, que serão as duas apresentações qu
 |---------------------|-----------|
 | 22/04/17 e 23/04/17 | Release 1 | 
 | 26/06/17 a 30/06/17 | Release 2 |     
-  
-## 2.7  Controlar o cronograma     
-  
-  
-### 2.7.1  Avanço físico    
-  
-### 2.7.2  Tarefas atrasadas  
   
   
 # 3. Cronograma    
