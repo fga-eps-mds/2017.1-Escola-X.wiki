@@ -106,8 +106,8 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 
 |  | **Gerenciamento de Projetos** | 
 | :---: | --- | 
-| **Estimativa** | Inclui os riscos da documentação do software na definição do escopo, levantamento de requisitos.  | 
-| **Planejamento** | Inclui os riscos que envolvem a tecnologia a ser utilizada, assim como as ferramentas e o ambiente.  | 
+| **Estimativa** | Inclui os riscos que envolvem as estimativas do projeto, como cronograma, custos e esforços.  | 
+| **Planejamento** | Inclui os riscos que envolvem o planejamento, como por exemplo o mal ou bom planejamento dos recursos e dos riscos, caso tenham sido bem feitos.  | 
 | **Controle** | Inclui os riscos que envolvem a complexidade de desenvolvimento do produto, escopo do projeto, o estudo de viabilidade do projeto de tecnologia. | 
 | **Comunicação** | Inclui os riscos que envolvem uma implementação correta do produto com um bom desempenho.  | 
 
