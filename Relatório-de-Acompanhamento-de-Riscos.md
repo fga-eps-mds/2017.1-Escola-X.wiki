@@ -30,46 +30,38 @@
 
 ## 2.1 Análise SWOT
 
-Versão 1.0
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/SWOT1.0.png"  width="700">
+Versão 2.0
+<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/swot1.1.png"  width="800">
 
 [SWOT 1.0](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/master/resources/images/SWOT1.0.png)
-
-Versão 2.0
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/swot1.1.png"  width="700">
-
 
 ## 2.2 Análise de listas de verificação
 
 Para uma maior abrangência dos riscos e sabendo da importância da qualidade da identificação dos mesmos, teve como base os trabalhos anteriores realizados na disciplina [GPP/MDS](https://github.com/fga-gpp-mds). Foram analisados os riscos no planejamento de riscos e nos postmortem. Os trabalhos foram [Emergo](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki), [WikiLegis](https://github.com/fga-gpp-mds/2016.2-WikiLegis), [Missão Nascente](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki), [SAAP](https://github.com/fga-gpp-mds/2016.2-SAAP/wiki), [Jardim Botânico](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki) e [SAS](https://github.com/fga-gpp-mds/2016.2-SAS_FGA/wiki).
 
+Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
-Desmotivação
-Ambiente instável
-Gráfico de commits instável
-Membro ocioso
-Uso correto de ferramentas
-Cronograma
-Tecnologia nova motivar () AMEACA TB?
-Grupo grande, motivar por meio de “concorrencia?”
-Equipe motivada com o projeto (tecnologia)
-Gerencia (receptiva)
-Coaches presentes
-Monitores com conhecimento da tecnologia escolhida
+* Gráfico de commits instável
+* Membro ocioso
+* Uso correto de ferramentas
+* Tecnologia nova motivar () AMEACA TB?
+* Motivar grupo grande por meio de concorrência
+* Coaches presentes
+* Monitores com conhecimento da tecnologia escolhida
+* Metodologia da disciplina (auxilia no amadurecimento pra fase2)
+* TREINAMENTOOS ????????
 
-TREINAMENTOOS ????????
-Metodologia da disciplina (auxilia no amadurecimento pra fase2)
-Aprender Linguagem nova
-Escopo mal definido, requisitos (?!)
-Falha no planejamento ou baixa produtividade da equipe ou desmotivação dos integrantes
-Falta de recursos -Não confeccionar os QRCodes ??
-Baixa qualidade no desenvolvimento do produto[
-//O plano de qualidade não ser seguido
-Atraso na entrega de funcionalidades
-Não haver imóveis disponíveis para realizar as reuniões semanais
-Atividades requererem mais tempo que o previsto
-Incompatibilidade de horários para reuniões
-Alta produtividade da equipe ++
+* Aprender Linguagem nova
+* Escopo mal definido, requisitos (?!)
+* Falha no planejamento ou baixa produtividade da equipe ou desmotivação dos integrantes
+* Falta de recursos -Não confeccionar os QRCodes ??
+* Baixa qualidade no desenvolvimento do produto[
+* //O plano de qualidade não ser seguido
+* Atraso na entrega de funcionalidades
+* Não haver imóveis disponíveis para realizar as reuniões semanais
+* Atividades requererem mais tempo que o previsto
+* Incompatibilidade de horários para reuniões
+* Alta produtividade da equipe ++
 
 # 3. Análise Qualitativa
 
