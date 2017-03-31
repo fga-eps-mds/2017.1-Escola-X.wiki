@@ -26,7 +26,7 @@
 
 # 1. Introdução
 
-O objetivo deste plano é deixar explícito o que será comprado ou requisitado ao longo do projeto. Também será mostrado em base de que foi escolhida a aquisição e o por que dessa aquisição.
+O objetivo deste plano é deixar explícito o que será comprado ou requisitado ao longo do projeto. Também será mostrado em base de quê foi escolhida a aquisição e o porquê dessa aquisição.
 
 ## 2. Referências
 
@@ -37,21 +37,21 @@ O objetivo deste plano é deixar explícito o que será comprado ou requisitado 
 ![Processo Aquisição](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/processoDeAquisi%C3%A7%C3%A3o.png)
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/master/resources/images/processoDeAquisi%C3%A7%C3%A3o.png)
 
-O processo acima foi feito para que fique mais visível como será o processo das aquisições feita pela equipe de desenvolvimento e gerência em prol do projeto.
+O processo acima foi feito para que fique mais visível como será o processo das aquisições feito pela equipe de desenvolvimento e gerência em prol do projeto.
 
 ## 3.1. Solicitar Aquisição
 
-Este é o primeiro passo desse processo. Todos os membros, seja de desenvolvimento ou de gerência poderá solicitar algo que dê suporte para o desenvolvimento do projeto. O membro que desejar realizar solicitar uma aquisição deverá escrever um documento que detalhe as informações sobre o(s) produto(s) e explicitar a necessidade está compra. Após feito este documento irá iniciar a segunda parte deste processo, iniciando no processo 3.2 deste documento.
+Este é o primeiro passo desse processo. Todos os membros, seja de desenvolvimento ou de gerência, poderam solicitar algo que dê suporte ao desenvolvimento do projeto. O membro que desejar solicitar uma aquisição deverá escrever um documento que detalhe as informações sobre o(s) produto(s) e explicitar a necessidade desta compra. Após feito este documento, irá iniciar a segunda parte deste processo, iniciando no tópico 3.2 deste documento.
 
 ## 3.2. Verificar Disponibilidade
 
-Após a solicitar uma compra no passo anterior, o documento escrito será avaliado pela equipe de gerência. Essa equipe irá avaliar o documento e a necessidade da compra. Caso seja aprovada a aquisição pela equipe de gerência, irá para o passo 2.3 que é escolher o produto. Para o comprimento desse passo será utilizando os seguintes critérios: atender todas as necessidades requisitas e melhor custo benefício. Caso aprovado irá para o processo 3.3.
+Após a solicitação de uma compra no passo anterior, o documento escrito será avaliado pela equipe de gerência. Essa equipe irá avaliar o documento e a necessidade da compra. Caso seja aprovada a aquisição pela equipe de gerência, irá para o passo 2.3, que é escolher o produto. Para o cumprimento desse passo serão utilizados os seguintes critérios: atender todas as necessidades requisitadass e ter o melhor custo-benefício. Caso aprovado irá para o processo 3.3.
 
-Caso não seja aprovado este passo, a equipe de gerência deverá escrever um documento explicando o por que não será possível realizar a aquisição.
+Caso não seja aprovado este passo, a equipe de gerência deverá escrever um documento explicando o porquê não será possível realizar a aquisição.
 
 ## 3.3. Procurar Fornecedor
 
-Este passo se resume em procurar um fornecedor que consiga atender da melhor forma possível as necessidades do projeto com o melhor custo benefício. A equipe de gerência deverá procurar um fornecedor que atenda as especificações requisitada, juntamente com os critérios. Encontrando um fornecedor que atenda ao que foi especificado anteriormente, então irá para o próximo passo.
+Este passo se resume em procurar um fornecedor que consiga atender da melhor forma possível as necessidades do projeto com o melhor custo-benefício. A equipe de gerência deverá procurar um fornecedor que atenda as especificações requisitadas, juntamente com os critérios. Encontrando um fornecedor que atenda ao que foi especificado anteriormente, então irá para o próximo passo.
 
 Caso não seja encontrado um fornecedor que atenda as especificações com o melhor custo benefício, a equipe de gerência deverá procurar um novo fornecedor.
 
