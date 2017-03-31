@@ -12,15 +12,13 @@
 
 ## Listagem Genérica de Usuários/Alunos
 
-![lista mobile low](https://github.com/fga-gpp-mds/2017.1-Escola-
-X/blob/master/resources/images/prototypes/low%20fidelity/mobile%20generic%20list.jpg)
+![lista mobile low](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/prototypes/low%20fidelity/mobile%20generic%20list.jpg)
 
 ![lista desktop low](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/prototypes/low%20fidelity/desktop%20generic%20list.jpg)
 
 ## Descrição do Usuário/Aluno
 
-![descrição mobile low](https://github.com/fga-gpp-mds/2017.1-Escola-
-X/blob/master/resources/images/prototypes/low%20fidelity/mobile%20user%20description.jpg)
+![descrição mobile low](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/prototypes/low%20fidelity/mobile%20user%20description.jpg)
 
 ![descrição desktop low](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/prototypes/low%20fidelity/desktop%20description.jpg)
 
