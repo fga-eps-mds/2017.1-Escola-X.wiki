@@ -12,7 +12,7 @@
 1. [Objetivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#1-objetivo)
 2. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias)
 3. [Planejar o Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#3-planejar-o-gerenciamento-dos-custos)
-4. [Estimar Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#4-estimar-os-custos)
+4. [Estimar Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#4-estimar-custos)
    1. [Estimativa de 3 Pontos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#i-estimativa-de-3-pontos)
 5. [Controlar Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#5-controlar-custos)
    1. [Variação de Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#i-varia%C3%A7%C3%A3o-de-custos)
