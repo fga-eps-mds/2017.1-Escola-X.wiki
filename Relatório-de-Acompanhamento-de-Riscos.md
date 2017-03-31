@@ -76,7 +76,18 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 # 3. Análise Qualitativa
 
+## ~~ Registro dos Riscos 
+
 ## 3.1 Matriz de probabilidade e impacto
+
+| **Probabilidade** | **Intervalo** | **Peso** | 
+| :---: | --- | --- | 
+| Muito Baixa | Menor que 10%  | 1 |
+| Baixa | De 11% a 30% | 2 |
+| Moderada | De 31% a 50% | 3 |
+| Alta | De 51% a 70% | 4
+| Muito Alta | Acima de 71% | 5 |
+
 
 ## 3.2. Avaliação de qualidade dos dados sobre riscos
 
