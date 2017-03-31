@@ -136,7 +136,7 @@ O sistema deve manter todas as informações cadastradas de modo que não possam
 
 ## 3.4 Garantia de segurança nos dados informados
 
-Não deve haver erros nas informações informadas ao usuário.
+Não deve haver erros nos dados informadas ao usuário.
 
 # 4. Suportabilidade
 
