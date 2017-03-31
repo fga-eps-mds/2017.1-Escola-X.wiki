@@ -123,12 +123,31 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 ## ~~ Registro dos riscos
 
 | **Identificador** | **Risco** | **Causando o impacto** | **Levando ao efeito** |
-| :---: | :---: | :---: | --- |
-| R01 | Menor que 20%  | 1 | |
-| R02 | De 21% a 40% | 2 | |
-| R03 | De 41% a 60% | 3 | |
-| R04 | De 61% a 80% | 4 | | 
-| R05 | Acima de 81% | 5 | | 
+| :---: | :---: | :---: | :---: |
+| R01 | A equipe possui muitos membros  | 1 | |
+| R02 | Uso de uma nova tecnologia para a maioria dos membros | 2 | |
+| R03 | Membro não possuir notebook | 3 | |
+| R04 | Membro da equipe ficar sem computador | 5 | | 
+| R05 | Desistência de membro | 4 | | 
+| R06 | Membro ocioso | 5 | |
+| R07 | Falta de integração entre a equipe | 5 | | 
+| R08 | Alteração no calendário acadêmico | 5 | | 
+| R09 | Aumento do escopo do projeto | 5 | | 
+| R10 | Mudança do escopo do projeto | 5 | | 
+| R11 | Dificuldade na integração do sistema e do código leitor | 5 | | 
+| R12 | Falta de comunicação na equipe | 5 | | 
+| R13 | Produto não atender a expectativa do cliente | 5 | | 
+| R14 | Atraso na entrega das funcionalidades | 5 | | 
+| R15 | Possibilidade de greve na UnB | 5 | | 
+| R16 | Desmotivação de membros | 5 | | 
+| R17 | Ambiente instável | 5 | | 
+| R18 | Aderência do cliente ao sistema | 5 | | 
+| R19 | O sistema ser utilizado por outras escolas | 5 | | 
+| R20 | Entrega antecipada de funcionalidades | 5 | | 
+| R21 | Baixa produtividade da equipe | 5 | | 
+| R22 | Alta produtividade da equipe | 5 | | 
+| R23 | Levantamento falho de requisitos | 5 | | 
+| R24 | Falha no planejamento | 5 | | 
 
 ## 3.2 Matriz de probabilidade e impacto
 
