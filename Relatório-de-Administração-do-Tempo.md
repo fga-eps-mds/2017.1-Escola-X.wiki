@@ -7,7 +7,7 @@
 # **Sumário**   
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#1-objetivo)  
 2. [Processo de gerenciamento de tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#2-processo-de-gerenciamento-de-tempo)  
-  * 2.1 [Planejar o gerenciamento do cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#21-planejar-o-gerenciamento)  
+  * 2.1 [Planejar o gerenciamento do cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#2-1-planejar-o-gerenciamento)  
   * 2.2 [Definição das atividades]()  
   * 2.3 [Sequencia das atividades]()   
   * 2.4 [Estimar recursos das atividades]()  
