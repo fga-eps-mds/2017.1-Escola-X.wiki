@@ -6,11 +6,11 @@
  
 # **Sumário**   
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#1-objetivo)  
-2. [Processo de gerenciamento de tempo]()  
-  * 2.1 [Planejar o gerenciamento do cronograma]()  
+2. [Processo de gerenciamento de tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#2-processo-de-gerenciamento-de-tempo)  
+  * 2.1 [Planejar o gerenciamento do cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#21-planejar-o-gerenciamento)  
   * 2.2 [Definição das atividades]()  
-  * 2.3 [Sequenciamento das atividades]()   
-  * 2.4 [Estimativa de recursos das atividades]()  
+  * 2.3 [Sequencia das atividades]()   
+  * 2.4 [Estimar recursos das atividades]()  
   * 2.5 [Estimativa de duração da atividade]()    
   * 2.6 [Desenvolvimento do cronograma]()  
        * 2.6.1 [Principais marcos]()
@@ -32,7 +32,7 @@ Nesta atividade o termo de abertura de projeto (tap) é artefato de entrada.
 ## 2.2  Definição das atividades   
   
 
-## 2.3  Sequenciar das atividades  
+## 2.3  Sequencia das atividades  
   
 ## 2.4  Estimar recursos das atividades    
   
