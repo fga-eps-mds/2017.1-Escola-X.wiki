@@ -25,15 +25,18 @@ Descrever o planejamento das atividades, recursos e tempo que a equipe de gerên
 ## 2.1 Planejar o gerenciamento do cronograma    
 Nesta atividade o termo de abertura de projeto (tap) é um artefato de entrada. O TAP realiza o planejamento inicial do cronograma e marcos. O cronograma é revisado e analisado nas reuniões de sábado. A equipe se baseia nas atividades do cronograma, mas algumas atividades acabaram sendo cumpridas fora do prazo e o cronograma é atualizado para poder replanejar as atividades seguintes e refinar a capacidade de estimar.
 
-## 2.2  Definição das atividades   
-As atividades definidas estão sendo mostradas abaixo na seção do cronograma. 
+## 2.2  Definição das atividades    
+A atividades foram definidas de acordo com a EAP que do projeto que apresente 3 macro tópicos dentro de versão inicial e final. Os tópicos são: "Documentação de software", "Funcionalidades do software" e "Novas funcionalidades". As atividades definidas estão sendo mostradas abaixo na seção do cronograma.
 
-## 2.3  Sequencia das atividades  
+## 2.3  Sequencia das atividades    
+As atividades foram sequenciadas de acordo com o que sugere o o RUP, o PMbok e o plano de ensino da disciplina. Foram adequadas todas as atividades em um único cronograma de acordo com as dependências de cada uma.
   
-## 2.4  Estimar recursos das atividades    
+## 2.4  Estimar recursos das atividades   
+    Os integrantes de GPP eram alocados nas atividades de acordo com a afinidade, e também era alocados como revisores nas atividades de menor afinidade, de modo que ele passe por todas. As atividades a ser feitas são comunicadas com MDS e os respectivos treinos foram passados, o grupo inteiro deve participar da produção de todos os artefatos e atividades de revisão.
   
-## 2.5  Estimar duração da atividade   
-  Para estimar a duração das atividades todos os gerentes estimaram um valor pessimista, otimista e ideal para cada atividade.  
+## 2.5  Estimar duração das atividades    
+ As atividades estimadas nem sempre estavam corretas, ao encontrar atividades mais duradouras que o estimado ou menos duradoras que o estimado o cronograma é atualizado para poder adequar as atividades seguintes e analisar se o tempo   
+  Estimar a duração das atividades contribui para o cálculo de custos.
 
 
 ## 2.6  Desenvolvimento do cronograma     
