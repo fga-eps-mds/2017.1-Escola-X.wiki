@@ -23,11 +23,10 @@ Descrever o planejamento das atividades, recursos e tempo que a equipe de gerên
   
 # 2. Processo de gerenciamento de tempo 
 ## 2.1 Planejar o gerenciamento do cronograma    
-Nesta atividade o termo de abertura de projeto (tap) é artefato de entrada. 
- 
+Nesta atividade o termo de abertura de projeto (tap) é um artefato de entrada. O TAP realiza o planejamento inicial do cronograma e marcos. O cronograma é revisado e analisado nas reuniões de sábado. A equipe se baseia nas atividades do cronograma, mas algumas atividades acabaram sendo cumpridas fora do prazo e o cronograma é atualizado para poder replanejar as atividades seguintes e refinar a capacidade de estimar.
 
 ## 2.2  Definição das atividades   
-  
+As atividades definidas estão sendo mostradas abaixo na seção 3.cronograma[3. cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo/_edit)
 
 ## 2.3  Sequencia das atividades  
   
