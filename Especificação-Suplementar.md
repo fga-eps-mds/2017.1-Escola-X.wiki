@@ -1,0 +1,185 @@
+HISTÓRICO DE REVISÃO
+
+| Data | Versão | Descrição | Autor(es) |
+| --- | --- | --- | --- |
+| 25/03/2017 | 0.1 | Criação do documento com template | André de Sousa |
+| 27/03/2017 | 0.2 | Feita seção 1 | André de Sousa |
+| 28/03/2017 | 0.3 | Feitas seções 3, 5, 9 e 10 | Guilherme Willer |
+| 29/03/2017 | 0.4 | Feitas seções 2.2, 3  e 6 | Matheus Batista |
+| 29/03/2017 | 0.5 | Feita seções 2.3, 2,4 | Emanoel Belchior |
+| 30/03/2017 | 0.6 | Correções em todas as seções | André de Sousa |
+| 30/03/2017 | 0.7 | Seção 6 | André de Sousa, Guilherme Willer |
+| 30/03/2017 | 1.0 | Liberação baseline | André de Sousa |
+
+# Sumário
+
+1. [Introdução]()
+
+  1.1 [Finalidade]()
+
+  1.2 [Escopo]()
+
+  1.3 [Definições, Acrônimos e Abreviações]()
+
+  1.4 [Referências]()
+
+  1.5 [Visão Geral]()
+
+2. [Usabilidade]()
+
+  2.1 [Entrada dos alunos]()
+
+  2.2 [Facilidade de uso]()
+
+  2.3 [Relevância de usabilidade]()
+
+  2.4 [Eficácia]()
+
+3. [Confiabilidade]()
+
+  3.1 [Garantia de funcionamento em tempo integral]()
+
+  3.2 [Garantia de armazenamento de dados]()
+
+  3.3 [Garantia de segurança no armazenamento de dados]()
+
+  3.4 [Garantia de segurança nos dados informados]()
+
+4. [Suportabilidade]()
+
+  4.1 [Suportabilidade para Chrome]()
+
+5. [Restrições de Design]()
+
+  5.1 [Interface Responsiva]()
+
+6. [Componentes Comprados]()
+
+7. [Interfaces]()
+
+  7.1 [Interfaces de Usuário]()
+
+  7.2 [Interfaces de Hardware]()
+
+  7.3 [Interfaces de Software]()
+
+8. [Observações Legais, de Direitos Autorais etc]()
+
+***
+
+# 1. Introdução
+
+## 1.1 Finalidade
+
+Este artefato possui como finalidade a documentação das especificações suplementares e requisitos não funcionais relacionados ao projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de _Software_ e Gestão de Portfólios e Projetos de _Software_ no primeiro semestre do ano de 2017, que possui principal cliente a coordenação da escola CEM 01 do Gama.
+
+## 1.2 Escopo
+
+Este artefato documenta os requisitos não funcionais a serem implementados na solução em software, abrangendo assim assuntos relacionados às funcionalidades não utilizáveis como desempenho e qualidade.
+
+## 1.3 Definições, Acrônimos e Abreviações
+
+Alguns dos acrônimos, definições e abreviações usados neste documento são:
+
+- CEM 01 - Centro de Ensino Médio 01 do Gama (CG).
+- DF - Distrito Federal_._
+- MDS - disciplina Métodos de Desenvolvimento de Software.
+- GPP - disciplina Gestão de Portfólios e Projetos de Software.
+- MVC - Arquitetura padrão _Model View Controller_.
+- HTML - _HyperText Markup Language_, linguagem padrão para construção de páginas web.
+- SMS - _Short Message Service_.
+- RoR - _Ruby on Rails_, _framework_ de criação de aplicações web.
+- UX - _User Experience_, refere-se à experiência do usuário ao usar a aplicação, como por exemplo uma interface amigável e conforto visual.
+
+## 1.4 Referências
+
+Este documento faz referência aos seguintes links e/ou documentos:
+
+- Documento de visão;
+- Licenças GNU - http://www.gnu.org/licenses
+
+## 1.5 Visão Geral
+
+O documento está organizado da seguinte maneira: na seção 2 serão listados os requisitos de usabilidade da aplicação; na seção 3 estão descritos os requisitos de confiabilidade; na seção 4 os requisitos de desempenho da solução; na seção 5 está especificado os requisitos de suportabilidade; na seção 6 as restrições de design; nas seções 7 e 8 estão listados os requisitos de sistema de ajuda e suporte e de componentes comprados para que o software funcione corretamente; a seção 9 define as interfaces do sistema; na seção 10 estão as observações legais perante ao software e na seção 11, que é a última, os padrões aplicáveis ao software.
+
+# 2. Usabilidade
+
+## 2.1 Entrada dos alunos
+
+Os alunos deverão receber da direção uma carteirinha com um código de barras impresso para realizarem o _check-in_ e _check-out_ na escola. Para validar sua entrada ou saída o aluno deverá colocar sua carteirinha em frente ao leitor instalado na escola.
+
+## 2.2 Facilidade de uso
+
+O sistema será simples e intuitivo de forma que possa ser utilizado sem nenhum tipo de treinamento prévio. Com interfaces trabalhadas para oferecer responsividade e uma melhor UX.
+
+## 2.3 Relevância de usabilidade
+
+O sistema contém apenas soluções relevantes e funções efetivamente utilizadas e/ou consideradas úteis para os usuários.
+
+## 2.4 Eficácia
+
+As interações dos usuários com o software são minimamente reduzidas e intuitivas visando a diminuição do tempo gasto realizando as operações desejadas.
+
+# 3. Confiabilidade
+
+## 3.1 Garantia de funcionamento em tempo integral
+
+A aplicação deve funcionar 24 horas por dia, 7 dias na semana. Enquanto o dispositivo utilizando da aplicação estiver conectado à internet.
+
+## 3.2 Garantia de armazenamento de dados
+
+A aplicação deve manter todos os dados referentes ao corpo docente, responsáveis e alunos de modo que não seja necessário o recadastramento.
+
+## 3.3 Garantia de segurança no armazenamento de dados
+
+O sistema deve manter todas as informações cadastradas de modo que não possam ser acessados por usuários não autorizados para fins maliciosos.
+
+## 3.4 Garantia de segurança nos dados informados
+
+Não deve haver erros nas informações informadas ao usuário.
+
+# 4. Suportabilidade
+
+## 4.1 Suportabilidade para Chrome
+
+A aplicação deverá funcionar plenamente no navegador Google Chrome versão 57.0.2987.110 ou superiores.
+
+# 5. Restrições de Design
+
+## 5.1 Interface Responsiva
+
+A interface do sistema deverá se adequar a qualquer tamanho de tela para otimizar a utilização e proporcionar uma UX melhor ao usuário.
+
+# 6. Componentes Comprados
+
+- Leitor Fixo Honeywell Solaris MS7820 Laser (Metrologic) - USB
+
+# 7. Interfaces
+
+## 7.1 Interfaces de Usuário
+
+- Tela de login
+- Tela de perfil: Alunos
+- Tela de perfil: Professores
+- Tela de perfil: Direção
+- Tela de cadastro
+- Tela de alteração
+- Tela de consulta: Alunos
+
+## 7.2 Interfaces de Hardware
+
+- Smartphones.
+- Tablets.
+- Notebooks.
+- Computadores de mesa, ou Desktops.
+
+## 7.3 Interfaces de Software
+
+- Todos os sistemas operacionais que possuem suporte a navegadores e acesso a internet.
+- Navegadores de internet, sendo recomendado o Google Chrome versão 57.0.2987.110 ou superiores.
+
+# 8. Observações Legais, de Direitos Autorais etc
+
+Este programa é um software livre; você pode redistribuí-lo e/ou modificá-lo sob os termos da Licença Pública Geral GNU como publicada pela Fundação do Software Livre (FSF); na versão 3 da Licença, ou (a seu critério) qualquer versão posterior.
+Este programa é distribuído na esperança de que possa ser útil, mas SEM NENHUMA GARANTIA; sem uma garantia implícita de ADEQUAÇÃO a qualquer MERCADO ou APLICAÇÃO EM PARTICULAR. Veja a Licença Pública Geral GNU para mais detalhes.
+Você deve ter recebido uma cópia da Licença Pública Geral GNU junto com este programa. Se não, veja http://www.gnu.org/licenses.
