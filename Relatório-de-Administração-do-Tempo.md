@@ -7,16 +7,16 @@
 # **Sumário**   
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#1-objetivo)  
 2. [Processo de gerenciamento de tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#2-processo-de-gerenciamento-de-tempo)  
-  * 2.1 [Planejar o gerenciamento do cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#21-planejar-o-gerenciamento)  
-  * 2.2 [Definição das atividades]()  
-  * 2.3 [Sequencia das atividades]()   
-  * 2.4 [Estimar recursos das atividades]()  
-  * 2.5 [Estimativa de duração da atividade]()    
-  * 2.6 [Desenvolvimento do cronograma]()  
-       * 2.6.1 [Principais marcos]()
-       * 2.6.2 [Linha de base]() 
-3. [Cronograma]()
-4. [Gráfico do gantter]()  
+  * 2.1 [Planejar o gerenciamento do cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#21-planejar-o-gerenciamento-do-cronograma)  
+  * 2.2 [Definição das atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#22--defini%C3%A7%C3%A3o-das-atividades)  
+  * 2.3 [Sequencia das atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#22--defini%C3%A7%C3%A3o-das-atividades)   
+  * 2.4 [Estimar recursos das atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#24--estimar-recursos-das-atividades)  
+  * 2.5 [Estimativa de duração da atividade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#25--estimar-dura%C3%A7%C3%A3o-das-atividades)    
+  * 2.6 [Desenvolvimento do cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#26--desenvolvimento-do-cronograma)  
+       * 2.6.1 [Principais marcos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#261--principais-marcos)
+       * 2.6.2 [Linha de base](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#262--linha-de-base) 
+3. [Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#3-cronograma)
+4. [Gráfico do gantter](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#4-gr%C3%A1fico-do-gantter)  
 
 # 1. Objetivo    
 Descrever o planejamento das atividades, recursos e tempo que a equipe de gerência elaborou para pode alcançar a máxima produtividade dos integrantes. 
@@ -31,8 +31,9 @@ A atividades foram definidas de acordo com a EAP que do projeto que apresente 3 
 ## 2.3  Sequencia das atividades    
 As atividades foram sequenciadas de acordo com o que sugere o o RUP, o PMbok e o plano de ensino da disciplina. Foram adequadas todas as atividades em um único cronograma de acordo com as dependências de cada uma.
   
-## 2.4  Estimar recursos das atividades   
-    Os integrantes de GPP eram alocados nas atividades de acordo com a afinidade, e também era alocados como revisores nas atividades de menor afinidade, de modo que ele passe por todas. As atividades a ser feitas são comunicadas com MDS e os respectivos treinos foram passados, o grupo inteiro deve participar da produção de todos os artefatos e atividades de revisão.
+## 2.4  Estimar recursos das atividades    
+ 
+ Os integrantes de GPP eram alocados nas atividades de acordo com a afinidade, e também era alocados como revisores nas atividades de menor afinidade, de modo que ele passe por todas. As atividades a ser feitas são comunicadas com MDS e os respectivos treinos foram passados, o grupo inteiro deve participar da produção de todos os artefatos e atividades de revisão.
   
 ## 2.5  Estimar duração das atividades    
  As atividades estimadas nem sempre estavam corretas, ao encontrar atividades mais duradouras que o estimado ou menos duradoras que o estimado o cronograma é atualizado para poder adequar as atividades seguintes e analisar se o tempo   
