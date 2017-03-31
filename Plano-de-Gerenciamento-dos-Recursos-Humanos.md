@@ -29,7 +29,7 @@
 
 # 3. Ciclo de vida 
 
-O projeto contará com 2 marcos principais e respectivamente duas fases, explicado no (Plano de gerenciamento de Projetos). A primeira fase realizada por meio de metodologia tradicional terá seus recursos humanos divididos em equipe de desenvolvimento e equipe de gerência de projetos, contando respectivamente com os 7 e 5 alunos em cada equipe. Na segunda fase embasada em metodologia ágil, os planos realizados na primeira fase continuam a ser executados pela equipe de gerência, entretanto, pelo que a metodologia segue todos passam a ser desenvolvedores, contando com os 12 alunos neste papel e a permanência da equipe de gerência. 
+O projeto contará com 2 marcos principais e, respectivamente duas fases, explicados no [Plano de Gerenciamento de Projetos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto). A primeira fase realizada por meio de metodologia tradicional terá seus recursos humanos divididos em equipe de desenvolvimento e equipe de gerência de projetos, contando respectivamente com os 7 e 5 alunos em cada equipe. Na segunda fase embasada em metodologia ágil, os planos realizados na primeira fase continuam a ser executados pela equipe de gerência, entretanto, pelo que a metodologia segue todos passam a ser desenvolvedores, contando com os 12 alunos neste papel e a permanência da equipe de gerência. 
 
 # 4. Equipe e Responsabilidades
 
