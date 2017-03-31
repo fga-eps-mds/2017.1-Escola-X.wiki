@@ -3,7 +3,8 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 27/03/2017 | 1.0 | Elaboração Inicial | Naiara |
-| 30/03/2017 | 1.0 | Elaboração Inicial | Naiara |
+| 30/03/2017 | 1.1 | Análise SWOT, análise de listas de verificação | Naiara |
+| 31/03/2017 | 1.2 | Análise qualitativa | Naiara |
 
 ## Sumário
 
