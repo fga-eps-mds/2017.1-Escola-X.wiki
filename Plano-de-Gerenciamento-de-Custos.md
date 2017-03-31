@@ -91,9 +91,9 @@ Fórmula: **VC = VA – CR**
 
 | Resultado | Interpretação do Resultado | 
 | :---: | :---: | 
-| **VC** | Variação de Custos |
-| **VP** |Variação de Prazos | 
-| **IDC** | Índice de Desempenho de Custos |
+| *VC > 0* | Custo mais baixo que o planejado |
+| *VC < 0* | Custo mais alto que o planejado | 
+| *VC = 0* | Custo conforme planejado |
 
 ## ii. Variação de Prazos
 
@@ -101,14 +101,38 @@ A quantidade de tempo em que o projeto está adiantado ou atrasado em relação 
 
 Fórmula: **VP = VA – VP**
 
+### Interpretação
+
+| Resultado | Interpretação do Resultado | 
+| :---: | :---: | 
+| *VP > 0* | Adiantado |
+| *VP < 0* | Atrasado | 
+| *VP = 0* | No prazo |
+
 ## iii. Índice de Desempenho de Custos
 
 Uma medida da eficiência de custos dos recursos orçados expressa como a relação valor agregado/custo real ([PMBOK](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias), pág. 224).
 
 Fórmula: **IDC = VA/CR**
 
+### Interpretação
+
+| Resultado | Interpretação do Resultado | 
+| :---: | :---: | 
+| *IDC > 1* | Custo mais baixo que o planejado |
+| *IDC < 1* | Custo mais alto que o planejado | 
+| *IDC = 1* | Custo conforme planejado |
+
 ## iv. Índice de Desempenho de Prazos
 
 Uma medida de eficiência do cronograma expressa como a relação do valor agregado/valor planejado ([PMBOK](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias), pág. 224).
 
 Fórmula: **IDP= VA/VP**
+
+### Interpretação
+
+| Resultado | Interpretação do Resultado | 
+| :---: | :---: | 
+| *IDP > 1* | Adiantado |
+| *IDP < 1* | Atrasado | 
+| *IDP = 1* | No prazo |
