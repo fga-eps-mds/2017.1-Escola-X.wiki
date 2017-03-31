@@ -45,6 +45,6 @@
 * [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura)
 * [Especificação dos Casos de Uso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 * [[Relatório de Execução dos Testes]]
-* [[Especificação dos Casos de Teste]]
+* [Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
 * [[Especificação Suplementar]]
 * [[Protótipo de Alta Fidelidade]]
