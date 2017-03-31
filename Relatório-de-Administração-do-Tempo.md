@@ -95,16 +95,11 @@ Abaixo segue a imagem do cronograma expandido completamente
 ![cronograma expandido pt4](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/exp4.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/exp4.png)
 
 ![cronograma expandido pt5](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/exp5.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/exp5.png)
-
-
   
-  
+# 4. Gráfico do gantter    
+O cronograma já foi atualizado diversas vezes e ainda será atualizado, porém no momento a versão estável é a 1.0. Abaixo está apresentado a imagem do cronograma com o método de diagrama de precedência.    
+![Métodos de diagrama de precedência](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/BASELINE%201.0%20Cronograma%20GPP%20%20%20MDS.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/BASELINE%201.0%20Cronograma%20GPP%20%20%20MDS.png)
 
-  
-
-  
-
-# 4. Gráfico do gantter     
   
 # 5. Referências  
   
