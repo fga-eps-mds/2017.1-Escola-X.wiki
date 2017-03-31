@@ -90,18 +90,18 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 
 |  | **Externo** | 
 | :---: | --- | 
-| **Mercado** | Inclui os riscos da documentação do software na definição do escopo, levantamento de requisitos.  | 
-| **Cliente** | Inclui os riscos que envolvem a tecnologia a ser utilizada, assim como as ferramentas e o ambiente.  | 
+| **Mercado** | Inclui os riscos que dependem de fatores externos, como a greve na UnB, a greve no próprio colégio.  | 
+| **Cliente** | Inclui os riscos a satisfação do cliente quanto ao projeto.  | 
 
 ### **Organizacional**
 
 |  | **Organizacional** | 
 | :---: | --- | 
-| **Dependências** | Inclui os riscos da documentação do software na definição do escopo, levantamento de requisitos.  | 
-| **Recursos** | Inclui os riscos que envolvem a tecnologia a ser utilizada, assim como as ferramentas e o ambiente.  | 
+| **Dependências** | Inclui os riscos das dependências quanto a integração do sistema com os leitores de código de barra e ferramentas que ajudem no desenvolvimento do projeto.  | 
+| **Recursos** | Inclui os riscos que envolvem os recursos do projeto, recursos tecnológicos e humanos. Tais como os computadores para que todos possam trabalhar e a gestão de pessoas que envolve a motivação, integração e produtividade da equipe.  | 
 | **Priorização** | Inclui os riscos que envolvem a complexidade de desenvolvimento do produto, escopo do projeto, o estudo de viabilidade do projeto de tecnologia. | 
 
-
+ 
 ### **Gerenciamento de Projetos**
 
 |  | **Gerenciamento de Projetos** | 
