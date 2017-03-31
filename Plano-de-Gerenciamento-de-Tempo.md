@@ -8,87 +8,101 @@
   
 # **Sumário**  
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#1-objetivo)  
-2. [Processo de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2-processo-de-gerenciamento-de-tempo)  
- 
-* 2.1 [Definição das Atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#21-definição-das-atividades)    
-* 2.2 [Sequenciamento das Atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#22-sequenciamento-das-atividades)    
-* 2.3 [Estimativa de Recursos das Atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#23-estimativa-de-recursos-das-atividades)  
-* 2.4 [Estimativa de Duração da Atividade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#24-estimativa-de-duração-da-atividade)  
-* 2.5 [Desenvolvimento do Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#25-desenvolvimento-do-cronograma)  
-  * 2.5.1 [Principais Marcos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#251-principais-marcos)  
-  * 2.5.2 [Linha de base](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#252-linha-de-base)  
-* 2.6 [Controle do Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#26-controle-do-cronograma)  
-    * 2.6.1 [Avanço Físico](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#261-avanço-físico)  
-    * 2.6.2 [Tarefas Atrasadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#262-tarefas-atrasadas)
+2. [Processo de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#2-processo-de-gerenciamento-de-tempo)    
+
+* 2.1 [Planejar o gerenciamento do cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#21-planejar-o-gerenciamento-do-cronograma) 
+* 2.2 [Definição das Atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#22-definição-das-atividades)    
+* 2.3 [Sequenciamento das Atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#23-sequenciamento-das-atividades)    
+* 2.4 [Estimativa de Recursos das Atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#24-estimativa-de-recursos-das-atividades)  
+* 2.5 [Estimativa de Duração da Atividade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#25-estimativa-de-duração-da-atividade)  
+* 2.6 [Desenvolvimento do Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#26-desenvolvimento-do-cronograma)  
+  * 2.6.1 [Principais Marcos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#261-principais-marcos)  
+  * 2.6.2 [Linha de base](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#262-linha-de-base)  
+* 2.7 [Controlar o Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#27-controle-do-cronograma)  
+    * 2.7.1 [Avanço Físico](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#271-avanço-físico)  
+    * 2.7.2 [Tarefas Atrasadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#272-tarefas-atrasadas)
 
 3. [Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#3-cronograma)   
-4. [Gráfico de Gantter](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#4-gráfico-de-gantter)     
+4. [Gráfico do Gantter](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#4-gráfico-do-gantter)     
 5. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#5-referências)  
   
   
 # 1. Objetivo
-O plano de gerenciamento de tempo tem por objetivo de planejar os procedimentos, atividades, desenvolver, controlar e gerenciar as atividades que os integrantes do projeto irão realizar. O plano pretende dar visão ao projeto sobre quais atividades realizar, os tempos de início e término de cada atividade, além de indicar quais atividades dependem de outras para serem realizadas.
+Este plano tem por objetivo de planejar os procedimentos, atividades, documentos que serão desenvolvidos, controlar e gerenciar pessoas(Rafael Castanhagi). O plano apresenta as atividades do processo para elaborar o fluxo de tempo de acordo com o PMBOK.(Ricardo Vargas). A partir de artefatos de entrada como  o Termo de Abertura de Projeto (TAP) e o Plano de gerenciamento de projeto, pode-se definir uma das principais restrições do projeto: o cronograma. Este que contém as atividades mais granularizadas, indicando os tempos de início e término de cada atividade, dependência de atividades e o método de diagrama de precedência (MDP).
   
 # 2. Processo de Gerenciamento de Tempo  
-O processo de gerenciamento de tempo consiste de 6 etapas segundo o PMBOK a quinta edição. As etapas são as seguintes:
+O gerenciamento de tempo foi baseado no PMBOK quinta edição, onde são definidas 7 atividades, 6 delas na fase de planejamento e 1 na fase de monitoração e controle(). As atividades são: planejar o gerenciamento do cronograma, definição de atividades, sequenciar atividades, estimar recursos das atividades, estimar duração das atividades e desenvolvimento do cronograma. As descrição das atividades serão descritas abaixo:  
 
-## 2.1  Definição das Atividades  
-Consiste em pensar e documentar todas as atividades que serão realizadas no decorrer do projeto, tanto para o time de desenvolvimento quanto para o time de gerência. Todos os integrantes do grupo tem que estar de acordo com as atividades.
-  
-  
-## 2.2  Sequenciamento das Atividades  
-Após realizar a definição das atividades, coloca-se em ordem com relação ao tempo. As tarefas são colocadas em ordem de execução de acordo com a prioridade.
-  
-## 2.3  Estimativa de Recursos das Atividades  
-O time de gerência estipula as quais serão as pessoas que se envolverão com cada atividade e os deixa ciente de onde eles estarão alocados para que haja o planejamento das atividades.
-  
-## 2.4  Estimativa de Duração da Atividade  
-O time de gerência estima o tempo ideal, otimista e o pessimista para a realização de cada atividade para planejar onde haverá paralelismos de execução de atividades e qual o tempo e recurso que estará disponível caso ocorram imprevistos
-  
-## 2.5  Desenvolvimento do Cronograma  
-A realização de todas as atividades citadas determinam a formação do cronograma, após esse planejamento a equipe deve gerenciar o cronograma para que o mesmo seja cumprido e alterações sejam realizadas sempre que as atividades se alterarem.
-  
-### 2.5.1  Principais Marcos   
+## 2.1 Planejar o gerenciamento do cronograma  
+É a parte do processo que são explicitadas as documentaçoões que serviram de entrada para o planejamento, execução e controle do cronograma do projeto.Além de ocorrerem reuniões para decisões coletivas.
 
-| Data   |Iteração|  Atividade | 
-|--------|--------| ------------|
-|   07/03/17     |  0     |      Apresentar a equipe     | 
-| 13/03/17       |   0    |Elaborar plano de treinamento  | 
-| 20/03/17| 1 | Termo de Abertura do Projeto (TAP) |  
-| 22/03/17| 1 | Validação do Documento de Visão|  
-|         | 2 | Plano de planejamento do projeto|  
-| 25/03/17| 2 | Validação dos casos e USO|  
-| 29/03/17 |2 | Prototipação de baixa fidelidade|  
-| 31/03/17| 2| Validação do documento de Arquitetura|  
-|         | 3 | Prototipação de alta fidelidade |  
-| 02/04/17| 3 | Iniciar implementação |   
-| 22/04/17 e 23/04/17 | 3 | **Release 1** |  
-| 26/06/17 a 30/06/17        |   | **Release 2** |
+## 2.2  Definição das Atividades  
+Consiste em pensar e documentar todas as atividades que serão realizadas no decorrer do projeto, tanto para o time de desenvolvimento quanto para o time de gerência. Todos os integrantes do grupo tem que estar ciente e de acordo com as atividades.  
+    
+## 2.3  Sequenciar das Atividades  
+Após realizar a definição das atividades, coloca-se em ordem com relação ao tempo e a precedência. As tarefas são colocadas em ordem de execução de acordo com a prioridade.  
+A respeito do método de diagrama de precedência, existem 4 opções para que as atividades possam ter dependêncas de outras: 
+* **Término para início (TI)**: Uma atividade tem que terminar para que a outra possa s iniciar.  
+![Imagem de término de atividade para início de outra](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/ti.png )  (Diogo Macêdo)
+* **Término para Término (TT)**:  Uma atividade tem que terminar para que a outra possa terminar.  
+![Término de uma atividade para que otura possa ser terminada](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/tt.png)  (Diogo Macêdo)
+* **Início para início (II)**: Uma atividade tem que ser iniciada para que a outra possa iniciar.  
+![Início de uma atividade para que otura possa ser iniciada](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/ii.png)  (Diogo Macêdo)
+* **Início para término (IT)**: Uma atividade tem que ser iniciada para que a outra possa terminar.  
+![Início de uma atividade para que otura possa ser iniciada](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/it.png) (Diogo Macêdo)
   
-### 2.5.2  Linha de Base  
-No projeto ocorrerão duas linhas de base, que serão as duas apresentações que as equipes realizarão para os professores avaliadores e os monitores.    
+## 2.4  Estimar recursos das Atividades  
+O time de gerência estipula as quais serão as pessoas que se envolverão com cada atividade e os deixa ciente de onde eles estarão alocados para que haja o planejamento das atividades no decorrer da semana.
   
-| Data                | Evento    | 
-|---------------------|-----------|
-| 22/04/17 e 23/04/17 | Release 1 | 
-| 26/06/17 a 30/06/17 | Release 2 | 
-
+## 2.5  Estimar duração da Atividade  
+O time de gerência estima o tempo ideal, otimista e o pessimista para a realização de cada atividade para planejar onde haverá paralelismos de execução de atividades e qual o tempo e recurso que estará disponível caso ocorram imprevistos.   
+Existem 3 meios de estimar as durações das atividades:  
+* **Estimativa análiga (Top-Down)**: Utiliza como insumo atividades de projetos anteriores, porém além de ter uma imprecisão grande, é necessário que projetos anteriores sejam muito parecidos.
+* **Estimativa paramétrica**: Utiliza-se de padrões de projetos anteriores e por isso necessita-se de histórias confiáveis e com parâmetros que sejam escaláveis caso o tamanho de projeto não se aplique. 
+* **Estimativa de três pontos (Pert)**: É utilizada quando existe a incerteza ou riscos envolvidos na estimativa, por isso estima-se tempos otimistas, pessimistas e ideais para definir uma faixa aproximada de duração. (Diogo Macêdo).  
+Além disso são definidos níveis de intervalos de segurança através do desvio padrão. 
+* **P**: Pessimista  
+* **O**: Otimista  
+* **Desvio Padrão** = (P - O) / 6
+  
+## 2.6  Desenvolvimento do Cronograma  
+A realização de todas as atividades citadas determinam a formação do cronograma, após esse planejamento a equipe deve gerenciar o cronograma para que o mesmo seja cumprido e alterações sejam realizadas sempre que as atividades se alterarem.  
+O primeiro passo é escolher uma ferramenta para gerenciar o cronogramar, pois ele será alterado muitas vezes e acaba sendo difícil controlar tudo de forma manual.  
 
   
-## 2.6  Controle do Cronograma
+### 2.6.1  Principais Marcos   
+Este tópico relata quais são on pontos importantes de um projeto, para que a equipe se atente às datas de entrega.
   
-### 2.6.1  Avanço Físico
-  
-### 2.6.2  Tarefas Atrasadas
+### 2.6.2  Linha de Base    
+Este tópico define quais são as versões em que o projeto está estável e pode ser tomado como base para o início de desenvolvimento de novas funcionalidades.
+
+## 2.7  Controlar o Cronograma    
+Esta atividade é realizada na parte de monitoramento e controle e não na fase de planejamento, como as atividades listadas anteriormente. Nesta etapa acontecerá o acompanhamento das atividades para que ocorra as modificações no cronograma quando necessário e o gerenciamento das mudanças nas linhas de base para que tudo ocorra de acordo com o planejado.
 
   
-# 3. Cronograma  
-crono  
+### 2.7.1  Avanço Físico
+ As atividades do cronograma poderão ser classificadas de acordo com o nível de evolução:   
+
+| Status              | Progresso    | 
+|---------------------|--------------|
+| 0%                  | Não iniciada |            
+|  25% | Iniciada  |            
+|    50%                 |  Parcialmente iniciada            |    
+|  75%    |  Parcialmente concluída         |        
+| 100%  | Concluída |          
+
+### 2.7.2  Tarefas Atrasadas
+ Este tópico define as tarefas que estão atrasadas e serão replanejadas na parte de monitoramento e controle.
   
-# 4. Gráfico de Gantter  
-numero 3  
+# 3. Cronograma   
+O cronograma deverá ser representado para que haja uma visão de em que estado está o desenvolvimento do projeto.
+  
+# 4. Gráfico do Gantter  
+ Deverá ser representado o método de diagrama de precedência para que seja possível entender as dependêcias de cada atividade de acordo com o projeto.
   
 # 5. Referências  
-* **Rafael Castanhagi** , 17 de outrubro de 2014. Acessado em 30/03/17. Disponível em <[http://blog.mundopm.com.br/2014/10/17/plano-de-gerenciamento-do-tempo-e-cronogrma-do-projeto-exemplo/](http://blog.mundopm.com.br/2014/10/17/plano-de-gerenciamento-do-tempo-e-cronogrma-do-projeto-exemplo/)>.
+* **Rafael Castanhagi** , 17 de outrubro de 2014. Acessado em 30/03/17. Disponível em <[http://blog.mundopm.com.br/2014/10/17/plano-de-gerenciamento-do-tempo-e-cronogrma-do-projeto-exemplo/](http://blog.mundopm.com.br/2014/10/17/plano-de-gerenciamento-do-tempo-e-cronogrma-do-projeto-exemplo/)>.  
+* **Ricardo Vargas** , 04/21/13. Acessado em 27/03/17. Disponível em <[http://www.ricardo-vargas.com/videos/49/](http://www.ricardo-vargas.com/videos/49/)>.  
+* **Diogo Macêdo** , 01 de julho de 2014. Acessado em 31/03/2017. Disponível em <[http://www.diegomacedo.com.br/gerenciamento-do-tempo-do-projeto-pmbok-5a-ed/](http://www.diegomacedo.com.br/gerenciamento-do-tempo-do-projeto-pmbok-5a-ed/)>.
 
 
