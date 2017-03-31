@@ -120,7 +120,6 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 | **Controle** | Inclui os riscos que envolvem o controle e monitoramento da equipe durante o projeto e seus respectivos planos de resposta. | 
 | **Comunicação** | Inclui os riscos decorrentes da falha ou sucesso da comunicação.  | 
 
-
 ## 3.2 Matriz de probabilidade e impacto
 
 ### 3.2.1 Matriz de probabilidade
@@ -144,6 +143,14 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 | Muito Alto | Impacto extremo, impossibilita a continuação do projeto | 5 |
 
 ### 3.2.3 Matriz de prioridade 
+
+Para a matriz de prioridades é realizado uma multiplicação da probabilidade do risco acontecer de seu respectivo impacto. Na coluna se tem os pesos da probabilidade e na linha do impacto. Como segue a tabela:
+
+<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/matrizpi.png">
+
+Para a definição das prioridades, baixa, média e alta, foi definido o intervalo seguinte:
+
+<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/prioridadecaptura.PNG" width="300">
 
 ## 3.3. Avaliação de qualidade dos dados sobre riscos
 
