@@ -30,21 +30,21 @@
   
   
 # 1. Objetivo
-Este plano tem por objetivo de planejar os procedimentos, atividades, documentos que serão desenvolvidos, controlar e gerenciar pessoas(Rafael Castanhagi). O plano apresenta as atividades do processo para elaborar o fluxo de tempo de acordo com o PMBOK.(Ricardo Vargas). A partir de artefatos de entrada como  o Termo de Abertura de Projeto (TAP) e o Plano de gerenciamento de projeto, pode-se definir uma das principais restrições do projeto: o cronograma. Este que contém as atividades mais granularizadas, indicando os tempos de início e término de cada atividade, dependência de atividades e o método de diagrama de precedência (MDP).
+Este plano tem por objetivo de planejar os procedimentos, atividades, documentos que serão desenvolvidos, controlar e gerenciar pessoas (Rafael Castanhagi). O plano apresenta as atividades do processo para elaborar o fluxo de tempo de acordo com o PMBOK (Ricardo Vargas). A partir de artefatos de entrada como  o Termo de Abertura de Projeto (TAP) e o Plano de gerenciamento de projeto, pode-se definir uma das principais restrições do projeto: o cronograma. Este que contém as atividades mais granularizadas, indicando os tempos de início e término de cada atividade, dependência de atividades e o método de diagrama de precedência (MDP).
   
 # 2. Processo de Gerenciamento de Tempo  
-O gerenciamento de tempo foi baseado no PMBOK quinta edição, onde são definidas 7 atividades, 6 delas na fase de planejamento e 1 na fase de monitoração e controle(). As atividades são: planejar o gerenciamento do cronograma, definição de atividades, sequenciar atividades, estimar recursos das atividades, estimar duração das atividades e desenvolvimento do cronograma. As descrição das atividades serão descritas abaixo:  
+O gerenciamento de tempo foi baseado no PMBOK quinta edição, onde são definidas 7 atividades, 6 delas na fase de planejamento e 1 na fase de monitoração e controle. As atividades são: planejar o gerenciamento do cronograma, definição de atividades, sequenciar atividades, estimar recursos das atividades, estimar duração das atividades e desenvolvimento do cronograma. As descrição das atividades serão descritas abaixo:  
 
 ## 2.1 Planejar o gerenciamento do cronograma  
-É a parte do processo que são explicitadas as documentaçoões que serviram de entrada para o planejamento, execução e controle do cronograma do projeto.Além de ocorrerem reuniões para decisões coletivas.
+É a parte do processo que são explicitadas as documentaçoões que serviram de entrada para o planejamento, execução e controle do cronograma do projeto, além de ocorrerem reuniões para decisões coletivas.
 
 ## 2.2  Definição das Atividades  
-Consiste em pensar e documentar todas as atividades que serão realizadas no decorrer do projeto, tanto para o time de desenvolvimento quanto para o time de gerência. Todos os integrantes do grupo tem que estar ciente e de acordo com as atividades.  
+Consiste em pensar e documentar todas as atividades que serão realizadas no decorrer do projeto, tanto para o time de desenvolvimento quanto para o time de gerência. Todos os integrantes do grupo têm que estar ciente e de acordo com as atividades.  
     
 ## 2.3  Sequenciar das Atividades  
-Após realizar a definição das atividades, coloca-se em ordem com relação ao tempo e a precedência. As tarefas são colocadas em ordem de execução de acordo com a prioridade.  
+Após realizar a definição das atividades, coloca-se em ordem em relação ao tempo e a precedência. As tarefas são colocadas em ordem de execução de acordo com a prioridade.  
 A respeito do método de diagrama de precedência, existem 4 opções para que as atividades possam ter dependêncas de outras: 
-* **Término para início (TI)**: Uma atividade tem que terminar para que a outra possa s iniciar.  
+* **Término para início (TI)**: Uma atividade tem que terminar para que a outra possa iniciar.  
 ![Imagem de término de atividade para início de outra](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/ti.png )  (Diogo Macêdo)
 * **Término para Término (TT)**:  Uma atividade tem que terminar para que a outra possa terminar.  
 ![Término de uma atividade para que otura possa ser terminada](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/tt.png)  (Diogo Macêdo)
@@ -54,34 +54,33 @@ A respeito do método de diagrama de precedência, existem 4 opções para que a
 ![Início de uma atividade para que otura possa ser iniciada](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/it.png) (Diogo Macêdo)
   
 ## 2.4  Estimar recursos das Atividades  
-O time de gerência estipula as quais serão as pessoas que se envolverão com cada atividade e os deixa ciente de onde eles estarão alocados para que haja o planejamento das atividades no decorrer da semana.
+O time de gerência estipula quais serão as pessoas que se envolverão com cada atividade e os deixa ciente de onde eles estarão alocados para que haja o planejamento das atividades no decorrer da semana.
   
-## 2.5  Estimar duração da Atividade  
-O time de gerência estima o tempo ideal, otimista e o pessimista para a realização de cada atividade para planejar onde haverá paralelismos de execução de atividades e qual o tempo e recurso que estará disponível caso ocorram imprevistos.   
+## 2.5  Estimar duração das Atividades  
+O time de gerência estima o tempo ideal, otimista e o pessimista para a realização de cada atividade para planejar onde haverá paralelismos de execução de atividades e qual o tempo e recurso que estarão disponíveis caso ocorram imprevistos.   
 Existem 3 meios de estimar as durações das atividades:  
 * **Estimativa análiga (Top-Down)**: Utiliza como insumo atividades de projetos anteriores, porém além de ter uma imprecisão grande, é necessário que projetos anteriores sejam muito parecidos.
 * **Estimativa paramétrica**: Utiliza-se de padrões de projetos anteriores e por isso necessita-se de histórias confiáveis e com parâmetros que sejam escaláveis caso o tamanho de projeto não se aplique. 
-* **Estimativa de três pontos (Pert)**: É utilizada quando existe a incerteza ou riscos envolvidos na estimativa, por isso estima-se tempos otimistas, pessimistas e ideais para definir uma faixa aproximada de duração. (Diogo Macêdo).  
+* **Estimativa de três pontos (Pert)**: É utilizada quando existe a incerteza ou riscos envolvidos na estimativa, por isso estima-se tempos otimistas, pessimistas e ideais para definir uma faixa aproximada de duração (Diogo Macêdo).  
 Além disso são definidos níveis de intervalos de segurança através do desvio padrão. 
 * **P**: Pessimista  
 * **O**: Otimista  
 * **Desvio Padrão** = (P - O) / 6
   
 ## 2.6  Desenvolvimento do Cronograma  
-A realização de todas as atividades citadas determinam a formação do cronograma, após esse planejamento a equipe deve gerenciar o cronograma para que o mesmo seja cumprido e alterações sejam realizadas sempre que as atividades se alterarem.  
-O primeiro passo é escolher uma ferramenta para gerenciar o cronogramar, pois ele será alterado muitas vezes e acaba sendo difícil controlar tudo de forma manual.  
-
+A realização de todas as atividades citadas determinam a formação do cronograma. Após esse planejamento, a equipe deve gerenciar o cronograma para que o mesmo seja cumprido e alterações sejam realizadas sempre que as atividades se alterarem.  
+O primeiro passo é escolher uma ferramenta para gerenciar o cronograma, pois ele será alterado muitas vezes e acaba sendo difícil controlar tudo de forma manual.  
   
 ### 2.6.1  Principais Marcos   
-Este tópico relata quais são on pontos importantes de um projeto, para que a equipe se atente às datas de entrega.
+Este tópico relata quais são os pontos importantes de um projeto, para que a equipe se atente às datas de entrega.
   
 ### 2.6.2  Linha de Base    
 Este tópico define quais são as versões em que o projeto está estável e pode ser tomado como base para o início de desenvolvimento de novas funcionalidades.
 
 ## 2.7  Controlar o Cronograma    
-Esta atividade é realizada na parte de monitoramento e controle e não na fase de planejamento, como as atividades listadas anteriormente. Nesta etapa acontecerá o acompanhamento das atividades para que ocorra as modificações no cronograma quando necessário e o gerenciamento das mudanças nas linhas de base para que tudo ocorra de acordo com o planejado.
+Esta atividade é realizada na parte de monitoramento e controle e não na fase de planejamento, como as atividades listadas anteriormente. Nesta etapa acontecerá o acompanhamento das atividades para que ocorram as modificações no cronograma quando necessário e o gerenciamento das mudanças nas linhas de base para que tudo ocorra de acordo com o planejado.
 
-  
+
 ### 2.7.1  Avanço Físico
  As atividades do cronograma poderão ser classificadas de acordo com o nível de evolução:   
 
