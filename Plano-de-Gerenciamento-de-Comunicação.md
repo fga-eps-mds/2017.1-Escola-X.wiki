@@ -22,6 +22,10 @@ Este plano tem como principal objetivo especificar as ferramentas e as estratég
 <img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/hangoutslogo.png"  width="50">| _Google Hangouts_ | Meio de comunicação de reuniões não presenciais principal             | 
 <img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/skypelogo.png"  width="50">| _Skype_           | Meio de comunicação de reuniões não presenciais secundário            | 
 <img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/github.png"  width="50">| _GitHub_          | Versionamento do código e apresentação da Wiki                        | 
+<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/slacklogo.png"  width="50">| _Slack_        | Meio de comunicação utilizada na segunda fase do projeto por conta de suas funcionalidades que ajudam e agregam a aquipe  
+
+
+
 
 # 3. Estratégias de Comunicação
 ## 3.1. Comunicação Interna
