@@ -1,4 +1,5 @@
-**Histórico de Versão**   
+**Histórico de Versão**    
+[aqui ](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo#22--defini%C3%A7%C3%A3o-das-atividades) 
 
 | Data   | Versão | Descrição da alteração           | Autor         | 
 |--------|--------|----------------------------------|---------------|
