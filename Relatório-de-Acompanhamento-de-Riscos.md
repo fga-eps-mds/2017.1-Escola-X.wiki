@@ -53,6 +53,16 @@ Monitores com conhecimento da tecnologia escolhida
 TREINAMENTOOS ????????
 Metodologia da disciplina (auxilia no amadurecimento pra fase2)
 Aprender Linguagem nova
+Escopo mal definido, requisitos (?!)
+Falha no planejamento ou baixa produtividade da equipe ou desmotivação dos integrantes
+Falta de recursos -Não confeccionar os QRCodes ??
+Baixa qualidade no desenvolvimento do produto[
+//O plano de qualidade não ser seguido
+Atraso na entrega de funcionalidades
+Não haver imóveis disponíveis para realizar as reuniões semanais
+Atividades requererem mais tempo que o previsto
+Incompatibilidade de horários para reuniões
+Alta produtividade da equipe ++
 
 # 3. Análise Qualitativa
 
