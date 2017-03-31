@@ -96,7 +96,7 @@ Esta atividade é realizada na parte de monitoramento e controle e não na fase 
  Este tópico define as tarefas que estão atrasadas e serão replanejadas na parte de monitoramento e controle.
   
 # 3. Cronograma   
-O cronograma deverá ser representado para que haja uma visão de em que estado está o desenvolvimento do projeto.
+O cronograma deverá ser representado para que haja uma visão de qual estado está o desenvolvimento do projeto.
   
 # 4. Gráfico do Gantter  
  Deverá ser representado o método de diagrama de precedência para que seja possível entender as dependêcias de cada atividade de acordo com o projeto.
