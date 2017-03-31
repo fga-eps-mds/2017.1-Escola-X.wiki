@@ -89,6 +89,16 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | Muito Alta | Acima de 71% | 5 |
 
 
+| **Impacto** | **Descrição** | **Peso** | 
+| :---: | --- | --- | 
+| Muito Baixo | Impacto não significativo ao projeto | 1 |
+| Baixo | Impacto de pouca influência no projeto | 2 |
+| Moderado | Impacto notável com poucas consequências | 3 |
+| Alto | Impacto crítico, compromete o andamento do projeto | 4
+| Muito Alto | Impacto extremo, impossibilita a continuação do projeto | 5 |
+
+
+
 ## 3.2. Avaliação de qualidade dos dados sobre riscos
 
 ## 3.3. Estrutura Analítica dos Riscos - EAR
