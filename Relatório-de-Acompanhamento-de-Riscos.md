@@ -120,6 +120,16 @@ Todos os riscos fazem referência aos riscos do projeto que envolvem todo o cicl
 | **Controle** | Inclui os riscos que envolvem o controle e monitoramento da equipe durante o projeto e seus respectivos planos de resposta. | 
 | **Comunicação** | Inclui os riscos decorrentes da falha ou sucesso da comunicação.  | 
 
+## ~~ Registro dos riscos
+
+| **Identificador** | **Risco** | **Causando o impacto** | **Levando ao efeito** |
+| :---: | :---: | :---: | --- |
+| R01 | Menor que 20%  | 1 | |
+| R02 | De 21% a 40% | 2 | |
+| R03 | De 41% a 60% | 3 | |
+| R04 | De 61% a 80% | 4 | | 
+| R05 | Acima de 81% | 5 | | 
+
 ## 3.2 Matriz de probabilidade e impacto
 
 ### 3.2.1 Matriz de probabilidade
