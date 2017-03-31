@@ -5,7 +5,7 @@
 | 31/03/17|   1.0  |  Criação do relatório de administração de tempo|Leonardo Arthur|
  
 # **Sumário**   
-1. [Objetivo]()  
+1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo/_edit#1-objetivo)  
 2. [Processo de gerenciamento de tempo]()  
   * 2.1 [Planejar o gerenciamento do cronograma]()  
   * 2.2 [Definição das atividades]()  
@@ -19,10 +19,7 @@
        * 2.7.1 [Avanço físico]()
        * 2.7.2 [Tarefas atrasadas]()    
 3. [Cronograma]()
-4. [Gráfico do gantter]()
-5. [Referências]()    
-
-  
+4. [Gráfico do gantter]()  
 
 # 1. Objetivo    
 Descrever o planejamento das atividades, recursos e tempo que a equipe de gerência elaborou para pode alcançar a máxima produtividade dos integrantes. 
@@ -100,8 +97,7 @@ Abaixo segue a imagem do cronograma expandido completamente
 O cronograma já foi atualizado diversas vezes e ainda será atualizado, porém no momento a versão estável é a 1.0. Abaixo está apresentado a imagem do cronograma com o método de diagrama de precedência.    
 ![Métodos de diagrama de precedência](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/BASELINE%201.0%20Cronograma%20GPP%20%20%20MDS.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/BASELINE%201.0%20Cronograma%20GPP%20%20%20MDS.png)
 
-  
-# 5. Referências  
+ 
   
 
 
