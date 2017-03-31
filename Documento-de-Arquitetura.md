@@ -26,6 +26,9 @@
   5.1. [Visão Geral](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#51-vis%C3%A3o-geral)  
   5.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 ](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)  
+  &nbsp;&nbsp;&nbsp;&nbsp;5.2.1 [Controller](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#521-controller)   
+  &nbsp;&nbsp;&nbsp;&nbsp;5.2.2 [Model](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#522-model)  
+  &nbsp;&nbsp;&nbsp;&nbsp;5.2.3 [Pacotes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#523-pacotes)  
 6. [Visão de Implementação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#6-vis%C3%A3o-de-implementa%C3%A7%C3%A3o)      
 7. [Visão de Dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#7-vis%C3%A3o-de-dados)
 8. [Tamanho e Desempenho](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#8-tamanho-e-desempenho)  
@@ -112,7 +115,7 @@ O software por possuir uma base de dados pessoais bastante pertinente dos alunos
 
 # 4. Visão dos Casos de Uso
 
- ![UseCaseDiagram](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/Casos_de_usov3.jpg)
+ ![UseCaseDiagram](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/Casos_de_usov5.jpg)
 
 _Diagrama de casos de uso._
 
@@ -157,6 +160,23 @@ A camada de controle é a camada que faz a ligação entre usuário e os dados, 
 
 ## 5.2 Pacotes de design Significativos do Ponto de Vista da Arquitetura
 
+### 5.2.1 Controller
+
+![Controller](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/ControllerDiagramv2.jpg)
+
+_Diagrama de classe da Controller._
+
+### 5.2.2 Model
+
+![Model](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/ModelDiagramv2.jpg)
+
+_Diagrama de classe da Model._
+
+### 5.2.3 Pacotes
+
+![Packages](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/Pacotes.jpg)
+
+_Diagrama de Pacotes._
 
 # 6. Visão de Implementação
 
