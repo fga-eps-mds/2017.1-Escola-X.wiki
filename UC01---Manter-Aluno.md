@@ -31,7 +31,7 @@ Esse fluxo se inicia quando o diretor pretende cadastrar um novo aluno no sistem
 
 1-O diretor seleciona a opção &quot;cadastrar aluno&quot;.[FA01][FA02]
 
-2-Na página de cadastro de aluno são requeridos os campos:matricula, nome, sexo, endereço, telefone.[FE01][FE02][FE03][FE04][FE05]
+2-Na página de cadastro de aluno são requeridos os campos:matricula, nome, sexo, endereço(opcional), telefone, turma, turno, data de nascimento e nome do responsável.[FE01][FE02][FE03][FE04][FE05][FE06][FE07]
 
 3-O diretor preenche os campos.
 
@@ -73,13 +73,21 @@ No passo 3 do fluxo básico o diretor preenche o campo de matrícula de maneira 
 
 No passo 3 do fluxo básico o diretor preenche o campo de nome de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
 
-#### [FE03] Validação de Endereço.
-
-No passo 3 do fluxo básico o diretor preenche o campo de endereço de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
-
-#### [FE04] Validação de Telefone.
+#### [FE03] Validação de Telefone.
 
 No passo 3 do fluxo básico o diretor preenche o campo de telefone de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
+
+#### [FE04] Validação de Turma.
+
+No passo 3 do fluxo básico o diretor preenche o campo de turma de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
+
+#### [FE05] Validação da Data de Nascimento.
+
+No passo 3 do fluxo básico o diretor preenche o campo de data de nascimento de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
+
+#### [FE06] Validação do Nome do Responsável.
+
+No passo 3 do fluxo básico o diretor preenche o campo de nome do responsável de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
 
 # 3. Condições Prévias
 
@@ -105,14 +113,15 @@ Ao final do caso de uso:
 | --- | --- | --- | --- |
 | Matrícula | Inteiro de até \*\*\* caracteres | Sim |   |
 | Senha | String de até 20 caracteres | Sim |    |
-| Nome do aluno | String de até 20 caracteres | Sim |   |
+| Nome do aluno | String de até 64 caracteres | Sim |   |
 | Turma do aluno | String de até 1 caractere | Sim | A, B, C, etc. |
-| Endereço do aluno | String de até 20 caracteres | Sim |   |
+| Turno do aluno | String de até 1 caractere | Sim | M ou V |
+| Endereço do aluno | String de até 20 caracteres | Não |   |
 | Telefone do aluno | String de até 11 caracteres | Sim | 61999999999 |
 | Data de Nascimento do aluno | String de até 10 caracteres | Sim | dd/mm/yyyy |
 | Sexo do aluno | String de até 1 caractere | Sim | M ou F |
 | CPF do responsável | Inteiro de até 11 caracteres | Sim | 77788899920 |
-| Nome do responsável | String de até 20 caracteres | Sim |   |
+| Nome do responsável | String de até 64 caracteres | Sim |   |
 | Endereço do responsável | String de até 20 caracteres | Sim |   |
 | Telefone do responsável | String de até 11 caracteres | Sim | 61999999999 |
 | Sexo do responsável | String de até 1 caractere | Sim | M ou F |
