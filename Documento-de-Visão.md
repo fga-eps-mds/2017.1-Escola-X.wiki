@@ -11,7 +11,7 @@ HISTÓRICO DE VERSÂO
 | 19/03/2017 | 0.5 | Feitas seções 2.3 à 6.1. | Matheus Batista, Igor Araújo, Guilherme Willer, Vinícius Oliveira, Filipe Barcelos, Emanoel Belchior e André de Sousa |
 | 20/03/2017 | 1.0 | Liberação baseline. | Matheus Batista, Igor Araújo, Guilherme Willer, Vinícius Oliveira, Filipe Barcelos e André de Sousa |
 | 21/03/2017 | 1.1 | Adicionada nova seção 3.5.4 e correções na estrutura do documento. |   Matheus Batista, Emanoel Belchior, Igor Araújo, Guilherme Willer, Vinícius Oliveira, André de Sousa e Filipe Barcelos |  
-| Leonardo Arthur e Matheus |  1.2  | Revisão do documento de visão |
+|01/04/2017  |  1.2  | Revisão do documento de visão | Leonardo Arthur e Matheus |
 
 
 ***
