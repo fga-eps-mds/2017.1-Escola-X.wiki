@@ -23,7 +23,7 @@ Diretor, aluno, responsável ou professor.
 # 2. Fluxo de Eventos
 
 ## 2.1 Fluxo Básico
-1. O usuário digita seu nome e digita seu login e senha e então aperta o botão de login. 
+1. O usuário digita seu login e senha e então aperta o botão de login. 
 2. O sistema valida essas informações no banco de dados. 
 3. O sistema redireciona o usuário à página inicial pós login. 
 4. Fim de caso de uso. 
