@@ -1,6 +1,6 @@
 # Sumário
-1. [Protótipo de Baixa Fidelidade]()
-2. [Protótipo de Alta Fidelidade]()
+1. [Protótipo de Baixa Fidelidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Prot%C3%B3tipos#1-prot%C3%B3tipo-de-baixa-fidelidade)
+2. [Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Prot%C3%B3tipos#2-prot%C3%B3tipo-de-alta-fidelidade)
 
 # 1. Protótipo de Baixa Fidelidade
 
