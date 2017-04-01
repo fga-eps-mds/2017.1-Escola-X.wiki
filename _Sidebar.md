@@ -47,4 +47,4 @@
 * [[Relatório de Execução dos Testes]]
 * [Especificação dos Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Teste)
 * [[Especificação Suplementar]]
-* [Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade)
+* [Protótipos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade)
