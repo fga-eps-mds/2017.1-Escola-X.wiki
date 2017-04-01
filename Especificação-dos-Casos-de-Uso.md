@@ -7,6 +7,7 @@
 | 28/03/2017 | 0.3 | Preenchimento seções 4 e 5 de ambos casos de uso | Matheus Batista, Igor Araújo, Guilherme Willer |
 | 28/03/2017 | 0.4 | Preenchimento seção 2 de ambos casos de uso | Filipe Barcelos |
 | 30/03/2017 | 1.0 | Liberação baseline na wiki | André de Sousa |
+| 01/04/2017 | 1.1 | Revisão | Naiara Andrade |
 
 
 
