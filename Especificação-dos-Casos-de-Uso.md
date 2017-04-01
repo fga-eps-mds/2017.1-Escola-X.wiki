@@ -5,7 +5,7 @@
 | 24/03/2017 | 0.1 | Criação do documento e template. | André de Sousa |
 | 27/03/2017 | 0.2 | Preenchimento seções 1.1, 1.2, 2.1, 2.2 de ambos casos de uso | Matheus Batista, Igor Araújo, Guilherme Willer, Vinícius Oliveira, Filipe Barcelos, André de Sousa |
 | 28/03/2017 | 0.3 | Preenchimento seções 4 e 5 de ambos casos de uso | Matheus Batista, Igor Araújo, Guilherme Willer |
-| 28/03/2017 | 0.4 | Preenchimento seção 2 de ambos casos de uso | Felipe Barcelos |
+| 28/03/2017 | 0.4 | Preenchimento seção 2 de ambos casos de uso | Filipe Barcelos |
 | 30/03/2017 | 1.0 | Liberação baseline na wiki | André de Sousa |
 
 
