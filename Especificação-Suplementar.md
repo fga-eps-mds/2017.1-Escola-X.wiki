@@ -13,57 +13,32 @@ HISTÓRICO DE REVISÃO
 
 # Sumário
 
-1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#1-introdu%C3%A7%C3%A3o)
-
-  1.1 [Finalidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#11-finalidade)
-
-  1.2 [Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#12-escopo)
-
-  1.3 [Definições, Acrônimos e Abreviações](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)
-
-  1.4 [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#14-refer%C3%AAncias)
-
-  1.5 [Visão Geral](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#15-vis%C3%A3o-geral)
-
-2. [Usabilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#2-usabilidade)
-
-  2.1 [Entrada dos alunos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#21-entrada-dos-alunos)
-
-  2.2 [Facilidade de uso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#22-facilidade-de-uso)
-
-  2.3 [Relevância de usabilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#22-facilidade-de-uso)
-
-  2.4 [Eficácia](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#24-efic%C3%A1cia)
-
-3. [Confiabilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#3-confiabilidade)
-
-  3.1 [Garantia de funcionamento em tempo integral](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#31-garantia-de-funcionamento-em-tempo-integral)
-
-  3.2 [Garantia de armazenamento de dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#32-garantia-de-armazenamento-de-dados)
-
-  3.3 [Garantia de segurança no armazenamento de dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#33-garantia-de-seguran%C3%A7a-no-armazenamento-de-dados)
-
-  3.4 [Garantia de segurança nos dados informados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#34-garantia-de-seguran%C3%A7a-nos-dados-informados)
-
-4. [Suportabilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#4-suportabilidade)
-
-  4.1 [Suportabilidade para Chrome](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#4-suportabilidade)
-
-5. [Restrições de Design](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#5-restri%C3%A7%C3%B5es-de-design)
-
-  5.1 [Interface Responsiva](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#51-interface-responsiva)
-
-6. [Componentes Comprados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#6-componentes-comprados)
-
-7. [Interfaces](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7-interfaces)
-
-  7.1 [Interfaces de Usuário](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#71-interfaces-de-usu%C3%A1rio)
-
-  7.2 [Interfaces de Hardware](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#72-interfaces-de-hardware)
-
-  7.3 [Interfaces de Software](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#73-interfaces-de-software)
-
-8. [Observações Legais, de Direitos Autorais etc](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#8-observa%C3%A7%C3%B5es-legais-de-direitos-autorais-etc)
+1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#1-introdu%C3%A7%C3%A3o)  
+  1.1. [Finalidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#11-finalidade)  
+  1.2. [Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#12-escopo)  
+  1.3. [Definições, Acrônimos e Abreviações](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#13-defini%C3%A7%C3%B5es-acr%C3%B4nimos-e-abrevia%C3%A7%C3%B5es)  
+  1.4. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#14-refer%C3%AAncias)  
+  1.5. [Visão Geral](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#15-vis%C3%A3o-geral)  
+2. [Usabilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#2-usabilidade)  
+  2.1. [Entrada dos alunos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#21-entrada-dos-alunos)  
+  2.2. [Facilidade de uso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#22-facilidade-de-uso)  
+  2.3. [Relevância de usabilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#22-facilidade-de-uso)  
+  2.4. [Eficácia](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#24-efic%C3%A1cia)  
+3. [Confiabilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#3-confiabilidade)  
+  3.1. [Garantia de funcionamento em tempo integral](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#31-garantia-de-funcionamento-em-tempo-integral)  
+  3.2. [Garantia de armazenamento de dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#32-garantia-de-armazenamento-de-dados)  
+  3.3. [Garantia de segurança no armazenamento de dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#33-garantia-de-seguran%C3%A7a-no-armazenamento-de-dados)  
+  3.4. [Garantia de segurança nos dados informados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#34-garantia-de-seguran%C3%A7a-nos-dados-informados)  
+4. [Suportabilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#4-suportabilidade)  
+  4.1. [Suportabilidade para Chrome](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#4-suportabilidade)  
+5. [Restrições de Design](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#5-restri%C3%A7%C3%B5es-de-design)  
+  5.1. [Interface Responsiva](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#51-interface-responsiva)  
+6. [Componentes Comprados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#6-componentes-comprados)  
+7. [Interfaces](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7-interfaces)  
+  7.1. [Interfaces de Usuário](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#71-interfaces-de-usu%C3%A1rio)  
+  7.2. [Interfaces de Hardware](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#72-interfaces-de-hardware)  
+  7.3. [Interfaces de Software](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#73-interfaces-de-software)  
+8. [Observações Legais, de Direitos Autorais etc](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#8-observa%C3%A7%C3%B5es-legais-de-direitos-autorais-etc)  
 
 ***
 
