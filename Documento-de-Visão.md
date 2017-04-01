@@ -88,20 +88,20 @@ Este documento descreve os detalhes sobre as características do software Escola
 A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades  das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
 ## 2.2 Instrução do problema
-| **O problema seria** | a dificuldade no controle das informações quanto a vida acadêmica dos alunos. |
+| **O problema seria** | a dificuldade no controle das informações quanto à vida acadêmica dos alunos |
 | :--- | :--- |
-| **que afeta** | a diretoria, professores, alunos e responsáveis. |
-| **cujo impacto é** | evasão escolar, falta de controle dos responsáveis e da direção. |
+| **que afeta** | a diretoria, professores, alunos e responsáveis |
+| **cujo impacto é** | evasão escolar, falta de controle dos responsáveis e da direção |
 | **e uma boa solução seria** | um controle informatizado da vida acadêmica dos alunos com maior integração dos responsáveis. |
 
 ## 2.3 Instrução de posição do produto
 
-| **Para** | Corpo docente e responsáveis. |
+| **Para** | o corpo docente e responsáveis |
 | :--- | :--- |
-| **que** | necessitam de uma ferramenta para o controle da vida acadêmica dos alunos. |
-| **o** | Escola X é uma aplicação web. |
-| **que** | faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção. |
-| **diferente do** | método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos. |
+| **que** | necessitam de uma ferramenta para o controle da vida acadêmica dos alunos |
+| **o** | *Escola X* é uma aplicação web |
+| **que** | faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção |
+| **diferente do** | método tradicional feito manualmente e do aplicativo *Acadêmico Total Pais e Filhos* |
 | **nosso produto** | é um alternativa gratuita e funcional para o problema existente. |
 
 # 3. Descrições da parte interessada e do usuário
@@ -109,7 +109,7 @@ Para fornecer produtos e serviços que atendam às necessidades das partes inter
 Esta seção fornece um perfil das partes interessadas e usuários que estão envolvidos no projeto. Esta seção também identifica os principais problemas que as partes interessadas e os usuários consideram que a solução proposta deva tratar. Esta seção não descreve as solicitações ou requisitos específicos; um artefato separado de solicitações da parte interessada captura esses itens. A descrição do principal problema fornece o plano de fundo e a justificação para os requisitos.
 
 ## 3.1 Demográficos de mercado
-Atualmente no DF, as instituições de ensino sofrem com a criminalidade e a evasão escolar, e o método usado por essas escolas é obsoleto e arcaico, não se adaptando às novas forma de comunicação e integração. Apenas no DF, são mais de 667 escolas públicas que podem utilizar o nosso produto, e obter um real impacto na vida dos estudantes e responsáveis, que atualmente clamam por uma escola mais integrada e segura, de modo que nosso sistema ficará em destaque por seguir as regras de código aberto, e será disponibilizado para todas as escolas que desejarem usá-lo.    
+Atualmente no DF, as instituições de ensino sofrem com a criminalidade e a evasão escolar, e o método usado por essas escolas é obsoleto e arcaico, não se adaptando às novas forma de comunicação e integração. Apenas no DF, são mais de 667 escolas públicas que podem utilizar o nosso produto, e obter um real impacto na vida dos estudantes e responsáveis, que atualmente clamam por uma escola mais integrada e segura, de modo que nosso sistema ficará em destaque por ser de código aberto, e será disponibilizado para todas as escolas que desejarem usá-lo.    
 
 ## 3.2 Resumo da parte interessada
 
@@ -124,7 +124,7 @@ Atualmente no DF, as instituições de ensino sofrem com a criminalidade e a eva
 
 | **Nome** | **Descrição** |
 | :--- | :--- |
-| Aluno | utilizará o _software_ para validação de entrada e saída. |
+| Aluno | Utilizará o _software_ para validação de entrada e saída. |
 | Responsáveis | Serão notificados sobre a frequência dos alunos e comunicados em geral da direção. |
 | Diretoria | Poderá comunicar os responsáveis sobre alterações na entrada/saída, advertências, suspensões e boletim dos alunos. |
 
@@ -143,7 +143,7 @@ O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o
 | **Responsabilidades** | Estabelecer prazos e metas, organizar a equipe de desenvolvimento e completar os objetivos propostos. |
 | **Critérios de Sucesso** | Manter a equipe focada no projeto, contribuir com a evolução profissional da equipe de desenvolvimento, estabelecer um processo de desenvolvimento de _software_ bem definido e entregar o produto dentro do prazo, custo e nível de qualidade. |
 | **Envolvimento** | Alto. |
-| **Comentários/Problemas** |   |
+| **Comentários/Problemas** |  - |
 
 ### 3.5.2 Equipe de Desenvolvimento
 
@@ -165,18 +165,18 @@ O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o
 | **Responsabilidades** | Fornecer as informações dos alunos matriculados na instituição. |
 | **Critérios de sucesso** | Diminuir a evasão escolar, gerir e informar os responsáveis sobre a vida acadêmica dos alunos. |
 | **Envolvimento** | Alto |
-| **Comentários/Problemas** |   |
+| **Comentários/Problemas** | - |
 
 ### 3.5.4 Equipe de avaliação e suporte
 
-| **Representantes** | Dra. Carla Rocha <br> Pedro Ivo de Andrade <br> Daniel Henrique |
+| **Representantes** | Dra. Carla Rocha <br>  Coaches de GPP <br> Coaches de MDS |
 | :--- | :--- |
 | **Descrição** | Equipe de avaliação e direcionamento das equipes de gestão e desenvolvimento. |
 | **Tipo** | Professor e _Coaches_ das disciplinas. |
 | **Responsabilidades** | Guiar os alunos durante o semestre quanto aos assuntos relacionados à disciplina de Métodos de Desenvolvimento de Software e referidos projetos. |
 | **Critérios de sucesso** | A entrega do projeto e sua referente documentação de forma completa e correta para o cliente. |
-| **Envolvimento** | Alto. |
-| **Comentários/Problemas** |   |
+| **Envolvimento** | Médio. |
+| **Comentários/Problemas** | - |
 
 ## 3.6 Perfis dos usuários
 
@@ -189,7 +189,7 @@ O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o
 | **Responsabilidades** | Fornecer as informações dos alunos matriculados na instituição. |
 | **Critérios de sucesso** | Diminuir a evasão escolar, gerir e informar os responsáveis sobre a vida acadêmica dos alunos. |
 | **Envolvimento** | Alto. |
-| **Comentário/Problemas** |   |
+| **Comentário/Problemas** |  - |
 
 ### 3.6.2 Alunos
 
@@ -200,7 +200,7 @@ O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o
 | **Responsabilidades** | Utilizar a carteirinha da escola para validar sua entrada/saída |
 | **Critérios de sucesso** | Manter o sistema de frequência funcionando sem maiores dificuldades |
 | **Envolvimento** | Baixo |
-| **Comentário/Problemas** | Por não ser uma obrigatoriedade, alguns alunos podem não usar o _software_ e diminuir a adesão do sistema. |
+| **Comentário/Problemas** | Por não ser uma obrigatoriedade, alguns alunos podem não usar o _software_ e diminuir a adesão do sistema. | 
 
 ### 3.6.3 Responsáveis
 
@@ -241,8 +241,8 @@ O sistema irá oferecer uma maneira informatizada e eficiente de controlar a ent
 | **Benefício para o Cliente** | **Recursos de suporte** |
 | --- | --- |
 | Possuir um controle da entrada/saída dos alunos. | A entrada/saída serão verificadas pelo Leitor Físico Solaris MS 7820(MK 7820) após a apresentação da carteirinha pelo aluno. |
-| Mantém os responsáveis sempre informados sobre os horários de entrada e saída dos estudantes na escola. | Envio de SMS para o(s) responsável(is) após o aluno utilizar a carteirinha na leitora de código de barras durante a entrada e saída na escola. |
-| Obtenção de informações referentes às atividades acadêmicas dos alunos, como: número de faltas, advertências, suspensões e boletim. | Uma aplicação WEB onde alunos e responsáveis podem se registrar e obter todo um histórico acadêmico dos estudantes. |
+| Manter os responsáveis sempre informados sobre os horários de entrada e saída dos estudantes na escola. | Envio de SMS para o(s) responsável(is) após o aluno utilizar a carteirinha na leitora de código de barras durante a entrada e saída na escola. |
+| Obter informações referentes às atividades acadêmicas dos alunos, como: número de faltas, advertências, suspensões e boletim. | Uma aplicação WEB onde alunos e responsáveis podem se registrar e obter todo um histórico acadêmico dos estudantes. |
 
 # 5. Recursos do produto
 
