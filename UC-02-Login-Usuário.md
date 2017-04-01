@@ -31,7 +31,7 @@ Diretor, aluno, responsável ou professor.
 ## 2.2 Fluxos Alternativos 
 
 ### 2.2.1 &lt; Falha no login&gt;  
-1. O usuário digita e digita seu login e senha e então aperta o botão de login. 
+1. O usuário digita seu login e senha e então aperta o botão de login. 
 2. O sistema não valida essas informações no banco de dados. 
 3. O sistema redireciona o usuário à página inicial de login com uma mensagem de erro. 
 4. Fim de caso de uso.  
