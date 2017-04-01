@@ -1,17 +1,17 @@
 # Sumário
 
-1.[UC01 - Manter Aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#1-uc01---manter-aluno)         
-  1.1[Breve Descrição](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#11-breve-descri%C3%A7%C3%A3o)  
-  1.2[Ator principal](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#12-ator-principal)   
-2.[Fluxo de Eventos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#2-fluxo-de-eventos)  
-  2.1[Fluxo Básico](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#21-fluxo-b%C3%A1sico)  
-  2.2[Fluxos Alternativos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#22-fluxos-alternativos)  
-  2.3[Fluxo de Exceção](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#23-fluxo-de-exce%C3%A7%C3%A3o)  
-3.[Condições Prévias](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#3-condi%C3%A7%C3%B5es-pr%C3%A9vias)  
-  3.1[Logar](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#31-logar)  
-4.[Condições Posteriores](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#4-condi%C3%A7%C3%B5es-posteriores)  
-5.[Regras de Negócio](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#5-regras-de-neg%C3%B3cio)  
-  5.1[Criar aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#51-criar-aluno)
+1. [UC01 - Manter Aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#1-uc01---manter-aluno)          
+  1.1. [Breve Descrição](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#11-breve-descri%C3%A7%C3%A3o)  
+  1.2. [Ator principal](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#12-ator-principal)   
+2. [Fluxo de Eventos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#2-fluxo-de-eventos)  
+  2.1. [Fluxo Básico](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#21-fluxo-b%C3%A1sico)  
+  2.2. [Fluxos Alternativos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#22-fluxos-alternativos)  
+  2.3. [Fluxo de Exceção](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#23-fluxo-de-exce%C3%A7%C3%A3o)  
+3. [Condições Prévias](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#3-condi%C3%A7%C3%B5es-pr%C3%A9vias)  
+  3.1. [Logar](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#31-logar)  
+4. [Condições Posteriores](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#4-condi%C3%A7%C3%B5es-posteriores)  
+5. [Regras de Negócio](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#5-regras-de-neg%C3%B3cio)  
+  5.1. [Criar aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#51-criar-aluno)
 
 # 1. UC01 - Manter Aluno
 
