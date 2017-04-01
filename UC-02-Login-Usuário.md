@@ -41,7 +41,8 @@ Diretor, aluno, responsável ou professor.
 ## 3.1 Não estar logado  
 O usuário não pode estar logado em uma sessão no sistema. 
 
-# 4. Condições Posteriores  Após o login o usuário deverá ser redirecionado para a página de gerenciamento de alunos.  
+# 4. Condições Posteriores  
+Após o login o usuário deverá ser redirecionado para a página de gerenciamento de alunos.  
 
 # 5. Regras de Negócio 
 
