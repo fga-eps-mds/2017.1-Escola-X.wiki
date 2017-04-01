@@ -3,12 +3,12 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
 | 21/03/2017 | 0.1 | Criação do documento de acordo com o template do modelo RUP. | André de Sousa |
-| 22/03/2017 | 0.2 | seção 1 | André de Sousa |
-| 23/03/2017 | 0.3 | início da secção 2 e secção 3 | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
-| 23/03/2017 | 0.4 | seções 2, 3, 4, 5, 11 | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
-| 24/03/2017 | 0.5 | reestruturação documento, revisão e alteração das seções 4, 5, 8 | André de Sousa, Filipe Coelho, Guilherme willer, Igor Araujo, Matheus Batista |
-| 27/03/2017 | 0.6 | reestruturação e correções na seção 1.5 | André de Sousa |
-| 30/03/2017 | 1.0 | liberação baseline | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
+| 22/03/2017 | 0.2 | Seção 1 | André de Sousa |
+| 23/03/2017 | 0.3 | Início da secção 2 e secção 3 | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
+| 23/03/2017 | 0.4 | Seções 2, 3, 4, 5, 11 | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
+| 24/03/2017 | 0.5 | Reestruturação documento, revisão e alteração das seções 4, 5, 8 | André de Sousa, Filipe Coelho, Guilherme willer, Igor Araujo, Matheus Batista |
+| 27/03/2017 | 0.6 | Reestruturação e correções na seção 1.5 | André de Sousa |
+| 30/03/2017 | 1.0 | Liberação baseline | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
 
 # Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#1introdu%C3%A7%C3%A3o)   
@@ -22,18 +22,15 @@
 4. [Visão dos Casos de Uso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#4-vis%C3%A3o-dos-casos-de-uso)     
   4.1. [Atores de Caso de Uso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#41-atores-de-casos-de-uso)   
   4.2. [Descrições de Casos de Uso](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#42-descri%C3%A7%C3%B5es-de-casos-de-uso)       
-5. [Visão Lógica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#5-vis%C3%A3o-l%C3%B3gica)     
-  5.1. [Visão Geral](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#51-vis%C3%A3o-geral)  
-  5.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+5. [Visão Lógica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#5-vis%C3%A3o-l%C3%B3gica)       
+  5.1. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 ](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)    
-  &nbsp;&nbsp;&nbsp;&nbsp;5.2.1. [Controller](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#521-controller)   
-  &nbsp;&nbsp;&nbsp;&nbsp;5.2.2. [Model](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#522-model)  
-  &nbsp;&nbsp;&nbsp;&nbsp;5.2.3. [Pacotes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#523-pacotes)  
+  &nbsp;&nbsp;&nbsp;&nbsp;5.1.1. [Controller](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#521-controller)   
+  &nbsp;&nbsp;&nbsp;&nbsp;5.1.2. [Model](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#522-model)  
+  &nbsp;&nbsp;&nbsp;&nbsp;5.1.3. [Pacotes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#523-pacotes)  
 6. [Visão de Implementação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#6-vis%C3%A3o-de-implementa%C3%A7%C3%A3o)      
 7. [Visão de Dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#7-vis%C3%A3o-de-dados)
-8. [Tamanho e Desempenho](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#8-tamanho-e-desempenho)  
-9. [Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#9-qualidade) 
-
+8. [Tamanho e Desempenho](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#8-tamanho-e-desempenho)
 ***
 
 
@@ -84,8 +81,13 @@ Este documento descreve os detalhes sobre as características arquiteturais do s
 
 # 2. Representação da Arquitetura
 
-A arquitetura do projeto será do padrão MVC de implementação de interface de usuário. O padrão MVC divide uma aplicação de software em três partes principais: a Model, a View e a Controller.
-A Model é a camada que manipula os dados da aplicação, sendo responsável por ler, escrever e torná-los válidos. Já a Controller é responsável por receber e manipular as requisições do usuário quanto à aplicação controlando qual model e view serão utilizadas. Por fim, a View é a camada que interage com o usuário exibindo informações por meio de HTML ou XML. 
+O projeto Escola X utilizará a arquitetura MVC, que organiza o sistema em três partes distintas: Modelo, controle e visão.
+
+A camada de modelo é o lugar onde os dados são estruturados, consultados e validados. Ela se conecta diretamente com a camada de controle pois a camada de controle que, através do input da camada de visão, irá definir quais dados serão consultados para que a camada de modelo faça conexão com a base de dados, e retorne sua resposta baseando-se nos dados analisados ou alterados. Um exemplo de classe da camada de modelo é a verificação de login, pois é uma ação requisitada por um ator que passa pela camada de visão, controle e, por fim, chega na camada de modelo para ser validada ou não.
+
+A camada de visão é a responsável por todas as interações com o usuário e também fará contato com a camada de controle para definir quais informações serão mostradas para o usuário. As principais funções da camada de visão são mostrar a interface gráfica para os usuários e fazer a comunicação com a camada de controle. Um exemplo de classe é notificação de responsáveis via SMS.
+
+A camada de controle é a camada que faz a ligação entre usuário e os dados, tendo vital importância dentro da arquitetura de nosso sistema. Os principais métodos que serão implementados estão na camada de controle. Para que essa camada execute os métodos ela recebe os comandos passados pelo usuário através da camada de visão e manipula os dados recebidos da camada de modelo.
 
 ![MVC](http://abap101.com/wp-content/uploads/2011/08/mvc.png)
  
@@ -138,41 +140,30 @@ _Diagrama de casos de uso._
 | **UC04 - Manter Responsáveis** | Criar, alterar ou deletar um responsável de um aluno. |
 | **UC05 - Consultar aluno** | Fazer a busca pelo o histórico de um aluno. |
 | **UC06 - Visualizar número de faltas** | Acessar o número de faltas de um determinado aluno. |
-| **UC07 - Visualizar Boletim** | Acessar ao boletim de um determinado aluno. |
-| **UC08 - Visualizar advertências/**** suspensões** | Acessar o número de advertências/suspensões de um determinado aluno. |
+| **UC07 - Visualizar Boletim** | Acessar o boletim de um determinado aluno. |
+| **UC08 - Visualizar advertências/suspensões** | Acessar o número de advertências/suspensões de um determinado aluno. |
 | **UC09 - Dar nota** | Adicionar notas dos alunos. |
-| **UC10 - Registrar entrada/saída** | Registra a hora de entrada ou saída do aluno. |
+| **UC10 - Registrar entrada/saída** | Registrar a hora de entrada ou saída do aluno. |
 | **UC11 - Notificar os Responsáveis** | Mandar SMS para os responsáveis após entrada/saída do aluno. |
 | **UC12 - Manter corpo docente** | Criar, alterar ou deletar um membro do corpo docente. |
 
 # 5. Visão Lógica
 
-## 5.1 Visão Geral
+## 5.1 Pacotes de design Significativos do Ponto de Vista da Arquitetura
 
-O projeto Escola X utilizará a arquitetura MVC, que organiza o sistema em três partes distintas: Modelo, controle e visão.
-
-A camada de modelo é o lugar onde os dados são estruturados, consultados e validados. Ela se conecta diretamente com a camada de controle pois a camada de controle que, através do input da camada de visão, irá definir quais dados serão consultados para que a camada de modelo faça conexão com a base de dados, e retorne sua resposta baseando-se nos dados analisados ou alterados. Um exemplo de classe da camada de modelo é a verificação de login, pois é uma ação requisitada por um ator que passa pela camada de visão, controle e, por fim, chega na camada de modelo para ser validada ou não.
-
-A camada de visão é a responsável por todas as interações com o usuário e também fará contato com a camada de controle para definir quais informações serão mostradas para o usuário. As principais funções da camada de visão são mostrar a interface gráfica para os usuários e fazer a comunicação com a camada de controle. Um exemplo de classe é notificação de responsáveis via SMS.
-
-A camada de controle é a camada que faz a ligação entre usuário e os dados, tendo vital importância dentro da arquitetura de nosso sistema. Os principais métodos que serão implementados estão na camada de controle. Para que essa camada execute os métodos ela recebe os comandos passados pelo usuário através da camada de visão e manipula os dados recebidos da camada de modelo.
-
-
-## 5.2 Pacotes de design Significativos do Ponto de Vista da Arquitetura
-
-### 5.2.1 Controller
+### 5.1.1 Controller
 
 ![Controller](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/ControllerDiagramv2.jpg)
 
 _Diagrama de classe da Controller._
 
-### 5.2.2 Model
+### 5.1.2 Model
 
 ![Model](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/ModelDiagramv2.jpg)
 
 _Diagrama de classe da Model._
 
-### 5.2.3 Pacotes
+### 5.1.3 Pacotes
 
 ![Packages](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/Pacotes.jpg)
 
@@ -191,8 +182,5 @@ O pacote Controller é responsável por fazer a integração entre o pacote View
 
 # 8. Tamanho e Desempenho
 
-A escola CEM 01 do gama possui quase dois mil alunos, logo a quantidade de dados que devemos processar é extensa, pois todos os dias, dois novos dados são inseridos em um curto período de tempo e os responsáveis são informados cada vez que esse evento ocorre, e assim a saída de dados também será extensa. Seu desempenho será determinado principalmente pelo aparelho que o sistema será usado e pelo navegador.
+A escola CEM 01 do gama possui quase dois mil alunos, logo a quantidade de dados que devemos processar é extensa, pois, todos os dias, dois novos dados são inseridos em um curto período de tempo e os responsáveis são informados cada vez que esse evento ocorre, e assim a saída de dados também será extensa. Seu desempenho será determinado principalmente pelo aparelho que o sistema será usado e pelo navegador.
 
-# 9. Qualidade
-
-A arquitetura MVC padroniza as camadas do software, e isso nos ajuda a ter um real controle sobre os usuários, os dados e à acessibilidade do sistema. Com essa arquitetura implementada a manutenção e o desenvolvimento do software fica mais simples e organizada. Essa arquitetura também define uma camada de controle que aumenta significativamente sua confiabilidade. 
