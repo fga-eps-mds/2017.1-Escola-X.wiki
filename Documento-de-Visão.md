@@ -80,8 +80,10 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 + SMS - Short Message Service.
 + MDS - disciplina Métodos de Desenvolvimento de Software.
 + GPP - disciplina Gestão de Portfólios e Projetos de Software.
-## 1.4 Referências
-Este documento usa das informações disponíveis sobre as unidades escolares, através do portal online do governo acessado pelo seguinte link: http://www.se.df.gov.br/informacoes-da-rede/unidades-escolares.html
+## 1.4 Referências  
++ Informações disponíveis sobre as unidades escolares:http://www.se.df.gov.br/informacoes-da-rede/unidades-escolares.html  
++ Template:https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lnk=hm  
+
 ## 1.5 Visão geral
 Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 # 2. Posição
