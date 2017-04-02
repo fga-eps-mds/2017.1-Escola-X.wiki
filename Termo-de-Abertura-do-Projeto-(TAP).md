@@ -113,8 +113,8 @@ A equipe conta com 12 membros e 2 coaches (todos estudantes de Engenharia de Sof
 |---|:---:|:---:|:---:|:---:|-----------------|
 Membro (Metodologia Tradicional)|   12    |          13          |      5      |      R$ 15,30    |   R$ 11.934,00  |
 Membro (Metodologia Ágil)|       12       |          15          |      10     |      R$ 15,30    |   R$ 27.540,00  |
-Coach         |            2              |          4           |      15     |      R$ 15,30    |   R$ 1.836,00   |
-Custo Estimado|                           |                      |             |                  |   R$ 41.310,00  |
+Coach         |            2              |          4           |      15     |      R$ 15,30    |   R$ 918,00   |
+Custo Estimado|                           |                      |             |                  |   R$ 40.392,00  |
 
 ## 9.2. Equipamentos e Serviços
 
@@ -143,7 +143,7 @@ O custo total é representado pela soma dos custos de Recursos Humanos e o custo
 
  **Custo de Recursos Humanos**| **Custo de Equipamentos e Serviços** | **Custo Total Estimado** |  
 ------------------------------|--------------------------------------|--------------------------|
-R$ 41.310,00                  |              R$ 28.885,67            |       R$ 70.195,67       |
+R$ 40.392,00                  |              R$ 28.885,67            |       R$ 69.277,67       |
 
 # 10. Stakeholders (Partes interessadas)
 
