@@ -7,7 +7,7 @@
 04/04/2017 | 1.2      | Sumário e Referências | Victor
 
 ## Sumário
-1. Objetivo
+1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo#1-objetivo)
 2. Como Deve Ser Feito
 3. Marcadores
 4. Indentação e Espaçamento
