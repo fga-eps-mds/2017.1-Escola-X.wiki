@@ -6,7 +6,7 @@ USAR COMO EXEMPLOS
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-03/04/2017 | 1.0      | Inicio da Folha de estilo | Victor
+03/04/2017 | 1.0      | Inicio da Folha de Estilo | Victor
 
 ## Sumário
 
