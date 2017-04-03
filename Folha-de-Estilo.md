@@ -8,16 +8,16 @@
 
 ## Sumário
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo#1-objetivo)
-2. Como Deve Ser Feito
-3. Marcadores
-4. Indentação e Espaçamento
-5. Sintaxe
-6. Nomenclatura
-7. Comentários
-8. Classes e Métodos
-9. Exceções
-10. Coleções
-11. Referências
+2. [Como Deve Ser Feito](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo#2-como-deve-ser-feito)
+3. [Marcadores](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo#3-marcadores)
+4. [Indentação e Espaçamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo#4-indenta%C3%A7%C3%A3o-e-espa%C3%A7amento)
+5. [Sintaxe](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo#5-sintaxe)
+6. [Nomenclatura](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo#6-nomenclatura)
+7. [Comentários](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo#7-coment%C3%A1rios)
+8. [Classes e Métodos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo#8-classes-e-m%C3%B3dulos)
+9. [Exceções](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo#9-exce%C3%A7%C3%B5es)
+10. [Coleções](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo#10-cole%C3%A7%C3%B5es)
+11. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo#11-refer%C3%AAncias)
 
 ## 1. Objetivo
 
@@ -25,7 +25,7 @@ Este documento tem como objetivo deixar explicito como o software Escola-X deve 
 
 ## 2. Como Deve Ser Feito
 
-A linguagem utilizada neste projeto é o Ruby com o framework Rails. Como uma boa prática de programação todos os métodos, marcadores, variáveis , classes, constantes, **(continuar colocando exemplos)** , devem seguir o idioma padrão da linguagem, neste caso o inglês. 
+A linguagem utilizada neste projeto é o Ruby com o framework Rails. Como uma boa prática de programação todos os métodos, marcadores, variáveis , classes, constantes, exceções, coleções, nomenclatura, sintaxe e os comentários devem seguir o idioma padrão da linguagem, neste caso o inglês. 
 
 ## 3. Marcadores
 
