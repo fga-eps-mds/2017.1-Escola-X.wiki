@@ -109,7 +109,7 @@ O cronograma do projeto se dá início ao semestre letivo das disciplinas de Mé
 
  **Pontos de Controles**     | **Data**          |  **Resumo** 
 -----------------------------|-------------------|-----------
-Release 01                   | 22/04/17 e 23/04/17 | Entrega dos documentos de gerenciamento e entrega parcial do sistema
+Release 01                   | 21/04/17 e 22/04/17 | Entrega dos documentos de gerenciamento e entrega parcial do sistema
 Release 02                   | 26/06/17 a 30/06/17 | Entrega total do sistema
  
 
@@ -132,10 +132,10 @@ A equipe conta com 12 membros e 2 coaches (todos estudantes de Engenharia de Sof
 
 |            | **Quantidade de Pessoas** | **Horas Por Semana** | **Semanas** | Preço Por Pessoa | Custo Final     |
 |---|:---:|:---:|:---:|:---:|-----------------|
-Membro (Metodologia Tradicional)|   12    |          13          |      5      |      R$ 15,30    |   R$ 11.934,00  |
+Membro (Metodologia Tradicional)|   12    |          13          |      6      |      R$ 15,30    |   R$ 14.320,80  |
 Membro (Metodologia Ágil)|       12       |          15          |      10     |      R$ 15,30    |   R$ 27.540,00  |
-Coach         |            2              |          4           |      15     |      R$ 15,30    |   R$ 918,00   |
-Custo Estimado|                           |                      |             |                  |   R$ 40.392,00  |
+Coach         |            2              |          2           |      16     |      R$ 15,30    |   R$ 979,20   |
+Custo Estimado|                           |                      |             |                  |   R$ 42.840,00  |
 
 ## 9.2. Equipamentos e Serviços
 
@@ -172,7 +172,7 @@ O custo total é representado pela soma dos custos de Recursos Humanos e o custo
 
  **Custo de Recursos Humanos**| **Custo de Equipamentos e Serviços** | **Custo Total Estimado** |  
 ------------------------------|--------------------------------------|--------------------------|
-R$ 40.392,00                  |              R$ 28.885,67            |       R$ 69.277,67       |
+R$ 40.392,00                  |              R$ 28.885,67            |       R$ 71.725,67       |
 
 # 10. Stakeholders (Partes interessadas)
 
