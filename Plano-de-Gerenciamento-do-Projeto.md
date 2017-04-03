@@ -25,7 +25,7 @@
 
 # 2. Ciclo de Vida do Projeto
 
-O ciclo de vida do projeto é o conjunto de fases nas que se organiza um projeto desde a sua iniciação até fechamento. Uma fase é um conjunto de atividades do projeto relacionadas entre si e que, geralmente, finaliza com a entrega de um produto parcial ou completo. (http://www.itmplatform.com/br/blog/ciclo-de-vida-do-projeto/)
+Ciclo de vida do projeto é o conjunto de fases que um projeto passa desde seu início até seu término. As fases podem ser desmembradas por objetivos, resultados ou entregas intermediários, marcos específicos no escopo geral do trabalho, ou disponibilidade financeira. As fases são geralmente limitadas pelo tempo, com um início e término ou ponto de controle. Embora todos os projetos tenham um início e um fim definidos, as entregas e atividades específicas conduzidas neste ínterim poderão variar muito de acordo com o projeto. O ciclo de vida oferece uma estrutura básica para o gerenciamento do projeto, independentemente do trabalho específico envolvido. (PMBOK, pg 38)
 
 Ciclo de vida do projeto refere-se Para o bom compreendimento 
 
