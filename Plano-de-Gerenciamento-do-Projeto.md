@@ -3,6 +3,7 @@
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 21/03/2017 | 1.0      | Estrutura inicial | Naiara Andrade
+02/04/2017 | 1.1      | Tópicos 2  | Naiara Andrade
 
 
 # Sumário
@@ -20,10 +21,11 @@
    
 # 1. Introdução
 
-O presente de plano de gerenciamento de projeto descreve como o projeto será executado, monitorado e controlado. Também integra e consolida planos de gerenciamento auxiliares e linhas de bases dos processos de planejamento. As linhas de base definem o aspecto planejado que será comparado posteriormente com o que foi realizado. (pmbok p.76) 
+<p align="justify"> O presente de plano de gerenciamento de projeto descreve como o projeto será executado, monitorado e controlado. Também integra e consolida planos de gerenciamento auxiliares e linhas de bases dos processos de planejamento. As linhas de base definem o aspecto planejado que será comparado posteriormente com o que foi realizado. (PMBOK p.76) </p>
 
 # 2. Ciclo de Vida do Projeto
-História
+
+Ciclo de vida do projeto refere-se Para o bom compreendimento 
 
 ## 2.1 Metodologia Tradicional
 
