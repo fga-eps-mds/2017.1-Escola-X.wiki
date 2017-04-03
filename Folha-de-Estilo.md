@@ -278,3 +278,62 @@ class Payment
   # content starts here
 end
 ```
+
+# 6. Nomenclatura
+
+* Todas as variáveis do projeto devem ser em inglês.
+* Os nomes das classes devem seguir o CamelCase.
+* O snake_case devem ser utilizados como:
+  * simbolos
+  * métodos
+  * variáveis
+  * nomes de arquivos
+  * nomes de diretórios
+
+```ruby
+#Exemplo Ruim
+def LastPayment
+  puts paymentVariable
+end
+
+#Exemplo Bom
+def last_payment
+  puts payment_variable
+end
+```
+
+```ruby
+#Exemplo Ruim
+sanctioType.rb
+#Exemplo Bom
+sanction_type.rb
+```
+
+```ruby
+#Exemplo Ruim
+App/allModels/sanction_type.rb
+
+#Exemplo Bom
+app/all_models/sanction_type.rb
+```
+
+```ruby
+#Exemplo Ruim
+class User_controller < ActiveRecord::Base
+  #class content
+end
+
+#Exemplo Bom
+class UserController < ActiveRecord::Base
+  # class content
+end
+```
+* ```SCREAMING_SNAKE_CASE``` é usado para constantes e variáveis globais.
+
+```ruby
+#Exemplo Ruim
+constant_sanction = "I'm a constant"
+
+#Exemplo Bom
+CONSTANT_SANCTION = "I'm a constant"
+```
