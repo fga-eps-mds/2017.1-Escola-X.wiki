@@ -622,6 +622,8 @@ hash = { key1: 1, key2: 2, key3: 3 }
 
 ## 11. Referências
 
+https://github.com/bbatsov/ruby-style-guide
+
 https://github.com/TecProgGrupo3-12015/TEM-DF/blob/master/style_sheet_ruby.md
 
 https://github.com/bbatsov/rails-style-guide#shared-instance-variables
