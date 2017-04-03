@@ -7,6 +7,7 @@ https://github.com/Tecprog-Grupo6/cook.me/wiki/Styleguide
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 03/04/2017 | 1.0      | Inicio da Folha de Estilo | Victor
+03/04/2017 | 1.1      | Segunda versão do rascunho da Folha de Estilo | Lucas
 
 ## Sumário
 1. Marcadores
@@ -184,7 +185,7 @@ def a_simple_method ( argument_one,
 end
 ```
 
-# 5. Sintaxe
+## 5. Sintaxe
 
 * Como uma boa prática de programação, todas as variáveis devem ser inicializadas.
 
@@ -279,7 +280,7 @@ class Payment
 end
 ```
 
-# 6. Nomenclatura
+## 6. Nomenclatura
 
 * Todas as variáveis do projeto devem ser em inglês.
 * Os nomes das classes devem seguir o CamelCase.
@@ -336,4 +337,278 @@ constant_sanction = "I'm a constant"
 
 #Exemplo Bom
 CONSTANT_SANCTION = "I'm a constant"
+```
+
+
+## 7. Comentários
+
+* Use comentários de bloco em vez de comentários de linha.
+
+```ruby
+#Exemplo Ruim
+=begin
+comment line
+another comment line
+=end
+
+#Exemplo Bom
+# Aaaaa.
+# Comment line.
+# Another comment line.
+```
+
+* Os comentários devem ser escritos em inglês, assim como o código.
+* Comentários maiores que uma palavras devem ser capitalizados e devem terminar com um ponto final. Um espaço deve ser utilizado após um ponto final.
+
+```ruby
+#Exemplo Ruim
+
+# i'm a long comment, you should've notice that my lenght is being
+# greater quickly
+
+#Exemplo Bom
+
+# I'm a long comment, you should've notice that my lenght is being
+# Greater quickly.
+```
+
+## 8. Classes e Módulos
+
+* Classes devem seguir uma estrutura consistente. Caso as propriedades a seguir existam, a sua ordem deve ser a seguinte: _includes_, classes internas, constantes, macros, métodos de classe públicos, inicializações, métodos de instância públicos, métodos _protected_ e métodos _private_.
+
+```ruby
+class Payment
+  # extends/includes
+  extend SomeModule
+  include AnotherModule
+
+  # inner classes
+  CustomErrorKlass = Class.new(StandardError)
+
+  # constants are next
+  SOME_CONSTANT = 20
+
+  # afterwards we have attribute macros
+  attr_reader :name
+
+  # followed by other macros (if any)
+  validates :name
+
+  # public class methods are next in line
+  def self.some_method
+  # content starts here
+end
+
+  # initialization goes between class methods and other instance methods
+  def initialize
+    # content starts here
+  end
+
+  # followed by other public instance methods
+  def some_method
+    # content starts here
+  end
+
+  # protected and private methods are grouped near the end
+  protected
+
+  def some_protected_method
+     # content starts here
+  end
+
+  private
+
+  def some_private_method
+     # content starts here
+  end
+
+end
+```
+
+* Classes de multi-linhas não devem ser aninhadas. Em vez disso, cada classe deve ter seu próprio arquivo.
+
+```ruby
+#Exemplo Ruim
+# foo.rb
+class User
+  class Payment
+    # 30 methods inside
+end
+
+class State
+  # 20 methods inside
+    end
+  # 30 methods inside
+end
+
+#Exemplo Bom
+# foo.rb
+class User
+  # 30 methods inside
+end
+
+# foo/bar.rb
+class User
+    class Payment
+        # 30 methods inside
+    end
+end
+
+# foo/car.rb
+class User
+  class State
+    # 20 methods inside
+  end
+end
+```
+
+* Módulos devem ser preferidos em vez de classes, caso estas tenham apenas métodos. Uma classe deve ser criada apenas se sua existência fizer sentido.
+
+```ruby
+#Exemplo Ruim
+class UserClass
+  def self.some_method
+    # content starts here
+  end
+
+  def self.some_other_method
+    # content starts here
+  end
+end
+
+#Exemplo Bom
+module SomeModule
+  module_function
+
+  def some_method
+    # content starts here
+  end
+
+  def some_other_method
+    # content starts here
+  end
+end
+```
+
+* As funções attrs devem ser usadas para definir _accessors_ e _mutators_ triviais.
+
+```ruby
+#Exemplo Ruim
+class OneClass
+  def initialize(value, date)
+    @date = date
+    @date = date
+  end
+
+  def value
+    @value
+  end
+
+  def date
+    @date
+  end
+
+end
+
+#Exemplo Bom
+class OneClass
+  attr_reader :value, :date
+
+  def initialize(value, date)
+    @value = value
+    @date = date
+  end
+
+end
+```
+
+* `attr_reader` e `attr_accessor` devem ser usados em vez de `attr`.
+
+```ruby
+# wrong
+attr :value, true
+attr :one, :two, :three
+
+# right
+attr_accessor :value
+attr_reader :one, :two, :three
+```
+
+* Variáveis de classe @@ não devem ser utilizadas.
+
+* Camadas de visibilidades (_public_, _private_, _protected_) devem ser usadas de maneira concisa.
+
+* A visibilidade de um método deve ser identada no mesmo level do método que ela aplica a. Uma linha em branco deve ser usada acima e abaixo da visibilidade.
+
+```ruby
+class Payment
+  def public_method
+    # content starts here
+  end
+
+  private
+
+  def another_private_method
+    # content starts here
+    end
+
+end
+```
+
+* `self.method` deve ser utilizado para definir métodos de classe.
+
+```ruby
+class User
+  self.user_self_method
+    # content starts here
+  end
+
+end
+```
+
+## 9. Exceções
+
+* Exceções devem ser sinalizadas com o método `fail`. Tal método deve ser apenas utilizado em uma exceção com significado definido. 
+
+```ruby
+#Exemplo Ruim
+fail PaymentException.new('message')
+# Note that there is no way to do `fail SomeException.new('message'), backtrace`.
+
+#Exemplo Bom
+fail PaymentException, 'message'
+# Consistent with `fail SomeException, 'message', ba´cktrace`.
+```
+
+## 10. Coleções
+
+* Notações de criação de _array_ e _hash_ devem ser utilizadas na sua forma literal.
+
+```ruby
+#Exemplo Ruim
+array = %w(here have an array)
+
+#Exemplo Bom
+array = [ 'here',  'have',  'an', 'array' ]
+```
+
+* Vírgula depois do último item de um container não deve ser utilizada. 
+
+```ruby
+#Exemplo Ruim
+array = [ 'here',  'have',  'an', 'array
+', ]
+
+#Exemplo Bom
+array = [ 'here',  'have',  'an', 'array' ]
+```
+
+* Símbolos devem ser utilizados como chaves de uma hash em vez de uma string, a não ser que exista um bom motibo para tal.
+
+```ruby
+#Exemplo Ruim
+hash = { 'key1' => 1, 'key2' => 2, 'key3' => 3 }
+
+#Exemplo Bom
+hash = { key1: 1, key2: 2, key3: 3 }
 ```
