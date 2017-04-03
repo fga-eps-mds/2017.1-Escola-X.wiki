@@ -1,16 +1,23 @@
-https://github.com/TecProgGrupo3-12015/TEM-DF/blob/master/style_sheet_ruby.md
-https://github.com/bbatsov/rails-style-guide#shared-instance-variables
-https://github.com/Tecprog-Grupo6/cook.me/wiki/Styleguide
-
 **Histórico de Revisão**
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
 03/04/2017 | 1.0      | Inicio da Folha de Estilo | Victor
-03/04/2017 | 1.1      | Segunda versão do rascunho da Folha de Estilo | Lucas
+03/04/2017 | 1.1      | Finalizando a Folha de Estilo | Lucas
+04/04/2017 | 1.2      | Sumário e Referências | Victor
 
 ## Sumário
-1. Marcadores
+1. Objetivo
+2. Como Deve Ser Feito
+3. Marcadores
+4. Indentação e Espaçamento
+5. Sintaxe
+6. Nomenclatura
+7. Comentários
+8. Classes e Métodos
+9. Exceções
+10. Coleções
+11. Referências
 
 ## 1. Objetivo
 
@@ -612,3 +619,11 @@ hash = { 'key1' => 1, 'key2' => 2, 'key3' => 3 }
 #Exemplo Bom
 hash = { key1: 1, key2: 2, key3: 3 }
 ```
+
+## 11. Referências
+
+https://github.com/TecProgGrupo3-12015/TEM-DF/blob/master/style_sheet_ruby.md
+
+https://github.com/bbatsov/rails-style-guide#shared-instance-variables
+
+https://github.com/Tecprog-Grupo6/cook.me/wiki/Styleguide 
