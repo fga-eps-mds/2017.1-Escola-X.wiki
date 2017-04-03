@@ -198,4 +198,83 @@ user_name = ""
 user_age = 0 
 ```
 
-*
+* Apenas construtores e constantes podem utilizar o :: . Invocações de métodos não podem ser chamados com o :: 
+```ruby
+#Exemplo Ruim
+PersonClass::person_class_method
+
+#right
+PersonClass.person_class_method
+EnterpriseModule::EnterpriseSomeClass::SOME_CONST
+```
+
+* Os parâmetros de encerramento (end) tem que ser definidos ao final de cada instrução.
+```ruby
+#Exemplo Ruim
+def last_sanction
+  sanctions = [ "section1","section2","section3" ]
+
+  for sanction in sanctions
+    puts sanction
+  end
+end
+
+#Exemplo Bom
+def last_sanction
+  sanctions = ["section1", "section2", "section3" ]
+
+  sanctions.each do |sanction|
+    puts sanction
+  end
+end
+```
+
+* A estrutura de condição if/else devem ser feitas na mesma linha, e utilizando o parêntese.
+```ruby
+#Exemplo Ruim
+if 5 > 4
+  puts "It's true"
+end
+
+#Exemplo Bom
+if ( 5 > 4 )
+  puts "It's true"
+end
+```
+ 
+* Os operadores && e || não devem ser utilizados. Nesse caso os operadores devem ser escritas como "and" e "or".
+```ruby
+#Exemplo Ruim
+if ( 5 > 4 && 6 > 5 )
+  puts "It's true"
+end
+
+if ( 5 > 4 || 6 > 5 )
+  puts "It's true"
+end
+
+#Exemplo Bom
+if ( 5 > 4 and 6 > 5 )
+  puts "It's true"
+end
+
+if ( 5 > 4 or 6 > 5 )
+  puts "It's true"
+end
+``` 
+
+* Parênteses em torno de parâmetros de métodos que fazem parte de um DSL interno do Ruby on Rails, como Rake, Rails ou RSpec, métodos que têm um status de palavra-chave em Ruby, como attr_reader ou puts e métodos de acesso de atributo, devem ser omitidos. Em quaisquer outros métodos, os parênteses devem ser usados em torno de parâmetros.
+
+```ruby
+#Exemplo Ruim
+class Payment
+  attr_reader( :name, :date )
+  # content starts here
+end
+
+#Exemplo Bom
+class Payment
+  attr_reader :value, :date
+  # content starts here
+end
+```
