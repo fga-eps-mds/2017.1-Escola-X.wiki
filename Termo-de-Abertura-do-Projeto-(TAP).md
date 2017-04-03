@@ -220,5 +220,7 @@ Os coaches são aqueles membros que irão auxiliar tanto os membros de GPP quant
 
 | Nome | Disciplina |  E-mail  |   Github  |  
 |---|:---:| ---|--- |
-|Daniel Henrique|MDS|danielhmarinho@gmail.com|[@danielhmarinho](https://github.com/danielhmarinho)|  
-|Pedro Ivo|GPP|andradepedroivo@gmail.com|[@freemanpivo](https://github.com/freemanpivo)|  
+|Daniel Henrique|MDS|danielhmarinho@gmail.com|[@danielhmarinho](https://github.com/danielhmarinho)|
+|Gabriel Viana|MDS|gabrielv14@gmail.com|[@GabrielDViana](https://github.com/GabrielDViana)|
+|João Henrique|GPP|joaohenrique.p.almeida@gmail.com|[@joaohenriquepda](https://github.com/joaohenriquepda)|  
+|Pedro Ivo|GPP|andradepedroivo@gmail.com|[@freemanpivo](https://github.com/freemanpivo)|
