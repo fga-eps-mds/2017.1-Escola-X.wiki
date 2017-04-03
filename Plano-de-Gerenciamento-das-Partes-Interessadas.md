@@ -36,7 +36,7 @@ A seguinte tabela mostra o grau de poder/interesse e a ação a ser tomada em re
  
 |ID| Interesse | Poder | Influência | Impacto |
 |--|-----------|-------|------------|---------|
-|01| | Constroem a solução computacional do projeto|||
+|01| Equipe de gerencia| Constroem a solução computacional do projeto|||
 |02|Equipe de Gerenciamento   | Gerenciar o projeto|||
 |03|Cliente| Avalia e aprova/rejeita a documentação elaborada|||
 |04|Professora da Disciplina | Avalia o projeto|||
