@@ -135,3 +135,67 @@ exponent_variable = 2**5
 
 false_boolean = !true
 ```
+* O simbolo de comparação deve possuir espaços antes e depois da estrutura.
+* O ```when``` não pode estar no mesmo nível de indentação da estrutura ```case```.
+
+```ruby
+#Exemplo Ruim
+case
+when variable.action == ''
+  puts 'Case 1'
+when variable.action == 'variable_action'
+  puts 'Case 2'
+when variable.action == 'wrong_variable_action'
+  puts 'Case 3'
+else
+  variable.action
+end
+
+#Exemplo Bom
+case
+  when variable.action == ''
+    puts 'Case 1'
+  when variable.action == 'variable_action'
+    puts 'Case 2'
+  when variable.action == 'wrong_variable.action'
+    puts 'Case 3'
+else
+  variable.action
+end
+```
+
+* Para chamada de métodos, caso a quantidade de parâmetros ultrapasse os 80 caracteres, pule uma linha e os deixe indentados.
+
+```ruby
+#Exemplo Ruim
+def a_simple_method ( argument_one, argument_two, argument_three, argument_four,argument_five, argument_six, argument_seven)
+  
+end
+
+#Exemplo Bom
+def a_simple_method ( argument_one,
+                      argument_two,
+                      argument_three,
+                      argument_four,
+                      argument_five,
+                      argument_six,
+                      argument_seven )
+  
+end
+```
+
+# 5. Sintaxe
+
+* Como uma boa prática de programação, todas as variáveis devem ser inicializadas.
+
+```ruby
+#Exemplo Ruim
+user_name
+user_age
+
+#Exemplo Bom
+user_name = ""
+user_age = 0 
+```
+
+*
