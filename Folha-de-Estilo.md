@@ -22,9 +22,79 @@ A linguagem utilizada neste projeto é o Ruby com o framework Rails. Como uma bo
 ## 3. Marcadores
 
 No inicio de toda classe deve conter o nome e a descrição da classe. Segue o modelo abaixo como exemplo : 
-
+```ruby
+# File name: comments_controller.rb
+# Class name: CommentsController
+# Description: Controller used to communicate with the view highways/show
+```
 
 ## 4. Indentação e Espaçamento
 
 O nível de recuo deve ser de apenas dois espaços em vez do TAB. Esse é o padrão da linguagem Ruby. Cada linha deve possuir no máximo 80 caracteres e toda vez que se finalizar um método deve se pular apenas uma linha de um método para outro.
+
+```ruby
+#Exemplo Ruim
+def enterprise_group_ranking
+
+  @quantity = params[:sanctions_count]
+  @enterprises = Enterprise.where(sanctions_count: @quantity).paginate(:page => params[:page], :per_page => 10)
+
+end
+def payment_group_ranking
+
+  @quantity = params[:payments_count]
+  @enterprises = Enterprise.where(payments_count: @quantity).paginate(:page => params[:page], :per_page => 10)
+
+end
+
+#Exemplo Bom
+def enterprise_group_ranking
+  @quantity = params[:sanctions_count]
+  @enterprises = Enterprise.where(sanctions_count: @quantity).paginate(:page => params[:page], :per_page => 10)
+end
+
+def payment_group_ranking
+  @quantity = params[:payments_count]
+  @enterprises = Enterprise.where(payments_count: @quantity).paginate(:page => params[:page], :per_page => 10)
+end
+```
+* Apenas uma estrutura por linha
+
+```ruby
+#Exemplo Ruim
+puts 'testcase'; # O Ruby não precisa de ponto e virgula.
+
+puts 'test'; puts 'case' # Duas expressões na mesma linha.
+
+#Exemplo Bom
+puts 'testcase'
+
+puts 'test'
+puts 'case'
+```
+
+* As classes não podem ser definidas em apenas uma linha.
+
+```ruby
+#Exemplo Ruim
+PersonClass = Class.new(Person)
+
+#Exemplo Bom
+class Person < ActiveRecord::Base
+    
+end
+```
+
+* Os métodos não podem ser definidos em apenas uma linha.
+
+```ruby
+#Exemplo Ruim
+def refresh!; something; something_else; end
+
+#Exemplo Bom
+def refresh!
+  sactionType = SanctionType.find_by_description(self.description)
+end
+```
+
 
