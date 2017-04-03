@@ -12,6 +12,7 @@ HISTÓRICO DE VERSÂO
 | 20/03/2017 | 1.0 | Liberação baseline. | Matheus Batista, Igor Araújo, Guilherme Willer, Vinícius Oliveira, Filipe Barcelos e André de Sousa |
 | 21/03/2017 | 1.1 | Adicionada nova seção 3.5.4 e correções na estrutura do documento. |   Matheus Batista, Emanoel Belchior, Igor Araújo, Guilherme Willer, Vinícius Oliveira, André de Sousa e Filipe Barcelos |  
 |01/04/2017  |  1.2  | Revisão do documento de visão | Leonardo Arthur e Matheus Figueiredo |
+|03/04/2017  |  1.3  | Adicionada seções 3.8.3 e 3.8.4 | Guilherme Willer |
 
 
 ***
@@ -43,7 +44,9 @@ HISTÓRICO DE VERSÂO
   3.7. [Principais necessidades da parte interessada ou do Usuário](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#37-principais-necessidades-da-parte-interessada-ou-do-usu%C3%A1rio)    
   3.8. [Alternativas e Concorrência](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#38-alternativas-e-concorr%C3%AAncia)    
   &nbsp;&nbsp;&nbsp;&nbsp;3.8.1. [Método tradicional de controle de entrada e saída de alunos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#381-m%C3%A9todo-tradicional-de-controle-de-entrada-e-sa%C3%ADda-de-alunos)    
-  &nbsp;&nbsp;&nbsp;&nbsp;3.8.2. [Acadêmico Total Pais e Filhos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#382-acad%C3%AAmico-total-pais-e-filhos)        
+  &nbsp;&nbsp;&nbsp;&nbsp;3.8.2. [Acadêmico Total Pais e Filhos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#382-acad%C3%AAmico-total-pais-e-filhos)    
+  &nbsp;&nbsp;&nbsp;&nbsp;3.8.3 [Sponte]()    
+  &nbsp;&nbsp;&nbsp;&nbsp;3.8.4 [Sistema Galileu]()
 4. [Visão Geral do Produto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#4-vis%C3%A3o-geral-do-produto)     
   4.1. [Perspectiva do Produto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#41-perspectiva-do-produto)   
   4.2. [Resumo das capacidades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#42-resumo-das-capacidades)       
@@ -232,6 +235,12 @@ O método usual que está em prática na maioria das escolas é simples e não r
 
 O Acadêmico Total Pais e Filhos é um _software_ usado em algumas escolas do DF e possui um sistema funcional que desempenha algumas das funções que buscamos implementar em nosso sistema. Ele possui uma taxa de adesão que deve ser renovada anualmente, e somente implementa seu sistema em uma escola quando há mais de 70% de alunos dispostos a usar o sistema.
 
+### 3.8.3 Sponte
+O sponte é um dos sistemas de gestão escolar mais completos do Brasil, já possui um portfólio e trabalha com as maiores escolas do país. Possui um sistema in-app
+de cobrança de mensalidade para as escola particulares. Todos os seus serviços são pagos e seu preço varia com a quantidade de alunos e dados.
+
+### 3.8.4 Sistema Galileu
+É um sistema 100% online que possui funções diversificadas, de controle de pagamento até controle de biblioteca, possui também um sistema de treinamento online que possibilita a capacitação de usuários sem maiores dificuldades. Seu serviço é pago e seu preço é definido pela complexidade do sistema desejado.
 # 4. Visão geral do produto
 
 ## 4.1 Perspectiva do Produto
