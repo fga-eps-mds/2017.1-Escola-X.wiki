@@ -43,9 +43,13 @@ O projeto Escola X consiste em criar um website que tenha a finalidade de ajudar
 
 <p align = "justify" >
 A presença do aluno na escola é incerta para o responsável, mesmo que este o tenha deixado na porta da instituição. Esta incerteza não é infundada: existem casos de alunos que se dispersam e não comparecem às aulas e, pior ainda, à própria escola. Não estando na escola, os pupilos deixam de aprender e, além disso, podem acabar se misturando com a criminalidade, esta que é realidade no entorno do CEM 01.
+</p>
 
+<p align = "justify" >
 Além do dito problema acima, o acompanhamento escolar do aluno por parte do responsável é quase inexistente durante o decorrer do bimestre. Em outras palavras, os responsáveis, geralmente, apenas têm acesso às notas/performances dos alunos ao fim do bimestre, em reuniões de pais ou eventos similares. O acompanhamento durante o bimestre é dificultado pelo próprio aluno, pois este tende a, por exemplo, esconder notas quando não são favoráveis.
+</p>
 
+<p align = "justify" >
 A aplicação **Escola X** proporcionará soluções para os problemas levantados, dando aos responsáveis acesso às presenças, notas e outras informações dos alunos por meio de uma aplicação web (site).
 </p>
 
@@ -114,11 +118,15 @@ Release 02                   | 26/06/17 a 30/06/17 | Entrega total do sistema
 
 <p align = "justify" >
 O custo existente no projeto relativo aos recursos humanos refere-se ao valor gasto com toda equipe presente em seu desenvolvimento e gestão.
+</p>
 
+<p align = "justify" >
 O valor médio de um aluno de Engenharia de Software da UnB, de acordo com o Relatório de Gestão 2015, é R$ 11.020,00. Levando em consideração o tempo de curso de 5 anos (10 semestres) e a necessidade da obtenção de 240 créditos para a graduação, estima-se que cada aluno pegue 24 créditos por semestre,e, por isso, 48 por ano. Como cada crédito é estimado em 15 horas por aula tem-se o seguinte custo por hora de cada aluno:
+</p>
 
 11.020 / (15 * 48) ≅  R$ 15,30
 
+<p align = "justify" >
 A equipe conta com 12 membros e 2 coaches (todos estudantes de Engenharia de Software da UnB). Considerando que cada membro irá trabalhar 13 horas por semana nessa primeira etapa do desenvolvimento, 15 horas na segunda etapa, cada coach irá auxiliar a equipe por 4 horas por semana e que a duração do projeto é de 15 semanas, sendo 5 semanas para a primeira etapa e 10 semana para a segunda, teremos o custo:
 </p>
 
@@ -133,17 +141,21 @@ Custo Estimado|                           |                      |             |
 
 <p align = "justify" >
 O custo existente no projeto relativo aos equipamentos e serviços refere-se à todo e qualquer equipamento ou serviço utilizado para o desenvolvimento do mesmo.
+</p>
 
+<p align = "justify" >
 Fora estimado que cada membro irá utilizar um Notebook com todas as ferramentas necessárias para o desenvolvimento do projeto, que custa R$ 2.000,00. Fora estimado também que haveria um plano de Banda Larga de 10Mb por integrante durante 16 semanas (4 meses).
+</p>
 
+<p align = "justify" >
 Há também o custo mensal de energia elétrica gasta. Para o seu cálculo foi considerado que o preço do kWh seria de aproximadamente R$ 0,589. Como cada Notebook tem potência em torno de 80W e cada integrante irá trabalhar por 10 horas semanais, o gasto individual com energia elétrica mensal fica da seguinte forma:
+</p>
 
 (1 Notebook * 80W *  10 horas/semana * 4 semanas) / 1000 = 3,2 kWh/mês
  
 3,2 kWh/mês * 0,589 = R$ 1,8848
 
 Os custos totais podem ser observados na tabela abaixo:
-</p>
 
  **Descrição**| **Preço Unitários** | **Quantidade** | **Preço Final** |  
 --------------|---------------------|----------------|-----------------|
