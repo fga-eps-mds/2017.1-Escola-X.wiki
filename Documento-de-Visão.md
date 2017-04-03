@@ -82,7 +82,8 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 + GPP - disciplina Gestão de Portfólios e Projetos de Software.
 ## 1.4 Referências  
 + Informações disponíveis sobre as unidades escolares:http://www.se.df.gov.br/informacoes-da-rede/unidades-escolares.html  
-+ Template:https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lnk=hm  
++ Template do documento:https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lnk=hm  
++ PMBOK 5ª edição  
 
 ## 1.5 Visão geral
 Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
@@ -107,9 +108,7 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | **diferente do** | método tradicional feito manualmente e do aplicativo *Acadêmico Total Pais e Filhos* |
 | **nosso produto** | é um alternativa gratuita e funcional para o problema existente. |
 
-# 3. Descrições da parte interessada e do usuário
-Para fornecer produtos e serviços que atendam às necessidades das partes interessadas e dos usuários, você deve identificar e envolver todas as partes interessadas como parte do processo de definição dos requisitos. Você deve também identificar os usuários do sistema e assegurar que a comunidade das partes interessadas os represente adequadamente.
-Esta seção fornece um perfil das partes interessadas e usuários que estão envolvidos no projeto. Esta seção também identifica os principais problemas que as partes interessadas e os usuários consideram que a solução proposta deva tratar. Esta seção não descreve as solicitações ou requisitos específicos; um artefato separado de solicitações da parte interessada captura esses itens. A descrição do principal problema fornece o plano de fundo e a justificação para os requisitos.
+# 3. Descrições da parte interessada e do usuário  
 
 ## 3.1 Demográficos de mercado
 Atualmente no DF, as instituições de ensino sofrem com a criminalidade e a evasão escolar, e o método usado por essas escolas é obsoleto e arcaico, não se adaptando às novas forma de comunicação e integração. Apenas no DF, são mais de 667 escolas públicas que podem utilizar o nosso produto, e obter um real impacto na vida dos estudantes e responsáveis, que atualmente clamam por uma escola mais integrada e segura, de modo que nosso sistema ficará em destaque por ser de código aberto, e será disponibilizado para todas as escolas que desejarem usá-lo.    
@@ -259,7 +258,7 @@ Controlar entrada e saída dos alunos, utilizando-se de cartão identificador e 
 
 ## 5.3 Notificar os responsáveis
 
-Notifica os responsáveis sobre a entrada e saída dos alunos e também advertências e suspensões.
+Notifica os responsáveis sobre a entrada e saída dos alunos,advertências e suspensões, reuniões e outras notificações em geral.
 
 ## 5.4 Armazenar notas
 
