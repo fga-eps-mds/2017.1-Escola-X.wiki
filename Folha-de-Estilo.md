@@ -525,11 +525,11 @@ end
 * `attr_reader` e `attr_accessor` devem ser usados em vez de `attr`.
 
 ```ruby
-# wrong
+#Exemplo Ruim
 attr :value, true
 attr :one, :two, :three
 
-# right
+#Exemplo Bom
 attr_accessor :value
 attr_reader :one, :two, :three
 ```
