@@ -29,24 +29,31 @@
     * [10.4 Coaches](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#104-coaches)
 
 # 1. Introdução
-
+<p align = "justify" >
 O Termo de Abertura de Projeto (TAP) objetiva formalizar o início do projeto Escola-X, onde ocorrerá o planejamento inicial de custos, restrições, riscos, tempo, cronograma e marcos.  O TAP concede ao gerente a capacidade de utilizar os recursos organizacionais que foram planejados para o projeto (Project Builder). Este documento serve como entrada para que se planeje as próximas etapas do projeto,  como por exemplo o plano de gerenciamento de projeto, coletar os requisitos, definir o escopo e identificar partes interessadas (Eduardo Montes). 
+</p>
 
 # 2. Descrição do Projeto
 
+<p align = "justify" >
 O projeto Escola X consiste em criar um website que tenha a finalidade de ajudar a gerenciar escolas. Esse gerenciamento será dado por avisar aos pais a entrada e a saída dos alunos no colégio, manter controle dos dados relativos à vida escolar dos alunos e disponibilizar no site, como frequência escolar, notas por disciplina, quantidade de advertências e notificações referentes ao que acontece com a escola, como eventos de dedetização, apresentações entre outros.
+</p>
 
 # 3. Justificativa
 
+<p align = "justify" >
 A presença do aluno na escola é incerta para o responsável, mesmo que este o tenha deixado na porta da instituição. Esta incerteza não é infundada: existem casos de alunos que se dispersam e não comparecem às aulas e, pior ainda, à própria escola. Não estando na escola, os pupilos deixam de aprender e, além disso, podem acabar se misturando com a criminalidade, esta que é realidade no entorno do CEM 01.
 
 Além do dito problema acima, o acompanhamento escolar do aluno por parte do responsável é quase inexistente durante o decorrer do bimestre. Em outras palavras, os responsáveis, geralmente, apenas têm acesso às notas/performances dos alunos ao fim do bimestre, em reuniões de pais ou eventos similares. O acompanhamento durante o bimestre é dificultado pelo próprio aluno, pois este tende a, por exemplo, esconder notas quando não são favoráveis.
 
 A aplicação **Escola X** proporcionará soluções para os problemas levantados, dando aos responsáveis acesso às presenças, notas e outras informações dos alunos por meio de uma aplicação web (site).
+</p>
 
 # 4. Objetivo do Projeto (SMART)
 
+<p align = "justify" >
 O objetivo do projeto é criar um sistema de gerenciamento (aplicação web (site) e um aplicativo) dos alunos nas escolas, até o fim do semestre (data entrega r2). Como critérios de sucesso deve estar testado 90% do sistema e funcionando integrado ao leitor da carteirinha do aluno por meio de código de barra.
+</p>
 
 # 5. Produto do Projeto
 A. **Escopo**
@@ -79,7 +86,9 @@ As restrições do projeto são:
 
 # 7. Riscos Iniciais
 
+<p align = "justify" >
 Os principais riscos do projeto envolvem a equipe e a tecnologia a ser utilizada. Esses riscos exigem um plano de ação para se obter o sucesso do projeto, que são:
+</p>
 
 **Riscos** | **Plano de Ação** 
 -----------|------------|
@@ -90,7 +99,9 @@ Um membro da equipe não possuir notebook | Organizar reuniões onde tenha a pos
 
 # 8. Cronograma e Marcos
 
+<p align = "justify" >
 O cronograma do projeto se dá início ao semestre letivo das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Projetos e Portfólios de Software, de maneira que teve seu marco inicial no dia 07/03/2017 e a data de finalização dia XX/06/2017. Entre essas datas acontece uma primeira entrega parcial, onde devem ser apresentados os casos de uso priorizados, além de 30% de cobertura de testes sobre o sistema e a entrega final, com uma cobertura de testes maior ou igual a 90%, como segue o quadro:
+</p>
 
  **Pontos de Controles**     | **Data**          |  **Resumo** 
 -----------------------------|-------------------|-----------
@@ -101,6 +112,7 @@ Release 02                   | 26/06/17 a 30/06/17 | Entrega total do sistema
 # 9. Custo estimado do projeto
 ## 9.1. Recursos Humanos
 
+<p align = "justify" >
 O custo existente no projeto relativo aos recursos humanos refere-se ao valor gasto com toda equipe presente em seu desenvolvimento e gestão.
 
 O valor médio de um aluno de Engenharia de Software da UnB, de acordo com o Relatório de Gestão 2015, é R$ 11.020,00. Levando em consideração o tempo de curso de 5 anos (10 semestres) e a necessidade da obtenção de 240 créditos para a graduação, estima-se que cada aluno pegue 24 créditos por semestre,e, por isso, 48 por ano. Como cada crédito é estimado em 15 horas por aula tem-se o seguinte custo por hora de cada aluno:
@@ -108,6 +120,7 @@ O valor médio de um aluno de Engenharia de Software da UnB, de acordo com o Rel
 11.020 / (15 * 48) ≅  R$ 15,30
 
 A equipe conta com 12 membros e 2 coaches (todos estudantes de Engenharia de Software da UnB). Considerando que cada membro irá trabalhar 13 horas por semana nessa primeira etapa do desenvolvimento, 15 horas na segunda etapa, cada coach irá auxiliar a equipe por 4 horas por semana e que a duração do projeto é de 15 semanas, sendo 5 semanas para a primeira etapa e 10 semana para a segunda, teremos o custo:
+</p>
 
 |            | **Quantidade de Pessoas** | **Horas Por Semana** | **Semanas** | Preço Por Pessoa | Custo Final     |
 |---|:---:|:---:|:---:|:---:|-----------------|
@@ -118,6 +131,7 @@ Custo Estimado|                           |                      |             |
 
 ## 9.2. Equipamentos e Serviços
 
+<p align = "justify" >
 O custo existente no projeto relativo aos equipamentos e serviços refere-se à todo e qualquer equipamento ou serviço utilizado para o desenvolvimento do mesmo.
 
 Fora estimado que cada membro irá utilizar um Notebook com todas as ferramentas necessárias para o desenvolvimento do projeto, que custa R$ 2.000,00. Fora estimado também que haveria um plano de Banda Larga de 10Mb por integrante durante 16 semanas (4 meses).
@@ -129,6 +143,7 @@ Há também o custo mensal de energia elétrica gasta. Para o seu cálculo foi c
 3,2 kWh/mês * 0,589 = R$ 1,8848
 
 Os custos totais podem ser observados na tabela abaixo:
+</p>
 
  **Descrição**| **Preço Unitários** | **Quantidade** | **Preço Final** |  
 --------------|---------------------|----------------|-----------------|
@@ -139,7 +154,9 @@ Custo Estimado          |              |                | R$ 28.885,67 |
 
 ## 9.3. Custo Total
 
+<p align = "justify" >
 O custo total é representado pela soma dos custos de Recursos Humanos e o custo total dos equipamentos e serviços:
+</p>
 
  **Custo de Recursos Humanos**| **Custo de Equipamentos e Serviços** | **Custo Total Estimado** |  
 ------------------------------|--------------------------------------|--------------------------|
@@ -149,11 +166,15 @@ R$ 40.392,00                  |              R$ 28.885,67            |       R$ 
 
 ## 10.1. Cliente
 
+<p align = "justify" >
 Centro de Ensino Médio 01 Gama - CEM 01, vice-diretor e professor Macário Dos Santos Neto.
+</p>
 
 ## 10.2.  Equipe de Gerência
 
+<p align = "justify" >
 Os alunos da disciplina de Gerência de Projeto de Portfólio (GPP) tem o objetivo de planejar,controlar e tomar decisões importantes para que o projeto seja concluído com êxito.
+</p>
 
 | Nome |  Disciplina  |  E-mail  |   Github  |  
 |---|:---:|---|--- |
@@ -165,7 +186,9 @@ Os alunos da disciplina de Gerência de Projeto de Portfólio (GPP) tem o objeti
 
 ## 10.3. Equipe de Desenvolvimento
 
+<p align = "justify" >
 A equipe de desenvolvimento são os membros da disciplina de MDS (métodos de desenvolvimento de software), que possuem a responsabilidade de construir o projeto Escola-X, além de documentar os artefatos da metodologia seguida na primeira fase da disciplina (RUP - Rational Unified Process).
+</p>
 
 | Nome |  Disciplina  |  E-mail  |   Github  |  
 |---|:---:|---|--- |
@@ -179,7 +202,9 @@ A equipe de desenvolvimento são os membros da disciplina de MDS (métodos de de
 
 ## 10.4. Coaches
 
+<p align = "justify" >
 Os coaches são aqueles membros que irão auxiliar tanto os membros de GPP quanto de MDS para que o produto seja entregue com a melhor qualidade possível.
+</p>
 
 | Nome | Disciplina |  E-mail  |   Github  |  
 |---|:---:| ---|--- |
