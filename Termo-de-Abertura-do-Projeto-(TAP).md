@@ -50,7 +50,7 @@ Além do dito problema acima, o acompanhamento escolar do aluno por parte do res
 </p>
 
 <p align = "justify" >
-A aplicação **Escola X** proporcionará soluções para os problemas levantados, dando aos responsáveis acesso às presenças, notas e outras informações dos alunos por meio de uma aplicação web (site).
+A aplicação <b>Escola X</b> proporcionará soluções para os problemas levantados, dando aos responsáveis acesso às presenças, notas e outras informações dos alunos por meio de uma aplicação web (site).
 </p>
 
 # 4. Objetivo do Projeto (SMART)
