@@ -27,17 +27,13 @@
 
 Ciclo de vida do projeto é o conjunto de fases que um projeto passa desde seu início até seu término. As fases podem ser desmembradas por objetivos, resultados ou entregas intermediários, marcos específicos no escopo geral do trabalho, ou disponibilidade financeira. As fases são geralmente limitadas pelo tempo, com um início e término ou ponto de controle. Embora todos os projetos tenham um início e um fim definidos, as entregas e atividades específicas conduzidas neste ínterim poderão variar muito de acordo com o projeto. O ciclo de vida oferece uma estrutura básica para o gerenciamento do projeto, independentemente do trabalho específico envolvido. (PMBOK, pg 38)
 
-Ciclo de vida do projeto refere-se Para o bom compreendimento 
+O ciclo de vida do projeto pode ser bem específico para cada tipo de projeto, e ter suas fases distintas até de um projeto similar, o que ocorre no atual projeto. O PMBOK apresenta uma mapeamento genérico do ciclo de vida que apresenta as fases de início de projeto, organização e preparação, execução do trabalho do projeto e encerramento como mostra a imagem.
 
-## 2.1 Metodologia Tradicional
+<IMG>
 
-Iniciação
-Elaboração
-Construção 
-Transição
+E quanto aos riscos e mudanças, a imagem a seguir também mostra de forma genérica o que ocorre nos projetos. E são desejadas que as curvas sejam menores.
 
-## 2.2 Metodologia Ágil
-
+<IMG>
 
 # 3. Plano de Gerenciamento de Mudanças
 
