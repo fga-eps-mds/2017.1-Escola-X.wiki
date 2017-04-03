@@ -7,11 +7,11 @@
 27/03/2017 | 1.1      | Sumário | Naiara
 
 # Sumário
-1. [Quem são as partes interessadas?]()
-2. [Gererenciamento das partes interessadas]()
+1. [Quem são as Partes Interessadas?]()
+2. [Gerenciamento das Partes Interessadas]()
 
 
-# 1. Quem são as partes interessadas?
+# 1. Quem são as Partes Interessadas?
 
 Nesse projeto as pessoas que trabalham diretamente ou indiretamente com o projeto. Essas pessoas foram compostas por toda a equipe de desenvolvimento, equipe de gerenciamento, cliente (CEM 01), professora da disciplina de GPP/MDS e os coaches destas disciplinas. Cada parte deste todo será classificada pelo o seu "Grau de poder/interesse".
 
@@ -25,7 +25,7 @@ A seguinte tabela mostra o grau de poder/interesse e a ação a ser tomada em re
 |Professora da Disciplina | Avalia o projeto |Alto|Alto|Gerenciar com cautela e manter informado|
 |Coaches | Ajudam na avaliação do projeto, além de contribuir com a experiência para as equipes de desenvolvimento e gerenciamento |Baixo|Alto|Manter informado|
 
-# 2. Gererenciamento das partes interessadas
+# 2. Gerenciamento das Partes Interessadas
 
 Como definidas as partes interessadas, agora é possível nivelar essas pessoas de acordo com o seu grau de poder, grau de interesse e a estratégia a ser tomada em relação a cada parte. A ideia é mostrar como é o quanto essas estão em relação ao projeto como o quanto elas estão por dentro ou se precisam ser mais informados sobre.
 
