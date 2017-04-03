@@ -97,4 +97,41 @@ def refresh!
 end
 ```
 
+* Usar espaços após:
+  * Vírgulas
+  * Dois pontos
+  * Operadores
+  * Os espaços também são usados antes dos operadores.
+  * Não pode ter espaço entre o "!"
 
+  Nenhum espaço é usado depois!
+
+OBS: Em caso de strings simples ou para mostrar apenas mensagens deve usar o espaçamento.
+
+```ruby
+#Exemplo Ruim
+array = [ element1, element2, element3 ]
+
+puts "(I'm a string)"
+puts "[I'm a string]"
+puts "{I'm a string}"
+
+range1 = ( 1 .. 10 )
+
+exponent_variable = 2 ** 5
+
+false_boolean = ! true
+
+#Exemplo Bom
+array = [element1,element2,element3]
+
+puts "( I'm a word )"
+puts "[ I'm a string ]"
+puts "{ I'm a string }"
+
+range1 = (1..10)
+
+exponent_variable = 2**5
+
+false_boolean = !true
+```
