@@ -603,7 +603,7 @@ array = [ 'here',  'have',  'an', 'array
 array = [ 'here',  'have',  'an', 'array' ]
 ```
 
-* Símbolos devem ser utilizados como chaves de uma hash em vez de uma string, a não ser que exista um bom motibo para tal.
+* Símbolos devem ser utilizados como chaves de uma hash em vez de uma string, a não ser que exista um bom motivo para tal.
 
 ```ruby
 #Exemplo Ruim
