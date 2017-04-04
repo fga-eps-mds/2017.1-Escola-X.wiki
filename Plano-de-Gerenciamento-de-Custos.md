@@ -1,3 +1,5 @@
+o *tempo* e **tempo**
+
 ### Histórico de Revisão
 
 | Data | Versão | Descrição | Autor(es) |
@@ -23,8 +25,8 @@
 
 # 1. Objetivo
 
-*Custo* corresponde ao esforço econômico que se deve fazer para realizar um objetivo operativo.
-Portanto,o Plano de Gerenciamento de Custos é um documento que visa descrever os processos incluídos no planejamento, financiamentos, estimativas, orçamentos e controle dos custos necessários para executar as atividades do projeto, de modo que o projeto possa ser terminado dentro do orçamento aprovado.
+<p align="justify"><b>Custo</b> corresponde ao esforço econômico que se deve fazer para realizar um objetivo operativo.
+Portanto,o Plano de Gerenciamento de Custos é um documento que visa descrever os processos incluídos no planejamento, financiamentos, estimativas, orçamentos e controle dos custos necessários para executar as atividades do projeto, de modo que o projeto possa ser terminado dentro do orçamento aprovado. </p>
 
 # 2. Referências
 
@@ -44,7 +46,7 @@ Portanto,o Plano de Gerenciamento de Custos é um documento que visa descrever o
 
 <p align="justify"> Estimar os custos é o processo de desenvolvimento de uma estimativa dos recursos monetários necessários para executar as atividades do projeto (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias">PMBOK</a>, pág. 200). </p>
 
-<p align="justify"> Para poder fazer a estimativa de custos de um projeto, existem diversas ferramentas disponíveis; para realizar as estimações necessárias fora escolhida a *Estimativa de 3 Pontos*, pois a mesma permite que as horas sejam estimadas com uma boa precisão e com isso os custos do projeto calculados.
+<p align="justify"> Para poder fazer a estimativa de custos de um projeto, existem diversas ferramentas disponíveis; para realizar as estimações necessárias fora escolhida a <b>Estimativa de 3 Pontos</b>, pois a mesma permite que as horas sejam estimadas com uma boa precisão e com isso os custos do projeto calculados.
 
 ## i. Estimativa de 3 Pontos 
 
@@ -54,21 +56,21 @@ Portanto,o Plano de Gerenciamento de Custos é um documento que visa descrever o
 *  **M** - Estimativa Mais Provável (Realista)
 *  **P** - Estimativa Pessimista
 
-<p align="justify"> As estimativas serão baseadas no *tempo* (horas) que as atividades serão feitas. Logo a *estimativa otimista* será o tempo da atividade baseada no melhor cenário para a atividade, a *estimativa pessimista* será do pior cenário e a *estimativa mais provável* será do cenário realista. </p>
+<p align="justify"> As estimativas serão baseadas no <i>tempo</i> (horas) que as atividades serão feitas. Logo a <b>estimativa otimista</b> será o tempo da atividade baseada no melhor cenário para a atividade, a <i>estimativa pessimista</i> será do pior cenário e a <i>estimativa mais provável</i> será do cenário realista. </p>
 
-<p align="justify"> O cálculo será baseado na distribuição beta da **PERT** (Técnica de Revisão e Avaliação de Programa), que se dá através da fórmula a seguir: </p>
+<p align="justify"> O cálculo será baseado na distribuição beta da <b>PERT</b> (Técnica de Revisão e Avaliação de Programa), que se dá através da fórmula a seguir: </p>
 
 ![PERT](http://i.imgur.com/MW2tZZh.png)
 
-<p align="justify"> O cálculo da *PERT* será realizado individualmente para todas as atividades da primeira etapa do projeto; isso para que o tempo fosse calculado e avaliado com o custo das pessoas envolvidas naquela atividade. As horas e custos do projeto podem ser observados [aqui](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos). </p>
+<p align="justify"> O cálculo da <i>PERT</i> será realizado individualmente para todas as atividades da primeira etapa do projeto; isso para que o tempo fosse calculado e avaliado com o custo das pessoas envolvidas naquela atividade. As horas e custos do projeto podem ser observados [aqui](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos). </p>
 
 # 5. Controlar Custos
 
 <p align="justify"> É o processo de monitoramento do progresso do projeto para atualização do seu orçamento e gerenciamento das mudanças feitas na linha de base dos custos (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias">PMBOK</a>, pág. 215). </p>
 
-<p align="justify"> Para o controle de custos será utilizada o **GVA**(*Gerenciamento de Valor Agregado*), que é uma poderosa ferramenta de auxílio para o monitoramento e controle financeiro de projetos. </p>
+<p align="justify"> Para o controle de custos será utilizada o <b>GVA</b>(<i>Gerenciamento de Valor Agregado</i>), que é uma poderosa ferramenta de auxílio para o monitoramento e controle financeiro de projetos. </p>
 
-<p align="justify"> Para começar a analisar um projeto usando o *GVA* é preciso ter 3 elementos definidos, como mostra na imagem abaixo: </p>
+<p align="justify"> Para começar a analisar um projeto usando o <i>GVA</i> é preciso ter 3 elementos definidos, como mostra na imagem abaixo: </p>
 
 ![GVA](http://i.imgur.com/gWrRUxt.jpg)    
 [PM4NGOS](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias)
@@ -140,7 +142,7 @@ Fórmula: **IDP= VA/VP**
 
 # 6. Análise Tempo X Orçamento
 
-<p align="justify"> Com a obtenção dos índices de *Desempenho de Custos* e de *Desempenho de Prazos* é possível fazer a relação deles e, consequentemente, avaliar o projeto perante isso, como pode ser observado no quadro abaixo: </p>
+<p align="justify"> Com a obtenção dos índices de <i>Desempenho de Custos</i> e de <i>Desempenho de Prazos</i> é possível fazer a relação deles e, consequentemente, avaliar o projeto perante isso, como pode ser observado no quadro abaixo: </p>
 
 ![Analise](http://i.imgur.com/AuofktS.png)    
 [PM4NGOS](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias)
