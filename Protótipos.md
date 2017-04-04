@@ -18,7 +18,7 @@
 
 ## Descrição do Usuário/Aluno
 
-![descrição mobile low](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prototypes/low_fidelity/mobile_0use_description.jpg)
+![descrição mobile low](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prototypes/low_fidelity/mobile_use_description.jpg)
 
 ![descrição desktop low](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prototypes/low_fidelity/desktop_description.jpg)
 
