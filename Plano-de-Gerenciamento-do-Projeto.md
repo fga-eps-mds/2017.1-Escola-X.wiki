@@ -4,6 +4,7 @@
 ---------|------------|---------------|---------------
 21/03/2017 | 1.0      | Estrutura inicial | Naiara Andrade
 02/04/2017 | 1.1      | Tópicos 2  | Naiara Andrade
+03/04/2017 | 1.2      | Tópicos 2  | Naiara Andrade
 
 
 # Sumário
@@ -25,13 +26,13 @@
 
 # 2. Ciclo de Vida do Projeto
 
-Ciclo de vida do projeto é o conjunto de fases que um projeto passa desde seu início até seu término. As fases podem ser desmembradas por objetivos, resultados ou entregas intermediários, marcos específicos no escopo geral do trabalho, ou disponibilidade financeira. As fases são geralmente limitadas pelo tempo, com um início e término ou ponto de controle. Embora todos os projetos tenham um início e um fim definidos, as entregas e atividades específicas conduzidas neste ínterim poderão variar muito de acordo com o projeto. O ciclo de vida oferece uma estrutura básica para o gerenciamento do projeto, independentemente do trabalho específico envolvido. (PMBOK, pg 38)
+<p align="justify"> Ciclo de vida do projeto é o conjunto de fases que um projeto passa desde seu início até seu término. As fases podem ser desmembradas por objetivos, resultados ou entregas intermediários, marcos específicos no escopo geral do trabalho, ou disponibilidade financeira. As fases são geralmente limitadas pelo tempo, com um início e término ou ponto de controle. Embora todos os projetos tenham um início e um fim definidos, as entregas e atividades específicas conduzidas neste ínterim poderão variar muito de acordo com o projeto. O ciclo de vida oferece uma estrutura básica para o gerenciamento do projeto, independentemente do trabalho específico envolvido. (PMBOK, pg 38) </p>
 
-O ciclo de vida do projeto pode ser bem específico para cada tipo de projeto, e ter suas fases distintas até de um projeto similar, o que ocorre no atual projeto. O PMBOK apresenta uma mapeamento genérico do ciclo de vida que apresenta as fases de início de projeto, organização e preparação, execução do trabalho do projeto e encerramento como mostra a imagem.
+<p align="justify"> Existem ciclos de vida de uma mesma área que atendem a vários projetos, entretanto, o ciclo de vida do projeto pode ter suas especificidades. O que ocorre no atual projeto, que envolve o desenvolvimento de um software. Como base inicial, o PMBOK apresenta uma mapeamento genérico do ciclo de vida que apresenta quatro fases: início de projeto, organização e preparação, execução do trabalho do projeto e encerramento como mostra a imagem.</p>
 
 <IMG>
 
-E quanto aos riscos e mudanças, a imagem a seguir também mostra de forma genérica o que ocorre nos projetos. E são desejadas que as curvas sejam menores.
+<p align="justify"> E quanto aos riscos e mudanças, a imagem a seguir também mostra de forma genérica o que ocorre nos projetos. E são desejadas que as curvas sejam menores. .</p>
 
 <IMG>
 
