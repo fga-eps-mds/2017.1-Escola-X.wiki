@@ -1,4 +1,4 @@
-![Escola X Logo](http://i.imgur.com/BCzME0P.png)
+![Escola X Logo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Logo_Escola_X.png)
 
 ### Release 01
 
