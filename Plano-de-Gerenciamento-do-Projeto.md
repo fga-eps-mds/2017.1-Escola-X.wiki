@@ -28,13 +28,15 @@
 
 <p align="justify"> Ciclo de vida do projeto é o conjunto de fases que um projeto passa desde seu início até seu término. As fases podem ser desmembradas por objetivos, resultados ou entregas intermediários, marcos específicos no escopo geral do trabalho, ou disponibilidade financeira. As fases são geralmente limitadas pelo tempo, com um início e término ou ponto de controle. Embora todos os projetos tenham um início e um fim definidos, as entregas e atividades específicas conduzidas neste ínterim poderão variar muito de acordo com o projeto. O ciclo de vida oferece uma estrutura básica para o gerenciamento do projeto, independentemente do trabalho específico envolvido. (PMBOK, pg 38) </p>
 
-<p align="justify"> Existem ciclos de vida de uma mesma área que atendem a vários projetos, entretanto, o ciclo de vida do projeto pode ter suas especificidades. O que ocorre no atual projeto, que envolve o desenvolvimento de um software. Como base inicial, o PMBOK apresenta uma mapeamento genérico do ciclo de vida que apresenta quatro fases: início de projeto, organização e preparação, execução do trabalho do projeto e encerramento como mostra a imagem.</p>
+<p align="justify"> Existem ciclos de vida de uma mesma área que atendem a vários projetos, entretanto, o ciclo de vida do projeto pode ter suas especificidades. O que ocorre no atual projeto, que envolve o desenvolvimento de um software. Como base inicial, o PMBOK apresenta uma mapeamento genérico do ciclo de vida que apresenta quatro fases: <b>início de projeto</b>, <b>organização e preparação</b>, <b>execução do trabalho do projeto</b> e <b>encerramento</b> como mostra a imagem.</p>
 
 <IMG>
 
-<p align="justify"> E quanto aos riscos e mudanças, a imagem a seguir também mostra de forma genérica o que ocorre nos projetos. E são desejadas que as curvas sejam menores. .</p>
+<p align="justify"> E quanto aos riscos e mudanças, a imagem a seguir também mostra de forma geral o que ocorre nos projetos. E com um bom planejamento e gerenciamento é desejado que as curvas sejam cada vez menores ao decorrer do projeto.</p>
 
 <IMG>
+
+<p align="justify"> </p>
 
 # 3. Plano de Gerenciamento de Mudanças
 
@@ -55,6 +57,20 @@
 
 # 8. Planos de Gerenciamento
 
+<p align="justify">Para o gerenciamento do projeto foram realizados os seguintes planos: </p>
+
+* [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo)
+* [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo)
+* [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos)
+* [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos)
+* [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade)
+* [Plano de Gerenciamento dos Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos)
+* Planos das Iterações
+* Plano de Gerenciamento de Configuração
+* Plano de Gerenciamento de Comunicação
+* Plano de Gerenciamento de Integração
+* Plano de Gerenciamento de Aquisições
+* Plano de Gerenciamento das Partes Interessadas
 
 # 9. Referência Bibliográfica
 
