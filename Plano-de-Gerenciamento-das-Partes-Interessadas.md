@@ -7,11 +7,20 @@
 27/03/2017 | 1.1      | Sumário | Naiara
 
 ## Sumário
-1. [Quem são as Partes Interessadas?]()
-2. [Gerenciamento das Partes Interessadas]()
+1. [Processo de Gerenciamento das Partes Interessadas?]()
+2. [Identificar as Partes Interessadas]()
+3. [Diagnóstico das Partes Interessadas]()
+4. [Controlar Partes Interessadas]()
 
+## 1. Processo de Gerenciamento das Partes Interessadas
 
-## 1. Quem são as Partes Interessadas?
+Com o intuito de deixar claro como será o processo de gerenciamento das pessoas interessadas, foram definidas as etapas deste processo na seguinte imagem.
+ 
+COLOCAR IMAGEM AQUI (TÁ NO ONEDRIVE)
+
+Cada atividade desse pequeno processo está sendo explicado ao longo deste documento, com maior detalhamento sobre as características de cada parte.
+
+## 1. Identificar as Partes Interessadas?
 
 As partes interessadas neste projeto foram divididas nas seguintes partes: equipe de gerenciamento, equipe de desenvolvimento, o cliente, a professora das disciplinas de GPP/MDS e os coaches destas disciplinas.Os IDs serão utilizados para rastrear cada parte interessada neste documento.
 
@@ -52,14 +61,6 @@ A seguir é mostrada a tabela contendo o quanto as partes interessadas no projet
 |04| 8         | 5     | 5          |   5     | 5,75      |
 |05| 8         | 5     | 4          |   5     | 5,5       |
 
-## X. Análise das Partes Interessadas
+## 4 . Controlar Partes Interessadas
 
-Como definidas as partes interessadas, agora é possível nivelar essas pessoas de acordo com o seu grau de poder, grau de interesse e a estratégia a ser tomada em relação a cada parte. A ideia é mostrar como é o quanto essas estão em relação ao projeto como o quanto elas estão por dentro ou se precisam ser mais informados sobre.
-
-| Parte Interessada | Foco Atual        | Foco Planejado        | Estratégia |
-|-------------------|-------------------|-----------------------|------------|
-| Equipe de Desenvolvimento | Apoiar | Apoiar | Realizar reuniões semanais para elaboração do projeto |
-| Equipe de Gerenciamento | Apoiar | Liderar | Realizar reuniões semanais para gerenciar a equipe de desenvolvimento, identificar os pontos fortes e fracos de cada equipe, e tentar diminuir os riscos do projeto|
-| Cliente (CEM 01) | Apoiar | Apoiar | Realizar reuniões periódicas afim de verificar e validar os documentos |
-| Professora da Disciplina | Apoiar | Apoiar | Verificar e validar os documentos produzidos |
-| Coaches | Apoiar | Apoiar | Avaliar e auxiliar as equipes de desenvolvimento e gerenciamento |
+Nessa atividade, a equipe de gerência deve monitorar o relacionamento, a comunicação e o engajamento das partes interessadas. Esses deveres serão trabalhados pela equipe afim de encontrar uma forma com que toda os atores estejam por dentro do que está acontecendo deste projeto.
