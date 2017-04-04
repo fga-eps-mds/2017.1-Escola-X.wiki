@@ -41,13 +41,26 @@
 
 # 3. Baselines 
 
+
+**Baseline** | **Descrição** | **Responsáveis** 
+---------|------------|---------------|
+Baseline de Escopo| Compreende o escopo do projeto e do produto definido com o cliente. | XYZ
+Baseline de Cronograma | Compreende o cronograma definido baseado na data de entrega, e nos marcos de entrega. | XYZ
+Baseline de Custo | Define o valor. | XYZ
+Plano de Gerenciamento de Configuração | 1.1      | XYZ
+Plano de Gerenciamento de Mudanças | 1.2      | XYZ 
+
 ## 3.1. Baseline de Escopo
 
-<p align="justify"> Compreende todo o escopo do projeto.</p>
+<p align="justify"> Compreende o escopo do projeto e do produto definido com o cliente.</p>
 
-## 3.2. Baseline de Cronograma
+## 3.2. Baseline de Cronograma 
+
+<p align="justify"> Compreende o cronograma definido baseado na data de entrega, e nos marcos de entrega.</p>
 
 ## 3.3. Baseline de Custo
+
+<p align="justify"> Define o valor .</p>
 
 ## 3.4. Plano de Gerenciamento de Configuração
 
