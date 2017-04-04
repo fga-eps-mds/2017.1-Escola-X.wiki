@@ -71,7 +71,7 @@ ser informadas e consultadas. Popularmente conhecida como matriz RACI. Onde as l
 Observação: Para a matriz de responsabilidade do projeto, a mesma foi adaptada com o acréscimo da letra **T** , que significa o responsável por testar as funcionalidades, pois as mesmas só são aprovadas e completadas com o teste.
 
 
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/matrizresponsabilidade1.png"  width="450">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/matrizresponsabilidade1.png"  width="450">
 
  Matriz de Responsabilidade RACI
 
