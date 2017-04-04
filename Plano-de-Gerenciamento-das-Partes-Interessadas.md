@@ -16,8 +16,8 @@
 ## 1. Processo de Gerenciamento das Partes Interessadas
 
 Com o intuito de deixar claro como será o processo de gerenciamento das pessoas interessadas, foram definidas as etapas deste processo na seguinte imagem.
- 
-COLOCAR IMAGEM AQUI (TÁ NO ONEDRIVE)
+
+ ![Processo Partes Interessadas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/partesInteressadas.png)
 
 Cada atividade desse pequeno processo está sendo explicado ao longo deste documento, com maior detalhamento sobre as características de cada parte.
 
