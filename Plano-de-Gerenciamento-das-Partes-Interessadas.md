@@ -5,9 +5,10 @@
 ---------|------------|---------------|---------------
 25/03/2017 | 1.0      | Criando todo o documento | Victor
 27/03/2017 | 1.1      | Sumário | Naiara
+04/04/2017 | 1.2      | Finalizando este documento | Victor
 
 ## Sumário
-1. [Processo de Gerenciamento das Partes Interessadas?]()
+1. [Processo de Gerenciamento das Partes Interessadas?](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#1-processo-de-gerenciamento-das-partes-interessadas)
 2. [Identificar as Partes Interessadas]()
 3. [Diagnóstico das Partes Interessadas]()
 4. [Controlar Partes Interessadas]()
@@ -20,7 +21,7 @@ COLOCAR IMAGEM AQUI (TÁ NO ONEDRIVE)
 
 Cada atividade desse pequeno processo está sendo explicado ao longo deste documento, com maior detalhamento sobre as características de cada parte.
 
-## 1. Identificar as Partes Interessadas?
+## 2. Identificar as Partes Interessadas?
 
 As partes interessadas neste projeto foram divididas nas seguintes partes: equipe de gerenciamento, equipe de desenvolvimento, o cliente, a professora das disciplinas de GPP/MDS e os coaches destas disciplinas.Os IDs serão utilizados para rastrear cada parte interessada neste documento.
 
@@ -34,7 +35,7 @@ A seguinte tabela mostra o grau de poder/interesse e a ação a ser tomada em re
 |04|Professora da Disciplina | Avalia o projeto
 |05|Coaches | Ajudam na avaliação do projeto, além de contribuir com a experiência para as equipes de desenvolvimento e gerenciamento
 
-## 2. Diagnóstico das Partes Interessadas
+## 3. Diagnóstico das Partes Interessadas
 
 É importante mostrar como é feito o diagnóstico de cada parte interessada baseado no seu interesse, influência, impacto sobre o projeto. Os valores serão dados no intervalo de 0 á 10. O resultado é a média aritmética entre esses valores.
 
