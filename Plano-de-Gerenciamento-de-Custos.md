@@ -56,13 +56,13 @@ Portanto,o Plano de Gerenciamento de Custos é um documento que visa descrever o
 *  **M** - Estimativa Mais Provável (Realista)
 *  **P** - Estimativa Pessimista
 
-<p align="justify"> As estimativas serão baseadas no <i>tempo</i> (horas) que as atividades serão feitas. Logo a <b>estimativa otimista</b> será o tempo da atividade baseada no melhor cenário para a atividade, a <i>estimativa pessimista</i> será do pior cenário e a <i>estimativa mais provável</i> será do cenário realista. </p>
+<p align="justify"> As estimativas serão baseadas no <i>tempo</i> (horas) que as atividades serão feitas. Logo a <i>estimativa otimista</i> será o tempo da atividade baseada no melhor cenário para a atividade, a <i>estimativa pessimista</i> será do pior cenário e a <i>estimativa mais provável</i> será do cenário realista. </p>
 
 <p align="justify"> O cálculo será baseado na distribuição beta da <b>PERT</b> (Técnica de Revisão e Avaliação de Programa), que se dá através da fórmula a seguir: </p>
 
 ![PERT](http://i.imgur.com/MW2tZZh.png)
 
-<p align="justify"> O cálculo da <i>PERT</i> será realizado individualmente para todas as atividades da primeira etapa do projeto; isso para que o tempo fosse calculado e avaliado com o custo das pessoas envolvidas naquela atividade. As horas e custos do projeto podem ser observados [aqui](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos). </p>
+<p align="justify"> O cálculo da <i>PERT</i> será realizado individualmente para todas as atividades da primeira etapa do projeto; isso para que o tempo fosse calculado e avaliado com o custo das pessoas envolvidas naquela atividade. As horas e custos do projeto podem ser observados <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos">aqui</a>. </p>
 
 # 5. Controlar Custos
 
