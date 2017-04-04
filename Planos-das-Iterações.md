@@ -6,7 +6,7 @@
   
 ### Sumário  
 [1. Objetivo do plano das iterações](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planos-das-Itera%C3%A7%C3%B5es#1-objetivo-do-plano-das-itera%C3%A7%C3%B5es)  
-[2. Plano das iterações](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planos-das-Itera%C3%A7%C3%B5es#2-plano-das-itera%C3%A7%C3%B5es)    
+[2. Plano das iterações]()    
   * [2.1 Iterações ](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planos-das-Itera%C3%A7%C3%B5es#21-itera%C3%A7%C3%B5es)    
     * [2.1.1 Atividades da Iteração](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planos-das-Itera%C3%A7%C3%B5es#211-atividades-da-itera%C3%A7%C3%A3o)  
     * [2.1.2 Recursos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planos-das-Itera%C3%A7%C3%B5es#212-recursos)  
