@@ -12,13 +12,14 @@
 2. [Ciclo de Vida do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#2-descri%C3%A7%C3%A3o-do-projeto)
     * [2.1 Metodologia Tradicional](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#91-metodologia-tradicional)
     * [2.2 Metodologia Ágil](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#22-metodologia-ágil)
-3. [Plano de Gerenciamento de Mudanças](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#3-justificativa)
-4. [Plano de Gerenciamento de Configuração](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#4-objetivo-do-projeto-smart)
-5. [Linha de Base de Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#5-produto-do-projeto)
-6. [Linha de Base de Cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#6-restrições)
-7. [Linha de Base de Custo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#7-riscos-iniciais)
-8. [Planos de Gerenciamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#8-cronograma-e-marcos)
-9. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#9-custo-estimado-do-projeto)
+3. Baselines 
+    * [3.1 Metodologia Tradicional](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#91-metodologia-tradicional)
+    * 3.2 Baseline de Cronograma
+    * 3.3 Baseline de Custo
+    * 3.4 Plano de Gerenciamento de Configuração
+    * 3.5 Plano de Gerenciamento de Mudanças
+4. Planos de Gerenciamento
+5. [Referência Bibliográfica]()
    
 # 1. Introdução
 
@@ -38,26 +39,21 @@
 
 <p align="justify"> Visando o sucesso do projeto, são definidas os objetivos de escopo, risco, custo, entre outros, para que possa ser comparada ao resultado final e monitorada até o fim do mesmo. No <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-do-Gerenciamento-do-Projeto">relatório de gerenciamento</a> de projetos é possível ver essas linhas de base (<i>baselines</i>) especificadas para o atual projeto.</p>
 
-# 3. Plano de Gerenciamento de Mudanças
+# 3. Baselines 
 
+## 3.1. Baseline de Escopo
 
-# 4. Plano de Gerenciamento de Configuração
+<p align="justify"> D</p>
 
+## 3.2. Baseline de Cronograma
 
-# 5. Linha de Base de Escopo
+## 3.3. Baseline de Custo
 
-<p align="justify"> </p>
+## 3.4. Plano de Gerenciamento de Configuração
 
+## 3.5. Plano de Gerenciamento de Mudanças
 
-# 6. Linha de Base de Cronograma
-
-
-
-# 7. Linha de Base de Custo
-
-
-
-# 8. Planos de Gerenciamento
+# 4. Planos de Gerenciamento
 
 <p align="justify">Para o gerenciamento do projeto foram realizados os seguintes planos: </p>
 
@@ -74,6 +70,6 @@
 * Plano de Gerenciamento de Aquisições
 * Plano de Gerenciamento das Partes Interessadas
 
-# 9. Referência Bibliográfica
+# 5. Referência Bibliográfica
 
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
