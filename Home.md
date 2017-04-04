@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/Logo%20Escola%20X.png" width="350px")
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Logo_Escola_X.jpg" width="350px")
 </p></br>
 
 ## Projeto Escola X
