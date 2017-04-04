@@ -17,12 +17,12 @@ Este plano tem como principal objetivo especificar as ferramentas e as estratég
 # 2. Ferramentas
 **Logo** |  **Ferramenta**  |                           **Propósito**                               |
 :----:|:----------------:|:---------------------------------------------------------------------:|
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/wpplogo.png"  width="50">| _WhatsApp_        | Meio de comunicação textual principal                                 | 
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/drivelogo.png"  width="50">| _Google Drive_    | Armazenamento de arquivos e documentos produzidos pelo time           | 
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/hangoutslogo.png"  width="50">| _Google Hangouts_ | Meio de comunicação de reuniões não presenciais principal             | 
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/skypelogo.png"  width="50">| _Skype_           | Meio de comunicação de reuniões não presenciais secundário            | 
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/github.png"  width="50">| _GitHub_          | Versionamento do código e apresentação da Wiki                        | 
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/slacklogo.png"  width="50">| _Slack_        | Meio de comunicação utilizada na segunda fase do projeto por conta de suas funcionalidades que ajudam e agregam a aquipe  
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/wpplogo.png"  width="50">| _WhatsApp_        | Meio de comunicação textual principal                                 | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/drivelogo.png"  width="50">| _Google Drive_    | Armazenamento de arquivos e documentos produzidos pelo time           | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/hangoutslogo.png"  width="50">| _Google Hangouts_ | Meio de comunicação de reuniões não presenciais principal             | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/skypelogo.png"  width="50">| _Skype_           | Meio de comunicação de reuniões não presenciais secundário            | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/github.png"  width="50">| _GitHub_          | Versionamento do código e apresentação da Wiki                        | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/slacklogo.png"  width="50">| _Slack_        | Meio de comunicação utilizada na segunda fase do projeto por conta de suas funcionalidades que ajudam e agregam a aquipe  
 
 
 
