@@ -41,6 +41,8 @@
 
 # 3. Baselines 
 
+<p align="justify"> Uma baseline é uma 'imagem' de uma versão de cada artefato no repositório do projeto. Ela funciona como um padrão oficial básico para os trabalhos subseqüentes. Somente mudanças autorizadas podem ser efetuadas na baseline. Depois do estabelecimento de uma baseline inicial, toda mudança feita na baseline será registrada como um elemento delta até a próxima baseline ser definida. Os três principais motivos para a criação de baselines são reprodutibilidade, rastreabilidade e elaboração de relatórios. 
+Reprodutibilidade é a capacidade de retroceder no tempo e reproduzir determinado release de um sistema de software ou determinado ambiente de desenvolvimento do projeto. A rastreabilidade estabelece o relacionamento entre predecessor e sucessor nos artefatos do projeto. Sua finalidade é garantir que o design atenda aos requisitos, o código implemente o design e os executáveis sejam criados com o código correto. A elaboração de relatórios baseia-se na comparação do conteúdo das baselines. A comparação de baselines ajuda na depuração e criação de notas de release.(REF)[] </p>
 
 **Baseline** | **Descrição** | **Responsáveis** 
 ---------|------------|---------------|
@@ -48,7 +50,7 @@ Baseline de Escopo| Compreende o escopo do projeto e do produto definido com o c
 Baseline de Cronograma | Compreende o cronograma definido baseado na data de entrega, e nos marcos de entrega. | XYZ
 Baseline de Custo | Define o valor. | XYZ
 Plano de Gerenciamento de Configuração | 1.1      | XYZ
-Plano de Gerenciamento de Mudanças | 1.2      | XYZ 
+Plano de Gerenciamento de Mudanças | Compreende o registro de toda mudança feita na baseline. | XYZ 
 
 ## 3.1. Baseline de Escopo
 
@@ -65,6 +67,8 @@ Plano de Gerenciamento de Mudanças | 1.2      | XYZ
 ## 3.4. Plano de Gerenciamento de Configuração
 
 ## 3.5. Plano de Gerenciamento de Mudanças
+
+<p align="justify"> Define o valor .</p>
 
 # 4. Planos de Gerenciamento
 
@@ -86,3 +90,5 @@ Plano de Gerenciamento de Mudanças | 1.2      | XYZ
 # 5. Referência Bibliográfica
 
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
+* http://www.funpar.ufpr.br:8080/rup/process/workflow/conf_mgt/co_basel.htm
+* 
