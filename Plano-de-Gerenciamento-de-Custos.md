@@ -6,6 +6,7 @@ o *tempo* e **tempo**
 | :---: | :---: | --- | :---: |
 | 29/03/2017 | 1.0 | Criação do documento, preenchimento dos tópicos *1* ao *4*| Matheus Figueiredo |
 | 30/03/2017 | 2.0 | Atualização do tópico *4.1* e finalização do documento| Matheus Figueiredo |
+| 04/04/2017 | 2.1 | Justificar texto| Naiara Andrade |
 
 
 # Sumário
