@@ -43,7 +43,7 @@
 
 ## 3.1. Baseline de Escopo
 
-<p align="justify"> D</p>
+<p align="justify"> Compreende todo o escopo do projeto.</p>
 
 ## 3.2. Baseline de Cronograma
 
