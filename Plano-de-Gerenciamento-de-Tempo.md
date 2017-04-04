@@ -45,13 +45,13 @@ Consiste em pensar e documentar todas as atividades que serão realizadas no dec
 Após realizar a definição das atividades, coloca-se em ordem em relação ao tempo e a precedência. As tarefas são colocadas em ordem de execução de acordo com a prioridade.  
 A respeito do método de diagrama de precedência, existem 4 opções para que as atividades possam ter dependêncas de outras: 
 * **Término para início (TI)**: Uma atividade tem que terminar para que a outra possa iniciar.  
-![Imagem de término de atividade para início de outra](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/ti.png )  (Diogo Macêdo)
+![Imagem de término de atividade para início de outra](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ti.png )  (Diogo Macêdo)
 * **Término para Término (TT)**:  Uma atividade tem que terminar para que a outra possa terminar.  
-![Término de uma atividade para que otura possa ser terminada](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/tt.png)  (Diogo Macêdo)
+![Término de uma atividade para que otura possa ser terminada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/tt.png)  (Diogo Macêdo)
 * **Início para início (II)**: Uma atividade tem que ser iniciada para que a outra possa iniciar.  
-![Início de uma atividade para que otura possa ser iniciada](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/ii.png)  (Diogo Macêdo)
+![Início de uma atividade para que otura possa ser iniciada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ii.png)  (Diogo Macêdo)
 * **Início para término (IT)**: Uma atividade tem que ser iniciada para que a outra possa terminar.  
-![Início de uma atividade para que otura possa ser iniciada](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/it.png) (Diogo Macêdo)
+![Início de uma atividade para que otura possa ser iniciada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/it.png) (Diogo Macêdo)
   
 ## 2.4  Estimar recursos das Atividades  
 O time de gerência estipula quais serão as pessoas que se envolverão com cada atividade e os deixa ciente de onde eles estarão alocados para que haja o planejamento das atividades no decorrer da semana.
