@@ -9,9 +9,9 @@
 
 ## Sumário
 1. [Processo de Gerenciamento das Partes Interessadas?](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#1-processo-de-gerenciamento-das-partes-interessadas)
-2. [Identificar as Partes Interessadas]()
-3. [Diagnóstico das Partes Interessadas]()
-4. [Controlar Partes Interessadas]()
+2. [Identificar as Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#2-identificar-as-partes-interessadas)
+3. [Diagnóstico das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#3-diagn%C3%B3stico-das-partes-interessadas)
+4. [Controlar Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#4--controlar-partes-interessadas)
 
 ## 1. Processo de Gerenciamento das Partes Interessadas
 
