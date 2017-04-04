@@ -45,9 +45,9 @@ Todos os integrantes do grupo estão responsáveis por acompanhar os riscos do p
 
 Versão 2.0
 
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/swot1.1.png"  width="800">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/swot1.1.png"  width="800">
 
-[SWOT 1.0](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/master/resources/images/SWOT1.0.png)
+[SWOT 1.0](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/SWOT1.0.png)
 
 ## 2.2 Análise de listas de verificação
 
@@ -78,7 +78,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 ## 3.1. Estrutura Analítica dos Riscos - EAR
 
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/ear1.png"  width="540">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ear1.png"  width="540">
 
 ### 3.1.1. Descrição da EAR
 
@@ -177,11 +177,11 @@ Riscos Negativos
 
 Para a matriz de prioridades é realizado uma multiplicação da probabilidade do risco acontecer de seu respectivo impacto. Na coluna se tem os pesos da probabilidade e na linha do impacto. Como segue a tabela:
 
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/matrizpi.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/matrizpi.png">
 
 Para a definição das prioridades, baixa, média e alta, foi definido o intervalo seguinte:
 
-<img src="https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/prioridadecaptura.PNG" width="300">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prioridadecaptura.PNG" width="300">
 
 ## 3.3. Avaliação de qualidade dos dados sobre riscos
 
