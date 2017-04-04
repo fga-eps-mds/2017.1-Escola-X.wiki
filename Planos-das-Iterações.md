@@ -21,20 +21,20 @@ O objetivo do plano das iterações é planejar as iterações de um projeto. O 
 ## 2. Plano das iterações    
 As iterações serão realizadas dentro da metologia tradicional baseada no RUP. A iteração 0 será para o time se conhecer, a iteração 1 será na fase de iniciação do RUP e a iteração 2 e 3 será na fase de elaboração do RUP.  
 
-* 2.1 Iterações    
+* ### 2.1 Iterações    
 Descreve a data de início e término das iterações. 
   
-  * 2.1.1 Atividades da Iteração   
+  * #### 2.1.1 Atividades da Iteração   
 Descreve as atividades planejadas para cada iteração de acordo com o cronograma.  
  
-  * 2.1.2 Recursos    
+  * #### 2.1.2 Recursos    
 Descreve em uma tabela quais são os recursos disponíveis e suas funções.  
 
-  * 2.1.3 Casos de Uso    
+  * #### 2.1.3 Casos de Uso    
 Descreve quais os casos de uso que foram planejados para desenvolvimento em cada iteração.  
 
-  * 2.1.4 Critérios de Avaliação    
+  * #### 2.1.4 Critérios de Avaliação    
 Explica quais são os critérios de avaliação para cada iteração de modo que possa passar para a próxima iteração.  
 
-  * 2.1.5 Planejamento da Próxima Iteração   
+  * #### 2.1.5 Planejamento da Próxima Iteração   
 Descreve quais serão as atividades planejadas para a próxima iteração. 
