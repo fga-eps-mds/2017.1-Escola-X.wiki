@@ -7,7 +7,7 @@
 03/04/2017 | 1.2      | Tópicos 2  | Naiara Andrade
 
 
-# Sumário
+## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
 2. [Ciclo de Vida do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#2-descri%C3%A7%C3%A3o-do-projeto)
     * [2.1 Metodologia Tradicional](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#91-metodologia-tradicional)
@@ -36,7 +36,7 @@
 
 <IMG>
 
-<p align="justify"> </p>
+<p align="justify"> Visando o sucesso do projeto, são definidas os objetivos de escopo, risco, custo, entre outros, para que possa ser comparada ao resultado final e monitorada até o fim do mesmo. No <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-do-Gerenciamento-do-Projeto">relatório de gerenciamento</a> de projetos é possível ver essas linhas de base (<i>baselines</i>) especificadas para o atual projeto.</p>
 
 # 3. Plano de Gerenciamento de Mudanças
 
@@ -45,6 +45,8 @@
 
 
 # 5. Linha de Base de Escopo
+
+<p align="justify"> </p>
 
 
 # 6. Linha de Base de Cronograma
