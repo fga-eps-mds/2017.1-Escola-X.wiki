@@ -96,7 +96,7 @@ Fonte: http://abap101.com/wp-content/uploads/2011/08/mvc.png
 
 O MVC em RoR segue o mesmo padrão da arquitetura MVC que outras linguagens utilizam, apesar de possuir outras funcionalidades. A model mantém a relação entre os objetos e o banco de dados e manipula validação associação, transação e muito mais. Esse subsistema é implementado na biblioteca ActiveRecord, que fornece uma interface de vinculação entre as tabelas em um banco de dados relacional e o código de programa em Ruby que manipula registros do Banco de dados. Por padrão o ActiveRecords usa algumas convenções para nomenclatura para descobrir como o mapeamento entre os modelos e tabelas do banco de dados devem ser criados, o Rails pluraliza os nomes das classes para encontrar as tabelas nos respectivos bancos de dados.
 
-![RAILS MVC](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/railsmvc.png)
+![RAILS MVC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/railsmvc.png)
  
 fonte: [http://blog.ifuturz.com/ruby-on-rails/ruby-on-rails-mvc-learn-with-fun.html](http://blog.ifuturz.com/ruby-on-rails/ruby-on-rails-mvc-learn-with-fun.html)
 
@@ -118,7 +118,8 @@ O software por possuir uma base de dados pessoais bastante pertinente dos alunos
 
 # 4. Visão dos Casos de Uso
 
- ![UseCaseDiagram](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/Casos_de_usov5.jpg)
+ ![UseCaseDiagram](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Casos_de_usov5.jpg)    
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Casos_de_usov5.jpg)
 
 _Diagrama de casos de uso._
 
@@ -154,19 +155,19 @@ _Diagrama de casos de uso._
 
 ### 5.1.1 Controller
 
-![Controller](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/ControllerDiagramv2.jpg)
+![Controller](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ControllerDiagramv2.jpg)
 
 _Diagrama de classe da Controller._
 
 ### 5.1.2 Model
 
-![Model](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/ModelDiagramv2.jpg)
+![Model](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ModelDiagramv2.jpg)
 
 _Diagrama de classe da Model._
 
 ### 5.1.3 Pacotes
 
-![Packages](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/Pacotes.jpg)
+![Packages](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Pacotes.jpg)
 
 _Diagrama de Pacotes._
 
