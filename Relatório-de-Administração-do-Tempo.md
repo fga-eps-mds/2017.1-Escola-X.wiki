@@ -72,25 +72,25 @@ No projeto ocorrerão duas linhas de base, que serão as duas apresentações qu
   
 # 3. Cronograma    
 Abaixo segue a imagem do cronograma com os 3 pacotes de entregáveis dentro da versão inicial e a versão final de software. 
- ![pacotes de nível 1 da eap](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/1nivel.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/1nivel.png)
+ ![pacotes de nível 1 da eap](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/1nivel.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/1nivel.png)
   
 Abaixo segue a imagem do cronograma com as atividades separadas por iteração até a data da release 1 (22/04/17)  
-![cronograma separado por iterações](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/ateR1.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/ateR1.png)
+![cronograma separado por iterações](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ateR1.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ateR1.png)
   
 Abaixo segue a imagem do cronograma expandido completamente    
-![cronograma expandido pt1](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/exp1.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/exp1.png)
+![cronograma expandido pt1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp1.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp1.png)
 
-![cronograma expandido pt2](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/exp2.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/exp2.png)
+![cronograma expandido pt2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp2.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp2.png)
 
-![cronograma expandido pt3](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/exp3.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/exp3.png)
+![cronograma expandido pt3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp3.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp3.png)
 
-![cronograma expandido pt4](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/exp4.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/exp4.png)
+![cronograma expandido pt4](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp4.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp4.png)
 
-![cronograma expandido pt5](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/exp5.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/exp5.png)
+![cronograma expandido pt5](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp5.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp5.png)
   
 # 4. Gráfico do gantter    
 O cronograma já foi atualizado diversas vezes e ainda será atualizado, porém no momento a versão estável é a 1.0. Abaixo está apresentado a imagem do cronograma com o método de diagrama de precedência.    
-![Métodos de diagrama de precedência](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/development/resources/images/BASELINE%201.0%20Cronograma%20GPP%20%20%20MDS.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/fga-gpp-mds/2017.1-Escola-X/development/resources/images/BASELINE%201.0%20Cronograma%20GPP%20%20%20MDS.png)
+![Métodos de diagrama de precedência](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Baseline_Cronograma.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Baseline_Cronograma.png)
 
  
   
