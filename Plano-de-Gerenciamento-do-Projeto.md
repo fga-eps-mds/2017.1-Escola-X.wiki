@@ -42,14 +42,6 @@
 
 <p align="justify"> Visando o sucesso do projeto, são definidas os objetivos de escopo, risco, custo, entre outros, para que possa ser comparada ao resultado final e monitorada até o fim do mesmo. As linhas de base (<i>baselines</i>) e os planos auxiliares realizados para o atual projeto seguem descritos nos <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#4-planos-de-gerenciamento">Planos de Gerenciamento</a>.</p>
 
-## 2.1 RUP
-
-<p align="justify"> O RUP é uma metodologia tradicional que foi criada para o desenvolvimento de software em meados de 1990, seguindo a evolução dos métodos de desenvolvimento de software após a crise de software em 1970. O RUP possui 4 fases originalmente, que são as fases de iniciação, elaboração, construção e transição. Seu ciclo de vida é iterativo e incremental. Entretanto para o projeto serão realizados as fases de iniciação e elaboração, seguido da prática dos métodos ágeis. As fases de início do projeto inclui a fase de iniciação do RUP, definição de escopo inclui a elaboração. </p>
-
-## 2.2 Metodologia Ágil
-
-<p align="justify"> Após a definição do escopo, se inicia a prática de metodologias ágeis, que inclui princípios e boas práticas de SCRUM e Extreming Programming (XP). As fases de desenvolvimentos e teste acontece basicamente toda na prática do SCRUM. </p>
-
 # 3. Baselines 
 
 <p align="justify"> Uma baseline é uma 'imagem' de uma versão de cada artefato no repositório do projeto. Funciona como um padrão oficial básico para os trabalhos seguintes, são os artefatos planejados para o projeto. Caso se tenha mudança ou necessite, precisam ser autorizadas ou validadas.</p> 
