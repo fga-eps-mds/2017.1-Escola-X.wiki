@@ -45,7 +45,7 @@
 
 # 4. Objetivo do Projeto (SMART)
 
-<p align = "justify"> O objetivo do projeto é criar um sistema de gerenciamento dos alunos nas escolas, até o fim do semestre (R2). Como critérios de sucesso deve estar testado 90% do sistema e funcionando integrado ao leitor da carteirinha do aluno por meio de código de barra. </p>
+<p align = "justify"> O objetivo do projeto é criar um sistema de gerenciamento dos alunos nas escolas, até a entrega final (28/06). Como critérios de sucesso deve estar testado 90% do sistema e funcionando integrado ao leitor da carteirinha do aluno por meio de código de barra. </p>
 
 # 5. Produto do Projeto
 A. **Escopo**
