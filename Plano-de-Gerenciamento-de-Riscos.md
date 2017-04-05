@@ -2,8 +2,10 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 27/03/2017 | 1.0 | Elaboração Inicial | Naiara |
-| 29/03/2017 | 1.1 | Estrutura e tópicos | Naiara |
+| 27/03/2017 | 0.1 | Elaboração Inicial | Naiara Andrade |
+| 29/03/2017 | 0.2 | Estrutura e tópicos | Naiara Andrade |
+| 31/03/2017 | 1.0 | Finalização do plano | Naiara Andrade |
+| 05/04/2017 | 1.1 | Justificar e referenciar | Naiara Andrade |
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#1-introdu%C3%A7%C3%A3o)
@@ -25,7 +27,7 @@
    
 # 1. Introdução
 
-<p align="justify">Este plano tem o objetivo de identificar os riscos internos e externos do projeto visando aumentar a probabilidade e o impacto dos eventos positivos e reduzir dos eventos negativos. Antecipar possíveis oportunidades e ameaças, e assim, realizar um plano de ação caso aconteça. É de suma importância para o acompanhamento do projeto, considerando que ainda possa acontecer riscos não identificados. Serão utilizados algumas ferramentas que auxilie nesse plano, além do monitoramento durante o projeto.
+<p align="justify"> Este plano tem o objetivo de identificar os riscos internos e externos do projeto visando aumentar a probabilidade e o impacto dos eventos positivos e reduzir dos eventos negativos. Antecipar possíveis oportunidades e ameaças, e assim, realizar um plano de ação caso aconteça. É de suma importância para o acompanhamento do projeto, considerando que ainda possa acontecer riscos não identificados. Serão utilizados algumas ferramentas que auxilie nesse plano, além do monitoramento durante o projeto.
 
 # 2. Processo de gerenciamento dos riscos
 
