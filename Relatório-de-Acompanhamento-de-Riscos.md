@@ -173,10 +173,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | Externo | Reconhecimento do trabalho realizado | R30 | Sistema ser usado por outras escolas | Motivação da equipe em manter o projeto | 
 | Externo | Reconhecimento do trabalho realizado | R31 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |  
 | Externo | Cliente trabalha na própria escola | R32 | Boa comunicação com cliente | Rápidas validações e possibilidade de reuniões urgentes |  
-
-
-
-| Organizacional | Professores/técnicos insatisfeitos| R33 | Alta produtividade da equipe | Interrupção do projeto | 
+| Organizacional | Boa integração do time | R33 | Alta produtividade da equipe | Entregas antecipadas das funcionalidades | 
 | Organizacional | Desmotivação de membros | R34 | Integração da equipe | 5 |  | 
 | Organizacional | - | R35 | Boa relação da equipe de gerência | | 
 | Organizacional | - | R36 | Preocupação com gestão de pessoas | | 
