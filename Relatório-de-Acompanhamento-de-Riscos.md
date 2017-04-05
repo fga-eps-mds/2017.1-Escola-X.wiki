@@ -17,9 +17,12 @@
 3. [Análise Qualitativa](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#3-an%C3%A1lise-qualitativa)
    * [3.1. Estrutura Analítica dos Riscos - EAR](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#31-estrutura-anal%C3%ADtica-dos-riscos---ear)
      * [3.1.1. Descrição da EAR](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#311-descri%C3%A7%C3%A3o-da-ear)
-4. [Registro dos Riscos]()
-   * [4.1. Riscos Negativo]()
-   * [4.1. Riscos Positivos]()
+4. [Registro dos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#4-registro-dos-riscos)
+   * [4.1. Riscos Negativo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#41-riscos-negativos)
+   * [4.1. Riscos Positivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#42-riscos-positivos)
+
+---------------
+
 5. [Respostas aos Riscos]()
 6. [Controlar os Riscos]()
 
