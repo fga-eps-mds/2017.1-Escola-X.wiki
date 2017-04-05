@@ -174,13 +174,13 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | Externo | Reconhecimento do trabalho realizado | R31 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |  
 | Externo | Cliente trabalha na própria escola | R32 | Boa comunicação com cliente | Rápidas validações e possibilidade de reuniões urgentes |  
 | Organizacional | Boa integração do time | R33 | Alta produtividade da equipe | Entregas antecipadas das funcionalidades | 
-| Organizacional | Desmotivação de membros | R34 | Integração da equipe | 5 |  | 
-| Organizacional | - | R35 | Boa relação da equipe de gerência | | 
-| Organizacional | - | R36 | Preocupação com gestão de pessoas | | 
-| Gerenciamento de Projetos |  | R37 | Motivar grupo por meio de concorrência | | 
-| Gerenciamento de Projetos |  | R38 | Entrega antecipada de funcionalidades | | 
-| Gerenciamento de Projetos |  | R39 | Planejamentos serem seguidos | | 
-| Gerenciamento de Projetos |  | R40 | Resposta a mudanças | | 
+| Organizacional | Motivação de membros | R34 | Integração da equipe | 5 | Alinhamento de conhecimento e alta produtividade | 
+| Organizacional | Membros da equipe já trabalharam juntos | R35 | Boa relação da equipe de gerência | Boa comunicação entre a equipe de gerência | 
+| Organizacional | Entender a importância da gestão de pessoas | R36 | Preocupação com gestão de pessoas | Busca por manter os membros motivados | 
+| Gerenciamento de Projetos | Muitos membros na equipe | R37 | Motivar grupo por meio de concorrência | Desafiar e motivar a equipe | 
+| Gerenciamento de Projetos | Alta produtividade da equipe | R38 | Entrega antecipada de funcionalidades | Maior tempo para focar na qualidade da entrega | 
+| Gerenciamento de Projetos | Organização da gerência | R39 | Planejamentos serem seguidos | Não atraso do cronograma | 
+| Gerenciamento de Projetos | Monitoramento e controle do projeto serem seguidos | R40 | Resposta a mudanças | Replanejamento dos planos | 
 
 
 ## 3.2 Matriz de probabilidade e impacto
