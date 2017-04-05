@@ -108,8 +108,6 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | :---: | --- | 
 | **Dependências** | Inclui os riscos das dependências das ordem que as tarefas devem ser executadas, como para iniciar o desenvolvimento, a confecção da documentação tem que estar finalizada e validada. | 
 | **Recursos** | Inclui os riscos que envolvem os recursos do projeto, recursos tecnológicos e humanos. Tais como os computadores para que todos possam trabalhar e a gestão de pessoas que envolve a motivação, integração e produtividade da equipe.  | 
-| **Priorização** | Inclui os riscos que envolvem a complexidade de desenvolvimento do produto, escopo do projeto, o estudo de viabilidade do projeto de tecnologia. | 
-
  
 ### **Gerenciamento de Projetos**
 
