@@ -26,7 +26,7 @@ Este documento tem o objetivo de deixar detalhado o que foi requisitado para a e
 
 | Item a ser adquirido | Preço Unitário |Quantidade | Motivos para a compra | Fornecedores potenciais | Orçamento |
 | -------------------- | -------------- | --------- | --------------------- | ----------------------- | --------- |
-| Notebook Acer Aspire E5 | R$ 2.000,00 | 12 | É um item necessário  para o desenvolvimento do software do projeto| Dell, HP, Acer, Asus e Samsung | R$ 24.000,00 |
+| Notebook Acer Aspire E5 | R$ 2.000,00 | 12 | É um item necessário  para o desenvolvimento do software do projeto| Acer| R$ 24.000,00 |
 | Banda Larga 20 MB    | R$ 99,90       | 12 por 4 meses | É um item necessário para auxiliar o desenvolvimento do software do projeto | VIVO,NET | R$ 4.795,20 |
 | Energia Elétrica   | R$ 1,8848        | 12 por 4 meses | É um item necessário para auxiliar o desenvolvimento do software do projeto | CEB               | R$ 90,47
 | Pincel para Quadro Branco | R$ 4,98   | 3  | Item necessário para as reuniões do projeto | Papelaria JM presentes | R$ 14,94 
