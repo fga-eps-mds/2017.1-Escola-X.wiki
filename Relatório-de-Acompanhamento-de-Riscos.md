@@ -20,20 +20,18 @@
 4. [Registro dos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#4-registro-dos-riscos)
    * [4.1. Riscos Negativo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#41-riscos-negativos)
    * [4.1. Riscos Positivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#42-riscos-positivos)
+5. [Análise Quantitativa]()
+   * [5.1. Matriz de probabilidade]()
+   * [5.1. Matriz de impacto]()
+   * [5.1. Matriz de prioridade]()
+6. [Monitoramento e controle dos riscos]()
+7. [Gerência de mudanças]()
 
 ---------------
 
 5. [Respostas aos Riscos]()
 6. [Controlar os Riscos]()
-
-   
-
-
-* [3.1. Matriz de probabilidade e impacto]()
    * [3.2. Avaliação de qualidade dos dados sobre riscos]()
-4. [Análise Quantitativa]()
-5. [Respostas aos Riscos]()
-6. [Controlar os Riscos]()
 
 
 # 1. Processo de gerenciamento dos riscos
