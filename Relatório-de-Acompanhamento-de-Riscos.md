@@ -122,31 +122,31 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 Riscos Negativos 
 
-| **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
-| :---: | :---: | :---: | :---: |
-| Equipe de trabalho | R01 | A equipe tem muitos membros | Na gestão da equipe |
-| Inexperiência da equipe | R02 | Para a maioria dos membros é o primeiro contato com a tecnologia | Entrega do sistema |
-| Falta de recurso para trabalho | R03 | Membro não possuir notebook | Baixa produtividade da equipe |
-| Desistência de membro | R05 | Membro trancar ou desistir da matéria | Sobrecarga de trabalho | 
-| Membro ocioso | R06 | Membro com pouca atividade | Baixa produtividade da equipe |
-| Falta de integração entre a equipe | R07 | Membros não se sentirem parte da equipe | Falha na comunicação | 
-| Alteração no calendário acadêmico | R08 | Adiantamento das datas de entrega | Atraso da entrega do sistema | 
-| Acréscimo de funcionalidade | R09 | Cliente solicitar outras funcionalidades antes da entrega | Replanejamento | 
-| Mudança do escopo do projeto | R10 | Cliente solicitar mudança das funcionalidades | Replanejamento | 
-| Dificuldade na integração do sistema e do código leitor | R11 | Não conseguir fazer a integração para o sistema funcione | Satisfação do cliente | 
-| Falha na comunicação na equipe | R12 |  | Baixa produtividade | 
-| Requisitos não compreendidos corretamente | R13 | Produto não atender a expectativa do cliente | Cliente não utilizar o sistema | 
-| Atraso no cronograma | R14 | Atraso na entrega das funcionalidades |  | 
-| Professores/técnicos insatisfeitos| R15 | Possibilidade de greve na UnB | Interrupção do projeto | 
-| Desmotivação de membros | R16 |  | 5 |  | 
-|  | R17 | Ambiente instável | | 
-|  | R18 | Aderência do cliente ao sistema | | 
-|  | R19 | O sistema ser utilizado por outras escolas | | 
-|  | R20 | Entrega antecipada de funcionalidades | | 
-|  | R21 | Baixa produtividade da equipe | | 
-|  | R22 | Alta produtividade da equipe | | 
-|  | R23 | Levantamento falho de requisitos | | 
-|  | R24 | Falha no planejamento | | 
+| **Categoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
+| :---: | :---: | :---: | :---: | :---: |
+| Técnico | Equipe de trabalho | R01 | Inexperiência da equipe com a tecnologia | Na gestão da equipe |
+| Técnico | Inexperiência da equipe | R02 | Acréscimo de funcionalidade | Entrega do sistema |
+| Técnico | Falta de recurso para trabalho | R03 | Mudança de escopo | Baixa produtividade da equipe |
+| Técnico | Desistência de membro | R04 | Requisitos não compreendidos corretamente | Sobrecarga de trabalho | 
+| Técnico | Membro ocioso | R05 | Interface do sistema não amigável | Baixa produtividade da equipe |
+| Técnico | Falta de integração entre a equipe | R06 | Dificuldade na integração do sistema e do código leitor | Falha na comunicação | 
+| Técnico | Alteração no calendário acadêmico | R07 | Ambiente de desenvolvimento instável | Atraso da entrega do sistema | 
+| Técnico | Acréscimo de funcionalidade | R08 | Inexperiência da equipe com design e usabilidade | Replanejamento | 
+| Técnico | Mudança do escopo do projeto | R09 | Não conseguir completar a cobertura de 90% de testes | Replanejamento | 
+| Externo | Dificuldade na integração do sistema e do código leitor | R10 | Alteração no calendário acadêmico | Satisfação do cliente | 
+| Externo | - | R11 | Greve na universidade | Baixa produtividade | 
+| Externo | Requisitos não compreendidos corretamente | R12 | Diretor aderir greve | Cliente não utilizar o sistema | 
+| Técnico | Atraso no cronograma | R14 | Atraso na entrega das funcionalidades |  | 
+| Técnico | Professores/técnicos insatisfeitos| R15 | Possibilidade de greve na UnB | Interrupção do projeto | 
+| Técnico | Desmotivação de membros | R16 |  | 5 |  | 
+| Técnico |  | R17 | Ambiente instável | | 
+| Técnico |  | R18 | Aderência do cliente ao sistema | | 
+| Técnico |  | R19 | O sistema ser utilizado por outras escolas | | 
+| Técnico |  | R20 | Entrega antecipada de funcionalidades | | 
+| Técnico |  | R21 | Baixa produtividade da equipe | | 
+| Técnico |  | R22 | Alta produtividade da equipe | | 
+| Técnico |  | R23 | Levantamento falho de requisitos | | 
+| Técnico |  | R24 | Falha no planejamento | | 
 
 
 ## 3.2 Matriz de probabilidade e impacto
