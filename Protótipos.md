@@ -30,7 +30,7 @@
 
 ## Lista Genérica de Usuários/Alunos
 ![lista high mobile](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prototypes/high_fidelity/mobile_listing.jpg)
-![lista high Desktop](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prototypes/high_fidelity/mobile_listing.jpg)
+![lista high Desktop](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prototypes/high_fidelity/generic_listing.jpeg)
 
 ## Descrição de Usuário/Aluno
 ![desc high mobile](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prototypes/high_fidelity/mobile_description.jpg)
