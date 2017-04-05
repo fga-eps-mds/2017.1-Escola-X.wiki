@@ -136,14 +136,14 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 | **Categoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
 | :---: | :---: | :---: | :---: | :---: |
-| Técnico | Equipe de trabalho | R01 | Inexperiência da equipe com a tecnologia | Na gestão da equipe |
-| Técnico | Inexperiência da equipe | R02 | Acréscimo de funcionalidade | Entrega do sistema |
-| Técnico | Falta de recurso para trabalho | R03 | Mudança de escopo | Baixa produtividade da equipe |
-| Técnico | Desistência de membro | R04 | Requisitos não compreendidos corretamente | Sobrecarga de trabalho | 
-| Técnico | Membro ocioso | R05 | Interface do sistema não amigável | Baixa produtividade da equipe |
-| Técnico | Falta de integração entre a equipe | R06 | Dificuldade na integração do sistema e do código leitor | Falha na comunicação | 
-| Técnico | Alteração no calendário acadêmico | R07 | Ambiente de desenvolvimento instável | Atraso da entrega do sistema | 
-| Técnico | Acréscimo de funcionalidade | R08 | Inexperiência da equipe com design e usabilidade | Replanejamento | 
+| Técnico | Nova tecnologia | R01 | Inexperiência da equipe com a tecnologia | Qualidade no sistema entregue |
+| Técnico | Novas funcionalidades | R02 | Aumento do escopo | O atraso na entrega do sistema ou sobrecarga de trabalho para a equipe |
+| Técnico | Funcionalidades não atende o cliente | R03 | Mudança de escopo | Replanejamento dos planos e alteração de cronograma |
+| Técnico | Levantamento falho de requisitos | R04 | Requisitos não compreendidos corretamente | Insatisfação quanto as funcionalidades entregue ao cliente | 
+| Técnico | Não atender as expectativas do cliente | R05 | Interface do sistema não amigável | Não utilização do sistema pelo cliente |
+| Técnico | O sistema não funcionar corretamente | R06 | Dificuldade na integração do sistema e do código leitor | Insatisfação do cliente por não ter o sistema funcionando | 
+| Técnico | Padronização de ambiente | R07 | Ambiente de desenvolvimento instável | Atraso na entrega das funcionalidades | 
+| Técnico | Sistema não agradável | R08 | Inexperiência da equipe com design e usabilidade | Baixa qualidade do sistema | 
 | Técnico | Mudança do escopo do projeto | R09 | Não conseguir completar a cobertura de 90% de testes | Replanejamento | 
 | Externo | Dificuldade na integração do sistema e do código leitor | R10 | Alteração no calendário acadêmico | Satisfação do cliente | 
 | Externo | - | R11 | Greve na universidade | Baixa produtividade | 
