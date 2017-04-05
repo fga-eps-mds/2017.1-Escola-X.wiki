@@ -4,12 +4,16 @@
 | :---: | :---: | --- | :---: |
 | 04/04/2017 | 1.0 | Inicio do Documento | Victor |
 | 04/04/2017 | 1.1 | Processo de Gerenciamento do Escopo | Victor |
-## Sumário
+| 05/04/2017 | 1.2 | Sumário | Victor |
 
+## Sumário
+1. [Introdução]
 
 ## 1. Introdução
 
+<p align = "justify" >
 Este documento tem a finalidade de incluir os processos necessários para assegurar com que o projeto possua todo o trabalho necessário, e somente o necessário, para que o projeto seja concluído com sucesso. O objetivo do plano de gerenciamento de escopo tem como principal finalidade a definição e controle do que está ou não incluso no projeto.
+<p>
 
 ## 2. Processo de Gerenciamento do Escopo
 
