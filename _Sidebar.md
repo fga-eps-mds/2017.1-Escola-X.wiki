@@ -12,7 +12,6 @@
 
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP))
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto)
-  - [Relatório de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-do-Gerenciamento-do-Projeto)
   - [Estrutura Analítica de Projetos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP)
 * [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo)
 * [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo)  
