@@ -38,3 +38,8 @@ Explica quais são os critérios de avaliação para cada iteração de modo que
 
    * #### 2.1.5 Planejamento da Próxima Iteração   
 Descreve quais serão as atividades planejadas para a próxima iteração. 
+
+
+# 3. Referência 
+
+* http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_itpln.htm
