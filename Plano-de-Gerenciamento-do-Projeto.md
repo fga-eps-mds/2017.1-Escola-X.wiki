@@ -31,11 +31,10 @@
 <table border="1">
 <tr>
 <td><p align="justify"> O atual trabalho é o resultado da união de duas disciplinas da Universidade de Brasília para a realização de uma solução tecnológica para um determinado cliente. As disciplinas são <i>Métodos de Desenvolvimento de Software</i> e <i>Gestão de Projetos e Portfólios</i>. Como requisito das disciplinas, o projeto passa por dois ciclos de vidas: iterativo e incremental, e adaptativo, respectivamente. Serão utilizadas as metodologias <i>Rational Unified Process</i> (RUP), Scrum e XP (Extreming Programming) para a realização do projeto. 
-<p align="justify">As fases do ciclo de vida definidas em <b>início do projeto</b>, <b>definição de escopo</b>, <b>desenvolvimento</b> e <b>fechamento do projeto</b>. Essas fases estão incluídas nas fases da Estrutura Analítica de Projetos e nos principais marcos de entrega determinados no Plano de Gerenciamento de Tempo.
-As fases de início do projeto, definição do escopo e início do desenvolvimento acontecem anterior a primeira entrega utilizando metodologia tradicional. Para a segunda entrega as fases de desenvolvimento e fechamento do projeto utiliza metodologias ágeis até a entrega final.</td>
+<p align="justify">As fases do ciclo de vida definidas em <b>início do projeto</b>, <b>definição de escopo</b>, <b>desenvolvimento</b> e <b>fechamento do projeto</b>. Essas fases estão incluídas nos entregáveis da <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP">Estrutura Analítica de Projetos</a> e nos principais marcos de entrega determinados no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo">Plano de Gerenciamento de Tempo</a>.</p>
+<p align="justify">As fases de início do projeto, definição do escopo e início do desenvolvimento acontecem anterior a primeira entrega utilizando metodologia tradicional. As fases de desenvolvimento e fechamento do projeto utiliza metodologias ágeis até a entrega final.</p></td>
 </tr>
 </table>
-
 
 <p align="justify"> E quanto aos riscos e mudanças, a imagem a seguir também mostra de forma geral o que ocorre nos projetos. E com um bom planejamento e gerenciamento é desejado que as curvas sejam cada vez menores ao decorrer do projeto.</p>
 
