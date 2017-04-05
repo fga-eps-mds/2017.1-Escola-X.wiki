@@ -24,7 +24,7 @@
    * [5.1. Matriz de probabilidade]()
    * [5.2. Matriz de impacto]()
    * [5.3. Matriz de prioridade]()
-6. [Monitoramento e Controle dos riscos]()
+6. [Respostas aos Riscos]()
    * [6.1. Matriz Negativos]()
    * [6.2. Riscos Positivos]
 7. [Gerência de mudanças]()
@@ -213,11 +213,11 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prioridadecaptura.PNG" width="300">
 
-# 6. Monitoramento e Controle dos riscos
+# 6. Respostas aos Riscos
 
 ## 6.1 Riscos Negativos
 
-| ID | Descrição | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
+| ID | Descrição | Probabilidade | Impacto | Prioridade |  Ação | 
 | :---: | --- | --- | --- | --- | --- | --- |
 | R01 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
 | R02 | Aumento do escopo | Baixa (2) | Alto (4) | Média (8) | Fazer X |
@@ -266,40 +266,9 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | R40 | Resposta a mudanças | Alta (4) | Alto (4) | Alta (16) | Fazer X |
 
 
-
-
-
-
-
-| ID | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
-| :---: | --- | --- | --- | --- | --- |
-| R01 | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
-| R02 | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
-
-
 # 7. Gerência de mudanças
 
 
-
------------------
-
-## 3.3. Avaliação de qualidade dos dados sobre riscos
-
-
-
-
-# 5. Respostas aos Riscos
-
-# 6. Controlar os Riscos
-
-
-# 9. monitoramento e controle
-
-
-| Categoria | ID | Descrição | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
-| :---: | :---: | --- | --- | --- | --- | --- | --- |
-| Técnica | R01 | Inexperiencia etc e tal | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
-|  | R02 | Comunicação | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
 
 
 
