@@ -7,7 +7,14 @@
 | 05/04/2017 | 1.2 | Sumário | Victor |
 
 ## Sumário
-1. [Introdução]
+1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#1-introdu%C3%A7%C3%A3o)
+2. [Processo de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#2-processo-de-gerenciamento-do-escopo)
+    * [2.1 Planejar o Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#21-planejar-o-gerenciamento-do-projeto)
+    * [2.2 Coletar os Requisitos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#22-coletar-os-requisitos)
+        *[2.2.1 Matriz de Rastreabilidade dos Requisitos]()
+    *
+    *
+    *
 
 ## 1. Introdução
 
@@ -41,7 +48,7 @@ Este processo possui a finalidade de coletar os requisitos do sistema que será 
 Um das técnicas utilizadas foi os protótipos de baixa e alta fidelidade, desenvolvidos pela equipe de desenvolvimento, mostra um pouco sobre como o software será após a implementação deste. Basta clicar no seguinte link: <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Prot%C3%B3tipos">Protótipos</a>.
 <p>
 
-#### 2.2.1 Matriz de Rastreabilidade
+#### 2.2.1 Matriz de Rastreabilidade dos Requisitos
 
 <p align = "justify" >
 A matriz de rastreabilidade é um dos processos de saída deste processo de Coletar os Requisitos. Esta matriz tem como objetivo definir e documentar as funções e funcionalidades do projeto e do produto necessárias para atender às necessidades e expectativas das partes interessadas.
