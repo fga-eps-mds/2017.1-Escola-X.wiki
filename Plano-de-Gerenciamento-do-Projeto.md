@@ -2,9 +2,10 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-21/03/2017 | 1.0      | Estrutura inicial | Naiara Andrade
-02/04/2017 | 1.1      | Tópicos 2  | Naiara Andrade
-03/04/2017 | 1.2      | Tópicos 2  | Naiara Andrade
+21/03/2017 | 0.1      | Estrutura inicial | Naiara Andrade
+02/04/2017 | 0.2      | Tópico 2  | Naiara Andrade
+03/04/2017 | 0.3      | Tópico 3  | Naiara Andrade
+05/04/2017 | 1.0      | Finalização do documento  | Naiara Andrade
 
 
 ## Sumário
@@ -39,13 +40,11 @@
 <p align="justify"> Um dos principais motivos para a criação de baselines é a rastreabilidade, que estabelece o relacionamento entre o planejado e o real dos artefatos do projeto. Sua finalidade é garantir que o design atenda aos requisitos, o código implemente o design e os executáveis sejam criados com o código correto. A elaboração de relatórios baseia-se na comparação do conteúdo das baselines. A comparação de baselines ajuda na depuração e criação de notas de release.<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#5-refer%C3%AAncia-bibliogr%C3%A1fica">¹</a> </p>
 
 
-**Baseline** | **Descrição** | **Responsáveis** 
----------|------------|---------------|
-Baseline de Escopo| Compreende o escopo do projeto e do produto definido com o cliente. | XYZ
-Baseline de Cronograma | Compreende o cronograma definido baseado na data de entrega, e nos marcos de entrega. | XYZ
-Baseline de Custo | Define o valor. | XYZ
-Plano de Gerenciamento de Configuração | 1.1      | XYZ
-Plano de Gerenciamento de Mudanças | Compreende o registro de toda mudança feita na baseline. | XYZ 
+**Baseline** | **Descrição** 
+---------|------------|
+Baseline de Escopo| Compreende o escopo do projeto e do produto definido com o cliente. 
+Baseline de Cronograma | Compreende o cronograma definido baseado na data de entrega, e nos marcos de entrega. 
+Baseline de Custo | Define a somatória de todo o custo necessário para a execução do projeto. 
 
 
 # 4. Planos de Gerenciamento
