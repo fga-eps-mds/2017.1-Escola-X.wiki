@@ -136,17 +136,19 @@ Riscos Negativos
 | Externo | Dificuldade na integração do sistema e do código leitor | R10 | Alteração no calendário acadêmico | Satisfação do cliente | 
 | Externo | - | R11 | Greve na universidade | Baixa produtividade | 
 | Externo | Requisitos não compreendidos corretamente | R12 | Diretor aderir greve | Cliente não utilizar o sistema | 
-| Técnico | Atraso no cronograma | R14 | Atraso na entrega das funcionalidades |  | 
-| Técnico | Professores/técnicos insatisfeitos| R15 | Possibilidade de greve na UnB | Interrupção do projeto | 
-| Técnico | Desmotivação de membros | R16 |  | 5 |  | 
-| Técnico |  | R17 | Ambiente instável | | 
-| Técnico |  | R18 | Aderência do cliente ao sistema | | 
-| Técnico |  | R19 | O sistema ser utilizado por outras escolas | | 
-| Técnico |  | R20 | Entrega antecipada de funcionalidades | | 
-| Técnico |  | R21 | Baixa produtividade da equipe | | 
-| Técnico |  | R22 | Alta produtividade da equipe | | 
-| Técnico |  | R23 | Levantamento falho de requisitos | | 
-| Técnico |  | R24 | Falha no planejamento | | 
+| Externo | - | R13 | Sistema não atender as expectativas do cliente |  | 
+| Organizacional | Professores/técnicos insatisfeitos| R14 | A equipe tem muitos membros | Interrupção do projeto | 
+| Organizacional | Desmotivação de membros | R15 | Membro não possuir notebook | 5 |  | 
+| Organizacional | - | R16 | Desmotivação de membros | | 
+| Organizacional | - | R17 | Falta de integração na equipe | | 
+| Organizacional | - | R18 | Desistência de membro | | 
+| Organizacional | - | R19 | Baixa produtividade da equipe | | 
+| Gerenciamento de Projetos |  | R20 | Falha na comunicação da equipe | | 
+| Gerenciamento de Projetos |  | R21 | Falha no planejamento | | 
+| Gerenciamento de Projetos |  | R22 | Membro ocioso | | 
+| Gerenciamento de Projetos |  | R23 | Controle e monitoramento não realizados corretamente | | 
+| Gerenciamento de Projetos |  | R24 | Não tomada de ação frente ao risco/mudança | | 
+| Gerenciamento de Projetos |  | R25 | Atraso na entrega das funcionalidades | | 
 
 
 ## 3.2 Matriz de probabilidade e impacto
