@@ -227,34 +227,34 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 ## 6.1 Riscos Negativos
 
-| ID | Descrição | Probabilidade | Impacto | Prioridade |  Ação | 
+| ID | Descrição | Probabilidade | Impacto | Prioridade | Ação | E |
 | :---: | --- | --- | --- | --- | --- | --- |
-| R01 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R02 | Aumento do escopo | Baixa (2) | Alto (4) | Média (8) | Fazer X |
-| R03 | Mudança de escopo | Moderada (3) | Alto (4) | Média (12) | Fazer X |
-| R04 | Requisitos não compreendidos corretamente | Baixa (2) | Alto (4) | Média (8) | Fazer X |
-| R05 | Interface do sistema não amigável | Moderada (3) | Moderado (3) | Média (9) | Fazer X |
-| R06 | Dificuldade na integração do sistema e do código leitor | Alta (4) | Muito Alto (5) | Alta (20) | Fazer X |
-| R07 | Ambiente de desenvolvimento instável | Moderada (3) | Muito Alto (5) | Alta (15) | Fazer X |
-| R08 | Inexperiência da equipe com design e usabilidade | Alta (4) | Baixo (2) | Média (8) | Fazer X |
-| R09 | Não conseguir completar a cobertura de 90% de testes | Moderada (3) | Alto (4) | Média (12) | Fazer X |
-| R10 | Alteração no calendário acadêmico | Muito Baixa (1) | Alto (4) | Baixa (4) | Fazer X |
-| R11 | Greve na universidade | Baixa (2) | Muito Alto (5) | Média (10) | Fazer X |
-| R12 | Diretor(cliente) aderir greve | Baixa (2) | Muito Alto (5) | Média (10) | Fazer X |
-| R13 | Sistema não atender as expectativas do cliente | Muito Baixa (1) | Alto (5) | Baixa (4) | Fazer X |
-| R14 | A equipe tem muitos membros | Muito Alta (5) | Alto (4) | Alta (20) | Fazer X |
-| R15 | Membro não possuir notebook | Alta (4) | Muito Alto (5) | Alta (20) | Fazer X |
-| R16 | Desmotivação de membros | Alta (4) | Alto (4) | Alta (16) | Fazer X |
-| R17 | Falta de integração na equipe | Moderada (3) | Alto (4) | Média (12) | Fazer X |
-| R18 | Desistência de membro | Moderada (3) | Alto (4) | Média (12) | Fazer X |
-| R19 | Baixa produtividade da equipe | Moderada (3) | Muito Alto (5) | Alta (15) | Fazer X |
-| R20 | Falha na comunicação da equipe | Muito Alta (5) | Alto (4) | Alta (20) | Fazer X |
-| R21 | Falha no planejamento | Moderada (3) | Alto (4) | Média (12) | Fazer X |
-| R22 | Membro ocioso | Alta (4) | Moderado (3) | Média (12) | Fazer X |
-| R23 | Controle e monitoramento não realizados corretamente | Moderada (3) | Alto (4) | Média (12) | Fazer X |
-| R24 | Não tomada de ação frente ao risco/mudança | Baixa (2) | Moderado (3) | Média (6) | Fazer X |
-| R25 | Atraso na entrega das funcionalidades | Moderada (3) | Moderado (3) | Média (9) | Fazer X |
-| R26 | Inexperiência da equipe com a tecnologia | Alta (4) | Moderado (3) | Média (12) | Fazer X |
+| R01 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Mitigar |
+| R02 | Aumento do escopo | Baixa (2) | Alto (4) | Média (8) | Prevenir |
+| R03 | Mudança de escopo | Moderada (3) | Alto (4) | Média (12) | Mitigar |
+| R04 | Requisitos não compreendidos corretamente | Baixa (2) | Alto (4) | Média (8) | Prevenir |
+| R05 | Interface do sistema não amigável | Moderada (3) | Moderado (3) | Média (9) | Mitigar |
+| R06 | Dificuldade na integração do sistema e do código leitor | Alta (4) | Muito Alto (5) | Alta (20) | Prevenir |
+| R07 | Ambiente de desenvolvimento instável | Moderada (3) | Muito Alto (5) | Alta (15) | Prevenir |
+| R08 | Inexperiência da equipe com design e usabilidade | Alta (4) | Baixo (2) | Média (8) | Mitigar |
+| R09 | Não conseguir completar a cobertura de 90% de testes | Moderada (3) | Alto (4) | Média (12) | Mitigar |
+| R10 | Alteração no calendário acadêmico | Muito Baixa (1) | Alto (4) | Baixa (4) | Aceitar |
+| R11 | Greve na universidade | Baixa (2) | Muito Alto (5) | Média (10) | Aceitar |
+| R12 | Diretor(cliente) aderir greve | Baixa (2) | Muito Alto (5) | Média (10) | Aceitar |
+| R13 | Sistema não atender as expectativas do cliente | Muito Baixa (1) | Alto (5) | Baixa (4) | Mitigar |
+| R14 | A equipe tem muitos membros | Muito Alta (5) | Alto (4) | Alta (20) | Aceitar |
+| R15 | Membro não possuir notebook | Alta (4) | Muito Alto (5) | Alta (20) | Mitigar |
+| R16 | Desmotivação de membros | Alta (4) | Alto (4) | Alta (16) | Mitigar |
+| R17 | Falta de integração na equipe | Moderada (3) | Alto (4) | Média (12) | Mitigar |
+| R18 | Desistência de membro | Moderada (3) | Alto (4) | Média (12) | Mitigar |
+| R19 | Baixa produtividade da equipe | Moderada (3) | Muito Alto (5) | Alta (15) | Prevenir |
+| R20 | Falha na comunicação da equipe | Muito Alta (5) | Alto (4) | Alta (20) | Prevenir |
+| R21 | Falha no planejamento | Moderada (3) | Alto (4) | Média (12) | Prevenir |
+| R22 | Membro ocioso | Alta (4) | Moderado (3) | Média (12) | Mitigar |
+| R23 | Controle e monitoramento não realizados corretamente | Moderada (3) | Alto (4) | Média (12) | Prevenir |
+| R24 | Não tomada de ação frente ao risco/mudança | Baixa (2) | Moderado (3) | Média (6) | Prevenir |
+| R25 | Atraso na entrega das funcionalidades | Moderada (3) | Moderado (3) | Média (9) | Mitigar |
+| R26 | Inexperiência da equipe com a tecnologia | Alta (4) | Moderado (3) | Média (12) | Mitigar |
 
 ## 6.2 Riscos Positivos
 
