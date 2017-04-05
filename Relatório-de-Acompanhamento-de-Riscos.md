@@ -50,6 +50,7 @@
 | Naiara |  Responsável por acompanhar os riscos de requisitos, recursos, comunicação, planejamento, controle | 
 | Victor |  Responsável por acompanhar os riscos de tecnologia, complexidade, qualidade, dependências, controle | 
 
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
 
 # 2. Identificação dos Riscos
 
@@ -84,6 +85,8 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 * Falta de recursos
 * Escopo mal definido
 * Levantamento falho de requisitos
+
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
 
 # 3. Análise Qualitativa
 
@@ -128,6 +131,8 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | **Planejamento** | Inclui os riscos que envolvem o planejamento, como por exemplo o mal ou bom planejamento dos recursos e dos riscos, caso tenham sido bem feitos.  | 
 | **Controle** | Inclui os riscos que envolvem o controle e monitoramento da equipe durante o projeto e seus respectivos planos de resposta. | 
 | **Comunicação** | Inclui os riscos decorrentes da falha ou sucesso da comunicação.  | 
+
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
 
 # 4. Registro dos riscos
 
@@ -181,6 +186,9 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | | Organização da gerência | R39 | Planejamentos serem seguidos | Não atraso do cronograma | 
 | | Monitoramento e controle do projeto serem seguidos | R40 | Resposta a mudanças | Replanejamento dos planos | 
 
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
+
+
 # 5. Análise Quatitativa
 
 ## 5.1 Matriz de probabilidade
@@ -212,6 +220,8 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 <p align="justify"> Para a definição das prioridades, baixa, média e alta, foi definido o intervalo seguinte: </p>
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prioridadecaptura.PNG" width="300">
+
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
 
 # 6. Respostas aos Riscos
 
@@ -265,6 +275,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | R39 | Planejamentos serem seguidos | Moderada (3) | Muito Alto (5) | Alta (15) | Fazer X |
 | R40 | Resposta a mudanças | Alta (4) | Alto (4) | Alta (16) | Fazer X |
 
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
 
 # 7. Gerência de mudanças
 
