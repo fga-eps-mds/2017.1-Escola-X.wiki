@@ -9,16 +9,23 @@
 
 ## Sumário
 
-1. [Processo de gerenciamento dos riscos]()
-   * [1.1. Papéis e responsabilidades]()
-2. [Identificação dos Riscos]()
-   * [2.1. Análise SWOT]()
-   * [2.2. Análise de listas de verificação]()
-3. [Análise Qualitativa]()
-   * [3.1. Matriz de probabilidade e impacto]()
+1. [Processo de gerenciamento dos riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#1-processo-de-gerenciamento-dos-riscos)
+   * [1.1. Papéis e responsabilidades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#11-pap%C3%A9is-e-responsabilidades)
+2. [Identificação dos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#2-identifica%C3%A7%C3%A3o-dos-riscos)
+   * [2.1. Análise SWOT](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#21-an%C3%A1lise-swot)
+   * [2.2. Análise de listas de verificação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#22-an%C3%A1lise-de-listas-de-verifica%C3%A7%C3%A3o)
+3. [Análise Qualitativa](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#3-an%C3%A1lise-qualitativa)
+   * [3.1. Estrutura Analítica dos Riscos - EAR](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#31-estrutura-anal%C3%ADtica-dos-riscos---ear)
+     * [3.1.1. Descrição da EAR](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#311-descri%C3%A7%C3%A3o-da-ear)
+4. [Registro dos Riscos]()
+5. [Respostas aos Riscos]()
+6. [Controlar os Riscos]()
+
+   
+
+
+* [3.1. Matriz de probabilidade e impacto]()
    * [3.2. Avaliação de qualidade dos dados sobre riscos]()
-   * [3.3. Estrutura Analítica dos Riscos - EAR]()
-     * [3.3.1. Descrição da EAR]()
 4. [Análise Quantitativa]()
 5. [Respostas aos Riscos]()
 6. [Controlar os Riscos]()
@@ -118,9 +125,9 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | **Controle** | Inclui os riscos que envolvem o controle e monitoramento da equipe durante o projeto e seus respectivos planos de resposta. | 
 | **Comunicação** | Inclui os riscos decorrentes da falha ou sucesso da comunicação.  | 
 
-## ~~ Registro dos riscos
+# 4. Registro dos riscos
 
-Riscos Negativos 
+## 4.1 Riscos Negativos 
 
 | **Categoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
 | :---: | :---: | :---: | :---: | :---: |
