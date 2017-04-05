@@ -258,22 +258,22 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 ## 6.2 Riscos Positivos
 
-| ID | Descrição | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
-| :---: | --- | --- | --- | --- | --- | --- |
-| R27 | Monitores com conhecimento da tecnologia | Alta (4) | Alto (4) | Alta (16) | Fazer X |
-| R28 | Membro do grupo ser designer | Alta (4) | Alto (4) | Alta (16) | Fazer X |
-| R29 | Aderência do cliente ao sistema | Moderada (3) | Muito Alto (5) | Alta (15) | Fazer X |
-| R30 | Sistema ser usado por outras escolas | Baixa (2) | Muito Alto (5) | Média (10) | Fazer X |
-| R31 | Ganhar incentivo financeiro | Muito Baixa (1) | Muito Alto (5) | Baixa (5) | Fazer X |
-| R32 | Boa comunicação com cliente | Muito Alta (5) | Alto (4) | Alta (20) | Fazer X |
-| R33 | Alta produtividade da equipe | Alta (4) | Alto (4) | Alta (16) | Fazer X |
-| R34 | Integração da equipe | Moderada (3) | Alto (4) | Média (12) | Fazer X |
-| R35 | Boa relação da equipe de gerência | Alta (4) | Alto (4) | Alta (16) | Fazer X |
-| R36 | Preocupação com gestão de pessoas | Alta (4) | Moderado (3) | Média (12) | Fazer X |
-| R37 | Motivar grupo por meio de concorrência | Moderada (3) | Alto (4) | Média (12) | Fazer X |
-| R38 | Entrega antecipada de funcionalidades | Baixa (2) | Moderado (3) | Média (6) | Fazer X |
-| R39 | Planejamentos serem seguidos | Moderada (3) | Muito Alto (5) | Alta (15) | Fazer X |
-| R40 | Resposta a mudanças | Alta (4) | Alto (4) | Alta (16) | Fazer X |
+| ID | Descrição | Probabilidade | Impacto | Prioridade | Ação | 
+| :---: | --- | --- | --- | --- | --- |
+| R27 | Monitores com conhecimento da tecnologia | Alta (4) | Alto (4) | Alta (16) | Explorar |
+| R28 | Membro do grupo ser designer | Alta (4) | Alto (4) | Alta (16) | Explorar |
+| R29 | Aderência do cliente ao sistema | Moderada (3) | Muito Alto (5) | Alta (15) | Aceitar |
+| R30 | Sistema ser usado por outras escolas | Baixa (2) | Muito Alto (5) | Média (10) | Aceitar |
+| R31 | Ganhar incentivo financeiro | Muito Baixa (1) | Muito Alto (5) | Baixa (5) | Aceitar |
+| R32 | Boa comunicação com cliente | Muito Alta (5) | Alto (4) | Alta (20) | Explorar |
+| R33 | Alta produtividade da equipe | Alta (4) | Alto (4) | Alta (16) | Explorar |
+| R34 | Integração da equipe | Moderada (3) | Alto (4) | Média (12) | Melhorar |
+| R35 | Boa relação da equipe de gerência | Alta (4) | Alto (4) | Alta (16) | Explorar |
+| R36 | Preocupação com gestão de pessoas | Alta (4) | Moderado (3) | Média (12) | Melhorar |
+| R37 | Motivar grupo por meio de concorrência | Moderada (3) | Alto (4) | Média (12) | Melhorar |
+| R38 | Entrega antecipada de funcionalidades | Baixa (2) | Moderado (3) | Média (6) | Melhorar |
+| R39 | Planejamentos serem seguidos | Moderada (3) | Muito Alto (5) | Alta (15) | Explorar |
+| R40 | Resposta a mudanças | Alta (4) | Alto (4) | Alta (16) | Explorar |
 
 [Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
 
