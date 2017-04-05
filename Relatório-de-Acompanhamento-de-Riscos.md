@@ -169,7 +169,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | :---: | :---: | :---: | :---: | :---: |
 | Técnico | Experiência de monitores | R27 | Monitores com conhecimento da tecnologia | No conhecimento da equipe |
 | | Qualificação de membro | R28 | Membro do grupo ser designer | Usabilidade e design do sistema |
-| | Satisfação do cliente | R29 | Aderência do cliente ao sistema | Reconhecimento do trabalho realizado | 
+| Externo | Satisfação do cliente | R29 | Aderência do cliente ao sistema | Reconhecimento do trabalho realizado | 
 | | Reconhecimento do trabalho realizado | R30 | Sistema ser usado por outras escolas | Motivação da equipe em manter o projeto | 
 | | Reconhecimento do trabalho realizado | R31 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |  
 | | Cliente trabalha na própria escola | R32 | Boa comunicação com cliente | Rápidas validações e possibilidade de reuniões urgentes |  
