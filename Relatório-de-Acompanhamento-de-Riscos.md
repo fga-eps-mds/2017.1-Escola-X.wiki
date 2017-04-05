@@ -226,31 +226,44 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | R05 | Interface do sistema não amigável | Moderada (3) | Moderado (3) | Média (9) | Fazer X |
 | R06 | Dificuldade na integração do sistema e do código leitor | Alta (4) | Muito Alto (5) | Alta (20) | Fazer X |
 | R07 | Ambiente de desenvolvimento instável | Moderada (3) | Muito Alto (5) | Alta (15) | Fazer X |
-| R08 | Inexperiência da equipe com design e usabilidade | Alta (4) | Baixo (5) | Alta (25) | Fazer X |
-| R09 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R10 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R11 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R12 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R13 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R14 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R15 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R16 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R17 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R18 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R19 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R20 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R21 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R22 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R23 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R24 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R25 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R26 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R08 | Inexperiência da equipe com design e usabilidade | Alta (4) | Baixo (2) | Média (8) | Fazer X |
+| R09 | Não conseguir completar a cobertura de 90% de testes | Moderada (3) | Alto (4) | Média (12) | Fazer X |
+| R10 | Alteração no calendário acadêmico | Muito Baixa (1) | Alto (4) | Baixa (4) | Fazer X |
+| R11 | Greve na universidade | Baixa (2) | Muito Alto (5) | Média (10) | Fazer X |
+| R12 | Diretor(cliente) aderir greve | Baixa (2) | Muito Alto (5) | Média (10) | Fazer X |
+| R13 | Sistema não atender as expectativas do cliente | Muito Baixa (1) | Alto (5) | Baixa (4) | Fazer X |
+| R14 | A equipe tem muitos membros | Muito Alta (5) | Alto (4) | Alta (20) | Fazer X |
+| R15 | Membro não possuir notebook | Alta (4) | Muito Alto (5) | Alta (20) | Fazer X |
+| R16 | Desmotivação de membros | Alta (4) | Alto (4) | Alta (16) | Fazer X |
+| R17 | Falta de integração na equipe | Moderada (3) | Alto (4) | Média (12) | Fazer X |
+| R18 | Desistência de membro | Moderada (3) | Alto (4) | Média (12) | Fazer X |
+| R19 | Baixa produtividade da equipe | Moderada (3) | Muito Alto (5) | Alta (15) | Fazer X |
+| R20 | Falha na comunicação da equipe | Muito Alta (5) | Alto (4) | Alta (20) | Fazer X |
+| R21 | Falha no planejamento | Moderada (3) | Alto (4) | Média (12) | Fazer X |
+| R22 | Membro ocioso | Alta (4) | Moderado (3) | Média (12) | Fazer X |
+| R23 | Controle e monitoramento não realizados corretamente | Moderada (3) | Alto (4) | Média (12) | Fazer X |
+| R24 | Não tomada de ação frente ao risco/mudança | Baixa (2) | Moderado (3) | Média (6) | Fazer X |
+| R25 | Atraso na entrega das funcionalidades | Moderada (3) | Moderado (3) | Média (9) | Fazer X |
+| R26 | Inexperiência da equipe com a tecnologia | Alta (4) | Moderado (3) | Média (12) | Fazer X |
 
+## 6.2 Riscos Positivos
 
-
-
-| R20 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
-| R20 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| ID | Descrição | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
+| :---: | --- | --- | --- | --- | --- | --- |
+| R27 | Monitores com conhecimento da tecnologia | Alta (4) | Alto (4) | Alta (16) | Fazer X |
+| R28 | Membro do grupo ser designer | Alta (4) | Alto (4) | Alta (16) | Fazer X |
+| R29 | Aderência do cliente ao sistema | Moderada (3) | Muito Alto (5) | Alta (15) | Fazer X |
+| R30 | Sistema ser usado por outras escolas | Baixa (2) | Muito Alto (5) | Média (10) | Fazer X |
+| R31 | Ganhar incentivo financeiro | Muito Baixa (1) | Muito Alto (5) | Baixa (5) | Fazer X |
+| R32 | Boa comunicação com cliente | Muito Alta (5) | Alto (4) | Alta (20) | Fazer X |
+| R33 | Alta produtividade da equipe | Alta (4) | Alto (4) | Alta (16) | Fazer X |
+| R34 | Integração da equipe | Moderada (3) | Alto (4) | Média (12) | Fazer X |
+| R35 | Boa relação da equipe de gerência | Alta (4) | Alto (4) | Alta (16) | Fazer X |
+| R36 | Preocupação com gestão de pessoas | Alta (4) | Moderado (3) | Média (12) | Fazer X |
+| R37 | Motivar grupo por meio de concorrência | Moderada (3) | Alto (4) | Média (12) | Fazer X |
+| R38 | Entrega antecipada de funcionalidades | Baixa (2) | Moderado (3) | Média (6) | Fazer X |
+| R39 | Planejamentos serem seguidos | Moderada (3) | Muito Alto (5) | Alta (15) | Fazer X |
+| R40 | Resposta a mudanças | Alta (4) | Alto (4) | Alta (16) | Fazer X |
 
 
 
