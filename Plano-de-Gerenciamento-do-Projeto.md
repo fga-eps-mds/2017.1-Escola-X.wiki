@@ -41,8 +41,10 @@
 
 # 3. Baselines 
 
-<p align="justify"> Uma baseline é uma 'imagem' de uma versão de cada artefato no repositório do projeto. Ela funciona como um padrão oficial básico para os trabalhos subseqüentes. Somente mudanças autorizadas podem ser efetuadas na baseline. Depois do estabelecimento de uma baseline inicial, toda mudança feita na baseline será registrada como um elemento delta até a próxima baseline ser definida. Os três principais motivos para a criação de baselines são reprodutibilidade, rastreabilidade e elaboração de relatórios. 
-Reprodutibilidade é a capacidade de retroceder no tempo e reproduzir determinado release de um sistema de software ou determinado ambiente de desenvolvimento do projeto. A rastreabilidade estabelece o relacionamento entre predecessor e sucessor nos artefatos do projeto. Sua finalidade é garantir que o design atenda aos requisitos, o código implemente o design e os executáveis sejam criados com o código correto. A elaboração de relatórios baseia-se na comparação do conteúdo das baselines. A comparação de baselines ajuda na depuração e criação de notas de release.<a href="">¹</a> </p>
+<p align="justify"> Uma baseline é uma 'imagem' de uma versão de cada artefato no repositório do projeto. Funciona como um padrão oficial básico para os trabalhos seguintes, são os artefatos planejados para o projeto. Caso se tenha mudança ou necessite, precisam ser autorizadas ou validadas.</p> 
+
+<p align="justify"> Um dos principais motivos para a criação de baselines é a rastreabilidade, que estabelece o relacionamento entre o planejado e o real dos artefatos do projeto. Sua finalidade é garantir que o design atenda aos requisitos, o código implemente o design e os executáveis sejam criados com o código correto. A elaboração de relatórios baseia-se na comparação do conteúdo das baselines. A comparação de baselines ajuda na depuração e criação de notas de release.<a href="">¹</a> </p>
+
 
 **Baseline** | **Descrição** | **Responsáveis** 
 ---------|------------|---------------|
