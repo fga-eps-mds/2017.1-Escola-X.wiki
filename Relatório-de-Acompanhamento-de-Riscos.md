@@ -18,6 +18,8 @@
    * [3.1. Estrutura Analítica dos Riscos - EAR](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#31-estrutura-anal%C3%ADtica-dos-riscos---ear)
      * [3.1.1. Descrição da EAR](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#311-descri%C3%A7%C3%A3o-da-ear)
 4. [Registro dos Riscos]()
+   * [4.1. Riscos Negativo]()
+   * [4.1. Riscos Positivos]()
 5. [Respostas aos Riscos]()
 6. [Controlar os Riscos]()
 
@@ -157,7 +159,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | Gerenciamento de Projetos |  | R24 | Não tomada de ação frente ao risco/mudança | | 
 | Gerenciamento de Projetos |  | R25 | Atraso na entrega das funcionalidades | | 
 
-Riscos Positivos
+## 4.2 Riscos Positivos 
 
 | **Categoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
 | :---: | :---: | :---: | :---: | :---: |
