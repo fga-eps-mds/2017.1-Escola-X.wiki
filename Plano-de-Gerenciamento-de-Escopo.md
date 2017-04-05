@@ -3,7 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 04/04/2017 | 1.0 | Inicio do Documento | Victor |
-
+| 04/04/2017 | 1.1 | Processo de Gerenciamento do Escopo | Victor |
 ## Sumário
 
 
@@ -21,7 +21,7 @@ Com o intuito de deixar visível como será feito este processo, basta visualiza
 
 A finalidade deste processo é de documentar como o escopo será definido, validade e controlado. Esse processo é desenvolvido pela equipe de gerência, que possui o dever formal de registrar as ideias dos envolvidos no projeto sobre o escopo.
 
-Este documento possui em seus interiores os fatores de entrada e saída. As entradas são aqueles artefatos necessários para a concepção deste documento. Um exemplo de entrada para este processo é o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)">Termo de Abertura do Projeto</a>.
+Este documento possui em seus interiores os fatores de entrada e saída. As entradas são aqueles artefatos necessários para a concepção deste documento. Um exemplo de entrada para este processo é o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)">Termo de Abertura do Projeto</a> e o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas">Plano de Gerenciamento das Partes Interessadas</a>.
 
 As saídas são aqueles artefatos que serão gerados após a finalização deste documento. Um exemplo de saída para este processo é a <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP">Estrutura Análitica de Projeto</a>.
 
@@ -31,9 +31,23 @@ Este processo possui a finalidade de coletar os requisitos do sistema que será 
 
 Um das técnicas utilizadas foi os protótipos de baixa e alta fidelidade, desenvolvidos pela equipe de desenvolvimento, mostra um pouco sobre como o software será após a implementação deste. Basta clicar no seguinte link: <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Prot%C3%B3tipos">Protótipos</a>.
 
-### Definir Escopo
+### 2.3 Definir Escopo
+
+Para a elaboração deste processo serão utilizadas as técnicas de entrevista e brainstorming para auxiliar na definição do escopo deste projeto.
 
 O documento de Visão, desenvolvido pela equipe de desenvolvimento, dá uma visão de como os requisitos foram registrados. Basta clicar no seguinte link: <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o">Documento de Visão</a>.
+
+### 2.4 Criar a EAP
+
+A EAP é um dos documentos de saída deste macroprocesso. Todo o processo da EAP pode ser visualizado no seguinte link: <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)">Termo de Abertura do Projeto</a>
+
+### 2.5 Validar Escopo
+
+Este processo é feito em um primeiro momento apenas entre a equipe de gerência e o cliente. Nesta etapa o cliente irá verificar e validar se todos se a solução encontrada pela equipe de gerência e desenvolvimento batem com os requisitos especificados pelo cliente. Após a aprovação do cliente, a equipe de gerência e desenvolvimento irão verificar mais uma vez se está tudo certo e caso esteja irão para o próximo processo. Caso não esteja irá voltar para a coleta dos requisitos com o cliente.
+
+### 2.6 Controlar Escopo
+
+Este é o último passo deste macroprocesso de gerenciamento de escopo, que possui a equipe de gerência como a responsável por verificar se tudo que foi especificado anteriormente está sendo
 
 O primeiro passo para definição do escopo é planejar o escopo, nesta atividade será concebida as ideias dos envolvidos do projeto sobre o escopo. O segundo passo é especificar o escopo, ou seja, detalhar/documentar o que foi planejado na atividade anterior de forma que todos tenham a mesma visão do escopo do projeto. O terceiro passo é limitar o escopo, restringindo o que pode ser entregue no tempo definido. O quarto passo é a aprovação dos clientes e o último passo é estabelecer os prazos das entregas do projeto levando em consideração o escopo. O processo está representado na imagem abaixo.
 
