@@ -15,7 +15,7 @@ Este documento tem a finalidade de incluir os processos necessários para assegu
 
 Com o intuito de deixar visível como será feito este processo, basta visualizar a imagem abaixo. Cada processo será especificado nas partes seguintes deste documento.
 
-**COLOCAR IMAGEM DO PROCESSO, TÁ NO DRIVE CONFIA**
+![Processo de Gerenciamento de Escopo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/processoGerenciamentoEscopo.png)
 
 ### 2.1 Planejar o Gerenciamento do Projeto
 
