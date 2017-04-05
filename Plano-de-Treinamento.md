@@ -6,8 +6,18 @@
 |**13/03/17**|  Victor Hugo         | 1.1  | Adição do Plano de Treinamentos para MDS           |  
 |**14/03/17**| Matheus Figueiredo   |  1.2 | Preenchimento do cronograma do Plano de Treinamento  | 
 |**14/03/17**|Matheus Figueiredo e Leonardo Arthur    |1.3   | Preenchimento dos tópicos **2** ao **7**  |
-|**19/03/17**|  Naiara Andrade         | 1.4  | Índice           |     
-|            |                      |   |                                                    |      
+|**19/03/17**|  Naiara Andrade | 1.4  | Índice  |     
+|**05/04/2017**|  Naiara Andrade    | 1.5  |    |   
+
+
+**Data** | **Versão** | **Descrição** | **Autor(es)**
+---------|------------|---------------|---------------
+13/03/2017 | 0.1      | Criação do Plano de Treinamento | Leonardo Arthur
+13/03/2017 | 0.2      | Adição do Plano de Treinamentos para MDS | Victor Hugo
+14/03/2017 | 0.3      | Preenchimento do cronograma do Plano de Treinamento | Matheus Figueiredo
+14/03/2017 | 0.4      | Preenchimento dos tópicos **2** ao **7**  | Matheus Figueiredo e Leonardo Arthur  
+19/03/2017 | 1.0      | Índice  |  Naiara Andrade   
+05/04/2017 | 1.1      | Atualização de Treinamentos  |  Naiara Andrade  
 
 ### Sumário
 
