@@ -167,19 +167,23 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 | **Categoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
 | :---: | :---: | :---: | :---: | :---: |
-| Técnico | Equipe de trabalho | R26 | Monitores com conhecimento da tecnologia | Na gestão da equipe |
-| Técnico | Inexperiência da equipe | R27 | Membro do grupo ser designer  | Entrega do sistema |
-| Externo | Dificuldade na integração do sistema e do código leitor | R28 | Aderência do cliente ao sistema | Satisfação do cliente | 
-| Externo | - | R29 | Sistema ser usado por outras escolas | Baixa produtividade | 
-| Externo | Requisitos não compreendidos corretamente | R30 | Ganhar incentivo financeiro | Cliente não utilizar o sistema |  
-| Organizacional | Professores/técnicos insatisfeitos| R31 | Alta produtividade da equipe | Interrupção do projeto | 
-| Organizacional | Desmotivação de membros | R32 | Integração da equipe | 5 |  | 
-| Organizacional | - | R33 | Boa relação da equipe de gerência | | 
-| Organizacional | - | R34 | Preocupação com gestão de pessoas | | 
-| Gerenciamento de Projetos |  | R35 | Motivar grupo por meio de concorrência | | 
-| Gerenciamento de Projetos |  | R36 | Entrega antecipada de funcionalidades | | 
-| Gerenciamento de Projetos |  | R37 | Planejamentos serem seguidos | | 
-| Gerenciamento de Projetos |  | R38 | Resposta a mudanças | | 
+| Técnico | Experiência de monitores | R27 | Monitores com conhecimento da tecnologia | No conhecimento da equipe |
+| Técnico | Qualificação de membro | R28 | Membro do grupo ser designer | Usabilidade e design do sistema |
+| Externo | Satisfação do cliente | R29 | Aderência do cliente ao sistema | Reconhecimento do trabalho realizado | 
+| Externo | Reconhecimento do trabalho realizado | R30 | Sistema ser usado por outras escolas | Motivação da equipe em manter o projeto | 
+| Externo | Reconhecimento do trabalho realizado | R31 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |  
+| Externo | Cliente trabalha na própria escola | R32 | Boa comunicação com cliente | Rápidas validações e possibilidade de reuniões urgentes |  
+
+
+
+| Organizacional | Professores/técnicos insatisfeitos| R33 | Alta produtividade da equipe | Interrupção do projeto | 
+| Organizacional | Desmotivação de membros | R34 | Integração da equipe | 5 |  | 
+| Organizacional | - | R35 | Boa relação da equipe de gerência | | 
+| Organizacional | - | R36 | Preocupação com gestão de pessoas | | 
+| Gerenciamento de Projetos |  | R37 | Motivar grupo por meio de concorrência | | 
+| Gerenciamento de Projetos |  | R38 | Entrega antecipada de funcionalidades | | 
+| Gerenciamento de Projetos |  | R39 | Planejamentos serem seguidos | | 
+| Gerenciamento de Projetos |  | R40 | Resposta a mudanças | | 
 
 
 ## 3.2 Matriz de probabilidade e impacto
