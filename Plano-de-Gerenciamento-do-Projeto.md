@@ -28,13 +28,20 @@
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ciclodevidaproj.png" >
 
 
-<table border="1">
-<tr>
-<td><p align="justify"> O atual trabalho é o resultado da união de duas disciplinas da Universidade de Brasília para a realização de uma solução tecnológica para um determinado cliente. As disciplinas são <i>Métodos de Desenvolvimento de Software</i> e <i>Gestão de Projetos e Portfólios</i>. Como requisito das disciplinas, o projeto passa por dois ciclos de vidas: iterativo e incremental, e adaptativo, respectivamente. Serão utilizadas as metodologias <i>Rational Unified Process</i> (RUP), Scrum e XP (Extreming Programming) para a realização do projeto. 
-<p align="justify">As fases do ciclo de vida definidas em <b>início do projeto</b>, <b>definição de escopo</b>, <b>desenvolvimento</b> e <b>fechamento do projeto</b>. Essas fases estão incluídas nos entregáveis da <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP">Estrutura Analítica de Projetos</a> e nos principais marcos de entrega determinados no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo">Plano de Gerenciamento de Tempo</a>.</p>
-<p align="justify">As fases de início do projeto, definição do escopo e início do desenvolvimento acontecem anterior a primeira entrega utilizando metodologia tradicional. As fases de desenvolvimento e fechamento do projeto utiliza metodologias ágeis até a entrega final.</p></td>
-</tr>
-</table>
+<p align="justify"> O atual trabalho é o resultado da união de duas disciplinas da Universidade de Brasília para a realização de uma solução tecnológica para um determinado cliente. As disciplinas são <i>Métodos de Desenvolvimento de Software</i> e <i>Gestão de Projetos e Portfólios</i>. Como requisito das disciplinas, o projeto passa por dois ciclos de vidas: iterativo e incremental, e adaptativo, respectivamente. Serão utilizadas as metodologias <i>Rational Unified Process</i> (RUP), Scrum e XP (Extreming Programming) para a realização do projeto. 
+
+<p align="justify">As fases do ciclo de vida definidas são <b>início do projeto</b>, <b>definição de escopo</b>, <b>desenvolvimento</b> e <b>fechamento do projeto</b>. Nessas fases estão incluídas os entregáveis da <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP">Estrutura Analítica de Projetos</a> e os principais marcos de entrega determinados no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo">Plano de Gerenciamento de Tempo</a>.</p>
+
+**Fase Ciclo de Vida** | **Metodologia** | **EAP** | **Entregas**
+---------|------------|---------------|---------------
+**Início do Projeto** | RUP (Iniciação)      | Versão Inicial (Documentação de Software) | R1
+**Definição de Escopo** | RUP (Elaboração)     | Versão Inicial (Documentação de Software) | R1
+**Desenvolvimento** | RUP (Elaboração)  | Tópico 3  | R1
+**Desenvolvimento** | Ágeis  | Versão Final (Novas Funcionalidades) | R2
+**Fechamento do Projeto** | Ágeis | Versão Final (Novas Funcionalidades) | R2
+
+<p align="justify">As fases de <i>início do projeto</i>, <i>definição do escopo</i> e início do desenvolvimento acontecem anterior a primeira entrega utilizando metodologia tradicional. As fases de desenvolvimento e fechamento do projeto utiliza metodologias ágeis até a entrega final.</p>
+
 
 <p align="justify"> E quanto aos riscos e mudanças, a imagem a seguir também mostra de forma geral o que ocorre nos projetos. E com um bom planejamento e gerenciamento é desejado que as curvas sejam cada vez menores ao decorrer do projeto.</p>
 
