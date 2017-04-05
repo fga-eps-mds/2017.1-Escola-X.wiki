@@ -150,6 +150,24 @@ Riscos Negativos
 | Gerenciamento de Projetos |  | R24 | Não tomada de ação frente ao risco/mudança | | 
 | Gerenciamento de Projetos |  | R25 | Atraso na entrega das funcionalidades | | 
 
+Riscos Positivos
+
+| **Categoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
+| :---: | :---: | :---: | :---: | :---: |
+| Técnico | Equipe de trabalho | R26 | Monitores com conhecimento da tecnologia | Na gestão da equipe |
+| Técnico | Inexperiência da equipe | R27 | Membro do grupo ser designer  | Entrega do sistema |
+| Externo | Dificuldade na integração do sistema e do código leitor | R28 | Aderência do cliente ao sistema | Satisfação do cliente | 
+| Externo | - | R29 | Sistema ser usado por outras escolas | Baixa produtividade | 
+| Externo | Requisitos não compreendidos corretamente | R30 | Ganhar incentivo financeiro | Cliente não utilizar o sistema |  
+| Organizacional | Professores/técnicos insatisfeitos| R31 | Alta produtividade da equipe | Interrupção do projeto | 
+| Organizacional | Desmotivação de membros | R32 | Integração da equipe | 5 |  | 
+| Organizacional | - | R33 | Boa relação da equipe de gerência | | 
+| Organizacional | - | R34 | Preocupação com gestão de pessoas | | 
+| Gerenciamento de Projetos |  | R35 | Motivar grupo por meio de concorrência | | 
+| Gerenciamento de Projetos |  | R36 | Entrega antecipada de funcionalidades | | 
+| Gerenciamento de Projetos |  | R37 | Planejamentos serem seguidos | | 
+| Gerenciamento de Projetos |  | R38 | Resposta a mudanças | | 
+
 
 ## 3.2 Matriz de probabilidade e impacto
 
