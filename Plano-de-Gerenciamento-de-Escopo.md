@@ -31,6 +31,8 @@ Este processo possui a finalidade de coletar os requisitos do sistema que será 
 
 Um das técnicas utilizadas foi os protótipos de baixa e alta fidelidade, desenvolvidos pela equipe de desenvolvimento, mostra um pouco sobre como o software será após a implementação deste. Basta clicar no seguinte link: <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Prot%C3%B3tipos">Protótipos</a>.
 
+**FAZER MATRIZ DE RASTREABILIDADE**
+
 ### 2.3 Definir Escopo
 
 Para a elaboração deste processo serão utilizadas as técnicas de entrevista e brainstorming para auxiliar na definição do escopo deste projeto.
@@ -47,8 +49,4 @@ Este processo é feito em um primeiro momento apenas entre a equipe de gerência
 
 ### 2.6 Controlar Escopo
 
-Este é o último passo deste macroprocesso de gerenciamento de escopo, que possui a equipe de gerência como a responsável por verificar se tudo que foi especificado anteriormente está sendo
-
-O primeiro passo para definição do escopo é planejar o escopo, nesta atividade será concebida as ideias dos envolvidos do projeto sobre o escopo. O segundo passo é especificar o escopo, ou seja, detalhar/documentar o que foi planejado na atividade anterior de forma que todos tenham a mesma visão do escopo do projeto. O terceiro passo é limitar o escopo, restringindo o que pode ser entregue no tempo definido. O quarto passo é a aprovação dos clientes e o último passo é estabelecer os prazos das entregas do projeto levando em consideração o escopo. O processo está representado na imagem abaixo.
-
-
+Este é o último passo deste macroprocesso de gerenciamento de escopo, que possui a equipe de gerência como a responsável por monitorar o progresso do escopo do projeto e do escopo do produto, além do gerenciamento das mudanças feitas na linha da base do escopo.
