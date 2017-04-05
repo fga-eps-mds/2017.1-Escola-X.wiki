@@ -9,16 +9,28 @@
 
 ## Sumário
 
-1. [Processo de gerenciamento dos riscos]()
-   * [1.1. Papéis e responsabilidades]()
-2. [Identificação dos Riscos]()
-   * [2.1. Análise SWOT]()
-   * [2.2. Análise de listas de verificação]()
-3. [Análise Qualitativa]()
-   * [3.1. Matriz de probabilidade e impacto]()
+1. [Processo de gerenciamento dos riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#1-processo-de-gerenciamento-dos-riscos)
+   * [1.1. Papéis e responsabilidades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#11-pap%C3%A9is-e-responsabilidades)
+2. [Identificação dos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#2-identifica%C3%A7%C3%A3o-dos-riscos)
+   * [2.1. Análise SWOT](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#21-an%C3%A1lise-swot)
+   * [2.2. Análise de listas de verificação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#22-an%C3%A1lise-de-listas-de-verifica%C3%A7%C3%A3o)
+3. [Análise Qualitativa](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#3-an%C3%A1lise-qualitativa)
+   * [3.1. Estrutura Analítica dos Riscos - EAR](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#31-estrutura-anal%C3%ADtica-dos-riscos---ear)
+     * [3.1.1. Descrição da EAR](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#311-descri%C3%A7%C3%A3o-da-ear)
+4. [Registro dos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#4-registro-dos-riscos)
+   * [4.1. Riscos Negativo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#41-riscos-negativos)
+   * [4.1. Riscos Positivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#42-riscos-positivos)
+
+---------------
+
+5. [Respostas aos Riscos]()
+6. [Controlar os Riscos]()
+
+   
+
+
+* [3.1. Matriz de probabilidade e impacto]()
    * [3.2. Avaliação de qualidade dos dados sobre riscos]()
-   * [3.3. Estrutura Analítica dos Riscos - EAR]()
-     * [3.3.1. Descrição da EAR]()
 4. [Análise Quantitativa]()
 5. [Respostas aos Riscos]()
 6. [Controlar os Riscos]()
@@ -33,7 +45,7 @@
 | **Responsável** | **Descrição** | 
 | :---: | --- | 
 | Leonardo | Responsável por acompanhar os riscos de desempenho, mercado, cliente, dependências, controle | 
-| Lucas | Responsável por acompanhar os riscos de desempenho, tecnologia, priorização, estimativa, controle | 
+| Lucas | Responsável por acompanhar os riscos de desempenho, tecnologia, qualidade, estimativa, controle | 
 | Matheus | Responsável por acompanhar os riscos de qualidade , estimativa, planejamento, requisitos, controle | 
 | Naiara |  Responsável por acompanhar os riscos de requisitos, recursos, comunicação, planejamento, controle | 
 | Victor |  Responsável por acompanhar os riscos de tecnologia, complexidade, qualidade, dependências, controle | 
@@ -51,7 +63,7 @@ Versão 2.0
 
 ## 2.2 Análise de listas de verificação
 
-<p align="justify"> Para uma maior abrangência dos riscos e sabendo da importância da qualidade da identificação dos mesmos, teve como base os trabalhos anteriores realizados na disciplina <a href="https://github.com/fga-gpp-mds"><GPP/MDS</a>. Foram analisados os riscos no planejamento de riscos e nos postmortem. Os trabalhos foram <a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki">Emergo</a>, <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis">WikiLegis</a>, <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki">Missão Nascente</a>, <a href="https://github.com/fga-gpp-mds/2016.2-SAAP/wiki">SAAP</a>, <a href="https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki">Jardim Botânico</a> e <a href="https://github.com/fga-gpp-mds/2016.2-SAS_FGA/wiki">SAS</a>. 
+<p align="justify"> Para uma maior abrangência dos riscos e sabendo da importância da qualidade da identificação dos mesmos, teve como base os trabalhos anteriores realizados na disciplina <a href="https://github.com/fga-gpp-mds">GPP/MDS</a>. Foram analisados os riscos no planejamento de riscos e nos postmortem. Os trabalhos foram <a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki">Emergo</a>, <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis">WikiLegis</a>, <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki">Missão Nascente</a>, <a href="https://github.com/fga-gpp-mds/2016.2-SAAP/wiki">SAAP</a>, <a href="https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki">Jardim Botânico</a> e <a href="https://github.com/fga-gpp-mds/2016.2-SAS_FGA/wiki">SAS</a>. 
 
 Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
@@ -108,8 +120,6 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | :---: | --- | 
 | **Dependências** | Inclui os riscos das dependências das ordem que as tarefas devem ser executadas, como para iniciar o desenvolvimento, a confecção da documentação tem que estar finalizada e validada. | 
 | **Recursos** | Inclui os riscos que envolvem os recursos do projeto, recursos tecnológicos e humanos. Tais como os computadores para que todos possam trabalhar e a gestão de pessoas que envolve a motivação, integração e produtividade da equipe.  | 
-| **Priorização** | Inclui os riscos que envolvem a complexidade de desenvolvimento do produto, escopo do projeto, o estudo de viabilidade do projeto de tecnologia. | 
-
  
 ### **Gerenciamento de Projetos**
 
@@ -120,35 +130,57 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | **Controle** | Inclui os riscos que envolvem o controle e monitoramento da equipe durante o projeto e seus respectivos planos de resposta. | 
 | **Comunicação** | Inclui os riscos decorrentes da falha ou sucesso da comunicação.  | 
 
-## ~~ Registro dos riscos
+# 4. Registro dos riscos
 
-Riscos Negativos 
+## 4.1 Riscos Negativos 
 
-| **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
-| :---: | :---: | :---: | :---: |
-| Equipe de trabalho | R01 | A equipe tem muitos membros | Na gestão da equipe |
-| Inexperiência da equipe | R02 | Para a maioria dos membros é o primeiro contato com a tecnologia | Entrega do sistema |
-| Falta de recurso para trabalho | R03 | Membro não possuir notebook | Baixa produtividade da equipe |
-| Desistência de membro | R05 | Membro trancar ou desistir da matéria | Sobrecarga de trabalho | 
-| Membro ocioso | R06 | Membro com pouca atividade | Baixa produtividade da equipe |
-| Falta de integração entre a equipe | R07 | Membros não se sentirem parte da equipe | Falha na comunicação | 
-| Alteração no calendário acadêmico | R08 | Adiantamento das datas de entrega | Atraso da entrega do sistema | 
-| Acréscimo de funcionalidade | R09 | Cliente solicitar outras funcionalidades antes da entrega | Replanejamento | 
-| Mudança do escopo do projeto | R10 | Cliente solicitar mudança das funcionalidades | Replanejamento | 
-| Dificuldade na integração do sistema e do código leitor | R11 | Não conseguir fazer a integração para o sistema funcione | Satisfação do cliente | 
-| Falha na comunicação na equipe | R12 |  | Baixa produtividade | 
-| Requisitos não compreendidos corretamente | R13 | Produto não atender a expectativa do cliente | Cliente não utilizar o sistema | 
-| Atraso no cronograma | R14 | Atraso na entrega das funcionalidades |  | 
-| Professores/técnicos insatisfeitos| R15 | Possibilidade de greve na UnB | Interrupção do projeto | 
-| Desmotivação de membros | R16 |  | 5 |  | 
-|  | R17 | Ambiente instável | | 
-|  | R18 | Aderência do cliente ao sistema | | 
-|  | R19 | O sistema ser utilizado por outras escolas | | 
-|  | R20 | Entrega antecipada de funcionalidades | | 
-|  | R21 | Baixa produtividade da equipe | | 
-|  | R22 | Alta produtividade da equipe | | 
-|  | R23 | Levantamento falho de requisitos | | 
-|  | R24 | Falha no planejamento | | 
+| **Categoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
+| :---: | :---: | :---: | :---: | :---: |
+| Técnico | Nova tecnologia | R01 | Inexperiência da equipe com a tecnologia | Qualidade no sistema entregue |
+| Técnico | Novas funcionalidades | R02 | Aumento do escopo | O atraso na entrega do sistema ou sobrecarga de trabalho para a equipe |
+| Técnico | Funcionalidades não atende o cliente | R03 | Mudança de escopo | Replanejamento dos planos e alteração de cronograma |
+| Técnico | Levantamento falho de requisitos | R04 | Requisitos não compreendidos corretamente | Insatisfação quanto as funcionalidades entregue ao cliente | 
+| Técnico | Não atender as expectativas do cliente | R05 | Interface do sistema não amigável | Não utilização do sistema pelo cliente |
+| Técnico | O sistema não funcionar corretamente | R06 | Dificuldade na integração do sistema e do código leitor | Insatisfação do cliente por não ter o sistema funcionando | 
+| Técnico | Padronização de ambiente | R07 | Ambiente de desenvolvimento instável | Atraso na entrega das funcionalidades | 
+| Técnico | Sistema não agradável | R08 | Inexperiência da equipe com design e usabilidade | Baixa qualidade do sistema | 
+| Técnico | Desconhecimento de testes na tecnologia utilizada | R09 | Não conseguir completar a cobertura de 90% de testes | Baixa qualidade do sistema | 
+| Externo | Mudança do calendário pelo professor | R10 | Alteração no calendário acadêmico | Sobrecarga de trabalho | 
+| Externo | Insatisfação de professores/técnicos da UnB | R11 | Greve na universidade | Interrupção do projeto, desmotivação da equipe | 
+| Externo | Insatisfação de professores/técnicos de escolas públicas do DF | R12 | Diretor(cliente) aderir greve | Falta de comunicação com o cliente | 
+| Externo | Levantamento falho de requisitos | R13 | Sistema não atender as expectativas do cliente | Insatisfação do cliente | 
+| Organizacional | Tamanho da equipe| R14 | A equipe tem muitos membros | Dificuldade de gerenciamento e manter uma boa comunicação | 
+| Organizacional | Recurso de trabalho | R15 | Membro não possuir notebook | Atraso na entrega das funcionalidades | 
+| Organizacional | Não atender as expectativas da equipe | R16 | Desmotivação de membros | Baixa produtividade | 
+| Organizacional | Membro não se sentir parte do grupo | R17 | Falta de integração na equipe | Falha de comunicação | 
+| Organizacional | Sobrecarga de matérias | R18 | Desistência de membro | Redistribuição de tarefas | 
+| Organizacional | Desmotivação | R19 | Baixa produtividade da equipe | Atraso na entrega das funcionalidades | 
+| Gerenciamento de Projetos | Membro não se sentir parte do grupo | R20 | Falha na comunicação da equipe | A baixa qualidade do projeto como um todo | 
+| Gerenciamento de Projetos | Não seguir os planos | R21 | Falha no planejamento | Replanejamento e monitoramento | 
+| Gerenciamento de Projetos | Mal gerenciamento de recursos humanos | R22 | Membro ocioso | Sobrecarga de tarefas para alguns membros | 
+| Gerenciamento de Projetos | Não seguir planos de monitoramento | R23 | Controle e monitoramento não realizados corretamente | Atraso na entrega, baixa qualidade e replanejamento | 
+| Gerenciamento de Projetos | Não seguir planos de monitoramento | R24 | Não tomada de ação frente ao risco/mudança | Atraso na entrega, baixa qualidade e replanejamento | 
+| Gerenciamento de Projetos | Atraso do cronograma | R25 | Atraso na entrega das funcionalidades | Sobrecarga de tarefas | 
+| Gerenciamento de Projetos | Não seguir planos de monitoramento | R26 | Gráfico de commits instável | Replanejamento de monitoramento | 
+
+## 4.2 Riscos Positivos 
+
+| **Categoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
+| :---: | :---: | :---: | :---: | :---: |
+| Técnico | Experiência de monitores | R27 | Monitores com conhecimento da tecnologia | No conhecimento da equipe |
+| Técnico | Qualificação de membro | R28 | Membro do grupo ser designer | Usabilidade e design do sistema |
+| Externo | Satisfação do cliente | R29 | Aderência do cliente ao sistema | Reconhecimento do trabalho realizado | 
+| Externo | Reconhecimento do trabalho realizado | R30 | Sistema ser usado por outras escolas | Motivação da equipe em manter o projeto | 
+| Externo | Reconhecimento do trabalho realizado | R31 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |  
+| Externo | Cliente trabalha na própria escola | R32 | Boa comunicação com cliente | Rápidas validações e possibilidade de reuniões urgentes |  
+| Organizacional | Boa integração do time | R33 | Alta produtividade da equipe | Entregas antecipadas das funcionalidades | 
+| Organizacional | Desmotivação de membros | R34 | Integração da equipe | 5 |  | 
+| Organizacional | - | R35 | Boa relação da equipe de gerência | | 
+| Organizacional | - | R36 | Preocupação com gestão de pessoas | | 
+| Gerenciamento de Projetos |  | R37 | Motivar grupo por meio de concorrência | | 
+| Gerenciamento de Projetos |  | R38 | Entrega antecipada de funcionalidades | | 
+| Gerenciamento de Projetos |  | R39 | Planejamentos serem seguidos | | 
+| Gerenciamento de Projetos |  | R40 | Resposta a mudanças | | 
 
 
 ## 3.2 Matriz de probabilidade e impacto
