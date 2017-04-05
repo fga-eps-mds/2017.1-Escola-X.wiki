@@ -137,50 +137,50 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | **Categoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
 | :---: | :---: | :---: | :---: | :---: |
 | Técnico | Nova tecnologia | R01 | Inexperiência da equipe com a tecnologia | Qualidade no sistema entregue |
-| Técnico | Novas funcionalidades | R02 | Aumento do escopo | O atraso na entrega do sistema ou sobrecarga de trabalho para a equipe |
-| Técnico | Funcionalidades não atende o cliente | R03 | Mudança de escopo | Replanejamento dos planos e alteração de cronograma |
-| Técnico | Levantamento falho de requisitos | R04 | Requisitos não compreendidos corretamente | Insatisfação quanto as funcionalidades entregue ao cliente | 
-| Técnico | Não atender as expectativas do cliente | R05 | Interface do sistema não amigável | Não utilização do sistema pelo cliente |
-| Técnico | O sistema não funcionar corretamente | R06 | Dificuldade na integração do sistema e do código leitor | Insatisfação do cliente por não ter o sistema funcionando | 
-| Técnico | Padronização de ambiente | R07 | Ambiente de desenvolvimento instável | Atraso na entrega das funcionalidades | 
-| Técnico | Sistema não agradável | R08 | Inexperiência da equipe com design e usabilidade | Baixa qualidade do sistema | 
-| Técnico | Desconhecimento de testes na tecnologia utilizada | R09 | Não conseguir completar a cobertura de 90% de testes | Baixa qualidade do sistema | 
+| | Novas funcionalidades | R02 | Aumento do escopo | O atraso na entrega do sistema ou sobrecarga de trabalho para a equipe |
+|  | Funcionalidades não atende o cliente | R03 | Mudança de escopo | Replanejamento dos planos e alteração de cronograma |
+|  | Levantamento falho de requisitos | R04 | Requisitos não compreendidos corretamente | Insatisfação quanto as funcionalidades entregue ao cliente | 
+|  | Não atender as expectativas do cliente | R05 | Interface do sistema não amigável | Não utilização do sistema pelo cliente |
+| | O sistema não funcionar corretamente | R06 | Dificuldade na integração do sistema e do código leitor | Insatisfação do cliente por não ter o sistema funcionando | 
+| | Padronização de ambiente | R07 | Ambiente de desenvolvimento instável | Atraso na entrega das funcionalidades | 
+| | Sistema não agradável | R08 | Inexperiência da equipe com design e usabilidade | Baixa qualidade do sistema | 
+| | Desconhecimento de testes na tecnologia utilizada | R09 | Não conseguir completar a cobertura de 90% de testes | Baixa qualidade do sistema | 
 | Externo | Mudança do calendário pelo professor | R10 | Alteração no calendário acadêmico | Sobrecarga de trabalho | 
-| Externo | Insatisfação de professores/técnicos da UnB | R11 | Greve na universidade | Interrupção do projeto, desmotivação da equipe | 
-| Externo | Insatisfação de professores/técnicos de escolas públicas do DF | R12 | Diretor(cliente) aderir greve | Falta de comunicação com o cliente | 
-| Externo | Levantamento falho de requisitos | R13 | Sistema não atender as expectativas do cliente | Insatisfação do cliente | 
+| | Insatisfação de professores/técnicos da UnB | R11 | Greve na universidade | Interrupção do projeto, desmotivação da equipe | 
+| | Insatisfação de professores/técnicos de escolas públicas do DF | R12 | Diretor(cliente) aderir greve | Falta de comunicação com o cliente | 
+| | Levantamento falho de requisitos | R13 | Sistema não atender as expectativas do cliente | Insatisfação do cliente | 
 | Organizacional | Tamanho da equipe| R14 | A equipe tem muitos membros | Dificuldade de gerenciamento e manter uma boa comunicação | 
-| Organizacional | Recurso de trabalho | R15 | Membro não possuir notebook | Atraso na entrega das funcionalidades | 
-| Organizacional | Não atender as expectativas da equipe | R16 | Desmotivação de membros | Baixa produtividade | 
-| Organizacional | Membro não se sentir parte do grupo | R17 | Falta de integração na equipe | Falha de comunicação | 
-| Organizacional | Sobrecarga de matérias | R18 | Desistência de membro | Redistribuição de tarefas | 
-| Organizacional | Desmotivação | R19 | Baixa produtividade da equipe | Atraso na entrega das funcionalidades | 
+| | Recurso de trabalho | R15 | Membro não possuir notebook | Atraso na entrega das funcionalidades | 
+| | Não atender as expectativas da equipe | R16 | Desmotivação de membros | Baixa produtividade | 
+| | Membro não se sentir parte do grupo | R17 | Falta de integração na equipe | Falha de comunicação | 
+| | Sobrecarga de matérias | R18 | Desistência de membro | Redistribuição de tarefas | 
+| | Desmotivação | R19 | Baixa produtividade da equipe | Atraso na entrega das funcionalidades | 
 | Gerenciamento de Projetos | Membro não se sentir parte do grupo | R20 | Falha na comunicação da equipe | A baixa qualidade do projeto como um todo | 
-| Gerenciamento de Projetos | Não seguir os planos | R21 | Falha no planejamento | Replanejamento e monitoramento | 
-| Gerenciamento de Projetos | Mal gerenciamento de recursos humanos | R22 | Membro ocioso | Sobrecarga de tarefas para alguns membros | 
-| Gerenciamento de Projetos | Não seguir planos de monitoramento | R23 | Controle e monitoramento não realizados corretamente | Atraso na entrega, baixa qualidade e replanejamento | 
-| Gerenciamento de Projetos | Não seguir planos de monitoramento | R24 | Não tomada de ação frente ao risco/mudança | Atraso na entrega, baixa qualidade e replanejamento | 
-| Gerenciamento de Projetos | Atraso do cronograma | R25 | Atraso na entrega das funcionalidades | Sobrecarga de tarefas | 
-| Gerenciamento de Projetos | Não seguir planos de monitoramento | R26 | Gráfico de commits instável | Replanejamento de monitoramento | 
+| | Não seguir os planos | R21 | Falha no planejamento | Replanejamento e monitoramento | 
+| | Mal gerenciamento de recursos humanos | R22 | Membro ocioso | Sobrecarga de tarefas para alguns membros | 
+| | Não seguir planos de monitoramento | R23 | Controle e monitoramento não realizados corretamente | Atraso na entrega, baixa qualidade e replanejamento | 
+| | Não seguir planos de monitoramento | R24 | Não tomada de ação frente ao risco/mudança | Atraso na entrega, baixa qualidade e replanejamento | 
+| | Atraso do cronograma | R25 | Atraso na entrega das funcionalidades | Sobrecarga de tarefas | 
+| | Não seguir planos de monitoramento | R26 | Gráfico de commits instável | Replanejamento de monitoramento | 
 
 ## 4.2 Riscos Positivos 
 
 | **Categoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
 | :---: | :---: | :---: | :---: | :---: |
 | Técnico | Experiência de monitores | R27 | Monitores com conhecimento da tecnologia | No conhecimento da equipe |
-| Técnico | Qualificação de membro | R28 | Membro do grupo ser designer | Usabilidade e design do sistema |
-| Externo | Satisfação do cliente | R29 | Aderência do cliente ao sistema | Reconhecimento do trabalho realizado | 
-| Externo | Reconhecimento do trabalho realizado | R30 | Sistema ser usado por outras escolas | Motivação da equipe em manter o projeto | 
-| Externo | Reconhecimento do trabalho realizado | R31 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |  
-| Externo | Cliente trabalha na própria escola | R32 | Boa comunicação com cliente | Rápidas validações e possibilidade de reuniões urgentes |  
+| | Qualificação de membro | R28 | Membro do grupo ser designer | Usabilidade e design do sistema |
+| | Satisfação do cliente | R29 | Aderência do cliente ao sistema | Reconhecimento do trabalho realizado | 
+| | Reconhecimento do trabalho realizado | R30 | Sistema ser usado por outras escolas | Motivação da equipe em manter o projeto | 
+| | Reconhecimento do trabalho realizado | R31 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |  
+| | Cliente trabalha na própria escola | R32 | Boa comunicação com cliente | Rápidas validações e possibilidade de reuniões urgentes |  
 | Organizacional | Boa integração do time | R33 | Alta produtividade da equipe | Entregas antecipadas das funcionalidades | 
-| Organizacional | Motivação de membros | R34 | Integração da equipe | 5 | Alinhamento de conhecimento e alta produtividade | 
-| Organizacional | Membros da equipe já trabalharam juntos | R35 | Boa relação da equipe de gerência | Boa comunicação entre a equipe de gerência | 
-| Organizacional | Entender a importância da gestão de pessoas | R36 | Preocupação com gestão de pessoas | Busca por manter os membros motivados | 
+| | Motivação de membros | R34 | Integração da equipe | 5 | Alinhamento de conhecimento e alta produtividade | 
+| | Membros da equipe já trabalharam juntos | R35 | Boa relação da equipe de gerência | Boa comunicação entre a equipe de gerência | 
+| | Entender a importância da gestão de pessoas | R36 | Preocupação com gestão de pessoas | Busca por manter os membros motivados | 
 | Gerenciamento de Projetos | Muitos membros na equipe | R37 | Motivar grupo por meio de concorrência | Desafiar e motivar a equipe | 
-| Gerenciamento de Projetos | Alta produtividade da equipe | R38 | Entrega antecipada de funcionalidades | Maior tempo para focar na qualidade da entrega | 
-| Gerenciamento de Projetos | Organização da gerência | R39 | Planejamentos serem seguidos | Não atraso do cronograma | 
-| Gerenciamento de Projetos | Monitoramento e controle do projeto serem seguidos | R40 | Resposta a mudanças | Replanejamento dos planos | 
+| | Alta produtividade da equipe | R38 | Entrega antecipada de funcionalidades | Maior tempo para focar na qualidade da entrega | 
+| | Organização da gerência | R39 | Planejamentos serem seguidos | Não atraso do cronograma | 
+| | Monitoramento e controle do projeto serem seguidos | R40 | Resposta a mudanças | Replanejamento dos planos | 
 
 
 ## 3.2 Matriz de probabilidade e impacto
