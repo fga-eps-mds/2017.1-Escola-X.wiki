@@ -27,9 +27,17 @@
 
 <IMG>
 
-<p align="justify"><i> O atual trabalho é o resultado da união de duas disciplinas da Universidade de Brasília para a realização de uma solução tecnológica para um determinado cliente. As disciplinas são Métodos de Desenvolvimento de Software e Gestão de Projetos e Portfólios. Como requisito das disciplinas, o projeto passa por dois ciclos de vidas: iterativo e incremental, e adaptativo, respectivamente.</p>
 
-<p align="justify"> Serão utilizadas as metodologias <i>Rational Unified Process</i>, popularmente conhecido por RUP, Scrum e XP (Extreming Programming) para a realização do projeto. 
+<table border="1">
+<tr>
+<td><p align="justify"> O atual trabalho é o resultado da união de duas disciplinas da Universidade de Brasília para a realização de uma solução tecnológica para um determinado cliente. As disciplinas são <i>Métodos de Desenvolvimento de Software</i> e <i>Gestão de Projetos e Portfólios</i>. Como requisito das disciplinas, o projeto passa por dois ciclos de vidas: iterativo e incremental, e adaptativo, respectivamente. Serão utilizadas as metodologias <i>Rational Unified Process</i> (RUP), Scrum e XP (Extreming Programming) para a realização do projeto. 
+<p align="justify">As fases do ciclo de vida definidas em <b>início do projeto</b>, <b>definição de escopo</b>, <b>desenvolvimento</b> e <b>fechamento do projeto</b>.</td>
+</tr>
+</table>
+
+<div><p align="justify"> Para o atual trabalho é o resultado da união de duas disciplinas da Universidade de Brasília para a realização de uma solução tecnológica para um determinado cliente. As disciplinas são Métodos de Desenvolvimento de Software e Gestão de Projetos e Portfólios. Como requisito das disciplinas, o projeto passa por dois ciclos de vidas: iterativo e incremental, e adaptativo, respectivamente.</p> </div>
+
+<p align="justify"> Serão utilizadas as metodologias <i>Rational Unified Process</i> (RUP), Scrum e XP (Extreming Programming) para a realização do projeto. 
 <p align="justify">As fases do ciclo de vida serão definidas em <b>início do projeto</b>, <b>definição de escopo</b>, <b>desenvolvimento</b>, <b>teste</b>, <b>fechamento do projeto</b>. </i>
 
 <p align="justify"> E quanto aos riscos e mudanças, a imagem a seguir também mostra de forma geral o que ocorre nos projetos. E com um bom planejamento e gerenciamento é desejado que as curvas sejam cada vez menores ao decorrer do projeto.</p>
