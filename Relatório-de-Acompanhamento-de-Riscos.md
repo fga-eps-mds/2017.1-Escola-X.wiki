@@ -181,9 +181,9 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | | Monitoramento e controle do projeto serem seguidos | R40 | Resposta a mudanças | Replanejamento dos planos | 
 
 
-## 3.2 Matriz de probabilidade e impacto
+# 5. Análise Quatitativa
 
-### 3.2.1 Matriz de probabilidade
+## 3.1 Matriz de probabilidade
 
 | **Probabilidade** | **Intervalo** | **Peso** | 
 | :---: | :---: | :---: | 
@@ -193,7 +193,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | Alta | De 61% a 80% | 4
 | Muito Alta | Acima de 81% | 5 |
 
-### 3.2.2 Matriz de impacto
+## 5.2 Matriz de impacto
 
 | **Impacto** | **Descrição** | **Peso** | 
 | :---: | :---: | :---: | 
@@ -203,7 +203,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | Alto | Impacto crítico, compromete o andamento do projeto | 4
 | Muito Alto | Impacto extremo, impossibilita a continuação do projeto | 5 |
 
-### 3.2.3 Matriz de prioridade 
+### 5.3 Matriz de prioridade 
 
 <p align="justify"> Para a matriz de prioridades é realizado uma multiplicação da probabilidade do risco acontecer de seu respectivo impacto. Na coluna se tem os pesos da probabilidade e na linha do impacto. Como segue a tabela: </p>
 
@@ -213,10 +213,24 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prioridadecaptura.PNG" width="300">
 
+# 6. Monitoramento e controle dos riscos
+
+| Categoria | ID | Descrição | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
+| :---: | :---: | --- | --- | --- | --- | --- | --- |
+| Técnica | R01 | Inexperiencia etc e tal | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
+|  | R02 | Comunicação | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
+
+
+# 7. Gerência de mudanças
+
+
+
+-----------------
+
 ## 3.3. Avaliação de qualidade dos dados sobre riscos
 
 
-# 4. Análise Quantitativa
+
 
 # 5. Respostas aos Riscos
 
