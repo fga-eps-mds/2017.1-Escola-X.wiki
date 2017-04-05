@@ -31,61 +31,59 @@
 
 ## 2.1 Metodologia 
 
-<p align="justify"> Este projeto tem a abordagem baseada do PMBoK e terá como ferramentas a análise SWOT, análise de listas de verificação, estrutura analítica dos riscos, entre outros. As fontes de dados, como de projetos anteriores também serão informados.
-
+<p align="justify"> Este projeto tem a abordagem baseada do <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#8-refer%C3%AAncia-bibliogr%C3%A1fica">PMBOK</a> e terá como ferramentas a análise SWOT, análise de listas de verificação, estrutura analítica dos riscos, entre outros. As fontes de dados, como de projetos anteriores também serão informados.</p>
 
 ## 2.2 Papéis e responsabilidades
 
-<p align="justify"> Define quem estará responsável por monitorar os riscos durante o projeto. Quem estará a frente da equipe de gerência, quanto aos riscos, e a divisão dos riscos entre toda a equipe. 
+<p align="justify"> Define quem estará responsável por monitorar os riscos durante o projeto. Quem estará a frente da equipe de gerência, quanto aos riscos, e a divisão dos riscos entre toda a equipe. </p>
 
 ## 2.3 Frequência de gerenciamento
 
-<p align="justify"> Define quando e com que frequência será realizado o gerenciamento e monitoramento dos riscos durante o ciclo de vida do projeto.
+<p align="justify"> Define quando e com que frequência será realizado o gerenciamento e monitoramento dos riscos durante o ciclo de vida do projeto. </p>
 
 
 # 3. Identificar Riscos
 
-<p align="justify"> A identificação dos riscos é o primeiro passo e tem como insumo os outros planos. E quanto maior a identificação destes riscos melhor para a equipe de gerência agir de forma efetiva. E para a identificação dos riscos do projeto primeiramente será utilizado a análise SWOT, seguido da análise de listas de verificação.
+<p align="justify"> A identificação dos riscos é o primeiro passo e tem como insumo os outros planos. E quanto maior a identificação destes riscos melhor para a equipe de gerência agir de forma efetiva. E para a identificação dos riscos do projeto primeiramente será utilizado a análise SWOT, seguido da análise de listas de verificação. </p>
 
 ## 3.1 Análise SWOT
 
-<p align="justify">A análise SWOT examina o projeto do ponto de vista de suas forças e fraquezas, oportunidades e ameaças, conhecida também por análise ou matriz FOFA. Possui a finalidade de aumentar a abrangência dos riscos identificados, incluindo os riscos gerados internamente (PMBok, pg 326). 
+<p align="justify"> A análise SWOT examina o projeto do ponto de vista de suas forças e fraquezas, oportunidades e ameaças, conhecida também por análise ou matriz FOFA. Possui a finalidade de aumentar a abrangência dos riscos identificados, incluindo os riscos gerados internamente (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#8-refer%C3%AAncia-bibliogr%C3%A1fica">PMBOK</a>, pág 326).</p>
 
 ## 3.2 Análise de listas de verificação
 
-<p align="justify">Essa análise envolve uma pesquisa em trabalhos anteriores e similares, quanto aos seus riscos identificados no trabalho e suas lições aprendidas para que sejam adequadas ao projeto atual. Resume a uma lista simples dos possíveis riscos que não foram detectados com a análise SWOT.
+<p align="justify"> Essa análise envolve uma pesquisa em trabalhos anteriores e similares, quanto aos seus riscos identificados no trabalho e suas lições aprendidas para que sejam adequadas ao projeto atual. Resume a uma lista simples dos possíveis riscos que não foram detectados com a análise SWOT.
 
 
 # 4. Análise Qualitativa
 
-<p align="justify"> Realizar a análise qualitativa dos riscos é o processo de priorização de riscos para análise ou ação adicional através da avaliação e combinação de sua probabilidade de ocorrência e impacto. O principal benefício deste processo é habilitar os gerentes de projetos a reduzir o nível de incerteza e focar os riscos de alta prioridade. (PMBoK, pg 328)
+<p align="justify"> Realizar a análise qualitativa dos riscos é o processo de priorização de riscos para análise ou ação adicional através da avaliação e combinação de sua probabilidade de ocorrência e impacto. O principal benefício deste processo é habilitar os gerentes de projetos a reduzir o nível de incerteza e focar os riscos de alta prioridade. (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#8-refer%C3%AAncia-bibliogr%C3%A1fica">PMBOK</a>, pág 328) </p>
 
 ## 4.1 Matriz de probabilidade e impacto
 
-<p align="justify"> Na matriz de probabilidade e impacto cada risco será classificado segundo sua probabilidade de ocorrência e seu impacto em um respectivo objetivo. 
+<p align="justify"> Na matriz de probabilidade e impacto cada risco será classificado segundo sua probabilidade de ocorrência e seu impacto em um respectivo objetivo. </p>
 
 ## 4.2 Avaliação de qualidade dos dados sobre riscos
 
-<p align="justify"> É de importância para o projeto a qualidade dos riscos, e para isso será realizada uma avaliação com a equipe de gerência. Pois dados de riscos de baixa qualidade pode resultar em uma análise qualitativa de riscos de pouco uso para o projeto, estimulando assim a qualidade da coleta dos riscos.
+<p align="justify"> É de importância para o projeto a qualidade dos riscos, e para isso será realizada uma avaliação com a equipe de gerência. Pois dados de riscos de baixa qualidade pode resultar em uma análise qualitativa de riscos de pouco uso para o projeto, estimulando assim a qualidade da coleta dos riscos. </p>
 
 ## 4.3 Estrutura Analítica dos Riscos - EAR
 
-<p align="justify"> A estrutura analítica dos riscos (EAR) é uma forma de categorização de riscos que ajuda a equipe do projeto a considerar muitas fontes a partir das quais os riscos podem surgir em um exercício de identificação dos riscos. (PMBoK, pg 317) Com o apoio da EAR, será descrito cada categoria por área afetada com base na EAP.
+<p align="justify"> A estrutura analítica dos riscos (EAR) é uma forma de categorização de riscos que ajuda a equipe do projeto a considerar muitas fontes a partir das quais os riscos podem surgir em um exercício de identificação dos riscos. (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#8-refer%C3%AAncia-bibliogr%C3%A1fica">PMBOK</a>, pág 317) Com o apoio da EAR, será descrito cada categoria por área afetada com base na EAP. </p>
 
 
 # 5. Análise Quantitativa
 
-<p align="justify"> Realizar a análise quantitativa dos riscos é o processo de analisar numericamente o efeito dos riscos identificados nos objetivos gerais do projeto. O principal benefício desse processo é a produção de informações quantitativas dos riscos para respaldar a tomada de decisões, a fim de reduzir o grau de incerteza dos projetos. (PMBoK, pg 333)
+<p align="justify"> Realizar a análise quantitativa dos riscos é o processo de analisar numericamente o efeito dos riscos identificados nos objetivos gerais do projeto. O principal benefício desse processo é a produção de informações quantitativas dos riscos para respaldar a tomada de decisões, a fim de reduzir o grau de incerteza dos projetos. (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos#8-refer%C3%AAncia-bibliogr%C3%A1fica">PMBOK</a>, pág 333) </p>
 
-Para este projeto será realizado lista dos riscos quantificados priorizados (.....), ferramentas?
 
 # 6. Planejar Respostas aos Riscos
 
-<p align="justify"> Com a identificação dos riscos é realizado o planejamento das respostas aos riscos, com a finalidade de desenvolver opções e ações para aumentar assim as oportunidades e reduzir as ameaças aos objetivos do projeto. Será utilizado as ferramentas de estratégias para riscos negativos ou ameaças e para riscos positivos ou oportunidades e suas respectivas ações.
+<p align="justify"> Com a identificação dos riscos é realizado o planejamento das respostas aos riscos, com a finalidade de desenvolver opções e ações para aumentar assim as oportunidades e reduzir as ameaças aos objetivos do projeto. Será utilizado as ferramentas de estratégias para riscos negativos ou ameaças e para riscos positivos ou oportunidades e suas respectivas ações. </p>
 
 # 7. Controlar os Riscos
 
-<p align="justify"> Além das respostas dos riscos, é necessário que tenha um controle durante o projeto. Para este trabalho as ferramentas utilizadas serão principalmente as reuniões periódicas, que envolve toda a equipe de gerência para verificação e atualização dos riscos durante o projeto. 
+<p align="justify"> Além das respostas dos riscos, é necessário que tenha um controle durante o projeto. Para este trabalho as ferramentas utilizadas serão principalmente as reuniões periódicas, que envolve toda a equipe de gerência para verificação e atualização dos riscos durante o projeto. </p>
 
 # 8. Referência Bibliográfica
 
