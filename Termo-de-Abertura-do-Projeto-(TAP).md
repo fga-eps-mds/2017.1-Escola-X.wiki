@@ -28,10 +28,10 @@
     * [10.2 Equipe de Gerência](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#102-equipe-de-gerencia)
     * [10.3 Equipe de Desenvolvimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#103-equipe-de-desenvolvimento)
     * [10.4 Coaches](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#104-coaches)
-11. [Referência Bibliográfica]()
+11. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#11-refer%C3%AAncia-bibliogr%C3%A1fica)
 
 # 1. Introdução
-<p align = "justify"> O Termo de Abertura de Projeto (TAP) objetiva formalizar o início do projeto Escola-X, onde ocorrerá o planejamento inicial de custos, restrições, riscos, tempo, cronograma e marcos.  O TAP concede ao gerente a capacidade de utilizar os recursos organizacionais que foram planejados para o projeto (Project Builder). Este documento serve como entrada para que se planeje as próximas etapas do projeto,  como por exemplo o plano de gerenciamento de projeto, coletar os requisitos, definir o escopo e identificar partes interessadas (Eduardo Montes).</p>
+<p align = "justify"> O Termo de Abertura de Projeto (TAP) objetiva formalizar o início do projeto Escola-X, onde ocorrerá o planejamento inicial de custos, restrições, riscos, tempo, cronograma e marcos.  O TAP concede ao gerente a capacidade de utilizar os recursos organizacionais que foram planejados para o projeto <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#11-refer%C3%AAncia-bibliogr%C3%A1fica">¹</a>. Este documento serve como entrada para que se planeje as próximas etapas do projeto,  como por exemplo o plano de gerenciamento de projeto, coletar os requisitos, definir o escopo e identificar partes interessadas <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#11-refer%C3%AAncia-bibliogr%C3%A1fica">²</a>.</p>
 
 # 2. Descrição do Projeto
 
@@ -193,6 +193,6 @@ R$ 40.392,00                  |              R$ 28.885,67            |       R$ 
 
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 
-* <[https://escritoriodeprojetos.com.br/termo-de-abertura-do-projeto](https://escritoriodeprojetos.com.br/termo-de-abertura-do-projeto)> Acesso em 05/04/2016
+* **¹** MONTES, Eduardo. **TERMO DE ABERTURA DO PROJETO**. Disponível em <[https://escritoriodeprojetos.com.br/termo-de-abertura-do-projeto](https://escritoriodeprojetos.com.br/termo-de-abertura-do-projeto)> Acesso em 05/04/2016
 
-* <[http://www.projectbuilder.com.br/blog-home/entry/projetos/o-que-e-o-termo-de-abertura-do-projeto](http://www.projectbuilder.com.br/blog-home/entry/projetos/o-que-e-o-termo-de-abertura-do-projeto)> Acesso em 05/04/2016
+* **²** BUILDER, Project. **O QUE É TERMO DE ABERTURA DO PROJETO**. Disponível em <[http://www.projectbuilder.com.br/blog-home/entry/projetos/o-que-e-o-termo-de-abertura-do-projeto](http://www.projectbuilder.com.br/blog-home/entry/projetos/o-que-e-o-termo-de-abertura-do-projeto)> Acesso em 05/04/2016
