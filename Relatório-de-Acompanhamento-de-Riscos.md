@@ -2,9 +2,10 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 27/03/2017 | 1.0 | Elaboração Inicial | Naiara |
-| 30/03/2017 | 1.1 | Análise SWOT, análise de listas de verificação | Naiara |
-| 31/03/2017 | 1.2 | Análise qualitativa | Naiara |
+| 27/03/2017 | 0.1| Elaboração Inicial | Naiara Andrade |
+| 30/03/2017 | 0.2 | Análise SWOT, análise de listas de verificação | Naiara Andrade |
+| 31/03/2017 | 0.3 | Análise qualitativa | Naiara Andrade |
+| 05/04/2017 | 0.4 | Análise qualitativa | Naiara Andrade |
 
 ## Sumário
 
