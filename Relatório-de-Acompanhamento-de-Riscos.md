@@ -38,7 +38,6 @@
 | Victor |  Responsável por acompanhar os riscos de tecnologia, complexidade, qualidade, dependências, controle | 
 
 
-
 # 2. Identificação dos Riscos
 
 ## 2.1 Análise SWOT
@@ -191,5 +190,15 @@ Riscos Negativos
 # 5. Respostas aos Riscos
 
 # 6. Controlar os Riscos
+
+
+# 9. monitoramento e controle
+
+
+| Categoria | ID | Descrição | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
+| :---: | :---: | --- | --- | --- | --- | --- | --- |
+| Técnica | R01 | Inexperiencia etc e tal | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
+|  | R02 | Comunicação | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
+
 
 
