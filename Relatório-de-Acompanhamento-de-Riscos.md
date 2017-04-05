@@ -33,7 +33,7 @@
 | **Responsável** | **Descrição** | 
 | :---: | --- | 
 | Leonardo | Responsável por acompanhar os riscos de desempenho, mercado, cliente, dependências, controle | 
-| Lucas | Responsável por acompanhar os riscos de desempenho, tecnologia, priorização, estimativa, controle | 
+| Lucas | Responsável por acompanhar os riscos de desempenho, tecnologia, qualidade, estimativa, controle | 
 | Matheus | Responsável por acompanhar os riscos de qualidade , estimativa, planejamento, requisitos, controle | 
 | Naiara |  Responsável por acompanhar os riscos de requisitos, recursos, comunicação, planejamento, controle | 
 | Victor |  Responsável por acompanhar os riscos de tecnologia, complexidade, qualidade, dependências, controle | 
