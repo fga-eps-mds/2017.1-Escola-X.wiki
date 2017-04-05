@@ -36,11 +36,9 @@
 ---------|------------|---------------|---------------
 **Início do Projeto** | RUP (Iniciação)      | Versão Inicial (Documentação de Software) | R1
 **Definição de Escopo** | RUP (Elaboração)     | Versão Inicial (Documentação de Software) | R1
-**Desenvolvimento** | RUP (Elaboração)  | Tópico 3  | R1
+**Desenvolvimento** | RUP (Elaboração)  | Versão Inicial  | R1
 **Desenvolvimento** | Ágeis  | Versão Final (Novas Funcionalidades) | R2
 **Fechamento do Projeto** | Ágeis | Versão Final (Novas Funcionalidades) | R2
-
-<p align="justify">As fases de <i>início do projeto</i>, <i>definição do escopo</i> e início do desenvolvimento acontecem anterior a primeira entrega utilizando metodologia tradicional. As fases de desenvolvimento e fechamento do projeto utiliza metodologias ágeis até a entrega final.</p>
 
 
 <p align="justify"> E quanto aos riscos e mudanças, a imagem a seguir também mostra de forma geral o que ocorre nos projetos. E com um bom planejamento e gerenciamento é desejado que as curvas sejam cada vez menores ao decorrer do projeto.</p>
