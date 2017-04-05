@@ -8,11 +8,11 @@
 
 
 ## Sumário
-1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
-2. [Ciclo de Vida do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#2-descri%C3%A7%C3%A3o-do-projeto)
-3. Baselines 
-4. Planos de Gerenciamento
-5. [Referência Bibliográfica]()
+1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#1-introdu%C3%A7%C3%A3o)
+2. [Ciclo de Vida do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#2-ciclo-de-vida-do-projeto)
+3. [Baselines](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#3-baselines)
+4. [Planos de Gerenciamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#4-planos-de-gerenciamento)
+5. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#5-refer%C3%AAncia-bibliogr%C3%A1fica)
    
 # 1. Introdução
 
@@ -36,7 +36,7 @@
 
 <p align="justify"> Uma baseline é uma 'imagem' de uma versão de cada artefato no repositório do projeto. Funciona como um padrão oficial básico para os trabalhos seguintes, são os artefatos planejados para o projeto. Caso se tenha mudança ou necessite, precisam ser autorizadas ou validadas.</p> 
 
-<p align="justify"> Um dos principais motivos para a criação de baselines é a rastreabilidade, que estabelece o relacionamento entre o planejado e o real dos artefatos do projeto. Sua finalidade é garantir que o design atenda aos requisitos, o código implemente o design e os executáveis sejam criados com o código correto. A elaboração de relatórios baseia-se na comparação do conteúdo das baselines. A comparação de baselines ajuda na depuração e criação de notas de release.<a href="">¹</a> </p>
+<p align="justify"> Um dos principais motivos para a criação de baselines é a rastreabilidade, que estabelece o relacionamento entre o planejado e o real dos artefatos do projeto. Sua finalidade é garantir que o design atenda aos requisitos, o código implemente o design e os executáveis sejam criados com o código correto. A elaboração de relatórios baseia-se na comparação do conteúdo das baselines. A comparação de baselines ajuda na depuração e criação de notas de release.<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#5-refer%C3%AAncia-bibliogr%C3%A1fica">¹</a> </p>
 
 
 **Baseline** | **Descrição** | **Responsáveis** 
@@ -69,4 +69,3 @@ Plano de Gerenciamento de Mudanças | Compreende o registro de toda mudança fei
 
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 * [**1**] Disponível em <[http://www.funpar.ufpr.br:8080/rup/process/workflow/conf_mgt/co_basel.htm](http://www.funpar.ufpr.br:8080/rup/process/workflow/conf_mgt/co_basel.htm)>. Acesso em 04/04/2017
-* 
