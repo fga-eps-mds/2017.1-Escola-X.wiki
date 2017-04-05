@@ -51,7 +51,7 @@ Versão 2.0
 
 ## 2.2 Análise de listas de verificação
 
-<p align="justify"> Para uma maior abrangência dos riscos e sabendo da importância da qualidade da identificação dos mesmos, teve como base os trabalhos anteriores realizados na disciplina <a href="https://github.com/fga-gpp-mds"><GPP/MDS</a>. Foram analisados os riscos no planejamento de riscos e nos postmortem. Os trabalhos foram <a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki">Emergo</a>, <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis">WikiLegis</a>, <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki">Missão Nascente</a>, <a href="https://github.com/fga-gpp-mds/2016.2-SAAP/wiki">SAAP</a>, <a href="https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki">Jardim Botânico</a> e <a href="https://github.com/fga-gpp-mds/2016.2-SAS_FGA/wiki">SAS</a>. 
+<p align="justify"> Para uma maior abrangência dos riscos e sabendo da importância da qualidade da identificação dos mesmos, teve como base os trabalhos anteriores realizados na disciplina <a href="https://github.com/fga-gpp-mds">GPP/MDS</a>. Foram analisados os riscos no planejamento de riscos e nos postmortem. Os trabalhos foram <a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki">Emergo</a>, <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis">WikiLegis</a>, <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki">Missão Nascente</a>, <a href="https://github.com/fga-gpp-mds/2016.2-SAAP/wiki">SAAP</a>, <a href="https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki">Jardim Botânico</a> e <a href="https://github.com/fga-gpp-mds/2016.2-SAS_FGA/wiki">SAS</a>. 
 
 Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
