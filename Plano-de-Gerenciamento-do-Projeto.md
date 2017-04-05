@@ -25,7 +25,7 @@
 
 <p align="justify"> Existem ciclos de vida de uma mesma área que atendem a vários projetos, entretanto, o ciclo de vida do projeto pode ter suas especificidades. O que ocorre no atual projeto, que envolve o desenvolvimento de um software. Como base inicial, o PMBOK apresenta uma mapeamento genérico do ciclo de vida que apresenta quatro fases: <b>início de projeto</b>, <b>organização e preparação</b>, <b>execução do trabalho do projeto</b> e <b>encerramento</b> como mostra a imagem.</p>
 
-<IMG>
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ciclodevidaproj.png" >
 
 
 <table border="1">
@@ -38,7 +38,8 @@
 
 <p align="justify"> E quanto aos riscos e mudanças, a imagem a seguir também mostra de forma geral o que ocorre nos projetos. E com um bom planejamento e gerenciamento é desejado que as curvas sejam cada vez menores ao decorrer do projeto.</p>
 
-<IMG>
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/riscoprojdas.png" >
+
 
 <p align="justify"> Visando o sucesso do projeto, são definidas os objetivos de escopo, risco, custo, entre outros, para que possa ser comparada ao resultado final e monitorada até o fim do mesmo. As linhas de base (<i>baselines</i>) e os planos auxiliares realizados para o atual projeto seguem descritos nos <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#4-planos-de-gerenciamento">Planos de Gerenciamento</a>.</p>
 
