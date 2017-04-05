@@ -37,7 +37,7 @@ Um das técnicas utilizadas foi os protótipos de baixa e alta fidelidade, desen
 
 Para a elaboração deste processo serão utilizadas as técnicas de entrevista e brainstorming para auxiliar na definição do escopo deste projeto.
 
-O documento de Visão, desenvolvido pela equipe de desenvolvimento, dá uma visão de como os requisitos foram registrados. Basta clicar no seguinte link: <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o">Documento de Visão</a>.
+O documento de arquitetura, desenvolvido pela equipe de desenvolvimento, dá uma visão de como os requisitos foram registrados. Basta clicar no seguinte link: <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a>.
 
 ### 2.4 Criar a EAP
 
@@ -46,6 +46,8 @@ A EAP é um dos documentos de saída deste macroprocesso. Todo o processo da EAP
 ### 2.5 Validar Escopo
 
 Este processo é feito em um primeiro momento apenas entre a equipe de gerência e o cliente. Nesta etapa o cliente irá verificar e validar se todos se a solução encontrada pela equipe de gerência e desenvolvimento batem com os requisitos especificados pelo cliente. Após a aprovação do cliente, a equipe de gerência e desenvolvimento irão verificar mais uma vez se está tudo certo e caso esteja irão para o próximo processo. Caso não esteja irá voltar para a coleta dos requisitos com o cliente.
+
+Os documentos que serão validados com o cliente será o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o">Documento de Visão</a>, <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a> e a <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso">Especificação dos Casos de Uso</a>. 
 
 ### 2.6 Controlar Escopo
 
