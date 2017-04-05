@@ -181,6 +181,8 @@ O pacote Controller é responsável por fazer a integração entre o pacote View
 
 # 7. Visão de Dados
 
+![DER](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER_EscolaX.png)    
+[Clique aqui para visualizar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER_EscolaX.png)
 
 # 8. Tamanho e Desempenho
 
