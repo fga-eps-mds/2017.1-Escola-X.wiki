@@ -19,11 +19,11 @@
      * [3.1.1. Descrição da EAR](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#311-descri%C3%A7%C3%A3o-da-ear)
 4. [Registro dos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#4-registro-dos-riscos)
    * [4.1. Riscos Negativo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#41-riscos-negativos)
-   * [4.1. Riscos Positivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#42-riscos-positivos)
+   * [4.2. Riscos Positivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#42-riscos-positivos)
 5. [Análise Quantitativa]()
    * [5.1. Matriz de probabilidade]()
-   * [5.1. Matriz de impacto]()
-   * [5.1. Matriz de prioridade]()
+   * [5.2. Matriz de impacto]()
+   * [5.3. Matriz de prioridade]()
 6. [Monitoramento e controle dos riscos]()
 7. [Gerência de mudanças]()
 
@@ -82,7 +82,6 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 * Falta de recursos
 * Escopo mal definido
 * Levantamento falho de requisitos
-
 
 # 3. Análise Qualitativa
 
@@ -180,10 +179,9 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | | Organização da gerência | R39 | Planejamentos serem seguidos | Não atraso do cronograma | 
 | | Monitoramento e controle do projeto serem seguidos | R40 | Resposta a mudanças | Replanejamento dos planos | 
 
-
 # 5. Análise Quatitativa
 
-## 3.1 Matriz de probabilidade
+## 5.1 Matriz de probabilidade
 
 | **Probabilidade** | **Intervalo** | **Peso** | 
 | :---: | :---: | :---: | 
@@ -203,7 +201,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | Alto | Impacto crítico, compromete o andamento do projeto | 4
 | Muito Alto | Impacto extremo, impossibilita a continuação do projeto | 5 |
 
-### 5.3 Matriz de prioridade 
+## 5.3 Matriz de prioridade 
 
 <p align="justify"> Para a matriz de prioridades é realizado uma multiplicação da probabilidade do risco acontecer de seu respectivo impacto. Na coluna se tem os pesos da probabilidade e na linha do impacto. Como segue a tabela: </p>
 
@@ -215,10 +213,15 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 # 6. Monitoramento e controle dos riscos
 
-| Categoria | ID | Descrição | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
-| :---: | :---: | --- | --- | --- | --- | --- | --- |
-| Técnica | R01 | Inexperiencia etc e tal | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
-|  | R02 | Comunicação | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
+| ID | Descrição | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
+| :---: | --- | --- | --- | --- | --- | --- |
+| R01 | Inexperiencia etc e tal | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
+| R02 | Comunicação | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
+
+| ID | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
+| :---: | --- | --- | --- | --- | --- |
+| R01 | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
+| R02 | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
 
 
 # 7. Gerência de mudanças
