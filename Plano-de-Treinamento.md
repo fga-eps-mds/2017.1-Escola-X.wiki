@@ -1,14 +1,4 @@
 ## Histórico de revisão do documento  
-  
-| Data       | Responsável          |Versão   | Mudança realizada                                  |  
-|------------|----------------------|---|--------------------------------------------------- |
-|**13/03/17**|  Leonardo Arthur     | 1.0  | Criação do Plano de Treinamento                  |  
-|**13/03/17**|  Victor Hugo         | 1.1  | Adição do Plano de Treinamentos para MDS           |  
-|**14/03/17**| Matheus Figueiredo   |  1.2 | Preenchimento do cronograma do Plano de Treinamento  | 
-|**14/03/17**|Matheus Figueiredo e Leonardo Arthur    |1.3   | Preenchimento dos tópicos **2** ao **7**  |
-|**19/03/17**|  Naiara Andrade | 1.4  | Índice  |     
-|**05/04/2017**|  Naiara Andrade    | 1.5  |    |   
-
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
@@ -19,7 +9,7 @@
 19/03/2017 | 1.0      | Índice  |  Naiara Andrade   
 05/04/2017 | 1.1      | Atualização de Treinamentos  |  Naiara Andrade  
 
-### Sumário
+## Sumário
 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#1-introdu%C3%A7%C3%A3o)
 2. [O que será feito?](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#2-o-que-ser%C3%A1-feito)
