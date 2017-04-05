@@ -155,12 +155,13 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | Organizacional | Membro não se sentir parte do grupo | R17 | Falta de integração na equipe | Falha de comunicação | 
 | Organizacional | Sobrecarga de matérias | R18 | Desistência de membro | Redistribuição de tarefas | 
 | Organizacional | Desmotivação | R19 | Baixa produtividade da equipe | Atraso na entrega das funcionalidades | 
-| Gerenciamento de Projetos |  | R20 | Falha na comunicação da equipe | | 
-| Gerenciamento de Projetos |  | R21 | Falha no planejamento | | 
-| Gerenciamento de Projetos |  | R22 | Membro ocioso | | 
-| Gerenciamento de Projetos |  | R23 | Controle e monitoramento não realizados corretamente | | 
-| Gerenciamento de Projetos |  | R24 | Não tomada de ação frente ao risco/mudança | | 
-| Gerenciamento de Projetos |  | R25 | Atraso na entrega das funcionalidades | | 
+| Gerenciamento de Projetos | Membro não se sentir parte do grupo | R20 | Falha na comunicação da equipe | A baixa qualidade do projeto como um todo | 
+| Gerenciamento de Projetos | Não seguir os planos | R21 | Falha no planejamento | Replanejamento e monitoramento | 
+| Gerenciamento de Projetos | Mal gerenciamento de recursos humanos | R22 | Membro ocioso | Sobrecarga de tarefas para alguns membros | 
+| Gerenciamento de Projetos | Não seguir planos de monitoramento | R23 | Controle e monitoramento não realizados corretamente | Atraso na entrega, baixa qualidade e replanejamento | 
+| Gerenciamento de Projetos | Não seguir planos de monitoramento | R24 | Não tomada de ação frente ao risco/mudança | Atraso na entrega, baixa qualidade e replanejamento | 
+| Gerenciamento de Projetos | Atraso do cronograma | R25 | Atraso na entrega das funcionalidades | Sobrecarga de tarefas | 
+| Gerenciamento de Projetos | Não seguir planos de monitoramento | R26 | Gráfico de commits instável | Replanejamento de monitoramento | 
 
 ## 4.2 Riscos Positivos 
 
