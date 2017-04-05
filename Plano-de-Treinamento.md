@@ -49,6 +49,9 @@ Os treinamentos serão realizados para capacitar os alunos em ferramentas primor
 |**MVC**     | Introduzir os conceitos básicos da arquitetura **Model - View - Controller** para a equipe de MDS.                            | Victor Hugo       |20/03/2017 |1hr                 |
 |**UML**     | Demonstrar à equipe de MDS a linguagem de modelagem usada durante o desenvolvimento da primeira etapa do projeto.                            | Matheus Figueiredo|  20/03/2017        |1hr                      |
 |**MVC RAILS**     | Compreender o modelo **Model - View - Controller** para o Rails para a equipe de MDS/GPP.                            | Daniel Henrique       |27/03/2017 |1h30                 |
+|**Plano de Riscos**     | Compreender e tirar dúvidas quanto ao plano de riscos para equipe de GPP.                            | Sabryna e Attany       |27/03/2017 |1h30                 |
+|**Plano de Custos**     | Compreender e tirar dúvidas quanto ao plano de custos para equipe de GPP.                            | João       |04/04/2017 |1h20                 |
+|**Folha de Estilo**     | Apresentar e tirar dúvidas quanto a folha de estilo para a equipe de MDS.                            | Lucas Matiolli e Victor Hugo      |05/04/2017 |1h30                 |
 |**Testes**  | Mostrar os tipos de testes de software existentes, além de exemplificar os principais utilizados durante o desenvolvimento do projeto.                           | A designar        |  A designar         |1h30                 |
 |**Banco de Dados** | Mostrar conceitos iniciais de modelagem de banco de dados à equipe de MDS.    | Lucas Brilhante       |      A designar     |1h30                 |
 
