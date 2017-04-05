@@ -52,3 +52,7 @@ Os documentos que serão validados com o cliente será o <a href="https://github
 ### 2.6 Controlar Escopo
 
 Este é o último passo deste macroprocesso de gerenciamento de escopo, que possui a equipe de gerência como a responsável por monitorar o progresso do escopo do projeto e do escopo do produto, além do gerenciamento das mudanças feitas na linha da base do escopo.
+
+## 3. Referências Bibliográficas
+
+* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
