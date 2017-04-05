@@ -144,17 +144,17 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | Técnico | O sistema não funcionar corretamente | R06 | Dificuldade na integração do sistema e do código leitor | Insatisfação do cliente por não ter o sistema funcionando | 
 | Técnico | Padronização de ambiente | R07 | Ambiente de desenvolvimento instável | Atraso na entrega das funcionalidades | 
 | Técnico | Sistema não agradável | R08 | Inexperiência da equipe com design e usabilidade | Baixa qualidade do sistema | 
-| Técnico | Mudança do escopo do projeto | R09 | Não conseguir completar a cobertura de 90% de testes | Replanejamento | 
-| Externo | Dificuldade na integração do sistema e do código leitor | R10 | Alteração no calendário acadêmico | Satisfação do cliente | 
-| Externo | - | R11 | Greve na universidade | Baixa produtividade | 
-| Externo | Requisitos não compreendidos corretamente | R12 | Diretor aderir greve | Cliente não utilizar o sistema | 
-| Externo | - | R13 | Sistema não atender as expectativas do cliente |  | 
-| Organizacional | Professores/técnicos insatisfeitos| R14 | A equipe tem muitos membros | Interrupção do projeto | 
-| Organizacional | Desmotivação de membros | R15 | Membro não possuir notebook | 5 |  | 
-| Organizacional | - | R16 | Desmotivação de membros | | 
-| Organizacional | - | R17 | Falta de integração na equipe | | 
-| Organizacional | - | R18 | Desistência de membro | | 
-| Organizacional | - | R19 | Baixa produtividade da equipe | | 
+| Técnico | Desconhecimento de testes na tecnologia utilizada | R09 | Não conseguir completar a cobertura de 90% de testes | Baixa qualidade do sistema | 
+| Externo | Mudança do calendário pelo professor | R10 | Alteração no calendário acadêmico | Sobrecarga de trabalho | 
+| Externo | Insatisfação de professores/técnicos da UnB | R11 | Greve na universidade | Interrupção do projeto, desmotivação da equipe | 
+| Externo | Insatisfação de professores/técnicos de escolas públicas do DF | R12 | Diretor(cliente) aderir greve | Falta de comunicação com o cliente | 
+| Externo | Levantamento falho de requisitos | R13 | Sistema não atender as expectativas do cliente | Insatisfação do cliente | 
+| Organizacional | Tamanho da equipe| R14 | A equipe tem muitos membros | Dificuldade de gerenciamento e manter uma boa comunicação | 
+| Organizacional | Recurso de trabalho | R15 | Membro não possuir notebook | Atraso na entrega das funcionalidades | 
+| Organizacional | Não atender as expectativas da equipe | R16 | Desmotivação de membros | Baixa produtividade | 
+| Organizacional | Membro não se sentir parte do grupo | R17 | Falta de integração na equipe | Falha de comunicação | 
+| Organizacional | Sobrecarga de matérias | R18 | Desistência de membro | Redistribuição de tarefas | 
+| Organizacional | Desmotivação | R19 | Baixa produtividade da equipe | Atraso na entrega das funcionalidades | 
 | Gerenciamento de Projetos |  | R20 | Falha na comunicação da equipe | | 
 | Gerenciamento de Projetos |  | R21 | Falha no planejamento | | 
 | Gerenciamento de Projetos |  | R22 | Membro ocioso | | 
