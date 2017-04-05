@@ -227,8 +227,8 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 ## 6.1 Riscos Negativos
 
-| ID | Descrição | Probabilidade | Impacto | Prioridade | Ação | E |
-| :---: | --- | --- | --- | --- | --- | --- |
+| ID | Descrição | Probabilidade | Impacto | Prioridade | Ação | 
+| :---: | --- | --- | --- | --- | --- |
 | R01 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Mitigar |
 | R02 | Aumento do escopo | Baixa (2) | Alto (4) | Média (8) | Prevenir |
 | R03 | Mudança de escopo | Moderada (3) | Alto (4) | Média (12) | Mitigar |
