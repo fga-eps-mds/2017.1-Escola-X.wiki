@@ -27,7 +27,7 @@
 
 ## 1.1 Papéis e responsabilidades
 
-Todos os integrantes do grupo estão responsáveis por acompanhar os riscos do projeto, entretanto, por cada um ter uma afinidade maior com determinadas áreas, o grupo foi subdividido de maneira a contemplar o máximo de riscos possíveis para que sejam controlados eficientemente. A descrição dos responsáveis está baseada na EAR ([3.3.1]()) de maneira a facilitar o entendimento de todo a equipe.
+<p align="justify"> Todos os integrantes do grupo estão responsáveis por acompanhar os riscos do projeto, entretanto, por cada um ter uma afinidade maior com determinadas áreas, o grupo foi subdividido de maneira a contemplar o máximo de riscos possíveis para que sejam controlados eficientemente. A descrição dos responsáveis está baseada na EAR ([3.3.1]()) de maneira a facilitar o entendimento de todo a equipe. </p>
 
 | **Responsável** | **Descrição** | 
 | :---: | --- | 
@@ -51,7 +51,7 @@ Versão 2.0
 
 ## 2.2 Análise de listas de verificação
 
-Para uma maior abrangência dos riscos e sabendo da importância da qualidade da identificação dos mesmos, teve como base os trabalhos anteriores realizados na disciplina [GPP/MDS](https://github.com/fga-gpp-mds). Foram analisados os riscos no planejamento de riscos e nos postmortem. Os trabalhos foram [Emergo](https://github.com/fga-gpp-mds/2016.1-Emergo/wiki), [WikiLegis](https://github.com/fga-gpp-mds/2016.2-WikiLegis), [Missão Nascente](https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki), [SAAP](https://github.com/fga-gpp-mds/2016.2-SAAP/wiki), [Jardim Botânico](https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki) e [SAS](https://github.com/fga-gpp-mds/2016.2-SAS_FGA/wiki).
+<p align="justify"> Para uma maior abrangência dos riscos e sabendo da importância da qualidade da identificação dos mesmos, teve como base os trabalhos anteriores realizados na disciplina <a href="https://github.com/fga-gpp-mds"><GPP/MDS</a>. Foram analisados os riscos no planejamento de riscos e nos postmortem. Os trabalhos foram <a href="https://github.com/fga-gpp-mds/2016.1-Emergo/wiki">Emergo</a>, <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis">WikiLegis</a>, <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki">Missão Nascente</a>, <a href="https://github.com/fga-gpp-mds/2016.2-SAAP/wiki">SAAP</a>, <a href="https://github.com/fga-gpp-mds/2016.2-Jardim-Botanico-Web/wiki">Jardim Botânico</a> e <a href="https://github.com/fga-gpp-mds/2016.2-SAS_FGA/wiki">SAS</a>. 
 
 Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
@@ -82,7 +82,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 ### 3.1.1. Descrição da EAR
 
-Todos os riscos fazem referência aos riscos do projeto que envolvem todo o ciclo de vida, nas versões inicial e final. Com base na [EAP](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP), foi feito a EAR.
+<p align="justify"> Todos os riscos fazem referência aos riscos do projeto que envolvem todo o ciclo de vida, nas versões inicial e final. Com base na <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP">EAP</a>, foi feito a EAR.
 
 
 ### **Técnico**
@@ -175,11 +175,11 @@ Riscos Negativos
 
 ### 3.2.3 Matriz de prioridade 
 
-Para a matriz de prioridades é realizado uma multiplicação da probabilidade do risco acontecer de seu respectivo impacto. Na coluna se tem os pesos da probabilidade e na linha do impacto. Como segue a tabela:
+<p align="justify"> Para a matriz de prioridades é realizado uma multiplicação da probabilidade do risco acontecer de seu respectivo impacto. Na coluna se tem os pesos da probabilidade e na linha do impacto. Como segue a tabela: </p>
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/matrizpi.png">
 
-Para a definição das prioridades, baixa, média e alta, foi definido o intervalo seguinte:
+<p align="justify"> Para a definição das prioridades, baixa, média e alta, foi definido o intervalo seguinte: </p>
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prioridadecaptura.PNG" width="300">
 
