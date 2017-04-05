@@ -20,13 +20,13 @@
 4. [Registro dos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#4-registro-dos-riscos)
    * [4.1. Riscos Negativo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#41-riscos-negativos)
    * [4.2. Riscos Positivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#42-riscos-positivos)
-5. [Análise Quantitativa]()
-   * [5.1. Matriz de probabilidade]()
-   * [5.2. Matriz de impacto]()
-   * [5.3. Matriz de prioridade]()
-6. [Respostas aos Riscos]()
-   * [6.1. Matriz Negativos]()
-   * [6.2. Riscos Positivos]
+5. [Análise Quantitativa](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#5-an%C3%A1lise-quatitativa)
+   * [5.1. Matriz de probabilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#51-matriz-de-probabilidade)
+   * [5.2. Matriz de impacto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#52-matriz-de-impacto)
+   * [5.3. Matriz de prioridade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#53-matriz-de-prioridade)
+6. [Respostas aos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#6-respostas-aos-riscos)
+   * [6.1. Matriz Negativos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#61-riscos-negativos)
+   * [6.2. Riscos Positivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#62-riscos-positivos)
 7. [Gerência de mudanças]()
 
 ---------------
