@@ -73,5 +73,5 @@ Plano de Gerenciamento de Mudanças | Compreende o registro de toda mudança fei
 # 5. Referência Bibliográfica
 
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
-* [1] Disponível em <http://www.funpar.ufpr.br:8080/rup/process/workflow/conf_mgt/co_basel.htm>. Acesso em 04/04/2017
+* [**1**] Disponível em <[http://www.funpar.ufpr.br:8080/rup/process/workflow/conf_mgt/co_basel.htm](http://www.funpar.ufpr.br:8080/rup/process/workflow/conf_mgt/co_basel.htm)>. Acesso em 04/04/2017
 * 
