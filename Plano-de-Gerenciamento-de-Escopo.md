@@ -11,10 +11,11 @@
 2. [Processo de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#2-processo-de-gerenciamento-do-escopo)
     * [2.1 Planejar o Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#21-planejar-o-gerenciamento-do-projeto)
     * [2.2 Coletar os Requisitos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#22-coletar-os-requisitos)
-        *[2.2.1 Matriz de Rastreabilidade dos Requisitos]()
-    *
-    *
-    *
+    * [2.2.1 Matriz de Rastreabilidade dos Requisitos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#221-matriz-de-rastreabilidade-dos-requisitos)
+    * [2.3 Definir Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#23-definir-escopo)
+    * [2.4 Validar Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#25-validar-escopo)
+    * [2.5 Criar EAP]()
+    * [2.6 Controlar Escopo]()
 
 ## 1. Introdução
 
@@ -62,6 +63,7 @@ Para a elaboração deste processo serão utilizadas as técnicas de entrevista 
 
 O documento de arquitetura, desenvolvido pela equipe de desenvolvimento, dá uma visão de como os requisitos foram registrados. Basta clicar no seguinte link: <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura">Documento de Arquitetura</a>.
 <p>
+
 ### 2.4 Criar a EAP
 
 <p align = "justify" >
