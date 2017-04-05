@@ -10,14 +10,7 @@
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
 2. [Ciclo de Vida do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#2-descri%C3%A7%C3%A3o-do-projeto)
-    * [2.1 Metodologia Tradicional](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#91-metodologia-tradicional)
-    * [2.2 Metodologia Ágil](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#22-metodologia-ágil)
 3. Baselines 
-    * [3.1 Metodologia Tradicional](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#91-metodologia-tradicional)
-    * 3.2 Baseline de Cronograma
-    * 3.3 Baseline de Custo
-    * 3.4 Plano de Gerenciamento de Configuração
-    * 3.5 Plano de Gerenciamento de Mudanças
 4. Planos de Gerenciamento
 5. [Referência Bibliográfica]()
    
