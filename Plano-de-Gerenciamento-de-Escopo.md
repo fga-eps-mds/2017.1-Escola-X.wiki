@@ -31,6 +31,10 @@ Este processo possui a finalidade de coletar os requisitos do sistema que será 
 
 Um das técnicas utilizadas foi os protótipos de baixa e alta fidelidade, desenvolvidos pela equipe de desenvolvimento, mostra um pouco sobre como o software será após a implementação deste. Basta clicar no seguinte link: <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Prot%C3%B3tipos">Protótipos</a>.
 
+#### 2.2.1 Matriz de Rastreabilidade
+
+A matriz de rastreabilidade é um dos processos de saída deste processo de Coletar os Requisitos. Esta matriz tem como objetivo definir e documentar as funções e funcionalidades do projeto e do produto necessárias para atender às necessidades e expectativas das partes interessadas.
+
 **FAZER MATRIZ DE RASTREABILIDADE**
 
 ### 2.3 Definir Escopo
