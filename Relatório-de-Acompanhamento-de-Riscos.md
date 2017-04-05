@@ -24,7 +24,9 @@
    * [5.1. Matriz de probabilidade]()
    * [5.2. Matriz de impacto]()
    * [5.3. Matriz de prioridade]()
-6. [Monitoramento e controle dos riscos]()
+6. [Monitoramento e Controle dos riscos]()
+   * [6.1. Matriz Negativos]()
+   * [6.2. Riscos Positivos]
 7. [Gerência de mudanças]()
 
 ---------------
@@ -211,12 +213,50 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prioridadecaptura.PNG" width="300">
 
-# 6. Monitoramento e controle dos riscos
+# 6. Monitoramento e Controle dos riscos
+
+## 6.1 Riscos Negativos
 
 | ID | Descrição | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
 | :---: | --- | --- | --- | --- | --- | --- |
-| R01 | Inexperiencia etc e tal | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
-| R02 | Comunicação | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
+| R01 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R02 | Aumento do escopo | Baixa (2) | Alto (4) | Média (8) | Fazer X |
+| R03 | Mudança de escopo | Moderada (3) | Alto (4) | Média (12) | Fazer X |
+| R04 | Requisitos não compreendidos corretamente | Baixa (2) | Alto (4) | Média (8) | Fazer X |
+| R05 | Interface do sistema não amigável | Moderada (3) | Moderado (3) | Média (9) | Fazer X |
+| R06 | Dificuldade na integração do sistema e do código leitor | Alta (4) | Muito Alto (5) | Alta (20) | Fazer X |
+| R07 | Ambiente de desenvolvimento instável | Moderada (3) | Muito Alto (5) | Alta (15) | Fazer X |
+| R08 | Inexperiência da equipe com design e usabilidade | Alta (4) | Baixo (5) | Alta (25) | Fazer X |
+| R09 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R10 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R11 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R12 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R13 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R14 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R15 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R16 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R17 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R18 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R19 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R20 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R21 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R22 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R23 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R24 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R25 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R26 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+
+
+
+
+| R20 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+| R20 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Fazer X |
+
+
+
+
+
+
 
 | ID | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
 | :---: | --- | --- | --- | --- | --- |
