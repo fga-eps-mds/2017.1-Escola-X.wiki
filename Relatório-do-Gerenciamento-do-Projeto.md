@@ -19,7 +19,7 @@
 9. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#9-custo-estimado-do-projeto)
 
 
-1. Ciclo de vida
+# 1. Ciclo de vida
 
 <p align="justify"> O atual trabalho é o resultado da união de duas disciplinas da Universidade de Brasília para a realização de uma solução tecnológica para um determinado cliente. As disciplinas são Métodos de Desenvolvimento de Software e Gestão de Projetos e Portfólios. Como requisito das disciplinas, o projeto passa por dois ciclos de vidas: iterativo e incremental, e adaptativo, respectivamente.</p>
 
