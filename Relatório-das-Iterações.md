@@ -42,11 +42,12 @@ O relatório de iterações tem o objetivo de explicar quais foram as atividades
 * ### 2.1 Iteração 0   
 A iteração 0 aconteceu do dia 07/03/17 até o dia 13/03/17
   
-   * #### 2.1.1 Atividades da Iteração     
-* Apresentar Equipe  
-* Elaborar Plano de Treinamento
+  * #### 2.1.1 Atividades da Iteração    
+   
+       * Apresentar Equipe  
+       * Elaborar Plano de Treinamento
 
-   * #### 2.1.2 Recursos    
+  * #### 2.1.2 Recursos    
 | Matéria | Recursos |  
 | ------- | -------- |  
 |  GPP    |  Leonardo |   
@@ -68,29 +69,29 @@ Nenhum caso de uso foi planejado para a iteração 0, pois essa etapa foi apenas
    * #### 2.1.4 Critérios de Avaliação     
   
    * #### 2.1.5 Planejamento da Próxima Iteração    
-* Termo de abertura do projeto    
-* Elaboração do cronograma  
-* Planos de planejamento 
-* Documento de visão  
-* Plano de treinamentos  
-* Canvas
+        * Termo de abertura do projeto    
+        * Elaboração do cronograma  
+        * Planos de planejamento 
+        * Documento de visão  
+        * Plano de treinamentos  
+        * Canvas
   
 * ### 2.2 Iteração 1   
 A iteração 1 se iniciou no dia 15/03/17 e terminou no dia 21/03/2017   
   
-   * #### 2.2.1 Atividades da Iteração     
-* Levantar Requisitos do Sistema
-* Elaborar Termo de Abertura de Projeto
-* Elaborar Cronograma
-* Elaborar CANVAS
-* Elaborar Plano de Escopo
-* Elaborar Plano de RH
-* Realizar Treinamento de GIT
-* Realizar Treinamento de RUP
-* Documento de Visão
+  * #### 2.2.1 Atividades da Iteração     
+       * Levantar Requisitos do Sistema
+       * Elaborar Termo de Abertura de Projeto
+       * Elaborar Cronograma
+       * Elaborar CANVAS
+       * Elaborar Plano de Escopo
+       * Elaborar Plano de RH
+       * Realizar Treinamento de GIT
+       * Realizar Treinamento de RUP
+       * Documento de Visão
 
  
-   * #### 2.2.2 Recursos   
+ * #### 2.2.2 Recursos   
 
 | Matéria | Recursos |  
 | ------- | -------- |  
@@ -117,39 +118,39 @@ Nenhum caso de uso foi planejado para essa iteração, a equipe está focada em 
 
 
    * #### 2.2.5 Planejamento da Próxima Iteração    
-* Atualização do cronograma   
-* Documento de arquitetura 
-* Criação dos casos de uso  
-* Elaboração dos casos de teste   
-* Elaboração da EAP
-* Plano de Riscos  
-* Plano de custos  
-* Treinamentos planejados  
-* Elaborar especificação suplementar
+        * Atualização do cronograma   
+        * Documento de arquitetura 
+        * Criação dos casos de uso  
+        * Elaboração dos casos de teste   
+        * Elaboração da EAP
+        * Plano de Riscos  
+        * Plano de custos  
+        * Treinamentos planejados  
+        * Elaborar especificação suplementar
   
   
 * ### 2.3 Iteração 2   
 A iteração 2 se inicia no dia 22/03/17 e termina no dia 01/04/17
   
    * #### 2.3.1 Atividades da Iteração     
-* Atualizar Cronograma
-* Elaborar Plano de Projeto
-* Elaborar Plano de Tempo
-* Elaborar Plano de Custo
-* Elaborar Plano de Qualidade
-* Elaborar Plano de Riscos
-* Elaborar Plano de Comunicação
-* Elaborar Plano de Configuração
-* Elaborar EAP
-* Elaborar Protótipo de Baixa Fidelidade
-* Padronização do Ambiente
-* Elaborar Documento de Arquitetura
-* Priorizar Casos de Uso
-* Elaborar Relatório de Testes
-* Realizar Treinamento de UML
-* Realizar Treinamento de MVC
-* Realizar Treinamento de Rails - Parte 1
-* Elaborar Especificação Suplementar
+        * Atualizar Cronograma
+        * Elaborar Plano de Projeto
+        * Elaborar Plano de Tempo
+        * Elaborar Plano de Custo
+        * Elaborar Plano de Qualidade
+        * Elaborar Plano de Riscos
+        * Elaborar Plano de Comunicação
+        * Elaborar Plano de Configuração
+        * Elaborar EAP
+        * Elaborar Protótipo de Baixa Fidelidade
+        * Padronização do Ambiente
+        * Elaborar Documento de Arquitetura
+        * Priorizar Casos de Uso
+        * Elaborar Relatório de Testes
+        * Realizar Treinamento de UML
+        * Realizar Treinamento de MVC
+        * Realizar Treinamento de Rails - Parte 1
+        * Elaborar Especificação Suplementar  
 
  
    * #### 2.3.2 Recursos   
@@ -176,32 +177,32 @@ Os casos de uso já foram especificados, porém ainda não tem nenhum planejado 
   
    
    * #### 2.3.5 Planejamento da Próxima Iteração   
-* Atualização do cronograma  
-* Treinamentos de técnicas de programação   
-* Plano de partes interessadas  
-* Plano de aquisições  
-* Desenvolvimento de Caso de uso 1  
-* Desenvolvimento de Caso de uso 2
+        * Atualização do cronograma  
+        * Treinamentos de técnicas de programação   
+        * Plano de partes interessadas  
+        * Plano de aquisições  
+        * Desenvolvimento de Caso de uso 1  
+        * Desenvolvimento de Caso de uso 2
   
   
 * ### 2.4 Iteração 3     
 A iteração 3 tem seu início no dia 02/04/17 e termina no dia 20/04/17. No dia seguinte será a Release 1.  
   
    * #### 2.4.1 Atividades da Iteração     
-* Atualizar Cronograma
-* Realizar Treinamento de Rails - Parte 2
-* Realizar Treinamento de Testes
-* Realizar Treinamento de TecProg
-* Elaborar Plano de Aquisições
-* Elaborar Plano de Partes Interessadas
-* Elaborar Plano de Integração
-* Coletar Métricas
-* Elaborar Protótipo de Alta Fidelidade
-* Desenvolver UC 01
-* Testar UC 01
-* Desenvolver UC 02
-* Testar UC 02
-* Revisar Código
+        * Atualizar Cronograma
+        * Realizar Treinamento de Rails - Parte 2
+        * Realizar Treinamento de Testes
+        * Realizar Treinamento de TecProg
+        * Elaborar Plano de Aquisições
+        * Elaborar Plano de Partes Interessadas
+        * Elaborar Plano de Integração
+        * Coletar Métricas
+        * Elaborar Protótipo de Alta Fidelidade
+        * Desenvolver UC 01
+        * Testar UC 01
+        * Desenvolver UC 02
+        * Testar UC 02
+        * Revisar Código
 
    * #### 2.4.2 Recursos    
  
