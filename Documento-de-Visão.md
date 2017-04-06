@@ -71,13 +71,13 @@ HISTÓRICO DE VERSÂO
 
 # 1.Introdução
 ## 1.1 Propósito
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
+<p align="justify">Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.</p>
 ## 1.2 Escopo
-Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
+<p align="justify">Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
 A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
-O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
+O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.</p>
 ## 1.3 Definições, acrônimos e abreviações
-Alguns dos acrônimos, definições e abreviações usados neste documento são:
+<p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>
 + CEM 01 - Centro de Ensino Médio 01 do Gama (CG).
 + DF - Distrito Federal.
 + SMS - Short Message Service.
@@ -89,11 +89,11 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 + PMBOK 5ª edição  
 
 ## 1.5 Visão geral
-Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
+<p align="justify">Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.</p>
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
-A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades  das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
-Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
+<p align="justify">A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades  das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
+Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.</p>
 ## 2.2 Instrução do problema
 | **O problema seria** | a dificuldade no controle das informações quanto à vida acadêmica dos alunos |
 | :--- | :--- |
@@ -114,7 +114,7 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 # 3. Descrições da parte interessada e do usuário  
 
 ## 3.1 Demográficos de mercado
-Atualmente no DF, as instituições de ensino sofrem com a criminalidade e a evasão escolar, e o método usado por essas escolas é obsoleto e arcaico, não se adaptando às novas forma de comunicação e integração. Apenas no DF, são mais de 667 escolas públicas que podem utilizar o nosso produto, e obter um real impacto na vida dos estudantes e responsáveis, que atualmente clamam por uma escola mais integrada e segura, de modo que nosso sistema ficará em destaque por ser de código aberto, e será disponibilizado para todas as escolas que desejarem usá-lo.    
+<p align="justify">Atualmente no DF, as instituições de ensino sofrem com a criminalidade e a evasão escolar, e o método usado por essas escolas é obsoleto e arcaico, não se adaptando às novas forma de comunicação e integração. Apenas no DF, são mais de 667 escolas públicas que podem utilizar o nosso produto, e obter um real impacto na vida dos estudantes e responsáveis, que atualmente clamam por uma escola mais integrada e segura, de modo que nosso sistema ficará em destaque por ser de código aberto, e será disponibilizado para todas as escolas que desejarem usá-lo.    </p>
 
 ## 3.2 Resumo da parte interessada
 
@@ -135,7 +135,7 @@ Atualmente no DF, as instituições de ensino sofrem com a criminalidade e a eva
 
 ## 3.4 Ambiente de usuário
 
-O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o google chrome versão 56.0.2924.87 devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.
+<p align="justify">O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o google chrome versão 56.0.2924.87 devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.</p>
 
 ## 3.5 Perfis das partes interessadas
 
@@ -178,7 +178,7 @@ O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o
 | :--- | :--- |
 | **Descrição** | Equipe de avaliação e direcionamento das equipes de gestão e desenvolvimento. |
 | **Tipo** | Professor e _Coaches_ das disciplinas. |
-| **Responsabilidades** | Guiar os alunos durante o semestre quanto aos assuntos relacionados à disciplina de Métodos de Desenvolvimento de Software e referidos projetos. |
+| **Responsabilidades** | Guiar os alunos durante o semestre quanto aos assuntos relacionados à disciplina de Métodos de Desenvol0vimento de Software e referidos projetos. |
 | **Critérios de sucesso** | A entrega do projeto e sua referente documentação de forma completa e correta para o cliente. |
 | **Envolvimento** | Médio. |
 | **Comentários/Problemas** | - |
@@ -229,23 +229,23 @@ O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o
 
 ### 3.8.1 Método tradicional de controle de entrada e saída de alunos
 
-O método usual que está em prática na maioria das escolas é simples e não requer custos extras, ele se sustenta através do serviço prestado pelos vigias de escolas que fiscalizam a entrada e saída dos alunos e também pela frequência registrada em sala de aula pelos professores, e os responsáveis são informados sobre a vida acadêmica dos alunos no fim de cada semestre com a entrega do boletim.
+<p align="justify">O método usual que está em prática na maioria das escolas é simples e não requer custos extras, ele se sustenta através do serviço prestado pelos vigias de escolas que fiscalizam a entrada e saída dos alunos e também pela frequência registrada em sala de aula pelos professores, e os responsáveis são informados sobre a vida acadêmica dos alunos no fim de cada semestre com a entrega do boletim.</p>
 
 ### 3.8.2 Acadêmico Total Pais e Filhos
 
-O Acadêmico Total Pais e Filhos é um _software_ usado em algumas escolas do DF e possui um sistema funcional que desempenha algumas das funções que buscamos implementar em nosso sistema. Ele possui uma taxa de adesão que deve ser renovada anualmente, e somente implementa seu sistema em uma escola quando há mais de 70% de alunos dispostos a usar o sistema.
+<p align="justify">O Acadêmico Total Pais e Filhos é um _software_ usado em algumas escolas do DF e possui um sistema funcional que desempenha algumas das funções que buscamos implementar em nosso sistema. Ele possui uma taxa de adesão que deve ser renovada anualmente, e somente implementa seu sistema em uma escola quando há mais de 70% de alunos dispostos a usar o sistema.</p>
 
 ### 3.8.3 Sponte
-O sponte é um dos sistemas de gestão escolar mais completos do Brasil, já possui um portfólio e trabalha com as maiores escolas do país. Possui um sistema in-app
-de cobrança de mensalidade para as escola particulares. Todos os seus serviços são pagos e seu preço varia com a quantidade de alunos e dados.
+<p align="justify">O sponte é um dos sistemas de gestão escolar mais completos do Brasil, já possui um portfólio e trabalha com as maiores escolas do país. Possui um sistema in-app
+de cobrança de mensalidade para as escola particulares. Todos os seus serviços são pagos e seu preço varia com a quantidade de alunos e dados.</p>
 
 ### 3.8.4 Sistema Galileu
-É um sistema 100% online que possui funções diversificadas, de controle de pagamento até controle de biblioteca, possui também um sistema de treinamento online que possibilita a capacitação de usuários sem maiores dificuldades. Seu serviço é pago e seu preço é definido pela complexidade do sistema desejado.
+<p align="justify">É um sistema 100% online que possui funções diversificadas, de controle de pagamento até controle de biblioteca, possui também um sistema de treinamento online que possibilita a capacitação de usuários sem maiores dificuldades. Seu serviço é pago e seu preço é definido pela complexidade do sistema desejado.</p>
 # 4. Visão geral do produto
 
 ## 4.1 Perspectiva do Produto
 
-O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões.
+<p align="justify">O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões.</p>
 
 ## 4.2 Resumo das capacidades
 
@@ -259,59 +259,59 @@ O sistema irá oferecer uma maneira informatizada e eficiente de controlar a ent
 
 ## 5.1 Manter Aluno, Pais, Professores e Direção
 
-O sistema vai manter o cadastro dos alunos, responsáveis, professores e direção
+<p align="justify">O sistema vai manter o cadastro dos alunos, responsáveis, professores e direção.</p>
 
 ## 5.2 Controlar Entrada/Saída dos alunos
 
-Controlar entrada e saída dos alunos, utilizando-se de cartão identificador e leitor de código de barras, e manter essa informação no sistema.
+<p align="justify">Controlar entrada e saída dos alunos, utilizando-se de cartão identificador e leitor de código de barras, e manter essa informação no sistema.</p>
 
 ## 5.3 Notificar os responsáveis
 
-Notifica os responsáveis sobre a entrada e saída dos alunos,advertências e suspensões, reuniões e outras notificações em geral.
+<p align="justify">Notifica os responsáveis sobre a entrada e saída dos alunos,advertências e suspensões, reuniões e outras notificações em geral.</p>
 
 ## 5.4 Armazenar notas
 
-O sistema armazenará a nota de cada aluno nas determinadas disciplinas.
+<p align="justify">O sistema armazenará a nota de cada aluno nas determinadas disciplinas.</p>
 
 ## 5.5 Consultar aluno
 
-Os responsáveis terão acesso ao histórico escolar do aluno, que fornecerá as seguintes informações: número de faltas, boletim escolar, advertências e suspensões.
+<p align="justify">Os responsáveis terão acesso ao histórico escolar do aluno, que fornecerá as seguintes informações: número de faltas, boletim escolar, advertências e suspensões.</p>
 
 # 6. Restrições
 
 ## 6.1 Restrição de escopo
 
-O tempo de desenvolvimento é curto, logo algumas funcionalidades que foram sugeridas na reunião com o cliente foram deixadas em segundo plano, como a implementação de um sistema de aluguel e controle do acervo da biblioteca escolar, um blog personalizado para servir como um canal de comunicação entre professores e alunos e um canal de comunicação com os pais, onde os pais teriam um meio de se expressar diretamente com os professores e direção.
+<p align="justify">O tempo de desenvolvimento é curto, logo algumas funcionalidades que foram sugeridas na reunião com o cliente foram deixadas em segundo plano, como a implementação de um sistema de aluguel e controle do acervo da biblioteca escolar, um blog personalizado para servir como um canal de comunicação entre professores e alunos e um canal de comunicação com os pais, onde os pais teriam um meio de se expressar diretamente com os professores e direção.</p>
 
 ## 6.2 Restrição de recursos financeiros
 
-Como estamos lidando com uma escola pública, a direção não possui os recursos necessários para a aquisição de aparelhos eletrônicos que controlam com uma maior eficácia a entrada e saída dos alunos, deixando-nos com apenas os equipamentos previamente instalados na escola.
+<p align="justify">Como estamos lidando com uma escola pública, a direção não possui os recursos necessários para a aquisição de aparelhos eletrônicos que controlam com uma maior eficácia a entrada e saída dos alunos, deixando-nos com apenas os equipamentos previamente instalados na escola.</p>
 
 ## 6.3 Restrição de desenvolvimento e implantação
 
-O CEM 01 do Gama possui um leitor de código de barras modelo Honeywell Solaris série ms7820 instalado, que nos obriga a realizar constantes testes no local, e como é uma tecnologia que ainda não foi completamente dominada pelos integrantes do time de desenvolvimento, há um preparo a ser tomado antes que possamos começar a desenvolver o sistema.
+<p align="justify">O CEM 01 do Gama possui um leitor de código de barras modelo Honeywell Solaris série ms7820 instalado, que nos obriga a realizar constantes testes no local, e como é uma tecnologia que ainda não foi completamente dominada pelos integrantes do time de desenvolvimento, há um preparo a ser tomado antes que possamos começar a desenvolver o sistema.</p>
 
 # 7. Faixas de qualidade
 
-O sistema deve ser utilizado de forma eficiente e estável em qualquer dispositivo com suporte o navegador Google Chrome versão 56.0.2924.87 e acesso à internet. A escola necessitará de um leitor de código de barras modelo Honeywell Solaris série ms7820 instalado e os alunos deverão usar uma carteirinha com o código de barras impresso.
+<p align="justify">O sistema deve ser utilizado de forma eficiente e estável em qualquer dispositivo com suporte o navegador Google Chrome versão 56.0.2924.87 e acesso à internet. A escola necessitará de um leitor de código de barras modelo Honeywell Solaris série ms7820 instalado e os alunos deverão usar uma carteirinha com o código de barras impresso.</p>
 
 # 8. Outros requisitos do produto
 
 ## 8.1 Requisitos de usabilidade
 
-A interface do sistema deve ser intuitiva e agradável para que qualquer usuário tenha acesso a todas as funcionalidades de forma fluida, não comprometendo dessa forma a usabilidade do sistema para diversos tipos de usuários.
+<p align="justify">A interface do sistema deve ser intuitiva e agradável para que qualquer usuário tenha acesso a todas as funcionalidades de forma fluida, não comprometendo dessa forma a usabilidade do sistema para diversos tipos de usuários.</p>
 
 ## 8.2 Requisitos do sistema
 
-O _software_ deve ser acessado de forma rápida e segura pelo usuário através do navegador com um conexão com a internet, de preferência de qualidade, e ter um sistema operacional que tenha suporte para o navegador.
+<p align="justify">O _software_ deve ser acessado de forma rápida e segura pelo usuário através do navegador com um conexão com a internet, de preferência de qualidade, e ter um sistema operacional que tenha suporte para o navegador.</p>
 
 ## 8.3 Requisitos de desempenho
 
-O servidor deve ser capaz de suportar um volume de dados intenso em momentos específicos, como por exemplo na entrada e saída dos alunos.
+<p align="justify">O servidor deve ser capaz de suportar um volume de dados intenso em momentos específicos, como por exemplo na entrada e saída dos alunos.</p>
 
 ## 8.4 Requisitos de confiabilidade
 
-O sistema deve manter todas as informações referentes ao corpo docente, responsáveis e alunos cadastrados, de modo que não seja necessário um recadastramento dos membros que permanecerem ligados à instituição ao término de um ano e início de outro. Além disso à direção do colégio deve ter acesso aos dados antigos que foram mantidos.
+<p align="justify">O sistema deve manter todas as informações referentes ao corpo docente, responsáveis e alunos cadastrados, de modo que não seja necessário um recadastramento dos membros que permanecerem ligados à instituição ao término de um ano e início de outro. Além disso à direção do colégio deve ter acesso aos dados antigos que foram mantidos.</p>
 
 
 ***
