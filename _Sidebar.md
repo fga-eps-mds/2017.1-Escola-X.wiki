@@ -33,7 +33,7 @@
   - [[Relatório de Comunicação]]
 * [[Plano de Gerenciamento de Integração]]
   - [[Relatório de Integração]]
-* [[Plano de Gerenciamento de Aquisicões]]
+* [Plano de Gerenciamento de Aquisicões](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es)
   - [[Relatório de Aquisições]]
 * [Plano de Gerenciamento das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas)
   
