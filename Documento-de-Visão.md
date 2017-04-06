@@ -67,7 +67,6 @@
   8.3. [Requisitos de desempenho](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#83-requisitos-de-desempenho)    
   8.4. [Requisitos de confiabilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#84-requisitos-de-confiabilidade)   
 
-***
 
 # 1.Introdução
 
