@@ -2,9 +2,9 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-03/04/2017 | 1.0      | Inicio da Folha de Estilo | Victor
-03/04/2017 | 1.1      | Finalizando a Folha de Estilo | Lucas
-04/04/2017 | 1.2      | Sumário e Referências | Victor
+03/04/2017 | 1.0      | Inicio da Folha de Estilo | Victor Hugo
+03/04/2017 | 1.1      | Finalizando a Folha de Estilo | Lucas Mattioli
+04/04/2017 | 1.2      | Sumário e Referências | Victor Hugo
 
 ## Sumário
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Folha-de-Estilo#1-objetivo)
@@ -21,11 +21,11 @@
 
 ## 1. Objetivo
 
-Este documento tem como objetivo deixar explicito como o software Escola-X deve ser programado. Aqui será mostrado como uma variável deve ser declarada, comentários, definição dos métodos,marcadores, 
+<p align="justify"> Este documento tem como objetivo deixar explicito como o software Escola-X deve ser programado. Aqui será mostrado como uma variável deve ser declarada, comentários, definição dos métodos,marcadores, 
 
 ## 2. Como Deve Ser Feito
 
-A linguagem utilizada neste projeto é o Ruby com o framework Rails. Como uma boa prática de programação todos os métodos, marcadores, variáveis , classes, constantes, exceções, coleções, nomenclatura, sintaxe e os comentários devem seguir o idioma padrão da linguagem, neste caso o inglês. 
+<p align="justify"> A linguagem utilizada neste projeto é o Ruby com o framework Rails. Como uma boa prática de programação todos os métodos, marcadores, variáveis , classes, constantes, exceções, coleções, nomenclatura, sintaxe e os comentários devem seguir o idioma padrão da linguagem, neste caso o inglês. 
 
 ## 3. Marcadores
 
@@ -38,7 +38,7 @@ No inicio de toda classe deve conter o nome e a descrição da classe. Segue o m
 
 ## 4. Indentação e Espaçamento
 
-O nível de recuo deve ser de apenas dois espaços em vez do TAB. Esse é o padrão da linguagem Ruby. Cada linha deve possuir no máximo 80 caracteres e toda vez que se finalizar um método deve se pular apenas uma linha de um método para outro.
+<p align="justify"> O nível de recuo deve ser de apenas dois espaços em vez do TAB. Esse é o padrão da linguagem Ruby. Cada linha deve possuir no máximo 80 caracteres e toda vez que se finalizar um método deve se pular apenas uma linha de um método para outro.
 
 ```ruby
 #Exemplo Ruim
@@ -271,7 +271,7 @@ if ( 5 > 4 or 6 > 5 )
 end
 ``` 
 
-* Parênteses em torno de parâmetros de métodos que fazem parte de um DSL interno do Ruby on Rails, como Rake, Rails ou RSpec, métodos que têm um status de palavra-chave em Ruby, como attr_reader ou puts e métodos de acesso de atributo, devem ser omitidos. Em quaisquer outros métodos, os parênteses devem ser usados em torno de parâmetros.
+* <p align="justify"> Parênteses em torno de parâmetros de métodos que fazem parte de um DSL interno do Ruby on Rails, como Rake, Rails ou RSpec, métodos que têm um status de palavra-chave em Ruby, como attr_reader ou puts e métodos de acesso de atributo, devem ser omitidos. Em quaisquer outros métodos, os parênteses devem ser usados em torno de parâmetros.
 
 ```ruby
 #Exemplo Ruim
@@ -381,7 +381,7 @@ another comment line
 
 ## 8. Classes e Módulos
 
-* Classes devem seguir uma estrutura consistente. Caso as propriedades a seguir existam, a sua ordem deve ser a seguinte: _includes_, classes internas, constantes, macros, métodos de classe públicos, inicializações, métodos de instância públicos, métodos _protected_ e métodos _private_.
+* <p align="justify"> Classes devem seguir uma estrutura consistente. Caso as propriedades a seguir existam, a sua ordem deve ser a seguinte: _includes_, classes internas, constantes, macros, métodos de classe públicos, inicializações, métodos de instância públicos, métodos _protected_ e métodos _private_.
 
 ```ruby
 class Payment
@@ -469,7 +469,7 @@ class User
 end
 ```
 
-* Módulos devem ser preferidos em vez de classes, caso estas tenham apenas métodos. Uma classe deve ser criada apenas se sua existência fizer sentido.
+* <p align="justify"> Módulos devem ser preferidos em vez de classes, caso estas tenham apenas métodos. Uma classe deve ser criada apenas se sua existência fizer sentido.
 
 ```ruby
 #Exemplo Ruim
@@ -575,7 +575,7 @@ end
 
 ## 9. Exceções
 
-* Exceções devem ser sinalizadas com o método `fail`. Tal método deve ser apenas utilizado em uma exceção com significado definido. 
+* <p align="justify"> Exceções devem ser sinalizadas com o método `fail`. Tal método deve ser apenas utilizado em uma exceção com significado definido. 
 
 ```ruby
 #Exemplo Ruim
@@ -622,10 +622,10 @@ hash = { key1: 1, key2: 2, key3: 3 }
 
 ## 11. Referências
 
-https://github.com/bbatsov/ruby-style-guide
+* Disponível em <[https://github.com/bbatsov/ruby-style-guide](https://github.com/bbatsov/ruby-style-guide)>. Acesso em
 
-https://github.com/TecProgGrupo3-12015/TEM-DF/blob/master/style_sheet_ruby.md
+* Disponível em <[https://github.com/TecProgGrupo3-12015/TEM-DF/blob/master/style_sheet_ruby.md](https://github.com/TecProgGrupo3-12015/TEM-DF/blob/master/style_sheet_ruby.md)>. Acesso em 
 
-https://github.com/bbatsov/rails-style-guide#shared-instance-variables
+* Disponível em <[https://github.com/bbatsov/rails-style-guide#shared-instance-variables](https://github.com/bbatsov/rails-style-guide#shared-instance-variables)>. Acesso em
 
-https://github.com/Tecprog-Grupo6/cook.me/wiki/Styleguide 
+* Disponível em <[https://github.com/Tecprog-Grupo6/cook.me/wiki/Styleguide](https://github.com/Tecprog-Grupo6/cook.me/wiki/Styleguide)>. Acesso em
