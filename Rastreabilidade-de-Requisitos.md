@@ -1,10 +1,10 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
-|04/04/2017|1.0|Criação do Documento|Victor|
-|04/04/2017|1.1|Definição do problema e necessidades|Victor|
-|05/04/2017|1.2|Casos de Uso|Victor|
-|05/04/2017|1.3|Necessidade x Requisitos do Sistema| Victor|
-|06/04/2017|1.4|Sumário|Victor|
+|04/04/2017|1.0|Criação do Documento|Victor Hugo|
+|04/04/2017|1.1|Definição do problema e necessidades|Victor Hugo|
+|05/04/2017|1.2|Casos de Uso|Victor Hugo|
+|05/04/2017|1.3|Necessidade x Requisitos do Sistema| Victor Hugo|
+|06/04/2017|1.4|Sumário|Victor Hugo|
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Rastreabilidade-de-Requisitos#1-introdu%C3%A7%C3%A3o)
@@ -18,7 +18,7 @@
 
 ## 1. Introdução
 
-Este documento tem o objetivo de deixar explicito a dependência entre os requisitos para no contexto do projeto Escola-X. Neste documento será o identificado o problema, relaciona-lo as necessidades, os requisitos e aos casos de uso levantados para o sistema.
+<p align="justify"> Este documento tem o objetivo de deixar explicito a dependência entre os requisitos para no contexto do projeto Escola-X. Neste documento será o identificado o problema, relaciona-lo as necessidades, os requisitos e aos casos de uso levantados para o sistema.
 
 ## 2. Abreviações
 
