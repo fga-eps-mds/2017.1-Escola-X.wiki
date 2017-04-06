@@ -73,3 +73,16 @@ UC - Casos de Uso
 |UC12| Visualizar boletim |
 |UC13| Notificar Responsável Via SMS |
 |UC14| Registrar a Entrada/Saída |
+
+## 7. Necessidades X Requisitos do Sistema
+
+|       |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|
+|-------|----|----|----|----|----|----|----|----|----|----|----|
+|**N01**|    |    |    |    |    |    |    |    |    |    |    | 
+|**N02**|    |    |    |    |    |    |    |    |    |    |    |  
+|**N03**|    |    |    |    |    |    |    |    |    |    |    | 
+|**N04**|    |    |    |    |    |    |    |    |    |    |    |
+|**N05**|    |    |    |    |    |    |    |    |    |    |    |
+|**N06**|    |    |    |    |    |    |    |    |    |    |    |
+|**N07**|    |    |    |    |    |    |    |    |    |    |    |
+|**N08**|    |    |    |    |    |    |    |    |    |    |    |
