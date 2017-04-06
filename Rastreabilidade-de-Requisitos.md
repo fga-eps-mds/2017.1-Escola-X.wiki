@@ -41,6 +41,7 @@ UC - Casos de Uso
 |NE08| Controlar as mensagens enviadas aos responsáveis sobre a assiduidade dos alunos | O sistema atual permite que seja enviada apenas mensagens de entrada e saída dos alunos| Permitir com que seja enviada mensagem SMS alertando a entrada e saída dos alunos|
 |NE09| Controlar o cadastro dos alunos | O sistema atual não permite que seja adicionado um aluno sem que seja feita uma requisição aos responsáveis do sistema | Permitir com que o Diretor possa cadastrar um aluno sem que seja necessário consultar os responsáveis pelo sistema|
 |NE10| Controlar o cadastro dos responsáveis | O sistema atual não cadastro os responsáveis | Permitir com que o Diretor possa cadastrar os responsáveis pelos alunos |
+|NE11| Controlar as notas dos alunos | O sistema atual não permite que seja cadastrada a nota dos alunos | Permitir com que os professores possam inserir as notas dos alunos|
 
 ## 5. Requisitos Funcionais
 
@@ -62,6 +63,7 @@ UC - Casos de Uso
 |RF14| O sistema deve permitir com que os Responsáveis possam visualizar boletim, visualizar advertência/suspensão e visualizar as faltas de seus filhos ou dependentes|
 |RF15| O sistema deve permitir com que os Professores possam visualizar boletim, visualizar advertência/suspensão e visualizar as faltas dos alunos|
 |RF16| O sistema deve permitir com que os Alunos possam visualizar seu boletim, advertências/suspensões e suas faltas|
+|RF17| O sistema deve permitir com que os professores insiram as notas dos alunos|
 
 ## 6. Casos de Uso
 
@@ -84,36 +86,38 @@ UC - Casos de Uso
 
 ## 7. Necessidades X Requisitos do Sistema
 
-|        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|RF14|RF15|RF16|
-|--------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|
-|**NE01**|    |    |    |    |    |    |    |    |    |    |    |  X |    |    |    |    |
-|**NE02**|  X |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE03**|    |    |    |    |    |    |    |    |    |    | X  |    |    |    |    |    |
-|**NE04**|    |    |    |  X | X  |    |    |    |    |    |    |    |    |    |    |    |
-|**NE05**|    |    | X  |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE06**|    |    |    |    |    |  X |  X |  X |    |    |    |    | X  |    |    |    |
-|**NE07**|    |    |    |    |    |    |    |    |    |    |  X |    |    | X  | X  |  X |
-|**NE08**|    |    |    |    |    |    |    |    |    | X  |    |    |    |    |    |    |
-|**NE09**|  X |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE10**|    | X  |    |    |    |    |    |    |    |    |    |    |    |    |    |    |
+|        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|RF14|RF15|RF16|RF17
+|--------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|---|
+|**NE01**|    |    |    |    |    |    |    |    |    |    |    |  X |    |    |    |    |   |
+|**NE02**|  X |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |   |
+|**NE03**|    |    |    |    |    |    |    |    |    |    | X  |    |    |    |    |    |   |
+|**NE04**|    |    |    |  X | X  |    |    |    |    |    |    |    |    |    |    |    |   |
+|**NE05**|    |    | X  |    |    |    |    |    |    |    |    |    |    |    |    |    |   |
+|**NE06**|    |    |    |    |    |  X |  X |  X |    |    |    |    | X  |    |    |    |   |
+|**NE07**|    |    |    |    |    |    |    |    |    |    |  X |    |    | X  | X  |  X |   |
+|**NE08**|    |    |    |    |    |    |    |    |    | X  |    |    |    |    |    |    |   |
+|**NE09**|  X |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |   |
+|**NE10**|    | X  |    |    |    |    |    |    |    |    |    |    |    |    |    |    |   |
+|**NE11**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    | X |
 
 ## 8. Requisitos do Sistema X Casos de Uso
 
 |        |UC01|UC02|UC03|UC04|UC05|UC06|UC07|UC08|UC09|UC10|UC11|UC12|UC13|UC14|
 |--------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|
-|**RF01**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF02**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF03**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF04**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF05**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF06**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF07**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF08**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
+|**RF01**|  X |    |    |    |    |    |    |    |    |    |    |    |    |    |
+|**RF02**|    | X  |    |    |    |    |    |    |    |    |    |    |    |    |
+|**RF03**|    |    |  X |    |    |    |    |    |    |    |    |    |    |    |
+|**RF04**|    |    |    |    |  X |  X | X  |    |    |    |    |    |  X |    |
+|**RF05**|    |    |    |    |  X |  X | X  |    |    |    |    |    |    |    |
+|**RF06**|    |    |    |    |    |    |    | X  |    |    |    |    |    |    |
+|**RF07**|    |    |    |    |    |    |    | X  |    |    |    |    |    |    |
+|**RF08**|    |    |    |    |    |    |    | X  |    |    |    |    |    |    |
 |**RF09**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
 |**RF10**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF11**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF12**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF13**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF14**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF15**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**RF16**|    |    |    |    |    |    |    |    |    |    |    |    |    |    |
+|**RF11**|    |    |    |    |    |    |    |    | X  |    |    |    |    |    |
+|**RF12**|    |    |    |    |    |    |    |    |    |    |    |    |    |  X |
+|**RF13**|    |    |    |    |    |    |    | X  |    |    |    |    |    |    |
+|**RF14**|    |    |    |    |    |    |    |    |  X | X  | X  | X  |    |    |
+|**RF15**|    |    |    |    |    |    |    |    |  X | X  | X  | X  |    |    |
+|**RF16**|    |    |    |    |    |    |    |    |  X | X  | X  | X  |    |    |
+|**RF17**|    |    |    |  X |    |    |    |    |    |    |    |    |    |    |
