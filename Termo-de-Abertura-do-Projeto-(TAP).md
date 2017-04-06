@@ -47,7 +47,7 @@
 
 # 4. Objetivo do Projeto (SMART)
 
-<p align = "justify"> O objetivo do projeto é criar um sistema de gerenciamento dos alunos nas escolas, até a entrega final (28/06). Como critérios de sucesso deve estar testado 90% do sistema e funcionando integrado ao leitor da carteirinha do aluno por meio de código de barra. </p>
+<p align = "justify"> O objetivo do projeto é criar um sistema de gerenciamento de frequência dos alunos da escola Centro de Ensino Médio 01 do Gama (CG) até a entrega final que será dia 28/06/2017. Como critérios de sucesso deve estar testado 90% do sistema e funcionando integrado ao leitor de código de barras. O código de barras estará na carteirinha como identificação do aluno. </p>
 
 # 5. Produto do Projeto
 A. **Escopo**
