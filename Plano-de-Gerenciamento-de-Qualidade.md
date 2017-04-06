@@ -14,7 +14,7 @@
 6. [Referências Bibliográficas]()
    
 # 1. Introdução
-# 2. Ciclo de Vida do Projet
+# 2. Ciclo de Vida do Projeto
 # 3. Baselines
 # 4. Monitoramento e Controle
 
@@ -22,11 +22,11 @@
 O CodeClimate é a ferramenta utilizada para análise estática de código e coleta de métricas. O CodeClimate conta com o suporte de várias engines (plugins), que, basicamente, são ferramentas desacopladas desenvolvidas pelo próprio time do CodeClimate e por usuários externos. Esses plugins podem ser facilmente acoplados e desacoplados da aplicação do projeto por meio do arquivo de configuração **.codeclimate.yml**.
 
 As engines do CodeClimate utilizadas no projeto são **Rubocop** e **Reek**.
-1. A engine **Rubocop** faz análise de atributos como complexidade ciclomática, tamanho de métodos, tamanho de módulos e tamanho de classes;
-* Complexidade Ciclomática
-* Tamanho de Métodos
-* Tamanho de Módulos
-* Tamanho de Classes
+  1. A engine **Rubocop** faz análise de atributos como complexidade ciclomática, tamanho de métodos, tamanho de módulos e tamanho de classes;
+    * Complexidade Ciclomática
+    * Tamanho de Métodos
+    * Tamanho de Módulos
+    * Tamanho de Classes
 
 2. A engine **Reek**
 
