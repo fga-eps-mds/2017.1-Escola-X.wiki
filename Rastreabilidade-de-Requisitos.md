@@ -55,9 +55,11 @@ UC - Casos de Uso
 |RF08| O sistema deve permitir com que os Responsáveis posssam realizar login |
 |RF09| O sistema deve permitir com que seja possível procurar um aluno |
 |RF10| O sistema deve permitir com que os Responsáveis recebam as notificações de entrada e saída de seus dependentes |
-|RF11| O sistema deve permitir com que o Diretor,Professores e responsáveis, estes apenas de seus dependentes, possam visualizar boletim, visualizar advertência/suspensão e visualizar as faltas dos alunos|
+|RF11| O sistema deve permitir com que o Diretor possa visualizar boletim, visualizar advertência/suspensão e visualizar as faltas dos alunos|
 |RF12| O sistema deve controlar a entrada e saída dos alunos|
 |RF13| O sistema deve permitir com que os Alunos possam realizar login |
+|RF14| O sistema deve permitir com que os Responsáveis possam visualizar boletim, visualizar advertência/suspensão e visualizar as faltas de seus filhos ou dependentes|
+|RF15| O sistema deve permitir com que os Professores possam visualizar boletim, visualizar advertência/suspensão e visualizar as faltas dos alunos|
 
 ## 6. Casos de Uso
 
@@ -87,7 +89,7 @@ UC - Casos de Uso
 |**NE03**|    |    |    |    |    |    |    |    |    |    | X  |    |    |
 |**NE04**|    |    |    |  X |    |    |    |    |    |    |    |    |    |
 |**NE05**|    |    | X  |    |    |    |    |    |    |    |    |    |    |
-|**NE06**|    |    |    |    |    |    |    |    |    |    |    |    |    |
+|**NE06**|    |    |    |    |    |  X |  X |  X |    |    |    |    | X  |
 |**NE07**|    |    |    |    |    |    |    |    |    |    |    |    |    |
 |**NE08**|    |    |    |    |    |    |    |    |    |    |    |    |    |
 |**NE09**|  X |    |    |    |    |    |    |    |    |    |    |    |    |
