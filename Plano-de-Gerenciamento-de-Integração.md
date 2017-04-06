@@ -20,3 +20,5 @@ O Plano de gerenciamento de integração possui em seu âmbito a melhor escolha 
 
 <b> COLOCAR O PROCESSO </b>
 <p align="justify"> Todo o processo acima será justificado nos próximos tópicos. </p>
+
+## 2.1 Desenvolver o Termo de Abertura do Projeto
