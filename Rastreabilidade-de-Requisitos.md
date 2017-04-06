@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |04/05/2017|1.0|Criação do Documento|Victor|
+|04/05/2017|1.1|Definição do problema e necessidades|Victor|
 
 ## Sumário
 
@@ -30,3 +31,6 @@ NE - Necessidade
 |NE4| Controlar as notificações enviadas aos responsáveis | É enviado apenas uma mensagem para os pais via SMS para alertar-los sobre ida ou não para o colégio | Permitir com que o diretor possa enviar notificações para os pais, alertando os sobre advertências, suspensões, reuniões de pais e eventos escolares |
 |NE5| Controlar o corpo docente | Não é permitido pelo software atual adicionar ou remover membros do corpo docente | Permitir com que o diretor possa adicionar,remover,pesquisar e alterar os dados do corpo docente|
 |NE6| Controlar o controle de login | Apenas o diretor pode realizar login | Permitir com que o diretor,responsável e o aluno possam ter contato com as informações dos alunos |
+|NE7| Controlar a procura dos alunos | O sistema atual não permite com que ninguém possa procurar alunos | Permitir com que o diretor,responsável e o aluno possam ver as informações do aluno correspondente. O responsável só pode ver as informações dos dependentes, e os alunos só podem ver suas informações|
+|NE8| Controlar as mensagens enviadas aos responsáveis sobre a assiduidade dos alunos | O sistema atual permite que seja enviada apenas mensagens de entrada e saída dos alunos| Permitir com que seja enviada mensagem SMS alertando a entrada e saída dos alunos|
+
