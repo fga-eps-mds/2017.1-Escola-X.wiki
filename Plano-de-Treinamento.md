@@ -5,7 +5,7 @@
 13/03/2017 | 0.1      | Criação do Plano de Treinamento | Leonardo Arthur
 13/03/2017 | 0.2      | Adição do Plano de Treinamentos para MDS | Victor Hugo
 14/03/2017 | 0.3      | Preenchimento do cronograma do Plano de Treinamento | Matheus Figueiredo
-14/03/2017 | 0.4      | Preenchimento dos tópicos **2** ao **7**  | Matheus Figueiredo e Leonardo Arthur  
+14/03/2017 | 0.4      | Preenchimento dos tópicos 2 ao 7  | Matheus Figueiredo e Leonardo Arthur  
 19/03/2017 | 1.0      | Índice  |  Naiara Andrade   
 05/04/2017 | 1.1      | Atualização de Treinamentos  |  Naiara Andrade  
 
