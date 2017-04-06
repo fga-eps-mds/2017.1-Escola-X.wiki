@@ -92,7 +92,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 ## 3.1. Estrutura Analítica dos Riscos - EAR
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ear1.png"  width="540">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ear.png"  width="540">
 
 ### 3.1.1. Descrição da EAR
 
