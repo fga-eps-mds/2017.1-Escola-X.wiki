@@ -12,9 +12,9 @@
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#1-introdu%C3%A7%C3%A3o)
 2. [Ciclo de Vida do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#2-ciclo-de-vida-do-projeto)
 3. [Baselines](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#3-baselines)
-4. [Monitoramento e Controle]()
-5. [Planos de Gerenciamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#4-planos-de-gerenciamento)
-6. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#5-refer%C3%AAncia-bibliogr%C3%A1fica)
+4. [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#4-monitoramento-e-controle)
+5. [Planos de Gerenciamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#5-planos-de-gerenciamento)
+6. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#6-refer%C3%AAncia-bibliogr%C3%A1fica)
    
 # 1. Introdução
 
