@@ -33,5 +33,5 @@ Bem vindo à Wiki do Projeto do Centro de Ensino Médio 01 do Gama (CG)!
 | Nome | Disciplina |  E-mail  |   Github  |  
 |---|:---:| ---|--- |
 |Daniel Henrique|MDS|danielhmarinho@gmail.com|[@danielhmarinho](https://github.com/danielhmarinho)|
-|Gabriel Viana|MDS|gabrielv14@gmail.com|[@GabrielDViana](https://github.com/GabrielDViana]|   
+|Gabriel Viana|MDS|gabrielv14@gmail.com|[@GabrielDViana](https://github.com/GabrielDViana)|   
 |Pedro Ivo|GPP|andradepedroivo@gmail.com|[@freemanpivo](https://github.com/freemanpivo)| 
