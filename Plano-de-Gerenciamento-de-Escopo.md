@@ -54,8 +54,9 @@ Um das técnicas utilizadas foi os protótipos de baixa e alta fidelidade, desen
 
 <p align = "justify" >
 A matriz de rastreabilidade é um dos processos de saída deste processo de Coletar os Requisitos. Esta matriz tem como objetivo definir e documentar as funções e funcionalidades do projeto e do produto necessárias para atender às necessidades e expectativas das partes interessadas.
+
+Basta clicar no seguinte link para visualizar a matriz de rastreabilidade deste projeto: <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Rastreabilidade-de-Requisitos">Rastreabilidade dos Requisitos</a>.
 <p>
-**FAZER MATRIZ DE RASTREABILIDADE**
 
 ### 2.3 Definir Escopo
 
