@@ -1,5 +1,5 @@
 ### Histórico de Versão    
-| Data   | Versão | Descrição da Alteração    | Autor           |  
+| Data   | Versão | Descrição da Alteração    | Autor(es)           |  
 |--------|--------|---------------------------|-----------------|
 |04/04/2017| 1.0    | Criação do template       | Leonardo Arthur |   
 |04/04/2017|1.1     | Preenchimento do template | Leonardo Arthur |
