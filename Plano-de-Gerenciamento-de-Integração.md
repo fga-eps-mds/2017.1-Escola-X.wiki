@@ -8,3 +8,5 @@
 
 
 ## 1. Introdução
+
+<p align="justify"> Este documento tem como objetivo incluir os processos para identificar, definir e integrar os vários projetos e atividades dentro de todos os grupos de processos de gerenciamento do projeto.</p>
