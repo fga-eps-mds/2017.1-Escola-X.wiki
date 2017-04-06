@@ -9,9 +9,9 @@
 # Sumário
 
 
-1. [Objetivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Desempenho-das-itera%C3%A7%C3%B5es/_edit#1-objetivo)
-2. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relatório-de-Desempenho-das-iterações/_edit#2-referências)
-3. [Desempenho das Iterações](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Desempenho-das-itera%C3%A7%C3%B5es/_edit#3-desempenho)
+1. [Objetivos]()
+2. [Referências]()
+3. [Desempenho das Iterações]()
    1. [Iteração 0]()
       1. [Descrição]()
       2. [Indicadores e Custos]()
@@ -45,13 +45,21 @@
 
 ### Descrição
 
-<p align = "center"> <p>
+<p align = "justify"> A Iteração 0 teve início no dia <b>07/03/2017</b> e término no dia <b>13/03/2017</b>. O propósito dessa iteração foi o contato inicial das equipes de desenvolvimento e de gerência além da elaboração inicial do planejamento de treinamentos que a equipe de desenvolvimento iria receber ao longo do projeto. <p>
 
 ### Indicadores e Custos
+
+| Tempo Estimado |  Tempo Realizado  |  
+|:---:|:---:|
+|XXX| XXX |
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
 |XXX| XXX | XXX | 
+
+| Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
+|:---:|:---:|:---:| :---: |
+|XXX| XXX | XXX | XXX |
 
 ### Problemas e Aprendizados
 
@@ -61,13 +69,41 @@
 
 ### Indicadores e Custos
 
+| Tempo Estimado |  Tempo Realizado  |  
+|:---:|:---:|
+|XXX| XXX |
+
+| Valor Planejado |  Valor Real  |  Valor Agregado  |  
+|:---:|:---:|:---:|
+|XXX| XXX | XXX | 
+
+| Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
+|:---:|:---:|:---:| :---: |
+|XXX| XXX | XXX | XXX |
+
 ### Problemas e Aprendizados
+
+* Como foi uma semana de apresentação, não houveram problemas. 
+
+* 
 
 ## Iteração 2
 
 ### Descrição
 
 ### Indicadores e Custos
+
+| Tempo Estimado |  Tempo Realizado  |  
+|:---:|:---:|
+|XXX| XXX |
+
+| Valor Planejado |  Valor Real  |  Valor Agregado  |  
+|:---:|:---:|:---:|
+|XXX| XXX | XXX | 
+
+| Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
+|:---:|:---:|:---:| :---: |
+|XXX| XXX | XXX | XXX |
 
 ### Problemas e Aprendizados
 
@@ -76,5 +112,17 @@
 ### Descrição
 
 ### Indicadores e Custos
+
+| Tempo Estimado |  Tempo Realizado  |  
+|:---:|:---:|
+|XXX| XXX |
+
+| Valor Planejado |  Valor Real  |  Valor Agregado  |  
+|:---:|:---:|:---:|
+|XXX| XXX | XXX | 
+
+| Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
+|:---:|:---:|:---:| :---: |
+|XXX| XXX | XXX | XXX || 
 
 ### Problemas e Aprendizados
