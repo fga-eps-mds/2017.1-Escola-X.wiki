@@ -10,7 +10,7 @@
 | 27/03/2017 | 0.6 | Reestruturação e correções na seção 1.5 | André de Sousa |
 | 30/03/2017 | 1.0 | Liberação baseline | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
 | 01/04/2017 | 2.0 | Revisão do Documento de Arquitetura | Lucas Mattioli e Victor Hugo |
-| 06/04/2017 | 2.1 | Justificando parágrafos | Emanoel Belchior |
+| 06/04/2017 | 2.1 | Parágrafos Justificados | Emanoel Belchior |
 
 # Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#1introdu%C3%A7%C3%A3o)   
