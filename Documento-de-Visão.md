@@ -13,7 +13,7 @@ HISTÓRICO DE VERSÂO
 | 21/03/2017 | 1.1 | Adicionada nova seção 3.5.4 e correções na estrutura do documento. |   Matheus Batista, Emanoel Belchior, Igor Araújo, Guilherme Willer, Vinícius Oliveira, André de Sousa e Filipe Barcelos |  
 |01/04/2017  |  1.2  | Revisão do documento de visão | Leonardo Arthur e Matheus Figueiredo |
 |03/04/2017  |  1.3  | Adicionada seções 3.8.3 e 3.8.4 | Guilherme Willer |
-|06/04/2017  |  1.4  | Justificando parágrafos | Emanoel Belchior |
+|06/04/2017  |  1.4  | Parágrafos justificados | Emanoel Belchior |
 
 
 ***
