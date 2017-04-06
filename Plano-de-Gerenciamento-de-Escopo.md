@@ -88,6 +88,4 @@ Este é o último passo deste macroprocesso de gerenciamento de escopo, que poss
 
 ## 3. Referências Bibliográficas
 
-<p align = "justify" >
-* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
-<p>
+* PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
