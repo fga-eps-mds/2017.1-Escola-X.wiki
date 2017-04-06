@@ -70,30 +70,43 @@ HISTÓRICO DE VERSÂO
 ***
 
 # 1.Introdução
+
 ## 1.1 Propósito
+
 <p align="justify">Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.</p>
+
 ## 1.2 Escopo
+
 <p align="justify">Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
 A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
 O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.</p>
+
 ## 1.3 Definições, acrônimos e abreviações
+
 <p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>
+
 + CEM 01 - Centro de Ensino Médio 01 do Gama (CG).
 + DF - Distrito Federal.
 + SMS - Short Message Service.
 + MDS - disciplina Métodos de Desenvolvimento de Software.
 + GPP - disciplina Gestão de Portfólios e Projetos de Software.
+
 ## 1.4 Referências  
+
 + Informações disponíveis sobre as unidades escolares:http://www.se.df.gov.br/informacoes-da-rede/unidades-escolares.html  
 + Template do documento:https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lnk=hm  
 + PMBOK 5ª edição  
 
 ## 1.5 Visão geral
+
 <p align="justify">Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.</p>
+
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
+
 <p align="justify">A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades  das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.</p>
+
 ## 2.2 Instrução do problema
 | **O problema seria** | a dificuldade no controle das informações quanto à vida acadêmica dos alunos |
 | :--- | :--- |
@@ -114,6 +127,7 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 # 3. Descrições da parte interessada e do usuário  
 
 ## 3.1 Demográficos de mercado
+
 <p align="justify">Atualmente no DF, as instituições de ensino sofrem com a criminalidade e a evasão escolar, e o método usado por essas escolas é obsoleto e arcaico, não se adaptando às novas forma de comunicação e integração. Apenas no DF, são mais de 667 escolas públicas que podem utilizar o nosso produto, e obter um real impacto na vida dos estudantes e responsáveis, que atualmente clamam por uma escola mais integrada e segura, de modo que nosso sistema ficará em destaque por ser de código aberto, e será disponibilizado para todas as escolas que desejarem usá-lo.    </p>
 
 ## 3.2 Resumo da parte interessada
@@ -236,10 +250,12 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 <p align="justify">O Acadêmico Total Pais e Filhos é um _software_ usado em algumas escolas do DF e possui um sistema funcional que desempenha algumas das funções que buscamos implementar em nosso sistema. Ele possui uma taxa de adesão que deve ser renovada anualmente, e somente implementa seu sistema em uma escola quando há mais de 70% de alunos dispostos a usar o sistema.</p>
 
 ### 3.8.3 Sponte
+
 <p align="justify">O sponte é um dos sistemas de gestão escolar mais completos do Brasil, já possui um portfólio e trabalha com as maiores escolas do país. Possui um sistema in-app
 de cobrança de mensalidade para as escola particulares. Todos os seus serviços são pagos e seu preço varia com a quantidade de alunos e dados.</p>
 
 ### 3.8.4 Sistema Galileu
+
 <p align="justify">É um sistema 100% online que possui funções diversificadas, de controle de pagamento até controle de biblioteca, possui também um sistema de treinamento online que possibilita a capacitação de usuários sem maiores dificuldades. Seu serviço é pago e seu preço é definido pela complexidade do sistema desejado.</p>
 # 4. Visão geral do produto
 
