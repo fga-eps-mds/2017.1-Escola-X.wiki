@@ -1,11 +1,10 @@
 
-HISTÓRICO DE VERSÂO
+### Histórico de Versão
 
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
 | 15/03/2017 | 0.1 | Criação do documento. | André de Sousa |
-| 15/03/2017 | 0.2 | Início da estruturação do documento. | André de Sousa |
-| 16/03/2017 | 0.25 | Continuação da estruturação. | André de Sousa |
+| 15/03/2017 | 0.2 | Estruturação do documento. | André de Sousa |
 | 16/03/2017 | 0.3 | Inserção e formatação de textos guias. | André de Sousa |
 | 18/03/2017 | 0.4 | Feitas seções 1.1, 1.2, 2.1, 2.2. | André de Sousa, Emanoel Belchior, Matheus Batista, Guilherme Willer, Vinícius Oliveira, Igor Araújo e Filipe Barcelos |
 | 19/03/2017 | 0.5 | Feitas seções 2.3 à 6.1. | Matheus Batista, Igor Araújo, Guilherme Willer, Vinícius Oliveira, Filipe Barcelos, Emanoel Belchior e André de Sousa |
@@ -16,8 +15,8 @@ HISTÓRICO DE VERSÂO
 |06/04/2017  |  1.4  | Parágrafos justificados | Emanoel Belchior |
 
 
-***
-# Sumário
+## Sumário
+
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#1introdu%C3%A7%C3%A3o)   
   1.1. [Propósito](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#11-prop%C3%B3sito)     
   1.2. [Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#12-escopo)    
@@ -79,8 +78,8 @@ HISTÓRICO DE VERSÂO
 ## 1.2 Escopo
 
 <p align="justify">Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
-A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
-O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.</p>
+A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.</p>
+<p align="justify">O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.</p>
 
 ## 1.3 Definições, acrônimos e abreviações
 
@@ -94,9 +93,9 @@ O software, a ser implementado, deve monitorar a presença e atividades escolare
 
 ## 1.4 Referências  
 
-+ Informações disponíveis sobre as unidades escolares:http://www.se.df.gov.br/informacoes-da-rede/unidades-escolares.html  
++ Informações disponíveis sobre as unidades escolares: http://www.se.df.gov.br/informacoes-da-rede/unidades-escolares.html  
 + Template do documento:https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_3.0.1/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lnk=hm  
-+ PMBOK 5ª edição  
++ PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013  
 
 ## 1.5 Visão geral
 
@@ -106,9 +105,10 @@ O software, a ser implementado, deve monitorar a presença e atividades escolare
 ## 2.1 Oportunidade de Negócios
 
 <p align="justify">A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades  das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
-Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.</p>
+<p align="justify">Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.</p>
 
 ## 2.2 Instrução do problema
+
 | **O problema seria** | a dificuldade no controle das informações quanto à vida acadêmica dos alunos |
 | :--- | :--- |
 | **que afeta** | a diretoria, professores, alunos e responsáveis |
@@ -129,7 +129,7 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 ## 3.1 Demográficos de mercado
 
-<p align="justify">Atualmente no DF, as instituições de ensino sofrem com a criminalidade e a evasão escolar, e o método usado por essas escolas é obsoleto e arcaico, não se adaptando às novas forma de comunicação e integração. Apenas no DF, são mais de 667 escolas públicas que podem utilizar o nosso produto, e obter um real impacto na vida dos estudantes e responsáveis, que atualmente clamam por uma escola mais integrada e segura, de modo que nosso sistema ficará em destaque por ser de código aberto, e será disponibilizado para todas as escolas que desejarem usá-lo.    </p>
+<p align="justify"> Atualmente no DF, as instituições de ensino sofrem com a criminalidade e a evasão escolar, e o método usado por essas escolas é obsoleto e arcaico, não se adaptando às novas forma de comunicação e integração. Apenas no DF, são mais de 667 escolas públicas que podem utilizar o nosso produto, e obter um real impacto na vida dos estudantes e responsáveis, que atualmente clamam por uma escola mais integrada e segura, de modo que nosso sistema ficará em destaque por ser de código aberto, e será disponibilizado para todas as escolas que desejarem usá-lo.</p>
 
 ## 3.2 Resumo da parte interessada
 
@@ -150,7 +150,7 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 ## 3.4 Ambiente de usuário
 
-<p align="justify">O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o google chrome versão 56.0.2924.87 devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.</p>
+<p align="justify"> O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o Google chrome versão 56.0.2924.87 devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.</p>
 
 ## 3.5 Perfis das partes interessadas
 
@@ -258,11 +258,12 @@ de cobrança de mensalidade para as escola particulares. Todos os seus serviços
 ### 3.8.4 Sistema Galileu
 
 <p align="justify">É um sistema 100% online que possui funções diversificadas, de controle de pagamento até controle de biblioteca, possui também um sistema de treinamento online que possibilita a capacitação de usuários sem maiores dificuldades. Seu serviço é pago e seu preço é definido pela complexidade do sistema desejado.</p>
+
 # 4. Visão geral do produto
 
 ## 4.1 Perspectiva do Produto
 
-<p align="justify">O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões.</p>
+<p align="justify"> O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões.</p>
 
 ## 4.2 Resumo das capacidades
 
@@ -288,17 +289,17 @@ de cobrança de mensalidade para as escola particulares. Todos os seus serviços
 
 ## 5.4 Armazenar notas
 
-<p align="justify">O sistema armazenará a nota de cada aluno nas determinadas disciplinas.</p>
+<p align="justify"> O sistema armazenará a nota de cada aluno nas determinadas disciplinas.</p>
 
 ## 5.5 Consultar aluno
 
-<p align="justify">Os responsáveis terão acesso ao histórico escolar do aluno, que fornecerá as seguintes informações: número de faltas, boletim escolar, advertências e suspensões.</p>
+<p align="justify"> Os responsáveis terão acesso ao histórico escolar do aluno, que fornecerá as seguintes informações: número de faltas, boletim escolar, advertências e suspensões.</p>
 
 # 6. Restrições
 
 ## 6.1 Restrição de escopo
 
-<p align="justify">O tempo de desenvolvimento é curto, logo algumas funcionalidades que foram sugeridas na reunião com o cliente foram deixadas em segundo plano, como a implementação de um sistema de aluguel e controle do acervo da biblioteca escolar, um blog personalizado para servir como um canal de comunicação entre professores e alunos e um canal de comunicação com os pais, onde os pais teriam um meio de se expressar diretamente com os professores e direção.</p>
+<p align="justify"> O tempo de desenvolvimento é curto, logo algumas funcionalidades que foram sugeridas na reunião com o cliente foram deixadas em segundo plano, como a implementação de um sistema de aluguel e controle do acervo da biblioteca escolar, um blog personalizado para servir como um canal de comunicação entre professores e alunos e um canal de comunicação com os pais, onde os pais teriam um meio de se expressar diretamente com os professores e direção.</p>
 
 ## 6.2 Restrição de recursos financeiros
 
@@ -306,29 +307,26 @@ de cobrança de mensalidade para as escola particulares. Todos os seus serviços
 
 ## 6.3 Restrição de desenvolvimento e implantação
 
-<p align="justify">O CEM 01 do Gama possui um leitor de código de barras modelo Honeywell Solaris série ms7820 instalado, que nos obriga a realizar constantes testes no local, e como é uma tecnologia que ainda não foi completamente dominada pelos integrantes do time de desenvolvimento, há um preparo a ser tomado antes que possamos começar a desenvolver o sistema.</p>
+<p align="justify"> O CEM 01 do Gama possui um leitor de código de barras modelo Honeywell Solaris série ms7820 instalado, que nos obriga a realizar constantes testes no local, e como é uma tecnologia que ainda não foi completamente dominada pelos integrantes do time de desenvolvimento, há um preparo a ser tomado antes que possamos começar a desenvolver o sistema.</p>
 
 # 7. Faixas de qualidade
 
-<p align="justify">O sistema deve ser utilizado de forma eficiente e estável em qualquer dispositivo com suporte o navegador Google Chrome versão 56.0.2924.87 e acesso à internet. A escola necessitará de um leitor de código de barras modelo Honeywell Solaris série ms7820 instalado e os alunos deverão usar uma carteirinha com o código de barras impresso.</p>
+<p align="justify"> O sistema deve ser utilizado de forma eficiente e estável em qualquer dispositivo com suporte o navegador Google Chrome versão 56.0.2924.87 e acesso à internet. A escola necessitará de um leitor de código de barras modelo Honeywell Solaris série ms7820 instalado e os alunos deverão usar uma carteirinha com o código de barras impresso.</p>
 
 # 8. Outros requisitos do produto
 
 ## 8.1 Requisitos de usabilidade
 
-<p align="justify">A interface do sistema deve ser intuitiva e agradável para que qualquer usuário tenha acesso a todas as funcionalidades de forma fluida, não comprometendo dessa forma a usabilidade do sistema para diversos tipos de usuários.</p>
+<p align="justify"> A interface do sistema deve ser intuitiva e agradável para que qualquer usuário tenha acesso a todas as funcionalidades de forma fluida, não comprometendo dessa forma a usabilidade do sistema para diversos tipos de usuários.</p>
 
 ## 8.2 Requisitos do sistema
 
-<p align="justify">O _software_ deve ser acessado de forma rápida e segura pelo usuário através do navegador com um conexão com a internet, de preferência de qualidade, e ter um sistema operacional que tenha suporte para o navegador.</p>
+<p align="justify"> O <i>software</i> deve ser acessado de forma rápida e segura pelo usuário através do navegador com um conexão com a internet, de preferência de qualidade, e ter um sistema operacional que tenha suporte para o navegador.</p>
 
 ## 8.3 Requisitos de desempenho
 
-<p align="justify">O servidor deve ser capaz de suportar um volume de dados intenso em momentos específicos, como por exemplo na entrada e saída dos alunos.</p>
+<p align="justify"> O servidor deve ser capaz de suportar um volume de dados intenso em momentos específicos, como por exemplo na entrada e saída dos alunos.</p>
 
 ## 8.4 Requisitos de confiabilidade
 
-<p align="justify">O sistema deve manter todas as informações referentes ao corpo docente, responsáveis e alunos cadastrados, de modo que não seja necessário um recadastramento dos membros que permanecerem ligados à instituição ao término de um ano e início de outro. Além disso à direção do colégio deve ter acesso aos dados antigos que foram mantidos.</p>
-
-
-***
+<p align="justify"> O sistema deve manter todas as informações referentes ao corpo docente, responsáveis e alunos cadastrados, de modo que não seja necessário um recadastramento dos membros que permanecerem ligados à instituição ao término de um ano e início de outro. Além disso à direção do colégio deve ter acesso aos dados antigos que foram mantidos.</p>
