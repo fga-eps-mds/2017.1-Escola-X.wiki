@@ -3,7 +3,7 @@
 |04/04/2017|1.0|Criação do Documento|Victor|
 |04/04/2017|1.1|Definição do problema e necessidades|Victor|
 |05/04/2017|1.2|Casos de Uso|Victor|
-
+|05/04/2017|1.3|Necessidade x Requisitos do Sistema| Victor|
 ## Sumário
 
 ## 1. Introdução
