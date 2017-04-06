@@ -60,6 +60,7 @@ UC - Casos de Uso
 |RF13| O sistema deve permitir com que os Alunos possam realizar login |
 |RF14| O sistema deve permitir com que os Responsáveis possam visualizar boletim, visualizar advertência/suspensão e visualizar as faltas de seus filhos ou dependentes|
 |RF15| O sistema deve permitir com que os Professores possam visualizar boletim, visualizar advertência/suspensão e visualizar as faltas dos alunos|
+|RF16| O sistema deve permitir com que os Alunos possam visualizar seu boletim, advertências/suspensões e suas faltas|
 
 ## 6. Casos de Uso
 
