@@ -28,6 +28,8 @@ As engines do CodeClimate utilizadas no projeto são **Rubocop** e **Reek**.
 * Tamanho de Módulos
 * Tamanho de Classes
 
+2. A engine **Reek**
+
 **Rascunho**
 
 # 5. Planos e Gerenciamento
