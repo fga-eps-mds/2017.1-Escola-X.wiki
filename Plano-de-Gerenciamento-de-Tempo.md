@@ -46,6 +46,7 @@
 
 <p align="justify"> Após realizar a definição das atividades, coloca-se em ordem em relação ao tempo e a precedência. As tarefas são colocadas em ordem de execução de acordo com a prioridade.  
 <p align="justify"> A respeito do método de diagrama de precedência, existem 4 opções para que as atividades possam ter dependêncas de outras: 
+
 * **Término para início (TI)**: Uma atividade tem que terminar para que a outra possa iniciar.  
 ![Imagem de término de atividade para início de outra](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ti.png )  (Diogo Macêdo)
 * **Término para Término (TT)**:  Uma atividade tem que terminar para que a outra possa terminar.  
