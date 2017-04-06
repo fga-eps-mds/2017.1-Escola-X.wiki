@@ -63,7 +63,9 @@
 ## 2.5  Estimar duração das Atividades  
 
 <p align="justify"> O time de gerência estima o tempo ideal, otimista e o pessimista para a realização de cada atividade para planejar onde haverá paralelismos de execução de atividades e qual o tempo e recurso que estarão disponíveis caso ocorram imprevistos.   
+
 Existem 3 meios de estimar as durações das atividades:  
+
 * **Estimativa análiga (Top-Down)**: Utiliza como insumo atividades de projetos anteriores, porém além de ter uma imprecisão grande, é necessário que projetos anteriores sejam muito parecidos.
 * **Estimativa paramétrica**: Utiliza-se de padrões de projetos anteriores e por isso necessita-se de histórias confiáveis e com parâmetros que sejam escaláveis caso o tamanho de projeto não se aplique. 
 * **Estimativa de três pontos (Pert)**: É utilizada quando existe a incerteza ou riscos envolvidos na estimativa, por isso estima-se tempos otimistas, pessimistas e ideais para definir uma faixa aproximada de duração (Diogo Macêdo).  
@@ -97,11 +99,11 @@ Além disso são definidos níveis de intervalos de segurança através do desvi
 | Status              | Progresso    | 
 |---------------------|--------------|
 | 0%                  | Não iniciada |            
-|  25% | Iniciada  |            
-|    50%                 |  Parcialmente iniciada            |    
-|  75%    |  Parcialmente concluída         |        
-| 100%  | Concluída |          
-
+|  25%                |    Iniciada  |            
+|   50%               | Parcialmente iniciada  |    
+|  75%                |  Parcialmente concluída         |        
+| 100%                | Concluída |          
+ 
 ### 2.7.2  Tarefas Atrasadas
 
 <p align="justify"> Este tópico define as tarefas que estão atrasadas e serão replanejadas na parte de monitoramento e controle.
