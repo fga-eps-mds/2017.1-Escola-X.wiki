@@ -1,7 +1,8 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
-|04/05/2017|1.0|Criação do Documento|Victor|
-|04/05/2017|1.1|Definição do problema e necessidades|Victor|
+|04/04/2017|1.0|Criação do Documento|Victor|
+|04/04/2017|1.1|Definição do problema e necessidades|Victor|
+|05/04/2017|1.2|Casos de Uso|Victor|
 
 ## Sumário
 
@@ -16,6 +17,8 @@ PR - Problema
 NE - Necessidade
 
 RF - Requisito Funcional
+
+UC - Casos de Uso
 
 ## 3. Definição do Problema
 
@@ -51,3 +54,22 @@ RF - Requisito Funcional
 |RF09| O sistema deve permitir com que seja possível procurar um aluno |
 |RF10| O sistema deve permitir com que os Responsáveis recebam as notificações de entrada e saída de seus dependentes |
 |RF11| O sistema deve permitir com que o Diretor,Professores e responsáveis, estes apenas de seus dependentes, possam visualizar boletim, visualizar advertência/suspensão e visualizar as faltas dos alunos|
+
+## 6. Casos de Uso
+
+|ID| Casos de Uso | 
+|--|-------------|
+|UC01| Manter Aluno |
+|UC02| Manter Responsável |
+|UC03| Manter Corpo Docente |
+|UC04| Dar Nota |
+|UC05| Registrar Notificação |
+|UC06| Registrar Advertências |
+|UC07| Registrar Suspensões |
+|UC08| Fazer Login |
+|UC09| Consultar Aluno |
+|UC10| Visualizar Número de Faltas |
+|UC11| Visualizar Advertências/Suspensões|
+|UC12| Visualizar boletim |
+|UC13| Notificar Responsável Via SMS |
+|UC14| Registrar a Entrada/Saída |
