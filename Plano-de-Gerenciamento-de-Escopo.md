@@ -11,13 +11,14 @@
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#1-introdu%C3%A7%C3%A3o)
 2. [Processo de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#2-processo-de-gerenciamento-do-escopo)    
   2.1. [Planejar o Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#21-planejar-o-gerenciamento-do-projeto)    
-  2.2. Coletar os Requisitos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#22-coletar-os-requisitos)
-    * [2.2.1 Matriz de Rastreabilidade dos Requisitos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#221-matriz-de-rastreabilidade-dos-requisitos)
-    * [2.3 Definir Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#23-definir-escopo)
-    * [2.4 Validar Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#25-validar-escopo)
-    * [2.5 Criar EAP](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#24-criar-a-eap)
-    * [2.6 Controlar Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#26-controlar-escopo)
-3. [Referências Bibliográficas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#3-refer%C3%AAncias-bibliogr%C3%A1ficas)
+  2.2. [Coletar os Requisitos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#22-coletar-os-requisitos)      
+&nbsp;&nbsp;&nbsp;&nbsp;2.2.1 [Matriz de Rastreabilidade dos Requisitos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#221-matriz-de-rastreabilidade-dos-requisitos)    
+  2.3 [Definir Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#23-definir-escopo)    
+  2.4 [Validar Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#25-validar-escopo)    
+  2.5 [Criar EAP](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#24-criar-a-eap)    
+  2.6 [Controlar Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#26-controlar-escopo)   
+3. [Referências Bibliográficas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#3-refer%C3%AAncias-bibliogr%C3%A1ficas)  
+
 
 # 1. Introdução
 
