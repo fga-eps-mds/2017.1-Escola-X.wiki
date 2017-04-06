@@ -49,7 +49,7 @@
 
 ### Indicadores e Custos
 
-| Tempo Estimado |  Tempo Realizado  |  
+| Tempo Planejado |  Tempo Cumprido  |  
 |:---:|:---:|
 |XXX| XXX |
 
@@ -62,6 +62,10 @@
 |XXX| XXX | XXX | XXX |
 
 ### Problemas e Aprendizados
+
+* Como foi uma semana de apresentação, não houveram grandes problemas. 
+
+* Houve apenas uma pequena modificação na quantidade de horas por semana, pois tanto os times de MDS como de GPP tiveram aumento na quantidade de membros. 
 
 ## Iteração 1
 
@@ -69,7 +73,7 @@
 
 ### Indicadores e Custos
 
-| Tempo Estimado |  Tempo Realizado  |  
+| Tempo Planejado |  Tempo Cumprido  |  
 |:---:|:---:|
 |XXX| XXX |
 
@@ -83,17 +87,13 @@
 
 ### Problemas e Aprendizados
 
-* Como foi uma semana de apresentação, não houveram problemas. 
-
-* 
-
 ## Iteração 2
 
 ### Descrição
 
 ### Indicadores e Custos
 
-| Tempo Estimado |  Tempo Realizado  |  
+| Tempo Planejado |  Tempo Cumprido  |    
 |:---:|:---:|
 |XXX| XXX |
 
@@ -113,7 +113,7 @@
 
 ### Indicadores e Custos
 
-| Tempo Estimado |  Tempo Realizado  |  
+| Tempo Planejado |  Tempo Cumprido  |  
 |:---:|:---:|
 |XXX| XXX |
 
