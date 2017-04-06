@@ -130,3 +130,5 @@ UC - Casos de Uso
 |**RF15**|    |    |    |    |    |    |    |    |  X | X  | X  | X  |    |    |
 |**RF16**|    |    |    |    |    |    |    |    |  X | X  | X  | X  |    |    |
 |**RF17**|    |    |    |  X |    |    |    |    |    |    |    |    |    |    |
+
+![Rastreabilidade dos Requisitos](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/rastreabilidadeDosRequisitos.png)
