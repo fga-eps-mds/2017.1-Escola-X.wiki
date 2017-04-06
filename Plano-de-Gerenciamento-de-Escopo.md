@@ -2,9 +2,9 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 04/04/2017 | 1.0 | Inicio do Documento | Victor |
-| 04/04/2017 | 1.1 | Processo de Gerenciamento do Escopo | Victor |
-| 05/04/2017 | 1.2 | Sumário | Victor |
+| 04/04/2017 | 1.0 | Inicio do Documento | Victor Hugo|
+| 04/04/2017 | 1.1 | Processo de Gerenciamento do Escopo | Victor Hugo|
+| 05/04/2017 | 1.2 | Sumário | Victor Hugo |
 
 ## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo#1-introdu%C3%A7%C3%A3o)
