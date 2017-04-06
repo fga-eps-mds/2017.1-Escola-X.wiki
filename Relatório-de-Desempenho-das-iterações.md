@@ -9,9 +9,9 @@
 # Sumário
 
 
-1. [Objetivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#1-objetivo)
-2. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#2-refer%C3%AAncias)
-3. [Desempenho das Iterações]()
+1. [Objetivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Desempenho-das-itera%C3%A7%C3%B5es/_edit#1-objetivo)
+2. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relatório-de-Desempenho-das-iterações/_edit#2-referências)
+3. [Desempenho das Iterações](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Desempenho-das-itera%C3%A7%C3%B5es/_edit#3-desempenho)
    1. [Iteração 0]()
       1. [Descrição]()
       2. [Indicadores e Custos]()
