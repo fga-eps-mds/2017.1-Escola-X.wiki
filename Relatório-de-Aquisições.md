@@ -2,23 +2,21 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-30/03/2017 | 1.0      | Inicio do Relatório | Victor 
-30/03/2017 | 1.1      | Sumário             | Victor
+30/03/2017 | 1.0      | Inicio do Relatório | Victor Hugo |
+30/03/2017 | 1.1      | Sumário             | Victor Hugo |
 
-### Sumário
+## Sumário
+
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
-
 2. [Referências Bibliográficas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es#2-refer%C3%AAncias-bibliogr%C3%A1ficas)
-
 3. [Produtos,Serviços e Resultados Externos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es#3-produtos-servi%C3%A7os-e-resultados-externos) 
-
 4. [Aquisições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es#4-aquisi%C3%A7%C3%B5es)
 
-## 1. Introdução
+# 1. Introdução
 
-Este documento tem o objetivo de deixar detalhado o que foi requisitado para a elaboração deste projeto, sendo aprovado a aquisição pela equipe de gerência.
+<p align = "justify"> Este documento tem o objetivo de deixar detalhado o que foi requisitado para a elaboração deste projeto, sendo aprovado a aquisição pela equipe de gerência.
 
-## 2. Referências Bibliográficas
+# 2. Referências Bibliográficas
 
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: _Project Management Institute_, 2013.
 
@@ -34,6 +32,6 @@ Este documento tem o objetivo de deixar detalhado o que foi requisitado para a e
 | Pacote de Pinceis Marcadores | R$ 10,90 | 1 | Item necessário para auxliar o desenvolvimento do projeto | Kalunga | R$ 10,90
 | Fita Dupla Face   | R$ 6,50  | 1      | Item necessário para para auxiliar o desenvolvimento do projeto | Kalunga | R$ 6,50
 
-## 4. Aquisições
+# 4. Aquisições
 
-Todas as aquisições realizadas neste projeto Escola-X será feito somente pela equipe de gerenciamento. Esta tem poder sobre a equipe de desenvolvimento neste aspecto, pois para a equipe de desenvolvimento ter a aquisição desejada antes deve ser aprovada pela equipe de gerenciamento. Esta antes de realizar a compra deve verificar se é realmente necessário, procurar um fornecedor e finalmente realizar a compra. Para melhor detalhamento de como funciona este processo, basta clicar no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es">Plano de Gerenciamento de Aquisições</a>.
+<p align = "justify"> Todas as aquisições realizadas neste projeto Escola-X será feito somente pela equipe de gerenciamento. Esta tem poder sobre a equipe de desenvolvimento neste aspecto, pois para a equipe de desenvolvimento ter a aquisição desejada antes deve ser aprovada pela equipe de gerenciamento. Esta antes de realizar a compra deve verificar se é realmente necessário, procurar um fornecedor e finalmente realizar a compra. Para melhor detalhamento de como funciona este processo, basta clicar no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es">Plano de Gerenciamento de Aquisições</a>.
