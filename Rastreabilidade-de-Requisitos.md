@@ -48,7 +48,7 @@ UC - Casos de Uso
 |RF01| O sistema deve permitir com que o Diretor possa efetuar cadastro dos alunos |
 |RF02| O sistema deve permitir com que o Diretor possa efetuar cadastro dos responsáveis dos alunos |
 |RF03| O sistema deve permitir com que o Diretor possa efetuar cadastro do corpo docente |
-|RF04| O sistema deve permitir com que o Diretor possa enviar notificações para os responsáveis |
+|RF04| O sistema deve permitir com que o Diretor e os Professores possam enviar notificações para os responsáveis |
 |RF05| O sistema deve permitir com que os Professores possam enviar notificações para os responsáveis |
 |RF06| O sistema deve permitir com que o Diretor possa realizar login |
 |RF07| O sistema deve permitir com que o Professor possa realizar login |
@@ -83,15 +83,15 @@ UC - Casos de Uso
 
 ## 7. Necessidades X Requisitos do Sistema
 
-|        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|
-|--------|----|----|----|----|----|----|----|----|----|----|----|----|----|
-|**NE01**|    |    |    |    |    |    |    |    |    |    |    |  X |    |
-|**NE02**|  X |    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE03**|    |    |    |    |    |    |    |    |    |    | X  |    |    |
-|**NE04**|    |    |    |  X |    |    |    |    |    |    |    |    |    |
-|**NE05**|    |    | X  |    |    |    |    |    |    |    |    |    |    |
-|**NE06**|    |    |    |    |    |  X |  X |  X |    |    |    |    | X  |
-|**NE07**|    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE08**|    |    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE09**|  X |    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE10**|    |    |    |    |    |    |    |    |    |    |    |    |    |
+|        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|RF14|RF15|RF16|
+|--------|----|----|----|----|----|----|----|----|----|----|----|----|----|    |    |    |
+|**NE01**|    |    |    |    |    |    |    |    |    |    |    |  X |    |    |    |    |
+|**NE02**|  X |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |
+|**NE03**|    |    |    |    |    |    |    |    |    |    | X  |    |    |    |    |    |
+|**NE04**|    |    |    |  X |    |    |    |    |    |    |    |    |    |    |    |    |
+|**NE05**|    |    | X  |    |    |    |    |    |    |    |    |    |    |    |    |    |
+|**NE06**|    |    |    |    |    |  X |  X |  X |    |    |    |    | X  |    |    |    |
+|**NE07**|    |    |    |    |    |    |    |    |    |    |  X |    |    | X  | X  |  X |
+|**NE08**|    |    |    |    |    |    |    |    |    | X  |    |    |    |    |    |    |
+|**NE09**|  X |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |
+|**NE10**|    | X  |    |    |    |    |    |    |    |    |    |    |    |    |    |    |
