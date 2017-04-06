@@ -38,6 +38,8 @@ UC - Casos de Uso
 |NE06| Controlar o controle de login | Apenas o diretor pode realizar login | Permitir com que o diretor,responsável e o aluno possam ter contato com as informações dos alunos |
 |NE07| Controlar a procura dos alunos | O sistema atual não permite com que ninguém possa procurar alunos | Permitir com que o diretor,responsável e o aluno possam ver as informações do aluno correspondente. O responsável só pode ver as informações dos dependentes, e os alunos só podem ver suas informações|
 |NE08| Controlar as mensagens enviadas aos responsáveis sobre a assiduidade dos alunos | O sistema atual permite que seja enviada apenas mensagens de entrada e saída dos alunos| Permitir com que seja enviada mensagem SMS alertando a entrada e saída dos alunos|
+|NE09| Controlar o cadastro dos alunos | O sistema atual não permite que seja adicionado um aluno sem que seja feita uma requisição aos responsáveis do sistema | Permitir com que o Diretor possa cadastrar um aluno sem que seja necessário consultar os responsáveis pelo sistema|
+|NE10| Controlar o cadastro dos responsáveis | O sistema atual não cadastro os responsáveis | Permitir com que o Diretor possa cadastrar os responsáveis pelos alunos |
 
 ## 5. Requisitos Funcionais
 
@@ -76,13 +78,14 @@ UC - Casos de Uso
 
 ## 7. Necessidades X Requisitos do Sistema
 
-|       |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|
-|-------|----|----|----|----|----|----|----|----|----|----|----|
-|**N01**|    |    |    |    |    |    |    |    |    |    |    | 
-|**N02**|    |    |    |    |    |    |    |    |    |    |    |  
-|**N03**|    |    |    |    |    |    |    |    |    |    |    | 
-|**N04**|    |    |    |    |    |    |    |    |    |    |    |
-|**N05**|    |    |    |    |    |    |    |    |    |    |    |
-|**N06**|    |    |    |    |    |    |    |    |    |    |    |
-|**N07**|    |    |    |    |    |    |    |    |    |    |    |
-|**N08**|    |    |    |    |    |    |    |    |    |    |    |
+|        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|
+|--------|----|----|----|----|----|----|----|----|----|----|----|
+|**NE01**|    |    |    |    |    |    |    |    |    |    |    | 
+|**NE02**|    |    |    |    |    |    |    |    |    |    |    |  
+|**NE03**|    |    |    |    |    |    |    |    |    |    |    | 
+|**NE04**|    |    |    |    |    |    |    |    |    |    |    |
+|**NE05**|    |    |    |    |    |    |    |    |    |    |    |
+|**NE06**|    |    |    |    |    |    |    |    |    |    |    |
+|**NE07**|    |    |    |    |    |    |    |    |    |    |    |
+|**NE08**|    |    |    |    |    |    |    |    |    |    |    |
+|**NE09**|    |    |    |    |    |    |    |    |    |    |    |
