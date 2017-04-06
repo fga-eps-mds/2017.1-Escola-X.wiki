@@ -22,7 +22,7 @@
 
 <p align = "justify"> Com o objetivo de padronizar o ambiente de todos os desenvolvedores do projeto, a prática de virtualização de ambiente será utilizada. Para tal feito, as duas ferramentas utilizadas serão: <b>Vagrant 1.9.3</b> e  <b>VirtualBox 5.1.18</b>, este que servirá como <i>container</i> virtual para o <b>Vagrant</b>.
 
-<p align = "justify"> A configuração da virtualização é feita pelo arquivo <b>Vagrantfile</b> na raiz do projeto. Quando o repositório do projeto for clonado, o simples comando `vagrant up` criará uma <i>box</i> (ambiente virtual) contendo a distro <b>Ubuntu 14.04</b>; dentro dessa _box_ serão instaladas, com o auxílio de <i>scripts</i>, as tecnologias necessárias para desenvolvimento: <b>Ruby 2.3.1</b> e <b>Rails 5.0.1</b>.
+<p align = "justify"> A configuração da virtualização é feita pelo arquivo <b>Vagrantfile</b> na raiz do projeto. Quando o repositório do projeto for clonado, o simples comando `vagrant up` criará uma <i>box</i> (ambiente virtual) contendo a distro <b>Ubuntu 14.04</b>; dentro dessa <i>box</i> serão instaladas, com o auxílio de <i>scripts</i>, as tecnologias necessárias para desenvolvimento: <b>Ruby 2.3.1</b> e <b>Rails 5.0.1</b>.
 
 # 3. Versionamento
 
