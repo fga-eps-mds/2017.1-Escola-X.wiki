@@ -2,9 +2,9 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 14/03/2017 | 1.0 | Template, Introdução, Equipes de desenvolvimento e gerenciamento | Victor |
-| 21/03/2017 | 1.1 | Origem dos recursos  | Victor |
-| 23/03/2017 | 1.2 | Revisão, ciclo, recompensa  | Naiara |
+| 14/03/2017 | 1.0 | Template, Introdução, Equipes de desenvolvimento e gerenciamento | Victor Hugo|
+| 21/03/2017 | 1.1 | Origem dos recursos  | Victor Hugo |
+| 23/03/2017 | 1.2 | Revisão, ciclo, recompensa  | Naiara Andrade|
 | 24/03/2017 | 1.3 | Matriz de responsabilidades | Naiara |
 
 ## Sumário
@@ -87,6 +87,6 @@ Cada membro deve trabalhar 10 horas semanais, para que todos os artefatos sejam 
 
 # 7. Referência Bibliográfica
 
-* PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+* PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 
 * Vargas, R.(2011). _Urgência: Um fator crítico no planejamento do projeto_. Dallas: PMI Global Congress North America.
