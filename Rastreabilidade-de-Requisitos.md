@@ -57,6 +57,7 @@ UC - Casos de Uso
 |RF10| O sistema deve permitir com que os Responsáveis recebam as notificações de entrada e saída de seus dependentes |
 |RF11| O sistema deve permitir com que o Diretor,Professores e responsáveis, estes apenas de seus dependentes, possam visualizar boletim, visualizar advertência/suspensão e visualizar as faltas dos alunos|
 |RF12| O sistema deve controlar a entrada e saída dos alunos|
+|RF13| O sistema deve permitir com que os Alunos possam realizar login |
 
 ## 6. Casos de Uso
 
@@ -79,15 +80,15 @@ UC - Casos de Uso
 
 ## 7. Necessidades X Requisitos do Sistema
 
-|        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|
-|--------|----|----|----|----|----|----|----|----|----|----|----|----|
-|**NE01**|    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE02**|    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE03**|    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE04**|    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE05**|    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE06**|    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE07**|    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE08**|    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE09**|    |    |    |    |    |    |    |    |    |    |    |    |
-|**NE10**|    |    |    |    |    |    |    |    |    |    |    |    |
+|        |RF01|RF02|RF03|RF04|RF05|RF06|RF07|RF08|RF09|RF10|RF11|RF12|RF13|
+|--------|----|----|----|----|----|----|----|----|----|----|----|----|----|
+|**NE01**|    |    |    |    |    |    |    |    |    |    |    |  X |    |
+|**NE02**|  X |    |    |    |    |    |    |    |    |    |    |    |    |
+|**NE03**|    |    |    |    |    |    |    |    |    |    | X  |    |    |
+|**NE04**|    |    |    |  X |    |    |    |    |    |    |    |    |    |
+|**NE05**|    |    | X  |    |    |    |    |    |    |    |    |    |    |
+|**NE06**|    |    |    |    |    |    |    |    |    |    |    |    |    |
+|**NE07**|    |    |    |    |    |    |    |    |    |    |    |    |    |
+|**NE08**|    |    |    |    |    |    |    |    |    |    |    |    |    |
+|**NE09**|  X |    |    |    |    |    |    |    |    |    |    |    |    |
+|**NE10**|    |    |    |    |    |    |    |    |    |    |    |    |    |
