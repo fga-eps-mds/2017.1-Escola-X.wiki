@@ -30,7 +30,9 @@
   &nbsp;&nbsp;&nbsp;&nbsp;5.1.2. [Model](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#522-model)  
   &nbsp;&nbsp;&nbsp;&nbsp;5.1.3. [Pacotes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#523-pacotes)  
 6. [Visão de Implementação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#6-vis%C3%A3o-de-implementa%C3%A7%C3%A3o)      
-7. [Visão de Dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#7-vis%C3%A3o-de-dados)
+7. [Visão de Dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#7-vis%C3%A3o-de-dados)       
+  7.1. [MER - Modelo Entidade Relação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#71-der)    
+  7.2. [DER - Diagrama Entidade Relação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#71-der)
 8. [Tamanho e Desempenho](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#8-tamanho-e-desempenho)
 ***
 
@@ -100,7 +102,7 @@ O MVC em RoR segue o mesmo padrão da arquitetura MVC que outras linguagens util
  
 fonte: [http://blog.ifuturz.com/ruby-on-rails/ruby-on-rails-mvc-learn-with-fun.html](http://blog.ifuturz.com/ruby-on-rails/ruby-on-rails-mvc-learn-with-fun.html)
 
- ![RAILS ACTIVE RECORD](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/clip-image0045.jpg)
+ ![RAILS ACTIVE RECORD](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/clip-image0045.jpg)
   fonte : [http://guides.rubyonrails.org/active\_record\_basics.html](http://guides.rubyonrails.org/active_record_basics.html)
 
 View é a representação dos dados em formato específico, gerada a partir da controller, esse subsistema é implementado pela biblioteca ActionView, que é uma API do Rails.
@@ -180,9 +182,12 @@ O pacote Model mantém o relacionamento entre os objetos e o banco de dados, faz
 O pacote Controller é responsável por fazer a integração entre o pacote View e Model. Em RoR a camada Controller é representada pelo pacote ActionController que faz o controle de dados entre a ActionRecord e ActionView.
 
 # 7. Visão de Dados
-
-![DER](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER_EscolaX.png)    
+## 7.1 MER
+![MER](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER_EscolaX.png)    
 [Clique aqui para visualizar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER_EscolaX.png)
+## 7.2 DER
+![DER](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/MER_EscolaX.png)    
+[Clique aqui para visualizar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/MER_EscolaX.png)
 
 # 8. Tamanho e Desempenho
 
