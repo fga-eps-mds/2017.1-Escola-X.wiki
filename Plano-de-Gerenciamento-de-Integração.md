@@ -4,11 +4,19 @@
 | :---: | :---: | --- | :---: |
 | 06/04/2017 | 1.0 | Inicio do Documento | Victor Hugo|
 
-## Sumário
+# Sumário
 
 
-## 1. Introdução
+# 1. Introdução
 
 <p align="justify"> Este documento tem como objetivo incluir os processos para identificar, definir e integrar os vários projetos e atividades dentro de todos os grupos de processos de gerenciamento do projeto.
 
 O Plano de gerenciamento de integração possui em seu âmbito a melhor escolha entre alocações de recursos, troca de objetivos e o gerenciamento das dependências entre as áreas de conhecimento de gerenciamento de projeto.</p>
+
+# 2. Processo de Gerenciamento de Integração
+
+<p align="justify"> Com o intuito de ficar de deixar mais visual este processo neste projeto, foi modelado o processo e ele será apresentado a seguir: </p>
+
+
+<b> COLOCAR O PROCESSO </b>
+<p align="justify"> Todo o processo acima será justificado nos próximos tópicos. </p>
