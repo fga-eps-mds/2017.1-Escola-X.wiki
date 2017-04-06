@@ -11,10 +11,7 @@
 05/04/2017 | 2.1      | Referências e Justificar      | Naiara Andrade
 
 ## Sumário
-
-
-1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#1introdu%C3%A7%C3%A3o)   
-  1.1. [Propósito](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Vis%C3%A3o#11-prop%C3%B3sito)   
+ 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
 2. [Descrição do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#2-descri%C3%A7%C3%A3o-do-projeto)
 3. [Justificativa](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#3-justificativa)
@@ -23,15 +20,15 @@
 6. [Restrições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#6-restrições)
 7. [Riscos Iniciais](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#7-riscos-iniciais)
 8. [Cronograma e Marcos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#8-cronograma-e-marcos)
-9. [Custo Estimado do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#9-custo-estimado-do-projeto)
-   9.1. [Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#91-recursos-humanos)
-   9.2. [Equipamentos e Serviços](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#92-equipamentos-e-serviços)
-   9.3. [Custo Total](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#93-custo-total)
-10. [Stakeholders (Partes interessadas)](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#10-stakeholders-partes-interessadas)
-  10.1. [Cliente](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#101-cliente)
-  10.2. [Equipe de Gerência](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#102-equipe-de-gerencia)
-  10.3. [Equipe de Desenvolvimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#103-equipe-de-desenvolvimento)
-  10.4. [Coaches](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#104-coaches)
+9. [Custo Estimado do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#9-custo-estimado-do-projeto)    
+  9.1. [Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#91-recursos-humanos)    
+  9.2. [Equipamentos e Serviços](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#92-equipamentos-e-serviços)    
+  9.3. [Custo Total](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#93-custo-total)    
+10. [Stakeholders (Partes interessadas)](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#10-stakeholders-partes-interessadas)    
+  10.1. [Cliente](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#101-cliente)    
+  10.2. [Equipe de Gerência](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#102-equipe-de-gerencia)    
+  10.3. [Equipe de Desenvolvimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#103-equipe-de-desenvolvimento)    
+  10.4. [Coaches](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#104-coaches)    
 11. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#11-refer%C3%AAncia-bibliogr%C3%A1fica)
 
 # 1. Introdução
