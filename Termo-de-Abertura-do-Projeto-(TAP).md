@@ -124,11 +124,11 @@ Custo Estimado|                           |                      |             |
 
 <p align = "justify"> Fora estimado que cada membro irá utilizar um Notebook com todas as ferramentas necessárias para o desenvolvimento do projeto, que custa R$ 2.000,00. Fora estimado também que haveria um plano de Banda Larga de 10Mb por integrante durante 16 semanas (4 meses).</p>
 
-<p align = "justify"> Há também o custo mensal de energia elétrica gasta. Para o seu cálculo foi considerado que o preço do kWh seria de aproximadamente R$ 0,589. Como cada Notebook tem potência em torno de 80W e cada integrante irá trabalhar por 10 horas semanais, o gasto individual com energia elétrica mensal fica da seguinte forma:</p>
+<p align = "justify"> Há também o custo mensal de energia elétrica gasta. Para o seu cálculo foi considerado que o preço do kWh seria de aproximadamente R$ 0,589. Como cada Notebook tem potência em torno de 80W e cada integrante irá trabalhar por 13 horas semanais, o gasto individual com energia elétrica mensal fica da seguinte forma:</p>
 
-(1 Notebook * 80W *  10 horas/semana * 4 semanas) / 1000 = 3,2 kWh/mês
+(1 Notebook * 80W *  13 horas/semana * 4 semanas) / 1000 = 4,16 kWh/mês
  
-3,2 kWh/mês * 0,589 = R$ 1,8848
+4,16 kWh/mês * 0,589 = R$ 2,45024
 
 Os custos totais podem ser observados na tabela abaixo:
 
@@ -136,8 +136,8 @@ Os custos totais podem ser observados na tabela abaixo:
 --------------|---------------------|----------------|-----------------|
 Notebook Acer Aspire E5 | R$ 2.000,00  |          12 |    R$ 24.000,00 |      
 Banda Larga 20 MB       | R$ 99,90     | 12 por 4 meses | R$ 4.795,20  |      
-Energia Elétrica        | R$ 1,8848    | 12 por 4 meses | R$ 90,47     | 
-Custo Estimado          |              |                | R$ 28.885,67 |
+Energia Elétrica        | R$ 2,45024   | 12 por 4 meses | R$ 117,60    | 
+Custo Estimado          |              |                | R$ 28.912,67 |
 
 ## 9.3. Custo Total
 
@@ -145,7 +145,7 @@ Custo Estimado          |              |                | R$ 28.885,67 |
 
  **Custo de Recursos Humanos**| **Custo de Equipamentos e Serviços** | **Custo Total Estimado** |  
 ------------------------------|--------------------------------------|--------------------------|
-R$ 40.392,00                  |              R$ 28.885,67            |       R$ 71.725,67       |
+R$ 42.840,00                  |              R$ 28.912,67            |       R$ 71.752,67       |
 
 # 10. Stakeholders (Partes interessadas)
 
