@@ -21,7 +21,7 @@
 
 <p align = "justify"> O objetivo deste plano é deixar explícito o que será comprado ou requisitado ao longo do projeto. Também será mostrado em base de quê foi escolhida a aquisição e o porquê dessa aquisição.
 
-## 2. Referências
+# 2. Referências
 
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 
@@ -52,6 +52,6 @@
 
 <p align = "justify"> Este é o último passo deste processo de aquisição, onde apenas será realizada a compra do produto desejado.
 
-## 4. Relatório de Aquisições
+# 4. Relatório de Aquisições
 
 <p align = "justify"> O relatório das aquisições deste projeto poderão ser encontradas quando clicadas no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es">Relatório de Aquisições</a>.
