@@ -5,17 +5,17 @@
 | 14/03/2017 | 1.0 | Template, Introdução, Equipes de desenvolvimento e gerenciamento | Victor Hugo|
 | 21/03/2017 | 1.1 | Origem dos recursos  | Victor Hugo |
 | 23/03/2017 | 1.2 | Revisão, ciclo, recompensa  | Naiara Andrade|
-| 24/03/2017 | 1.3 | Matriz de responsabilidades | Naiara |
+| 24/03/2017 | 1.3 | Matriz de responsabilidades | Naiara Andrade|
 
 ## Sumário
 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#1-introdu%C3%A7%C3%A3o)
 2. [Origem dos recursos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#2-origem-dos-recursos)
 3. [Ciclo de Vida](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos#3-ciclo-de-vida)
-4. [Equipe e Responsabilidades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#4-equipe-e-responsabilidades)
-    * [4.1 Equipe de Gerenciamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#41-equipe-de-gerenciamento)
-    * [4.2 Equipe de Desenvolvimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#42-equipe-de-desenvolvimento)
-    * [4.3 Matriz de Responsabilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos#43-matriz-de-responsabilidade)
+4. [Equipe e Responsabilidades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#4-equipe-e-responsabilidades)    
+    4.1. [Equipe de Gerenciamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#41-equipe-de-gerenciamento)    
+    4.2. [Equipe de Desenvolvimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#42-equipe-de-desenvolvimento)    
+    4.3. [Matriz de Responsabilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos#43-matriz-de-responsabilidade)    
 5. [Treinamentos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos#5-treinamentos)
 6. [Reconhecimento e Recompensas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos#6-reconhecimento-e-recompensas)
 7. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos#7-refer%C3%AAncia-bibliogr%C3%A1fica)
