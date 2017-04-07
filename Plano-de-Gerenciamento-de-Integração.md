@@ -4,9 +4,18 @@
 | :---: | :---: | --- | :---: |
 | 06/04/2017 | 1.0 | Inicio do Documento | Victor Hugo|
 | 06/04/2017 | 1.1 | Processo de Gerenciamento de Integração | Victor Hugo|
+| 07/04/2017 | 1.2 | Sumário | Victor Hugo|
 
-# Sumário
+## Sumário
 
+1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#1-introdu%C3%A7%C3%A3o)
+2. [Referências Bibliográficas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#2-refer%C3%AAncias-bibliogr%C3%A1ficas)
+3. [Processo de Gerenciamento de Integração](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#3-processo-de-gerenciamento-de-integra%C3%A7%C3%A3o)
+  3.1 [Desenvolver o Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#31-desenvolver-o-termo-de-abertura-do-projeto)
+  3.2 [Desenvolver o Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#32-desenvolver-o-plano-de-gerenciamento-do-projeto)
+  3.3 [Orientar e Gerenciar](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#33-orientar-e-gerenciar)
+  3.4 [Monitorar e Controlar](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#34-monitorar-e-controlar)
+  3.5 [Controle Integrado de Mudanças](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#35-controle-integrado-de-mudan%C3%A7as)
 
 # 1. Introdução
 
@@ -47,10 +56,15 @@ O Plano de gerenciamento de integração possui em seu âmbito a melhor escolha 
 
 <p align="justify">
 	* Fornecer, treinar e gerenciar os membros da equipe de desenvolvimento;
+
 	* Obter, gerenciar e usar recursos da melhor forma possível;
+
 	* Estabelecer os canais de comunicação entre os membros das equipes de gerenciamento e desenvolvimento com o cliente;
+
 	* Coletar os dados de desempenho, como custo e cronograma;
+
 	* Estar pronta para mudanças no escopo;
+
 	* Verificar se as partes interessadas no projeto estão engajadas;
 </p>
 
@@ -62,8 +76,12 @@ O Plano de gerenciamento de integração possui em seu âmbito a melhor escolha 
 
 <p align="justify">
 	* Verificar se o progresso real do projeto está de acordo com o plano de gerenciamento do projeto;
+
+
 	* Monitoramento da execução das mudanças aprovadas à medida com que elas ocorrem.
 </p>
+
+<p align="justify"> O Detalhamento deste processo pode ser encontrado clicando no seguinte link: <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#4-monitoramento-e-controle">Monitoramento e Controle </a></p>
 
 ## 3.5 Controle Integrado de Mudanças
 
