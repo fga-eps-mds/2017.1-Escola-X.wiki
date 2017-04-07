@@ -12,7 +12,7 @@
 | 01/04/2017 | 2.0 | Revisão do Documento de Arquitetura | Lucas Mattioli e Victor Hugo |
 | 06/04/2017 | 2.1 | Parágrafos Justificados | Emanoel Belchior |
 
-# Sumário
+## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#1introdu%C3%A7%C3%A3o)   
   1.1. [Propósito](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#1introdu%C3%A7%C3%A3o)     
   1.2. [Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#12-escopo)    
@@ -53,14 +53,14 @@
 <p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>
 
 - CEM 01 - Centro de Ensino Médio 01 do Gama (CG).
-- DF - Distrito Federal_._
+- DF - Distrito Federal.
 - MDS - disciplina Métodos de Desenvolvimento de Software.
 - GPP - disciplina Gestão de Portfólios e Projetos de Software.
 - MVC - Arquitetura padrão _Model View Controller_.
-- HTML - _HyperText Markup Language_, linguagem padrão para construção de páginas web.
-- XML - _Extensible Markup Language_, linguagem de marcação usada para diversas finalidades de estruturação de ambientes visuais ou interfaces.
-- SMS - _Short Message Service_.
-- RoR - _Ruby on Rails_, _framework_ de criação de aplicações web.
+- HTML - <i>HyperText Markup Language</i>, linguagem padrão para construção de páginas web.
+- XML - <i>Extensible Markup Language</i>, linguagem de marcação usada para diversas finalidades de estruturação de ambientes visuais ou interfaces.
+- SMS - <i>Short Message Service</i>.
+- RoR - <i>Ruby on Rails</i>, <i>framework</i> de criação de aplicações web.
 
 ## 1.4 Referências
 
