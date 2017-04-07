@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 06/04/2017 | 1.0 | Inicio do Documento | Victor Hugo|
+| 06/04/2017 | 1.1 | Processo de Gerenciamento de Integração | Victor Hugo|
 
 # Sumário
 
@@ -17,8 +18,10 @@ O Plano de gerenciamento de integração possui em seu âmbito a melhor escolha 
 
 <p align="justify"> Com o intuito de ficar de deixar mais visual este processo neste projeto, foi modelado o processo e ele será apresentado a seguir: </p>
 
+![Processo de Gerenciamento de Integração](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/processoDeIntegracao.png)
 
-<b> COLOCAR O PROCESSO </b>
 <p align="justify"> Todo o processo acima será justificado nos próximos tópicos. </p>
 
 ## 2.1 Desenvolver o Termo de Abertura do Projeto
+
+O primeiro passa a ser desenvolvido no projeto é o documento que autoriza formalmente o ínicio do projeto.
