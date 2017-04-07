@@ -4,12 +4,12 @@
 ---------|------------|---------------|---------------
 21/03/2017 | 1.0      | Criação do Plano | Lucas Mattioli
 
-# Sumário
+## Sumário
 1. [Objetivo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#1-objetivo)
 2. [Ferramentas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#2-ferramentas)
-3. [Estratégias de Comunicação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#3-estrat%C3%A9gias-de-comunica%C3%A7%C3%A3o)
-    * [3.1 Comunicação Interna](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#31-comunica%C3%A7%C3%A3o-interna)
-    * [3.2 Comunicação Externa](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#32-comunica%C3%A7%C3%A3o-externa)
+3. [Estratégias de Comunicação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#3-estrat%C3%A9gias-de-comunica%C3%A7%C3%A3o)    
+    3.1. [Comunicação Interna](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#31-comunica%C3%A7%C3%A3o-interna)    
+    3.2. [Comunicação Externa](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o#32-comunica%C3%A7%C3%A3o-externa)
 
 # 1. Objetivo
 
