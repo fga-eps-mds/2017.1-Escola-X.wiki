@@ -20,6 +20,8 @@ O Plano de gerenciamento de integração possui em seu âmbito a melhor escolha 
 
 ![Processo de Gerenciamento de Integração](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/processoDeIntegracao.png)
 
+[Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/processoDeIntegracao.png)
+
 <p align="justify"> Todo o processo acima será justificado nos próximos tópicos. </p>
 
 ## 2.1 Desenvolver o Termo de Abertura do Projeto
