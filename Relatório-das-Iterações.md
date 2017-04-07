@@ -68,7 +68,8 @@ A iteração 0 aconteceu do dia 07/03/17 até o dia 13/03/17
    * ### 2.1.3 Casos de Uso     
 Nenhum caso de uso foi planejado para a iteração 0, pois essa etapa foi apenas para o time se conhecer. 
 
-   * ### 2.1.4 Critérios de Avaliação     
+   * ### 2.1.4 Critérios de Avaliação   
+        * Plano de treinamentos finalizado      
   
    * ### 2.1.5 Planejamento da Próxima Iteração    
         * Termo de abertura do projeto    
@@ -116,7 +117,14 @@ A iteração 1 se iniciou no dia 15/03/17 e terminou no dia 21/03/2017
 Nenhum caso de uso foi planejado para essa iteração, a equipe está focada em entender as necessidades do cliente e o contexto do negócio. 
 
 
-   * ### 2.2.4 Critérios de Avaliação    
+   * ### 2.2.4 Critérios de Avaliação      
+        * Documento de visão finalizado    
+        * Documento de visão validado pelo cliente    
+        * Canvas finalizado    
+        * Plano de gerenciamento de projeto finalizado    
+        * Termo de abertura de projeto finalizado     
+        * Versão inicial do cronograma realizada    
+  
 
 
    * ### 2.2.5 Planejamento da Próxima Iteração    
@@ -176,7 +184,19 @@ A iteração 2 se inicia no dia 22/03/17 e termina no dia 01/04/17
 
 <p align = "justify"> Os casos de uso já foram especificados, porém ainda não tem nenhum planejado para esta iteração. A programação se inicia na última iteração antes da R1. Apenas a priorização dos casos de uso foi realizada. Onde dedidiu-se implementar apenas 2 casos de uso, devido à inexperiência da equipe inteira.   
 
-   * ### 2.3.4 Critérios de Avaliação    
+   * ### 2.3.4 Critérios de Avaliação     
+        * EAP finalizada    
+        * Documento de Arquitetura finalizado e validado    
+        * Plano de tempo elaborado    
+        * Plano de custos elaborado    
+        * Plano de riscos elaborado    
+        * Plano de configuração elaborado    
+        * Plano de comunicação elaborado    
+        * Plano de qualidade elaborado        
+        * Plano de qualidade elaborado    
+        * Protótipo de baixa fidelidade elaborado e validado pelo cliente    
+        * Cronograma atualizado para segunda versão    
+        * Especificação suplementar elaborada
   
    
    * ### 2.3.5 Planejamento da Próxima Iteração   
@@ -229,7 +249,11 @@ A iteração 3 tem seu início no dia 02/04/17 e termina no dia 20/04/17. No dia
 
 <p align = "justify"> Nesta iteração planejou-se a implementação dos casos de uso 1 e 2. Os casos de uso a ser implementados são o manter aluno e realizar login. Caso a equipe consiga terminar, estão planejados implementar os casos de uso manter responsáveis e outros que serão decididos pelo time, caso haja tempo.
 
-   * ### 2.4.4 Critérios de Avaliação     
+   * ### 2.4.4 Critérios de Avaliação      
+        * Caso de uso 1 implementado    
+        * Caso de uso 1 testado      
+        * Caso de uso 2 implementado    
+        * Caso de uso 2 testado       
 
   
    * ### 2.4.5 Planejamento da Próxima Iteração   
