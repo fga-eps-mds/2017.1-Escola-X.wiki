@@ -65,4 +65,8 @@ A seguir é mostrada a tabela contendo o quanto as partes interessadas no projet
 
 # 4 . Controlar Partes Interessadas
 
-<p align = "justify"> Nessa atividade, a equipe de gerência deve monitorar o relacionamento, a comunicação e o engajamento das partes interessadas. Esses deveres serão trabalhados pela equipe afim de encontrar uma forma com que toda os atores estejam por dentro do que está acontecendo deste projeto.
+<p align = "justify"> Nessa atividade, a equipe de gerência deve monitorar o relacionamento, a comunicação e o engajamento das partes interessadas. Esses deveres serão trabalhados pela equipe afim de encontrar uma forma com que toda os atores estejam por dentro do que está acontecendo deste projeto. </p>
+
+# 5. Referências
+
+<p align = "justify"> * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013 </p>
