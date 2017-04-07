@@ -6,7 +6,7 @@
 29/03/2017 | 1.1      | Code Climate | Lucas Mattioli
 
 
-# Sumário
+## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#1-introdu%C3%A7%C3%A3o)
 2. [Virtualização de Ambiente](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#2-virtualiza%C3%A7%C3%A3o-de-ambiente)
 3. [Versionamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#3-versionamento)    
