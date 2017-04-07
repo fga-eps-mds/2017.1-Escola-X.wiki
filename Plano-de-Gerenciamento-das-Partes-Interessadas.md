@@ -10,10 +10,10 @@
 ## Sumário
 
 1. [Processo de Gerenciamento das Partes Interessadas?](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#1-processo-de-gerenciamento-das-partes-interessadas)
-2. [Identificar as Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#2-identificar-as-partes-interessadas)
-3. [Diagnóstico das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#3-diagn%C3%B3stico-das-partes-interessadas)
-4. [Controlar Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#4--controlar-partes-interessadas)
-5. [Referências]()
+2. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#2-refer%C3%AAncias)
+3. [Identificar as Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#3-identificar-as-partes-interessadas)
+4. [Diagnóstico das Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#4-diagn%C3%B3stico-das-partes-interessadas)
+5. [Controlar Partes Interessadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-das-Partes-Interessadas#5--controlar-partes-interessadas)
 
 # 1. Processo de Gerenciamento das Partes Interessadas
 
@@ -23,7 +23,11 @@
 
 Cada atividade desse pequeno processo está sendo explicado ao longo deste documento, com maior detalhamento sobre as características de cada parte.
 
-# 2. Identificar as Partes Interessadas?
+# 2. Referências
+
+<p align = "justify"> * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013 </p>
+
+# 3. Identificar as Partes Interessadas?
 
 <p align = "justify"> As partes interessadas neste projeto foram divididas nas seguintes partes: equipe de gerenciamento, equipe de desenvolvimento, o cliente, a professora das disciplinas de GPP/MDS e os coaches destas disciplinas.Os IDs serão utilizados para rastrear cada parte interessada neste documento.
 
@@ -37,7 +41,7 @@ Cada atividade desse pequeno processo está sendo explicado ao longo deste docum
 |04|Professora da Disciplina | Avalia o projeto
 |05|Coaches | Ajudam na avaliação do projeto, além de contribuir com a experiência para as equipes de desenvolvimento e gerenciamento
 
-# 3. Diagnóstico das Partes Interessadas
+# 4. Diagnóstico das Partes Interessadas
 
 <p align = "justify"> É importante mostrar como é feito o diagnóstico de cada parte interessada baseado no seu interesse, influência, impacto sobre o projeto. Os valores serão dados no intervalo de 0 á 10. O resultado é a média aritmética entre esses valores.
 
@@ -64,10 +68,6 @@ A seguir é mostrada a tabela contendo o quanto as partes interessadas no projet
 |04| 8         | 5     | 5          |   5     | 5,75      |
 |05| 8         | 5     | 4          |   5     | 5,5       |
 
-# 4 . Controlar Partes Interessadas
+# 5 . Controlar Partes Interessadas
 
 <p align = "justify"> Nessa atividade, a equipe de gerência deve monitorar o relacionamento, a comunicação e o engajamento das partes interessadas. Esses deveres serão trabalhados pela equipe afim de encontrar uma forma com que toda os atores estejam por dentro do que está acontecendo deste projeto. </p>
-
-# 5. Referências
-
-<p align = "justify"> * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013 </p>
