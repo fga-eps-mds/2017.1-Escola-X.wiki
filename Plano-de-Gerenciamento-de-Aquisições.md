@@ -10,18 +10,18 @@
 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#1-introdu%C3%A7%C3%A3o)
 2. [Referências](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#2-refer%C3%AAncias)
-3. [Processo de Aquisições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#3-processo-de-aquisi%C3%A7%C3%B5es)
-   * 3.1 [Solicitar Aquisição](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#31-solicitar-aquisi%C3%A7%C3%A3o)
-   * 3.2 [Verificar Disponibilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#32-verificar-disponibilidade)
-   * 3.3 [Procurar Fornecedor](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#33-procurar-fornecedor)
-   * 3.4 [Realizar Compra](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#34-realizar-compra)
+3. [Processo de Aquisições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#3-processo-de-aquisi%C3%A7%C3%B5es)    
+   3.1. [Solicitar Aquisição](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#31-solicitar-aquisi%C3%A7%C3%A3o)    
+   3.2. [Verificar Disponibilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#32-verificar-disponibilidade)    
+   3.3. [Procurar Fornecedor](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#33-procurar-fornecedor)    
+   3.4. [Realizar Compra](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#34-realizar-compra)    
 4. [Relatório de Aquisições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisic%C3%B5es#4-relat%C3%B3rio-de-aquisi%C3%A7%C3%B5es)
 
 # 1. Introdução
 
 <p align = "justify"> O objetivo deste plano é deixar explícito o que será comprado ou requisitado ao longo do projeto. Também será mostrado em base de quê foi escolhida a aquisição e o porquê dessa aquisição.
 
-## 2. Referências
+# 2. Referências
 
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 
@@ -52,6 +52,6 @@
 
 <p align = "justify"> Este é o último passo deste processo de aquisição, onde apenas será realizada a compra do produto desejado.
 
-## 4. Relatório de Aquisições
+# 4. Relatório de Aquisições
 
 <p align = "justify"> O relatório das aquisições deste projeto poderão ser encontradas quando clicadas no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Aquisi%C3%A7%C3%B5es">Relatório de Aquisições</a>.

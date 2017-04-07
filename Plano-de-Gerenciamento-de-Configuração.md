@@ -6,12 +6,12 @@
 29/03/2017 | 1.1      | Code Climate | Lucas Mattioli
 
 
-# Sumário
+## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#1-introdu%C3%A7%C3%A3o)
 2. [Virtualização de Ambiente](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#2-virtualiza%C3%A7%C3%A3o-de-ambiente)
-3. [Versionamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#3-versionamento)
-    * [3.1 Política de Branches e Integração Contínua](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#31-pol%C3%ADtica-de-branches-e-integra%C3%A7%C3%A3o-cont%C3%ADnua)
-    * [3.2. Commits](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#32-commits)
+3. [Versionamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#3-versionamento)    
+    3.1. [Política de Branches e Integração Contínua](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#31-pol%C3%ADtica-de-branches-e-integra%C3%A7%C3%A3o-cont%C3%ADnua)    
+    3.2. [Commits](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#32-commits)    
 2. [Análise Estática de Código](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#4-an%C3%A1lise-est%C3%A1tica-de-c%C3%B3digo)
    
 # 1. Introdução
