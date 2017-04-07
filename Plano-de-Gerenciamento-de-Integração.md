@@ -26,4 +26,6 @@ O Plano de gerenciamento de integração possui em seu âmbito a melhor escolha 
 
 ## 2.1 Desenvolver o Termo de Abertura do Projeto
 
-O primeiro passa a ser desenvolvido no projeto é o documento que autoriza formalmente o ínicio do projeto.
+O primeiro passa a ser desenvolvido no projeto é o documento que autoriza formalmente o ínicio do projeto. Como um bom projeto, ele deve conter limites bem definidos, o que ajuda a delimitar os custos do projeto, riscos, tempo e o cronograma. O Termo de Abertura do Projeto concede ao gerente a capacidade de utilizar os recursos organizacionais que foram planejados para o projeto.
+
+## 2.2 Desenvolver o Plano de Gerenciamento
