@@ -4,7 +4,7 @@
 | :---: | :---: | --- | :---: |
 | 05/04/2017 | 1.0 | Criação do documento e adição das referências| Matheus Figueiredo |
 | 06/04/2017 | 1.1 | Adição do Sumário e estruturação do *template*| Matheus Figueiredo |
-| 06/04/2017 | 1.2 | Adição do Análise de Indicadores| Matheus Figueiredo |
+| 06/04/2017 | 1.2 | Adição da Análise de Indicadores| Matheus Figueiredo |
 
 # Sumário
 
