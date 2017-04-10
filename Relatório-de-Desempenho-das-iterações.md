@@ -15,18 +15,22 @@
    1. [Iteração 0]()
       1. [Descrição]()
       2. [Indicadores e Custos]()
+      3. [Análise de Indicadores]()
       3. [Problemas e Aprendizados]()
    2. [Iteração 1]()
       1. [Descrição]()
       2. [Indicadores e Custos]()
+      3. [Análise de Indicadores]()
       3. [Problemas e Aprendizados]()
    3. [Iteração 2]()
       1. [Descrição]()
       2. [Indicadores e Custos]()
+      3. [Análise de Indicadores]()
       3. [Problemas e Aprendizados]()
    4. [Iteração 3]()
       1. [Descrição]()
       2. [Indicadores e Custos]()
+      3. [Análise de Indicadores]()
       3. [Problemas e Aprendizados]()
 
 # 1. Objetivo
@@ -61,6 +65,16 @@
 |:---:|:---:|:---:| :---: |
 | 129,29 | 0 | 1,58 | 1 |
 
+### Análise de Indicadores
+
+Como descrito na secção [*Análise Tempo X Orçamento*](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#6-an%C3%A1lise-tempo-x-or%C3%A7amento), podemos analisar o projeto nessa iteração perante os indicadores obtidos no subtópico acima.
+
+O *IDC* ficou em **1,58**, o que significa que o projeto, nessa iteração, teve o custo mais baixo que o planejado. Já o *IDP* ficou em **1**, o que significa que o projeto está no prazo correto.
+
+Fazendo a relação dos índices na tabela, podemos ver que, até a iteração descrita, o projeto estava sendo classificado como *bom*; situação que pode ser vista na prática já que não houveram problemas de custo/tempo e tudo o que fora planejado foi entregue.
+
+![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao1Real.png)
+
 ### Problemas e Aprendizados
 
 * Como foi uma semana de apresentação, não houveram grandes problemas. 
@@ -86,6 +100,12 @@
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
 | 498,85 | -266,55 | 1,25 | 0.904011708 |
+
+### Análise de Indicadores
+
+
+
+![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao2.png)
 
 ### Problemas e Aprendizados
 
@@ -117,6 +137,10 @@
 |:---:|:---:|:---:| :---: |
 | -30,62 | -327,52 | 0,99 | 0.9081276824 |
 
+### Análise de Indicadores
+
+![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao3.png)
+
 ### Problemas e Aprendizados
 
 * Como muitos integrantes de MDS não tinham experiência com *UML* eles precisaram gastar muito mais tempo se dedicando à confecção dos diagramas do Documento de Arquitetura.
@@ -139,6 +163,8 @@
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-|XXX| XXX | XXX | XXX || 
+|XXX| XXX | XXX | XXX |
+
+### Análise de Indicadores
 
 ### Problemas e Aprendizados
