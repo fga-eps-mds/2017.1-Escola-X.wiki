@@ -10,17 +10,12 @@
 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#1-introdu%C3%A7%C3%A3o)
 2. [Referências Bibliográficas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#2-refer%C3%AAncias-bibliogr%C3%A1ficas)
-3. [Processo de Gerenciamento de Integração](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#3-processo-de-gerenciamento-de-integra%C3%A7%C3%A3o)
-
-  3.1. [Desenvolver o Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#31-desenvolver-o-termo-de-abertura-do-projeto)
-
-  3.2. [Desenvolver o Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#32-desenvolver-o-plano-de-gerenciamento-do-projeto)
-
-  3.3. [Orientar e Gerenciar](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#33-orientar-e-gerenciar)
-
-  3.4. [Monitorar e Controlar](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#34-monitorar-e-controlar)
-
-  3.5. [Controle Integrado de Mudanças](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#35-controle-integrado-de-mudan%C3%A7as)
+3. [Processo de Gerenciamento de Integração](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#3-processo-de-gerenciamento-de-integra%C3%A7%C3%A3o)    
+  3.1. [Desenvolver o Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#31-desenvolver-o-termo-de-abertura-do-projeto)    
+  3.2. [Desenvolver o Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#32-desenvolver-o-plano-de-gerenciamento-do-projeto)         
+  3.3 [Orientar e Gerenciar](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#33-orientar-e-gerenciar)    
+  3.4 [Monitorar e Controlar](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#34-monitorar-e-controlar)    
+  3.5 [Controle Integrado de Mudanças](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Integra%C3%A7%C3%A3o#35-controle-integrado-de-mudan%C3%A7as)
 
 # 1. Introdução
 
