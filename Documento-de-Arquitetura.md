@@ -10,8 +10,9 @@
 | 27/03/2017 | 0.6 | Reestruturação e correções na seção 1.5 | André de Sousa |
 | 30/03/2017 | 1.0 | Liberação baseline | André de Sousa, Filipe Coelho, Emanoel Belchior, Guilherme willer, Igor Araujo, Vinicius Oliveira, Matheus Batista |
 | 01/04/2017 | 2.0 | Revisão do Documento de Arquitetura | Lucas Mattioli e Victor Hugo |
+| 06/04/2017 | 2.1 | Parágrafos Justificados | Emanoel Belchior |
 
-# Sumário
+## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#1introdu%C3%A7%C3%A3o)   
   1.1. [Propósito](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#1introdu%C3%A7%C3%A3o)     
   1.2. [Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#12-escopo)    
@@ -30,7 +31,9 @@
   &nbsp;&nbsp;&nbsp;&nbsp;5.1.2. [Model](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#522-model)  
   &nbsp;&nbsp;&nbsp;&nbsp;5.1.3. [Pacotes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#523-pacotes)  
 6. [Visão de Implementação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#6-vis%C3%A3o-de-implementa%C3%A7%C3%A3o)      
-7. [Visão de Dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#7-vis%C3%A3o-de-dados)
+7. [Visão de Dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#7-vis%C3%A3o-de-dados)       
+  7.1. [MER - Modelo Entidade Relação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#71-der)    
+  7.2. [DER - Diagrama Entidade Relação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#71-der)
 8. [Tamanho e Desempenho](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#8-tamanho-e-desempenho)
 ***
 
@@ -39,29 +42,29 @@
 
 ## 1.1 Finalidade
 
-Este documento possui como finalidade a elucidação das questões relacionadas à implementação arquitetural do projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a diretoria da escola CEM 01 do Gama.
+<p align="justify">Este documento possui como finalidade a elucidação das questões relacionadas à implementação arquitetural do projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a diretoria da escola CEM 01 do Gama.</p>
 
 ## 1.2 Escopo
 
-Este artefato documenta a arquitetura a ser implementada no software e abrange assuntos relacionados à metas e restrições arquiteturais, visões de casos de uso, processos, implementação, dados e lógica além de questões de desempenho, tamanho e qualidade.
+<p align="justify">Este artefato documenta a arquitetura a ser implementada no software e abrange assuntos relacionados à metas e restrições arquiteturais, visões de casos de uso, processos, implementação, dados e lógica além de questões de desempenho, tamanho e qualidade.</p>
 
 ## 1.3 Definições, Acrônimos e Abreviações
 
-Alguns dos acrônimos, definições e abreviações usados neste documento são:
+<p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>
 
 - CEM 01 - Centro de Ensino Médio 01 do Gama (CG).
-- DF - Distrito Federal_._
+- DF - Distrito Federal.
 - MDS - disciplina Métodos de Desenvolvimento de Software.
 - GPP - disciplina Gestão de Portfólios e Projetos de Software.
 - MVC - Arquitetura padrão _Model View Controller_.
-- HTML - _HyperText Markup Language_, linguagem padrão para construção de páginas web.
-- XML - _Extensible Markup Language_, linguagem de marcação usada para diversas finalidades de estruturação de ambientes visuais ou interfaces.
-- SMS - _Short Message Service_.
-- RoR - _Ruby on Rails_, _framework_ de criação de aplicações web.
+- HTML - <i>HyperText Markup Language</i>, linguagem padrão para construção de páginas web.
+- XML - <i>Extensible Markup Language</i>, linguagem de marcação usada para diversas finalidades de estruturação de ambientes visuais ou interfaces.
+- SMS - <i>Short Message Service</i>.
+- RoR - <i>Ruby on Rails</i>, <i>framework</i> de criação de aplicações web.
 
 ## 1.4 Referências
 
-Este documento faz referência aos seguintes links e/ou documentos:
+<p align="justify">Este documento faz referência aos seguintes links e/ou documentos:</p>
 
 - Comparação navegadores
 
@@ -78,43 +81,43 @@ Este documento faz referência aos seguintes links e/ou documentos:
 
 ## 1.5 Visão Geral
 
-Este documento descreve os detalhes sobre as características arquiteturais do software Escola X a ser desenvolvido, especificando os problemas relacionados a arquitetura da solução em software. O documento é dividido da seguinte maneira: inicialmente é apresentada a arquitetura da solução, em seguida as metas e restrições desta arquitetura são descritas, depois são apresentadas diversas visões sobre elementos da arquitetura e por fim todos os recursos referentes ao tamanho, desempenho e qualidade do software. Durante o documento serão apresentados os diagramas de casos de uso, pacotes, classes e a representação diagramada da modelagem do banco de dados.
+<p align="justify">Este documento descreve os detalhes sobre as características arquiteturais do software Escola X a ser desenvolvido, especificando os problemas relacionados a arquitetura da solução em software. O documento é dividido da seguinte maneira: inicialmente é apresentada a arquitetura da solução, em seguida as metas e restrições desta arquitetura são descritas, depois são apresentadas diversas visões sobre elementos da arquitetura e por fim todos os recursos referentes ao tamanho, desempenho e qualidade do software. Durante o documento serão apresentados os diagramas de casos de uso, pacotes, classes e a representação diagramada da modelagem do banco de dados.</p>
 
 # 2. Representação da Arquitetura
 
-O projeto Escola X utilizará a arquitetura MVC, que organiza o sistema em três partes distintas: Modelo, controle e visão.
+<p align="justify">O projeto Escola X utilizará a arquitetura MVC, que organiza o sistema em três partes distintas: Modelo, controle e visão.
 
 A camada de modelo é o lugar onde os dados são estruturados, consultados e validados. Ela se conecta diretamente com a camada de controle pois a camada de controle que, através do input da camada de visão, irá definir quais dados serão consultados para que a camada de modelo faça conexão com a base de dados, e retorne sua resposta baseando-se nos dados analisados ou alterados. Um exemplo de classe da camada de modelo é a verificação de login, pois é uma ação requisitada por um ator que passa pela camada de visão, controle e, por fim, chega na camada de modelo para ser validada ou não.
 
 A camada de visão é a responsável por todas as interações com o usuário e também fará contato com a camada de controle para definir quais informações serão mostradas para o usuário. As principais funções da camada de visão são mostrar a interface gráfica para os usuários e fazer a comunicação com a camada de controle. Um exemplo de classe é notificação de responsáveis via SMS.
 
-A camada de controle é a camada que faz a ligação entre usuário e os dados, tendo vital importância dentro da arquitetura de nosso sistema. Os principais métodos que serão implementados estão na camada de controle. Para que essa camada execute os métodos ela recebe os comandos passados pelo usuário através da camada de visão e manipula os dados recebidos da camada de modelo.
+A camada de controle é a camada que faz a ligação entre usuário e os dados, tendo vital importância dentro da arquitetura de nosso sistema. Os principais métodos que serão implementados estão na camada de controle. Para que essa camada execute os métodos ela recebe os comandos passados pelo usuário através da camada de visão e manipula os dados recebidos da camada de modelo.</p>
 
 ![MVC](http://abap101.com/wp-content/uploads/2011/08/mvc.png)
  
 Fonte: http://abap101.com/wp-content/uploads/2011/08/mvc.png
 
-O MVC em RoR segue o mesmo padrão da arquitetura MVC que outras linguagens utilizam, apesar de possuir outras funcionalidades. A model mantém a relação entre os objetos e o banco de dados e manipula validação associação, transação e muito mais. Esse subsistema é implementado na biblioteca ActiveRecord, que fornece uma interface de vinculação entre as tabelas em um banco de dados relacional e o código de programa em Ruby que manipula registros do Banco de dados. Por padrão o ActiveRecords usa algumas convenções para nomenclatura para descobrir como o mapeamento entre os modelos e tabelas do banco de dados devem ser criados, o Rails pluraliza os nomes das classes para encontrar as tabelas nos respectivos bancos de dados.
+<p align="justify">O MVC em RoR segue o mesmo padrão da arquitetura MVC que outras linguagens utilizam, apesar de possuir outras funcionalidades. A model mantém a relação entre os objetos e o banco de dados e manipula validação associação, transação e muito mais. Esse subsistema é implementado na biblioteca ActiveRecord, que fornece uma interface de vinculação entre as tabelas em um banco de dados relacional e o código de programa em Ruby que manipula registros do Banco de dados. Por padrão o ActiveRecords usa algumas convenções para nomenclatura para descobrir como o mapeamento entre os modelos e tabelas do banco de dados devem ser criados, o Rails pluraliza os nomes das classes para encontrar as tabelas nos respectivos bancos de dados.</p>
 
 ![RAILS MVC](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/railsmvc.png)
  
 fonte: [http://blog.ifuturz.com/ruby-on-rails/ruby-on-rails-mvc-learn-with-fun.html](http://blog.ifuturz.com/ruby-on-rails/ruby-on-rails-mvc-learn-with-fun.html)
 
- ![RAILS ACTIVE RECORD](https://github.com/fga-gpp-mds/2017.1-Escola-X/blob/master/resources/images/clip-image0045.jpg)
+ ![RAILS ACTIVE RECORD](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/clip-image0045.jpg)
   fonte : [http://guides.rubyonrails.org/active\_record\_basics.html](http://guides.rubyonrails.org/active_record_basics.html)
 
-View é a representação dos dados em formato específico, gerada a partir da controller, esse subsistema é implementado pela biblioteca ActionView, que é uma API do Rails.
-A Controller é utilizada para que seja possível realizar a conexão entre a tela onde o usuário consegue interagir com o software e os dados armazenados do programa, de modo que são realizadas ações relacionadas à manipulação desses dados do banco, como: listar, procurar, alterar, inserir ou deletar informações. Para realizar essas funções os controladores do rails recebem as requisições HTTP do browser direcionando para as views específicas, e, assim, executando os métodos solicitados. 
+<p align="justify">View é a representação dos dados em formato específico, gerada a partir da controller, esse subsistema é implementado pela biblioteca ActionView, que é uma API do Rails.
+A Controller é utilizada para que seja possível realizar a conexão entre a tela onde o usuário consegue interagir com o software e os dados armazenados do programa, de modo que são realizadas ações relacionadas à manipulação desses dados do banco, como: listar, procurar, alterar, inserir ou deletar informações. Para realizar essas funções os controladores do rails recebem as requisições HTTP do browser direcionando para as views específicas, e, assim, executando os métodos solicitados. </p>
 
 # 3. Metas e Restrições da Arquitetura
 
-O sistema a ser desenvolvido será suportado por navegadores web como Mozilla Firefox, Microsoft Edge e Google Chrome, sendo otimizado para este último por conta de possuir recursos, em sua maioria, superiores aos outros navegadores disponíveis no mercado, além de abranger a maior parte dos usuários de navegadores mobile e desktop.
+<p align="justify">O sistema a ser desenvolvido será suportado por navegadores web como Mozilla Firefox, Microsoft Edge e Google Chrome, sendo otimizado para este último por conta de possuir recursos, em sua maioria, superiores aos outros navegadores disponíveis no mercado, além de abranger a maior parte dos usuários de navegadores mobile e desktop.
 
 O projeto será implementado usando a linguagem de programação Ruby, versão 2.3.1, no framework de desenvolvimento Rails na versão 5.1.0 e terá comportamento responsivo, ou seja, o mesmo site da aplicação será otimizado para uso tanto em dispositivos móveis, quanto desktops, utilizando o framework de desenvolvimento front-end Bootstrap 3.
 
 Para que o software funcione será necessária conexão com a internet e, para os responsáveis, será necessária a recepção de sinal de telefone para notificações via SMS.
 
-O software por possuir uma base de dados pessoais bastante pertinente dos alunos deverá manter estes dados em segurança dentro da base de dados do sistema, assim como as credenciais de usuários se tornam necessárias para a filtragem de recursos dentro do aplicativo.
+O software por possuir uma base de dados pessoais bastante pertinente dos alunos deverá manter estes dados em segurança dentro da base de dados do sistema, assim como as credenciais de usuários se tornam necessárias para a filtragem de recursos dentro do aplicativo.</p>
 
 # 4. Visão dos Casos de Uso
 
@@ -173,18 +176,21 @@ _Diagrama de Pacotes._
 
 # 6. Visão de Implementação
 
-No pacote View ficarão todos os arquivos referentes a parte visual do software, que são os arquivos HTML e CSS. Em RoR a camada View é implementada na biblioteca ActionView que define modelos de apresentação para dados.
+<p align="justify">No pacote View ficarão todos os arquivos referentes a parte visual do software, que são os arquivos HTML e CSS. Em RoR a camada View é implementada na biblioteca ActionView que define modelos de apresentação para dados.
 
 O pacote Model mantém o relacionamento entre os objetos e o banco de dados, fazendo as validações necessárias ao sistema. Em RoR a camada Model é implementada pela biblioteca ActionRecord que oferece uma interface de relacionamento entre as tabelas do banco de dados e o código do programa.
 
-O pacote Controller é responsável por fazer a integração entre o pacote View e Model. Em RoR a camada Controller é representada pelo pacote ActionController que faz o controle de dados entre a ActionRecord e ActionView.
+O pacote Controller é responsável por fazer a integração entre o pacote View e Model. Em RoR a camada Controller é representada pelo pacote ActionController que faz o controle de dados entre a ActionRecord e ActionView.</p>
 
 # 7. Visão de Dados
-
-![DER](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER_EscolaX.png)    
+## 7.1 MER
+![MER](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER_EscolaX.png)    
 [Clique aqui para visualizar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER_EscolaX.png)
+## 7.2 DER
+![DER](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/MER_EscolaX.png)    
+[Clique aqui para visualizar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/MER_EscolaX.png)
 
 # 8. Tamanho e Desempenho
 
-A escola CEM 01 do gama possui quase dois mil alunos, logo a quantidade de dados que devemos processar é extensa, pois, todos os dias, dois novos dados são inseridos em um curto período de tempo e os responsáveis são informados cada vez que esse evento ocorre, e assim a saída de dados também será extensa. Seu desempenho será determinado principalmente pelo aparelho que o sistema será usado e pelo navegador.
+<p align="justify">A escola CEM 01 do gama possui quase dois mil alunos, logo a quantidade de dados que devemos processar é extensa, pois, todos os dias, dois novos dados são inseridos em um curto período de tempo e os responsáveis são informados cada vez que esse evento ocorre, e assim a saída de dados também será extensa. Seu desempenho será determinado principalmente pelo aparelho que o sistema será usado e pelo navegador.</p>
 

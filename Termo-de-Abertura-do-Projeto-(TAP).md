@@ -11,6 +11,7 @@
 05/04/2017 | 2.1      | Referências e Justificar      | Naiara Andrade
 
 ## Sumário
+ 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#1-introdu%C3%A7%C3%A3o)
 2. [Descrição do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#2-descri%C3%A7%C3%A3o-do-projeto)
 3. [Justificativa](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#3-justificativa)
@@ -19,15 +20,15 @@
 6. [Restrições](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#6-restrições)
 7. [Riscos Iniciais](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#7-riscos-iniciais)
 8. [Cronograma e Marcos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#8-cronograma-e-marcos)
-9. [Custo Estimado do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#9-custo-estimado-do-projeto)
-    * [9.1 Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#91-recursos-humanos)
-    * [9.2 Equipamentos e Serviços](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#92-equipamentos-e-serviços)
-    * [9.3 Custo Total](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#93-custo-total)
-10. [Stakeholders (Partes interessadas)](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#10-stakeholders-partes-interessadas)
-    * [10.1 Cliente](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#101-cliente)
-    * [10.2 Equipe de Gerência](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#102-equipe-de-gerencia)
-    * [10.3 Equipe de Desenvolvimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#103-equipe-de-desenvolvimento)
-    * [10.4 Coaches](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#104-coaches)
+9. [Custo Estimado do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#9-custo-estimado-do-projeto)    
+  9.1. [Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#91-recursos-humanos)    
+  9.2. [Equipamentos e Serviços](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#92-equipamentos-e-serviços)    
+  9.3. [Custo Total](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#93-custo-total)    
+10. [Stakeholders (Partes interessadas)](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#10-stakeholders-partes-interessadas)    
+  10.1. [Cliente](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#101-cliente)    
+  10.2. [Equipe de Gerência](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#102-equipe-de-gerencia)    
+  10.3. [Equipe de Desenvolvimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#103-equipe-de-desenvolvimento)    
+  10.4. [Coaches](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#104-coaches)    
 11. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Termo-de-Abertura-do-Projeto-(TAP)#11-refer%C3%AAncia-bibliogr%C3%A1fica)
 
 # 1. Introdução
@@ -47,7 +48,7 @@
 
 # 4. Objetivo do Projeto (SMART)
 
-<p align = "justify"> O objetivo do projeto é criar um sistema de gerenciamento dos alunos nas escolas, até a entrega final (28/06). Como critérios de sucesso deve estar testado 90% do sistema e funcionando integrado ao leitor da carteirinha do aluno por meio de código de barra. </p>
+<p align = "justify"> O objetivo do projeto é criar um sistema de gerenciamento de frequência dos alunos da escola Centro de Ensino Médio 01 do Gama (CG) até a entrega final que será dia 28/06/2017. Como critérios de sucesso deve estar testado 90% do sistema e funcionando integrado ao leitor de código de barras. O código de barras estará na carteirinha como identificação do aluno. </p>
 
 # 5. Produto do Projeto
 A. **Escopo**
@@ -123,11 +124,11 @@ Custo Estimado|                           |                      |             |
 
 <p align = "justify"> Fora estimado que cada membro irá utilizar um Notebook com todas as ferramentas necessárias para o desenvolvimento do projeto, que custa R$ 2.000,00. Fora estimado também que haveria um plano de Banda Larga de 10Mb por integrante durante 16 semanas (4 meses).</p>
 
-<p align = "justify"> Há também o custo mensal de energia elétrica gasta. Para o seu cálculo foi considerado que o preço do kWh seria de aproximadamente R$ 0,589. Como cada Notebook tem potência em torno de 80W e cada integrante irá trabalhar por 10 horas semanais, o gasto individual com energia elétrica mensal fica da seguinte forma:</p>
+<p align = "justify"> Há também o custo mensal de energia elétrica gasta. Para o seu cálculo foi considerado que o preço do kWh seria de aproximadamente R$ 0,589. Como cada Notebook tem potência em torno de 80W e cada integrante irá trabalhar por 13 horas semanais, o gasto individual com energia elétrica mensal fica da seguinte forma:</p>
 
-(1 Notebook * 80W *  10 horas/semana * 4 semanas) / 1000 = 3,2 kWh/mês
+(1 Notebook * 80W *  13 horas/semana * 4 semanas) / 1000 = 4,16 kWh/mês
  
-3,2 kWh/mês * 0,589 = R$ 1,8848
+4,16 kWh/mês * 0,589 = R$ 2,45024
 
 Os custos totais podem ser observados na tabela abaixo:
 
@@ -135,8 +136,8 @@ Os custos totais podem ser observados na tabela abaixo:
 --------------|---------------------|----------------|-----------------|
 Notebook Acer Aspire E5 | R$ 2.000,00  |          12 |    R$ 24.000,00 |      
 Banda Larga 20 MB       | R$ 99,90     | 12 por 4 meses | R$ 4.795,20  |      
-Energia Elétrica        | R$ 1,8848    | 12 por 4 meses | R$ 90,47     | 
-Custo Estimado          |              |                | R$ 28.885,67 |
+Energia Elétrica        | R$ 2,45024   | 12 por 4 meses | R$ 117,60    | 
+Custo Estimado          |              |                | R$ 28.912,67 |
 
 ## 9.3. Custo Total
 
@@ -144,7 +145,7 @@ Custo Estimado          |              |                | R$ 28.885,67 |
 
  **Custo de Recursos Humanos**| **Custo de Equipamentos e Serviços** | **Custo Total Estimado** |  
 ------------------------------|--------------------------------------|--------------------------|
-R$ 40.392,00                  |              R$ 28.885,67            |       R$ 71.725,67       |
+R$ 42.840,00                  |              R$ 28.912,67            |       R$ 71.752,67       |
 
 # 10. Stakeholders (Partes interessadas)
 

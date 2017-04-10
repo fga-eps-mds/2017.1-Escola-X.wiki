@@ -12,8 +12,9 @@
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#1-introdu%C3%A7%C3%A3o)
 2. [Ciclo de Vida do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#2-ciclo-de-vida-do-projeto)
 3. [Baselines](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#3-baselines)
-4. [Planos de Gerenciamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#4-planos-de-gerenciamento)
-5. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#5-refer%C3%AAncia-bibliogr%C3%A1fica)
+4. [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#4-monitoramento-e-controle)
+5. [Planos de Gerenciamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#5-planos-de-gerenciamento)
+6. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#6-refer%C3%AAncia-bibliogr%C3%A1fica)
    
 # 1. Introdução
 
@@ -54,15 +55,21 @@
 
 <p align="justify"> Um dos principais motivos para a criação de baselines é a rastreabilidade, que estabelece o relacionamento entre o planejado e o real dos artefatos do projeto. Sua finalidade é garantir que o design atenda aos requisitos, o código implemente o design e os executáveis sejam criados com o código correto. A elaboração de relatórios baseia-se na comparação do conteúdo das baselines. A comparação de baselines ajuda na depuração e criação de notas de release.<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#5-refer%C3%AAncia-bibliogr%C3%A1fica">¹</a> </p>
 
-
 **Baseline** | **Descrição** 
 ---------|------------|
 Baseline de Escopo| Compreende o escopo do projeto e do produto definido com o cliente. 
 Baseline de Cronograma | Compreende o cronograma definido baseado na data de entrega, e nos marcos de entrega. 
 Baseline de Custo | Define a somatória de todo o custo necessário para a execução do projeto. 
 
+<p align="justify"> As baselines do projeto estão descritas nos seus respectivos Planos de Gerenciamento.</p>
 
-# 4. Planos de Gerenciamento
+# 4. Monitoramento e Controle
+
+<p align="justify"> O monitoramento será realizado pela equipe de GPP até a finalização do projeto. Todos os planos serão válidos até o fim e mutáveis, caso haja necessidade de mudanças. Na primeira fase, por a metodologia exigir, é bem destacado a função de gerente (GPP) que monitora o acompanhamento do time de desenvolvimento (MDS). Seguindo o PMBOK e o RUP, são confeccionado os planos que auxiliem na gerência e alguns artefatos que dão base para o desenvolvimento do software, respectivamente. </p>
+
+<p align="justify"> Na segunda fase todos os membros (GPP/MDS) são desenvolvedores independente dos papéis do SCRUM. Entretanto, a equipe de gerência (GPP) continua com o monitoramento e controle dos riscos, custos, cronograma, entre outros. </p>
+
+# 5. Planos de Gerenciamento
 
 <p align="justify">Para o gerenciamento do projeto foram realizados os seguintes planos: </p>
 
@@ -79,7 +86,7 @@ Baseline de Custo | Define a somatória de todo o custo necessário para a execu
 * Plano de Gerenciamento de Aquisições
 * Plano de Gerenciamento das Partes Interessadas
 
-# 5. Referência Bibliográfica
+# 6. Referência Bibliográfica
 
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 * **¹** Disponível em <[http://www.funpar.ufpr.br:8080/rup/process/workflow/conf_mgt/co_basel.htm](http://www.funpar.ufpr.br:8080/rup/process/workflow/conf_mgt/co_basel.htm)>. Acesso em 04/04/2017

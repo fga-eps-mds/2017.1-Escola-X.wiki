@@ -6,34 +6,40 @@
 29/03/2017 | 1.1      | Code Climate | Lucas Mattioli
 
 
-# Sumário
+## Sumário
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#1-introdu%C3%A7%C3%A3o)
 2. [Virtualização de Ambiente](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#2-virtualiza%C3%A7%C3%A3o-de-ambiente)
-3. [Versionamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#3-versionamento)
-    * [3.1 Política de Branches e Integração Contínua](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#31-pol%C3%ADtica-de-branches-e-integra%C3%A7%C3%A3o-cont%C3%ADnua)
-    * [3.2. Commits](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#32-commits)
+3. [Versionamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#3-versionamento)    
+    3.1. [Política de Branches e Integração Contínua](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#31-pol%C3%ADtica-de-branches-e-integra%C3%A7%C3%A3o-cont%C3%ADnua)    
+    3.2. [Commits](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#32-commits)    
 2. [Análise Estática de Código](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o#4-an%C3%A1lise-est%C3%A1tica-de-c%C3%B3digo)
    
 # 1. Introdução
-Este plano tem como objetivo especificar como o gerenciamento de configuração e mudança de _software_ no projeto **Escola X** acontecerá. Basicamente, serão especificados os métodos de virtualização/padronização de ambiente, a metodologia de versionamento e o método de integração contínua.
+
+<p align = "justify"> Este plano tem como objetivo especificar como o gerenciamento de configuração e mudança de <i>software</i> no projeto <b>Escola X</b> acontecerá. Basicamente, serão especificados os métodos de virtualização/padronização de ambiente, a metodologia de versionamento e o método de integração contínua.
 
 # 2. Virtualização de Ambiente
-Com o objetivo de padronizar o ambiente de todos os desenvolvedores do projeto, a prática de virtualização de ambiente será utilizada. Para tal feito, as duas ferramentas utilizadas serão: **Vagrant 1.9.3** e  **VirtualBox 5.1.18**, este que servirá como _container_ virtual para o **Vagrant**.
 
-A configuração da virtualização é feita pelo arquivo **Vagrantfile** na raiz do projeto. Quando o repositório do projeto for clonado, o simples comando `vagrant up` criará uma _box_ (ambiente virtual) contendo a distro **Ubuntu 14.04**; dentro dessa _box_ serão instaladas, com o auxílio de _scripts_, as tecnologias necessárias para desenvolvimento: **Ruby 2.3.1** e **Rails 5.0.1**.
+<p align = "justify"> Com o objetivo de padronizar o ambiente de todos os desenvolvedores do projeto, a prática de virtualização de ambiente será utilizada. Para tal feito, as duas ferramentas utilizadas serão: <b>Vagrant 1.9.3</b> e  <b>VirtualBox 5.1.18</b>, este que servirá como <i>container</i> virtual para o <b>Vagrant</b>.
+
+<p align = "justify"> A configuração da virtualização é feita pelo arquivo <b>Vagrantfile</b> na raiz do projeto. Quando o repositório do projeto for clonado, o simples comando `vagrant up` criará uma <i>box</i> (ambiente virtual) contendo a distro <b>Ubuntu 14.04</b>; dentro dessa <i>box</i> serão instaladas, com o auxílio de <i>scripts</i>, as tecnologias necessárias para desenvolvimento: <b>Ruby 2.3.1</b> e <b>Rails 5.0.1</b>.
 
 # 3. Versionamento
-A ferramenta **Git** será utilizada para versionamento do código, aliada ao **GitHub**, que servirá como repositório remoto. 
+
+<p align = "justify"> A ferramenta <b>Git</b> será utilizada para versionamento do código, aliada ao <b>GitHub</b>, que servirá como repositório remoto. 
 
 ## 3.1. Política de Branches e Integração Contínua
-A política de _branches_ utilizada será a _**master-slave**_, contando com o auxílio da ferramenta de integração contínua **Travis CI**. Na estratégia _**master-slave**_, uma _branch_ é escolhida como mestre (**development** no nosso caso) e as outras são ditas escravas dessa _branch_.
 
-Quando alguma modificação de código precisar ser feita, o desenvolvedor criará uma _branch_ **X** (escrava) a partir da _branch_ mestre; após a modificação ser feita, o desenvolvedor realiza um _commit_ na _branch_ **X** e a ferramenta **Travis CI** executará todos os testes da aplicação considerando essa nova modificação feita. Se todos os testes passarem, a _branch_ **X** é automaticamente fundida pelo **Travis CI** com a _branch_ mestre. Caso existam conflitos na fusão de _branches_, o desenvolvedor deve resolver o conflito para que, então, a fusão possa ser feita.
+<p align = "justify"> A política de <i>branches</i> utilizada será a <i><b>master-slave</b></i>, contando com o auxílio da ferramenta de integração contínua <b>Travis CI</b>. Na estratégia <i><b>master-slave</b></i>, uma <i>branch</i> é escolhida como mestre (<b>development</b> no nosso caso) e as outras são ditas escravas dessa <i>branch</i>.
 
-De tempos em tempos, a _branch_ **development** será fundida pelos responsáveis pelo repositório com a _branch_ **master**, após revisões das alterações feitas. No caso, os únicos que têm acesso à _branch_ **master** são os ditos responsáveis. Em caso de complicações na aplicação, a _branch_ **master** será utilizada como a válvula de escape, já que, teoricamente, ela só receberá modificações fortemente revisadas.
+<p align = "justify"> Quando alguma modificação de código precisar ser feita, o desenvolvedor criará uma <i>branch</i> <b>X</b> (escrava) a partir da <i>branch</i> mestre; após a modificação ser feita, o desenvolvedor realiza um <i>commit</i> na <i>branch</i> <b>X</b> e a ferramenta <b>Travis CI</b> executará todos os testes da aplicação considerando essa nova modificação feita. Se todos os testes passarem, a <i>branch</i> <b>X</b> é automaticamente fundida pelo <b>Travis CI</b> com a <i>branch</i> mestre. Caso existam conflitos na fusão de <i>branches</i>, o desenvolvedor deve resolver o conflito para que, então, a fusão possa ser feita.
+
+<p align = "justify"> De tempos em tempos, a <i>branch</i> <b>development</b> será fundida pelos responsáveis pelo repositório com a <i>branch</i> <b>master</b>, após revisões das alterações feitas. No caso, os únicos que têm acesso à <i>branch</i> <b>master</b> são os ditos responsáveis. Em caso de complicações na aplicação, a <i>branch</i> <b>master</b> será utilizada como a válvula de escape, já que, teoricamente, ela só receberá modificações fortemente revisadas.
 
 ## 3.2. Commits
-Os _commits_ devem ser feitos utilizando a língua inglesa, com o objetivo principal de internacionalização do código. Devem, também, conter mensagens sucintas e claras do que a modificação feita faz. As modificações feitas devem seguir a folha de estilo adotada pelo projeto
+
+<p align = "justify"> Os <i>commits</i> devem ser feitos utilizando a língua inglesa, com o objetivo principal de internacionalização do código. Devem, também, conter mensagens sucintas e claras do que a modificação feita faz. As modificações feitas devem seguir a folha de estilo adotada pelo projeto.
 
 # 4. Análise Estática de Código
-A ferramenta **Code Climate** será utilizada para realizar a análise estática de código. O **Code Climate** mantém uma nota, que varia de 0.0 até 4.0, que representa a qualidade do código do projeto. Essa nota é baseada em atributos do código, como: complexidade, duplicação, segurança e estilo. Além disso, uma lista de pendências a serem melhoradas é mantida pela ferramenta, a qual é atualizada a cada _commit_ feito. Com base nessa nota e na lista de pendências, a equipe tomará medidas para resolver tais situações. Para verificar a nota do código do projeto, basta checar a _badge_ na descrição do repositório.
+
+<p align = "justify"> A ferramenta <b>Code Climate</b> será utilizada para realizar a análise estática de código. O <b>Code Climate</b> mantém uma nota, que varia de 0.0 até 4.0, que representa a qualidade do código do projeto. Essa nota é baseada em atributos do código, como: complexidade, duplicação, segurança e estilo. Além disso, uma lista de pendências a serem melhoradas é mantida pela ferramenta, a qual é atualizada a cada <i>commit</i> feito. Com base nessa nota e na lista de pendências, a equipe tomará medidas para resolver tais situações. Para verificar a nota do código do projeto, basta checar a <i>badge</i> na descrição do repositório.

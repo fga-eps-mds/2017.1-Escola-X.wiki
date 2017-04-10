@@ -83,6 +83,26 @@
 
 <p align="justify"> Com a identificação dos riscos é realizado o planejamento das respostas aos riscos, com a finalidade de desenvolver opções e ações para aumentar assim as oportunidades e reduzir as ameaças aos objetivos do projeto. Será utilizado as ferramentas de estratégias para riscos negativos ou ameaças e para riscos positivos ou oportunidades e suas respectivas ações. </p>
 
+<p align="justify"> O PMBOK apresenta as seguintes estratégias para os riscos ou ameaças e para os riscos positivos ou oportunidades: </p>
+
+## 6.1 Riscos Negativos
+
+| Ação | Descrição | 
+| :---: | :---: |
+| **Prevenir** | A prevenção de riscos é uma estratégia de resposta ao risco em que a equipe do projeto age para eliminar a ameaça ou proteger o projeto contra o seu impacto. Ela envolve a alteração do plano de gerenciamento do projeto para eliminar totalmente a ameaça. |  
+| **Transferir** | A transferência de riscos é uma estratégia de resposta ao risco em que a equipe do projeto transfere o impacto de uma ameaça para terceiros, juntamente com a responsabilidade pela sua resposta. Transferir o risco simplesmente passa a responsabilidade de gerenciamento para outra parte, mas não o elimina. |  
+| **Mitigar** | Mitigação de riscos é uma estratégia de resposta ao risco em que a equipe do projeto age para reduzir a probabilidade de ocorrência, ou impacto do risco. Ela implica na redução da probabilidade e/ou do impacto de um evento de risco adverso para dentro de limites aceitáveis. | 
+| **Aceitar** |A aceitação de risco é uma estratégia de resposta pela qual a equipe do projeto decide reconhecer a existência do risco e não agir, a menos que o risco ocorra. Essa estratégia indica que a equipe do projeto decidiu não alterar o plano de gerenciamento do projeto para lidar com um risco, ou não conseguiu identificar outra estratégia de resposta adequada.|
+
+## 6.2 Riscos Positivos
+
+| Ação | Descrição | 
+| :---: | :---: |
+| **Explorar** | A estratégia explorar pode ser selecionada para riscos com impactos positivos quando a organização deseja garantir que a oportunidade seja concretizada. Essa estratégia procura eliminar a incerteza associada com um determinado risco positivo, garantindo que a oportunidade realmente aconteça. |  
+| **Melhorar** | A estratégia melhorar é usada para aumentar a probabilidade e/ou os impactos positivos de uma oportunidade. Identificar e maximizar os principais impulsionadores desses riscos de impacto positivo pode aumentar a probabilidade de ocorrência. |  
+| **Compartilhar** | Compartilhar um risco positivo envolve a alocação integral ou parcial da responsabilidade da oportunidade a um terceiro que tenha mais capacidade de explorar a oportunidade para benefício do projeto. | 
+| **Aceitar** | Aceitar uma oportunidade é estar disposto a aproveitá-la caso ela ocorra, mas não persegui-la ativamente. |
+
 # 7. Controlar os Riscos
 
 <p align="justify"> Além das respostas dos riscos, é necessário que tenha um controle durante o projeto. Para este trabalho as ferramentas utilizadas serão principalmente as reuniões periódicas, que envolve toda a equipe de gerência para verificação e atualização dos riscos durante o projeto. </p>

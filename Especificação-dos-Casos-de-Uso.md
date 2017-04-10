@@ -8,6 +8,7 @@
 | 28/03/2017 | 0.4 | Preenchimento seção 2 de ambos casos de uso | Filipe Barcelos |
 | 30/03/2017 | 1.0 | Liberação baseline na wiki | André de Sousa |
 | 01/04/2017 | 1.1 | Revisão | Naiara Andrade |
+| 06/04/2017 | 1.2 | Parágrafos justificados | Emanoel Belchior |
 
 
 
@@ -20,7 +21,8 @@
 ***
 
 # 1. Introdução
-Este artefato possui como finalidade a documentação das especificações de caso de uso, ou *use cases* relacionados ao projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software no primeiro semestre do ano de 2017, que possui principal cliente a coordenação da escola CEM 01 do Gama.
+
+<p align="justify">Este artefato possui como finalidade a documentação das especificações de caso de uso, ou *use cases* relacionados ao projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software no primeiro semestre do ano de 2017, que possui principal cliente a coordenação da escola CEM 01 do Gama.</p>
 
 # 2. [UC01 - Manter Aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno)
 

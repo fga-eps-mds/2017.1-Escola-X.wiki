@@ -9,22 +9,24 @@
 
 ## Sumário
 
-1. [Processo de gerenciamento dos riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#1-processo-de-gerenciamento-dos-riscos)
-   * [1.1. Papéis e responsabilidades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#11-pap%C3%A9is-e-responsabilidades)
-2. [Identificação dos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#2-identifica%C3%A7%C3%A3o-dos-riscos)
-   * [2.1. Análise SWOT](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#21-an%C3%A1lise-swot)
-   * [2.2. Análise de listas de verificação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#22-an%C3%A1lise-de-listas-de-verifica%C3%A7%C3%A3o)
-3. [Análise Qualitativa](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#3-an%C3%A1lise-qualitativa)
-   * [3.1. Estrutura Analítica dos Riscos - EAR](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#31-estrutura-anal%C3%ADtica-dos-riscos---ear)
-     * [3.1.1. Descrição da EAR](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#311-descri%C3%A7%C3%A3o-da-ear)
-4. [Registro dos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#4-registro-dos-riscos)
-   * [4.1. Riscos Negativo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#41-riscos-negativos)
-   * [4.2. Riscos Positivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#42-riscos-positivos)
-5. [Análise Quantitativa]()
-   * [5.1. Matriz de probabilidade]()
-   * [5.2. Matriz de impacto]()
-   * [5.3. Matriz de prioridade]()
-6. [Monitoramento e controle dos riscos]()
+1. [Processo de gerenciamento dos riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#1-processo-de-gerenciamento-dos-riscos)    
+   1.1. [Papéis e responsabilidades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#11-pap%C3%A9is-e-responsabilidades)    
+2. [Identificação dos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#2-identifica%C3%A7%C3%A3o-dos-riscos)    
+   2.1. [Análise SWOT](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#21-an%C3%A1lise-swot)    
+   2.2. [Análise de listas de verificação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#22-an%C3%A1lise-de-listas-de-verifica%C3%A7%C3%A3o)    
+3. [Análise Qualitativa](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#3-an%C3%A1lise-qualitativa)    
+   3.1. [Estrutura Analítica dos Riscos - EAR](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#31-estrutura-anal%C3%ADtica-dos-riscos---ear)    
+  &nbsp;&nbsp;&nbsp;&nbsp;3.1.1. [Descrição da EAR](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#311-descri%C3%A7%C3%A3o-da-ear)    
+4. [Registro dos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#4-registro-dos-riscos)     
+   4.1. [Riscos Negativo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#41-riscos-negativos)     
+   4.2. [Riscos Positivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#42-riscos-positivos)    
+5. [Análise Quantitativa](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#5-an%C3%A1lise-quatitativa)    
+   5.1. [Matriz de probabilidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#51-matriz-de-probabilidade)    
+   5.2. [Matriz de impacto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#52-matriz-de-impacto)    
+   5.3. [Matriz de prioridade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#53-matriz-de-prioridade)    
+6. [Respostas aos Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#6-respostas-aos-riscos)    
+   6.1. [Matriz Negativos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#61-riscos-negativos)    
+   6.2. [Riscos Positivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#62-riscos-positivos)    
 7. [Gerência de mudanças]()
 
 ---------------
@@ -38,7 +40,7 @@
 
 ## 1.1 Papéis e responsabilidades
 
-<p align="justify"> Todos os integrantes do grupo estão responsáveis por acompanhar os riscos do projeto, entretanto, por cada um ter uma afinidade maior com determinadas áreas, o grupo foi subdividido de maneira a contemplar o máximo de riscos possíveis para que sejam controlados eficientemente. A descrição dos responsáveis está baseada na EAR ([3.3.1]()) de maneira a facilitar o entendimento de todo a equipe. </p>
+<p align="justify"> Todos os integrantes do grupo estão responsáveis por acompanhar os riscos do projeto, entretanto, por cada um ter uma afinidade maior com determinadas áreas, o grupo foi subdividido de maneira a contemplar o máximo de riscos possíveis para que sejam controlados eficientemente. A descrição dos responsáveis está baseada na EAR ([3.3.1](<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#31-estrutura-anal%C3%ADtica-dos-riscos---ear">EAR</a>)) de maneira a facilitar o entendimento de todo a equipe. </p>
 
 | **Responsável** | **Descrição** | 
 | :---: | --- | 
@@ -48,6 +50,7 @@
 | Naiara |  Responsável por acompanhar os riscos de requisitos, recursos, comunicação, planejamento, controle | 
 | Victor |  Responsável por acompanhar os riscos de tecnologia, complexidade, qualidade, dependências, controle | 
 
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
 
 # 2. Identificação dos Riscos
 
@@ -83,11 +86,13 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 * Escopo mal definido
 * Levantamento falho de requisitos
 
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
+
 # 3. Análise Qualitativa
 
 ## 3.1. Estrutura Analítica dos Riscos - EAR
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ear1.png"  width="540">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ear.png"  width="540">
 
 ### 3.1.1. Descrição da EAR
 
@@ -126,6 +131,8 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | **Planejamento** | Inclui os riscos que envolvem o planejamento, como por exemplo o mal ou bom planejamento dos recursos e dos riscos, caso tenham sido bem feitos.  | 
 | **Controle** | Inclui os riscos que envolvem o controle e monitoramento da equipe durante o projeto e seus respectivos planos de resposta. | 
 | **Comunicação** | Inclui os riscos decorrentes da falha ou sucesso da comunicação.  | 
+
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
 
 # 4. Registro dos riscos
 
@@ -179,6 +186,9 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | | Organização da gerência | R39 | Planejamentos serem seguidos | Não atraso do cronograma | 
 | | Monitoramento e controle do projeto serem seguidos | R40 | Resposta a mudanças | Replanejamento dos planos | 
 
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
+
+
 # 5. Análise Quatitativa
 
 ## 5.1 Matriz de probabilidade
@@ -211,42 +221,65 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prioridadecaptura.PNG" width="300">
 
-# 6. Monitoramento e controle dos riscos
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
 
-| ID | Descrição | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
-| :---: | --- | --- | --- | --- | --- | --- |
-| R01 | Inexperiencia etc e tal | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
-| R02 | Comunicação | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
+# 6. Respostas aos Riscos
 
-| ID | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
+## 6.1 Riscos Negativos
+
+| ID | Descrição | Probabilidade | Impacto | Prioridade | Ação | 
 | :---: | --- | --- | --- | --- | --- |
-| R01 | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
-| R02 | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
+| R01 | Inexperiência da equipe com a tecnologia | Muito Alta (5) | Muito Alto (5) | Alta (25) | Mitigar |
+| R02 | Aumento do escopo | Baixa (2) | Alto (4) | Média (8) | Prevenir |
+| R03 | Mudança de escopo | Moderada (3) | Alto (4) | Média (12) | Mitigar |
+| R04 | Requisitos não compreendidos corretamente | Baixa (2) | Alto (4) | Média (8) | Prevenir |
+| R05 | Interface do sistema não amigável | Moderada (3) | Moderado (3) | Média (9) | Mitigar |
+| R06 | Dificuldade na integração do sistema e do código leitor | Alta (4) | Muito Alto (5) | Alta (20) | Prevenir |
+| R07 | Ambiente de desenvolvimento instável | Moderada (3) | Muito Alto (5) | Alta (15) | Prevenir |
+| R08 | Inexperiência da equipe com design e usabilidade | Alta (4) | Baixo (2) | Média (8) | Mitigar |
+| R09 | Não conseguir completar a cobertura de 90% de testes | Moderada (3) | Alto (4) | Média (12) | Mitigar |
+| R10 | Alteração no calendário acadêmico | Muito Baixa (1) | Alto (4) | Baixa (4) | Aceitar |
+| R11 | Greve na universidade | Baixa (2) | Muito Alto (5) | Média (10) | Aceitar |
+| R12 | Diretor(cliente) aderir greve | Baixa (2) | Muito Alto (5) | Média (10) | Aceitar |
+| R13 | Sistema não atender as expectativas do cliente | Muito Baixa (1) | Alto (5) | Baixa (4) | Mitigar |
+| R14 | A equipe tem muitos membros | Muito Alta (5) | Alto (4) | Alta (20) | Aceitar |
+| R15 | Membro não possuir notebook | Alta (4) | Muito Alto (5) | Alta (20) | Mitigar |
+| R16 | Desmotivação de membros | Alta (4) | Alto (4) | Alta (16) | Mitigar |
+| R17 | Falta de integração na equipe | Moderada (3) | Alto (4) | Média (12) | Mitigar |
+| R18 | Desistência de membro | Moderada (3) | Alto (4) | Média (12) | Mitigar |
+| R19 | Baixa produtividade da equipe | Moderada (3) | Muito Alto (5) | Alta (15) | Prevenir |
+| R20 | Falha na comunicação da equipe | Muito Alta (5) | Alto (4) | Alta (20) | Prevenir |
+| R21 | Falha no planejamento | Moderada (3) | Alto (4) | Média (12) | Prevenir |
+| R22 | Membro ocioso | Alta (4) | Moderado (3) | Média (12) | Mitigar |
+| R23 | Controle e monitoramento não realizados corretamente | Moderada (3) | Alto (4) | Média (12) | Prevenir |
+| R24 | Não tomada de ação frente ao risco/mudança | Baixa (2) | Moderado (3) | Média (6) | Prevenir |
+| R25 | Atraso na entrega das funcionalidades | Moderada (3) | Moderado (3) | Média (9) | Mitigar |
+| R26 | Inexperiência da equipe com a tecnologia | Alta (4) | Moderado (3) | Média (12) | Mitigar |
 
+## 6.2 Riscos Positivos
+
+| ID | Descrição | Probabilidade | Impacto | Prioridade | Ação | 
+| :---: | --- | --- | --- | --- | --- |
+| R27 | Monitores com conhecimento da tecnologia | Alta (4) | Alto (4) | Alta (16) | Explorar |
+| R28 | Membro do grupo ser designer | Alta (4) | Alto (4) | Alta (16) | Explorar |
+| R29 | Aderência do cliente ao sistema | Moderada (3) | Muito Alto (5) | Alta (15) | Aceitar |
+| R30 | Sistema ser usado por outras escolas | Baixa (2) | Muito Alto (5) | Média (10) | Aceitar |
+| R31 | Ganhar incentivo financeiro | Muito Baixa (1) | Muito Alto (5) | Baixa (5) | Aceitar |
+| R32 | Boa comunicação com cliente | Muito Alta (5) | Alto (4) | Alta (20) | Explorar |
+| R33 | Alta produtividade da equipe | Alta (4) | Alto (4) | Alta (16) | Explorar |
+| R34 | Integração da equipe | Moderada (3) | Alto (4) | Média (12) | Melhorar |
+| R35 | Boa relação da equipe de gerência | Alta (4) | Alto (4) | Alta (16) | Explorar |
+| R36 | Preocupação com gestão de pessoas | Alta (4) | Moderado (3) | Média (12) | Melhorar |
+| R37 | Motivar grupo por meio de concorrência | Moderada (3) | Alto (4) | Média (12) | Melhorar |
+| R38 | Entrega antecipada de funcionalidades | Baixa (2) | Moderado (3) | Média (6) | Melhorar |
+| R39 | Planejamentos serem seguidos | Moderada (3) | Muito Alto (5) | Alta (15) | Explorar |
+| R40 | Resposta a mudanças | Alta (4) | Alto (4) | Alta (16) | Explorar |
+
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
 
 # 7. Gerência de mudanças
 
 
-
------------------
-
-## 3.3. Avaliação de qualidade dos dados sobre riscos
-
-
-
-
-# 5. Respostas aos Riscos
-
-# 6. Controlar os Riscos
-
-
-# 9. monitoramento e controle
-
-
-| Categoria | ID | Descrição | Probabilidade | Impacto | Prioridade | Estratégia | Ação | 
-| :---: | :---: | --- | --- | --- | --- | --- | --- |
-| Técnica | R01 | Inexperiencia etc e tal | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
-|  | R02 | Comunicação | 50 | Alta | Baixo | Alta | Fazer isosahudahushaus |
 
 
 
