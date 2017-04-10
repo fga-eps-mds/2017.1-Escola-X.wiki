@@ -4,7 +4,7 @@
 | :---: | :---: | --- | :---: |
 | 05/04/2017 | 1.0 | Criação do documento e adição das referências| Matheus Figueiredo |
 | 06/04/2017 | 1.1 | Adição do Sumário e estruturação do *template*| Matheus Figueiredo |
-
+| 06/04/2017 | 1.2 | Adição do Análise de Indicadores| Matheus Figueiredo |
 
 # Sumário
 
@@ -67,11 +67,11 @@
 
 ### Análise de Indicadores
 
-Como descrito na secção [*Análise Tempo X Orçamento*](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#6-an%C3%A1lise-tempo-x-or%C3%A7amento), podemos analisar o projeto nessa iteração perante os indicadores obtidos no subtópico acima.
+Como descrito na secção [<i>Análise Tempo X Orçamento</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Custos#6-an%C3%A1lise-tempo-x-or%C3%A7amento), podemos analisar o projeto nessa iteração perante os indicadores obtidos no subtópico acima.
 
-O *IDC* ficou em **1,58**, o que significa que o projeto, nessa iteração, teve o custo mais baixo que o planejado. Já o *IDP* ficou em **1**, o que significa que o projeto está no prazo correto.
+<p align = "justify"> O <i>IDC</i> ficou em <b>1,58</b>, o que significa que o projeto, nessa iteração, teve o custo mais baixo que o planejado. Já o <i>IDP</i> ficou em <b>1</b>, o que significa que o projeto está no prazo correto. </p>
 
-Fazendo a relação dos índices na tabela, podemos ver que, até a iteração descrita, o projeto estava sendo classificado como *bom*; situação que pode ser vista na prática já que não houveram problemas de custo/tempo e tudo o que fora planejado foi entregue.
+<p align = "justify"> Fazendo a relação dos índices na tabela, podemos ver que, até a iteração descrita, o projeto estava sendo classificado como *bom*; situação que pode ser vista na prática já que não houveram problemas de custo/tempo e tudo o que fora planejado foi entregue. </p>
 
 ![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao1Real.png)
 
@@ -99,11 +99,11 @@ Fazendo a relação dos índices na tabela, podemos ver que, até a iteração d
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-| 498,85 | -266,55 | 1,25 | 0.904011708 |
+| 498,85 | -266,55 | 1,25 | 0,904011708 |
 
 ### Análise de Indicadores
 
-
+<p align = "justify"> O <i>IDC</i> ficou em <b>1,25</b>, o que significa que o projeto, novamente, teve o custo mais baixo que o planejado. Já o <i>IDP</i> ficou em torno de <b>0,90</b>, o que significa que o projeto está em atraso. Ou seja, mesmo com um índice bom relacionado ao custo, o projeto está em atraso. Por isso que na avaliação encontrada no quadro é inconclusiva e requer mais dados. O projeto realmente teve um atraso em suas entregas e que mesmo gastando menos, o fato de não entregar todos os artefatos planejados já acrescenta mais itens a serem feitos na próxima iteração, ocasionando uma mudança nos custos. </p>
 
 ![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao2.png)
 
