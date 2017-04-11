@@ -71,7 +71,7 @@ Como descrito na secção [<i>Análise Tempo X Orçamento</i>](https://github.co
 
 <p align = "justify"> O <i>IDC</i> ficou em <b>1,58</b>, o que significa que o projeto, nessa iteração, teve o custo mais baixo que o planejado. Já o <i>IDP</i> ficou em <b>1</b>, o que significa que o projeto está no prazo correto. </p>
 
-<p align = "justify"> Fazendo a relação dos índices na tabela, podemos ver que, até a iteração descrita, o projeto estava sendo classificado como *bom*; situação que pode ser vista na prática já que não houveram problemas de custo/tempo e tudo o que fora planejado foi entregue. </p>
+<p align = "justify"> Fazendo a relação dos índices na tabela, podemos ver que, até a iteração descrita, o projeto estava sendo classificado como <i>bom</i>; situação que pode ser vista na prática já que não houveram problemas de custo/tempo e tudo o que fora planejado foi entregue. </p>
 
 ![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao1Real.png)
 
@@ -103,7 +103,9 @@ Como descrito na secção [<i>Análise Tempo X Orçamento</i>](https://github.co
 
 ### Análise de Indicadores
 
-<p align = "justify"> O <i>IDC</i> ficou em <b>1,25</b>, o que significa que o projeto, novamente, teve o custo mais baixo que o planejado. Já o <i>IDP</i> ficou em torno de <b>0,90</b>, o que significa que o projeto está em atraso. Ou seja, mesmo com um índice bom relacionado ao custo, o projeto está em atraso. Por isso que na avaliação encontrada no quadro é inconclusiva e requer mais dados. O projeto realmente teve um atraso em suas entregas e que mesmo gastando menos, o fato de não entregar todos os artefatos planejados já acrescenta mais itens a serem feitos na próxima iteração, ocasionando uma mudança nos custos. </p>
+<p align = "justify"> O <i>IDC</i> ficou em <b>1,25</b>, o que significa que o projeto, novamente, teve o custo mais baixo que o planejado. Já o <i>IDP</i> ficou em torno de <b>0,90</b>, o que significa que o projeto está em atraso. Ou seja, mesmo com um índice bom relacionado ao custo, o projeto está em atraso. Por isso que na avaliação encontrada no quadro é inconclusiva e requer mais dados.</p>
+
+<p align = "justify"> O projeto realmente teve um atraso em suas entregas e que mesmo gastando menos, o fato de não entregar todos os artefatos planejados já acrescenta mais itens a serem feitos na próxima iteração, ocasionando uma mudança nos custos. </p>
 
 ![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao2.png)
 
@@ -138,6 +140,10 @@ Como descrito na secção [<i>Análise Tempo X Orçamento</i>](https://github.co
 | -30,62 | -327,52 | 0,99 | 0.9081276824 |
 
 ### Análise de Indicadores
+
+<p align = "justify"> Diferente das iterações anteriores, a iteração 2 foi aquele que teve os piores índices. O <i>IDC</i> ficou em <b>0,99</b>, o que significa que o projeto teve o custo mais alto que o planejado. Já o <i>IDP</i> ficou em torno de <b>0,90</b> novamente, o que significa que o projeto ainda está em atraso. </p>
+
+<p align = "justify"> Em relação aos custos, mesmo estando ele abaixo do planejado, não o vemos como um risco muito alto, já que o mesmo ficou muito próximo de <b>1</b> e o tempo que fora gasto a mais foi tempo gasto com treinamentos e estudos da tecnologia. Já em relação ao prazo, não conseguimos melhorar o índice da iteração passada para essa, conseguimos apenas não piorá-lo. Isso devido a não elaboração de todos os artefatos planejados. Portanto, estando tanto custo como prazo fora do planejado, o projeto, nessa iteração, foi considerado <i>ruim</i>. </p>
 
 ![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao3.png)
 
