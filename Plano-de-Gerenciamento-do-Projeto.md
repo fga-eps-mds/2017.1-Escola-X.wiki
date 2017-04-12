@@ -29,7 +29,7 @@
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ciclodevidaproj.png" >
 
 
-<p align="justify"> O atual trabalho é o resultado da união de duas disciplinas da Universidade de Brasília para a realização de uma solução tecnológica para um determinado cliente. As disciplinas são <i>Métodos de Desenvolvimento de Software</i> e <i>Gestão de Projetos e Portfólios</i>. Como requisito das disciplinas, o projeto passa por dois ciclos de vidas: iterativo e incremental, e adaptativo, respectivamente. Serão utilizadas as metodologias <i>Rational Unified Process</i> (RUP), Scrum e XP (Extreming Programming) para a realização do projeto. 
+<p align="justify"> O atual trabalho é o resultado da união de duas disciplinas da Universidade de Brasília para a realização de uma solução tecnológica para um determinado cliente. As disciplinas são <i>Métodos de Desenvolvimento de Software</i> e <i>Gestão de Projetos e Portfólios</i>. Como requisito das disciplinas, o projeto passa por duas metodologias: iterativo e incremental, e adaptativo, respectivamente. Serão utilizadas as metodologias <i>Rational Unified Process</i> (RUP), Scrum e XP (Extreming Programming) para a realização do projeto. 
 
 <p align="justify">As fases do ciclo de vida definidas são <b>início do projeto</b>, <b>definição de escopo</b>, <b>desenvolvimento</b> e <b>fechamento do projeto</b>. Nessas fases estão incluídas os entregáveis da <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP">Estrutura Analítica de Projetos</a> e os principais marcos de entrega determinados no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo">Plano de Gerenciamento de Tempo</a>.</p>
 
@@ -37,7 +37,6 @@
 ---------|------------|---------------|---------------
 **Início do Projeto** | RUP (Iniciação)      | Versão Inicial (Documentação de Software) | R1
 **Definição de Escopo** | RUP (Elaboração)     | Versão Inicial (Documentação de Software) | R1
-**Desenvolvimento** | RUP (Elaboração)  | Versão Inicial  | R1
 **Desenvolvimento** | Ágeis  | Versão Final (Novas Funcionalidades) | R2
 **Fechamento do Projeto** | Ágeis | Versão Final (Novas Funcionalidades) | R2
 
