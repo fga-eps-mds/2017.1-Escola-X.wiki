@@ -3,7 +3,7 @@
 ### Release 01
 
 * [[Folha de Estilo]]
-* [Atas de Reuniões](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Reuni%C3%B5es)
+* [[Canvas]]
 * [[Apresentação R01]] 
 * [[Rastreabilidade de Requisitos]]
 * [[Postmortem]] 
@@ -31,6 +31,7 @@
   - [[Relatório de Execução de Configuração]]
 * [Plano de Gerenciamento de Comunicação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
   - [[Relatório de Comunicação]]
+  - [Atas de Reuniões](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Reuni%C3%B5es)
 * [[Plano de Gerenciamento de Integração]]
 * [Plano de Gerenciamento de Aquisicões](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Aquisi%C3%A7%C3%B5es)
   - [[Relatório de Aquisições]]
