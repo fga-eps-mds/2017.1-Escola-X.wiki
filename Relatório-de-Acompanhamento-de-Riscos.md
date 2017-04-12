@@ -287,6 +287,7 @@ Riscos que aconteceram no período da R1
    - <p align="justify"> Várias pessoas de MDS não se conheciam, e nem MDS e GPP. Para evitar essa falta de integração da equipe e buscando uma aproximação maior entre os membros MDS e MDS/GPP, foram realizados <b> eventos de integração</b> MDS/GPP.    
    - <p align="justify"> A fim de amenizar a distância entre MDS e GPP e poder se ter um conhecimento maior das dúvidas, dos trabalhos, foi aplicado uma <b>técnica de apadrinhamento</b> entre os membros de GPP e MDS. Funcionou bem o apadrinhamento com alguns GPPs, entretanto, com alguns gaps ainda foram realizadas algumas <b>conversas</b> com os membros visando o entendimento de suas dificuldades possíveis quanto a integração e falta de motivação na disciplina.
 
+- Time 
 
 
 
