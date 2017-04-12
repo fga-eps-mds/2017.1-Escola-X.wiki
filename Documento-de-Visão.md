@@ -76,8 +76,8 @@
 
 ## 1.2 Escopo
 
-<p align="justify">Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
-A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.</p>
+<p align="justify">Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.</p>
+<p align="justify">A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.</p>
 <p align="justify">O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.</p>
 
 ## 1.3 Definições, acrônimos e abreviações
@@ -103,7 +103,7 @@ A direção busca uma solução em software para substituir um sistema previamen
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
 
-<p align="justify">A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades  das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
+<p align="justify">A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades  das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.</p>
 <p align="justify">Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.</p>
 
 ## 2.2 Instrução do problema
