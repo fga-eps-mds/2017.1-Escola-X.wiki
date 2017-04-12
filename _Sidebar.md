@@ -5,7 +5,6 @@
 * [[Folha de Estilo]]
 * [[Canvas]]
 * [[Apresentação R01]] 
-* [[Rastreabilidade de Requisitos]]
 * [[Postmortem]] 
 
 ## Gestão de Portfólios e Projetos
@@ -14,6 +13,7 @@
 * [Plano de Gerenciamento do Projeto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto)
   - [Estrutura Analítica de Projetos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/EAP)
 * [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Escopo)
+  - [[Rastreabilidade de Requisitos]]
 * [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Tempo)  
   - [Relatório de Administração do Tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo)
 * [Plano de Gerenciamento de Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Riscos)
