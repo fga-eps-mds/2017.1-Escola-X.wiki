@@ -51,6 +51,8 @@ Benchmarking envolve a comparação de práticas de projetos reais ou planejados
 
 <p align = "justify"> Uma métrica da qualidade especificamente descreve um atributo de projeto ou produto e como o processo de controle da qualidade o medirá. A medição é um valor real. A tolerância define as variações aceitáveis na métrica. (PMBOK, pág. 242) 
 
+
+
 Lista de verificação da qualidade 
 Uma lista de verificação é uma ferramenta estruturada, geralmente específica do componente, usada para verificar se um conjunto de etapas necessárias foi executado. Com base nos requisitos do projeto e nas práticas, as listas de verificação podem ser simples ou complexas. ? (cobertura) ?
 
