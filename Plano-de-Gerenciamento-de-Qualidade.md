@@ -8,6 +8,10 @@
 ## Sumário
 
 1. [Introdução]()
+
+<p align = "justify">
+
+
 2. [Ciclo de Vida do Projeto]()
 3. [Baselines]()
 4. [Monitoramento e Controle]()
@@ -15,23 +19,55 @@
 6. [Referências Bibliográficas]()
    
 # 1. Introdução
+
+
+
+O plano de gerenciamento da qualidade é um componente do plano de gerenciamento do projeto que descreve como as políticas de qualidade de uma organização serão implementadas. Ele descreve como a equipe de gerenciamento do projeto planeja cumprir os requisitos de qualidade estabelecidos para o projeto. 241
+
+# análise de custo-benefício 
+
+
+# Custo de Qualidade (CDQ)
+
+O custo da qualidade inclui todos os custos incorridos durante a vida do produto através de investimentos
+na prevenção do não-cumprimento dos requisitos, na avaliação do produto ou serviço quanto ao cumprimento
+dos requisitos, e ao não-cumprimento dos requisitos (retrabalho). 235
+
+# Ferramentas de qualidade básicas
+
+## Fluxograma
+
+também chamados de mapas de processos, porque eles mostram a sequência de etapas e as possibilidades ramificadas existentes para um processo que transforma uma ou mais entradas em uma ou mais saídas. Os fluxogramas mostram as atividades, os pontos de decisão, os loops de ramificação, os caminhos paralelos e a ordem geral do processamento, através do mapeamento dos detalhes operacionais de procedimentos que existem dentro de uma cadeia de valor com elos horizontais de um modelo SIPOC (Figura 8-6). Os fluxogramas podem ser úteis na compreensão e na estimativa do custo da qualidade de um processo. Isso é obtido através do uso da lógica de ramificação e frequências das ocorrências relativas associadas do fluxograma para estimar o valor monetário esperado para o trabalho de conformidade e não conformidade requerido para entregar a saída com a conformidade esperada (236) melhorar (bpm)
+
+## Benchmarking 
+
+Benchmarking envolve a comparação de práticas de projetos reais ou planejados com as de projetos comparáveis para identificar as melhores práticas, gerar idéias para melhorias e fornecer uma base para medir o desempenho. (239)
+
 # 2. Ciclo de Vida do Projeto
 # 3. Baselines
+
+
+# Métricas de Qualidade
+
+<p align = "justify"> Uma métrica da qualidade especificamente descreve um atributo de projeto ou produto e como o processo de controle da qualidade o medirá. A medição é um valor real. A tolerância define as variações aceitáveis na métrica. (PMBOK, pág. 242) 
+
+Lista de verificação da qualidade 
+Uma lista de verificação é uma ferramenta estruturada, geralmente específica do componente, usada para verificar se um conjunto de etapas necessárias foi executado. Com base nos requisitos do projeto e nas práticas, as listas de verificação podem ser simples ou complexas. ? (cobertura) ?
+
 # 4. Monitoramento e Controle
 
-**Rascunho**
-O CodeClimate é a ferramenta utilizada para análise estática de código e coleta de métricas. O CodeClimate conta com o suporte de várias engines (plugins), que, basicamente, são ferramentas desacopladas desenvolvidas pelo próprio time do CodeClimate e por usuários externos. Esses plugins podem ser facilmente acoplados e desacoplados da aplicação do projeto por meio do arquivo de configuração **.codeclimate.yml**.
 
-As engines do CodeClimate utilizadas no projeto são **Rubocop** e **Reek**.
-  1. A engine **Rubocop** faz análise de atributos como complexidade ciclomática, tamanho de métodos, tamanho de módulos e tamanho de classes;
+<p align = "justify"> O CodeClimate é a ferramenta utilizada para análise estática de código e coleta de métricas. O CodeClimate conta com o suporte de várias engines (plugins), que, basicamente, são ferramentas desacopladas desenvolvidas pelo próprio time do CodeClimate e por usuários externos. Esses plugins podem ser facilmente acoplados e desacoplados da aplicação do projeto por meio do arquivo de configuração <b>.codeclimate.yml</b>.</p>
+
+<p align = "justify"> As engines do CodeClimate utilizadas no projeto são <b>Rubocop</b> e <b>Reek</b>.
+  1. A engine <b>Rubocop</b> faz análise de atributos como complexidade ciclomática, tamanho de métodos, tamanho de módulos e tamanho de classes;
     * Complexidade Ciclomática
     * Tamanho de Métodos
     * Tamanho de Módulos
     * Tamanho de Classes
 
-2. A engine **Reek**
+2. A engine <b>Reek</b>
 
-**Rascunho**
 
 # 5. Planos e Gerenciamento
 # 6. Referências Bibliográficas
