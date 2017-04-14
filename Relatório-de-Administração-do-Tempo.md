@@ -101,7 +101,7 @@
 
 ![cronograma expandido pt5](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp5.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp5.png)    
     
-Link do cronograma: [Cronograma Escola X](https://drive.google.com/open?id=0B1HBeV5-i8GjUHpPSXZRRWZralk)
+Link do cronograma: [Cronograma Escola X](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0B1HBeV5-i8GjUHpPSXZRRWZralk)
   
 # 4. Gráfico do gantter    
 <p align="justify"> O cronograma já foi atualizado diversas vezes e ainda será atualizado, porém no momento a versão estável é a 1.0. Abaixo está apresentado a imagem do cronograma com o método de diagrama de precedência.    
