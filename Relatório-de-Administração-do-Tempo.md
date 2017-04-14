@@ -3,6 +3,7 @@
 | Data   | Versão | Descrição da alteração                         | Autor(es)         | 
 |--------|--------|------------------------------------------------|---------------|
 | 31/03/2017|   1.0  |  Criação do relatório de administração de tempo|Leonardo Arthur|
+|14/04/2017| 1.1 | Adição de link do cronograma e correções ortográficas| Leonardo Arthur|
  
 ## Sumário
 
@@ -98,7 +99,9 @@
 
 ![cronograma expandido pt4](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp4.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp4.png)
 
-![cronograma expandido pt5](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp5.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp5.png)
+![cronograma expandido pt5](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp5.png)[Clique aqui para ampliar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/exp5.png)    
+    
+<p align="justify"> Link do cronograma: [Cronograma Escola X](https://drive.google.com/open?id=0B1HBeV5-i8GjUHpPSXZRRWZralk)
   
 # 4. Gráfico do gantter    
 <p align="justify"> O cronograma já foi atualizado diversas vezes e ainda será atualizado, porém no momento a versão estável é a 1.0. Abaixo está apresentado a imagem do cronograma com o método de diagrama de precedência.    
