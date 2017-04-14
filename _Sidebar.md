@@ -22,6 +22,7 @@
   - [[Relatório de Custos]]
   - [[Relatório de Desempenho das iterações]]
 * [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade)
+  - [Relatório de Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade)
   - [[Acompanhamento das métricas]]
 * [Plano de Gerenciamento dos Recursos Humanos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos)
   - [Planejamento dos Treinamentos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento)
