@@ -20,8 +20,6 @@
    
 # 1. Introdução
 
-
-
 O plano de gerenciamento da qualidade é um componente do plano de gerenciamento do projeto que descreve como as políticas de qualidade de uma organização serão implementadas. Ele descreve como a equipe de gerenciamento do projeto planeja cumprir os requisitos de qualidade estabelecidos para o projeto. 241
 
 # análise de custo-benefício 
@@ -42,6 +40,21 @@ também chamados de mapas de processos, porque eles mostram a sequência de etap
 ## Benchmarking 
 
 Benchmarking envolve a comparação de práticas de projetos reais ou planejados com as de projetos comparáveis para identificar as melhores práticas, gerar idéias para melhorias e fornecer uma base para medir o desempenho. (239)
+
+# GQM
+
+Qualidade de software é definida segundo (PFLEEGER, 1998) como:
+
+"[...] conformidade a requisitos funcionais e de desempenho explicitamente declarados, a padrões de desenvolvimento claramente  documentados e as características implícitas que são esperadas de todo software profissionalmente desenvolvido."
+
+Pfleeger apresenta algumas considerações a respeito de qualidade como qualidade é algo que se reconhece, mas não se se define, qualidade é atingir objetivos e está relacionada à características do produto
+
+
+<p align = "justify"> GQM representa uma abordagem sistemática, orientada para metas, que vem sendo empregado para elaboração de planos de avaliação de qualidade de software. É aplicada para definir os objetivos, baseados em um alto nível de associação de metas, e refinando-as para valores mensuráveis, que são as métricas, Em resumo cada meta ou objetivo definid, são refinadas questões, sendo que as métricas fornecem a informação para responder a essas questões. 
+
+<p align = "justify"> A abordagem GQM é norteada às metas para a <b>avaliação</b> de produtos e processos de software, que segue a definição <i>top-down</i> de um programa de avaliação que no decorrer vai se aperfeiçoando. A <b>análise</b> e a <b>interpretação</b> dos dados que seguem uma visão <i>bottom-up</i>. Os resultados são formulados ao finalizar a avaliação, após o relacionamento e comparação dos dados.
+
+Goals-
 
 # 2. Ciclo de Vida do Projeto
 # 3. Baselines
