@@ -10,7 +10,7 @@
 2. [Processo de gerenciamento de tempo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#2-processo-de-gerenciamento-de-tempo)  
    * 2.1 [Planejar o gerenciamento do cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#21-planejar-o-gerenciamento-do-cronograma)  
    * 2.2 [Definição das atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#22--defini%C3%A7%C3%A3o-das-atividades)  
-   * 2.3 [Sequencia das atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#22--defini%C3%A7%C3%A3o-das-atividades)   
+   * 2.3 [Sequência das atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#22--defini%C3%A7%C3%A3o-das-atividades)   
    * 2.4 [Estimar recursos das atividades](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#24--estimar-recursos-das-atividades)  
    * 2.5 [Estimativa de duração da atividade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#25--estimar-dura%C3%A7%C3%A3o-das-atividades)    
    * 2.6 [Desenvolvimento do cronograma](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Administra%C3%A7%C3%A3o-do-Tempo#26--desenvolvimento-do-cronograma)  
@@ -32,7 +32,7 @@
 
 <p align="justify"> A atividades foram definidas de acordo com a EAP que do projeto que apresente 3 macro tópicos dentro de versão inicial e final. Os tópicos são: "Documentação de software", "Funcionalidades do software" e "Novas funcionalidades". As atividades definidas estão sendo mostradas abaixo na seção do cronograma.
 
-## 2.3  Sequencia das atividades    
+## 2.3  Sequência das atividades    
 
 <p align="justify"> As atividades foram sequenciadas de acordo com o que sugere o o RUP, o PMbok e o plano de ensino da disciplina. Foram adequadas todas as atividades em um único cronograma de acordo com as dependências de cada uma.
   
