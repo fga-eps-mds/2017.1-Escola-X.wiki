@@ -20,6 +20,9 @@
    
 # 1. Introdução
 
+<p align = "justify"> O gerenciamento da qualidade do projeto inclui os processos e as atividades da organização executora que determinam as políticas de qualidade, os objetivos e as responsabilidades, de modo que o projeto satisfaça às necessidades para as quais foi empreendido. O gerenciamento da qualidade do projeto trabalha para garantir que os requisitos do projeto, incluindo os requisitos do produto, sejam cumpridos e validados. 
+
+
 O plano de gerenciamento da qualidade é um componente do plano de gerenciamento do projeto que descreve como as políticas de qualidade de uma organização serão implementadas. Ele descreve como a equipe de gerenciamento do projeto planeja cumprir os requisitos de qualidade estabelecidos para o projeto. 241
 
 # análise de custo-benefício 
