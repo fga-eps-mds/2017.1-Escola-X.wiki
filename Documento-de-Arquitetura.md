@@ -122,7 +122,7 @@ fonte: [http://blog.ifuturz.com/ruby-on-rails/ruby-on-rails-mvc-learn-with-fun.h
 # 4. Visão dos Casos de Uso
 
  ![UseCaseDiagram](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Casos_de_usov5.jpg)    
-[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Casos_de_usov5.jpg)
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Casos_de_usov8.jpg)
 
 _Diagrama de casos de uso._
 
