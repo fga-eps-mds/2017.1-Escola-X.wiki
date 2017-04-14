@@ -54,7 +54,13 @@ Pfleeger apresenta algumas considerações a respeito de qualidade como qualidad
 
 <p align = "justify"> A abordagem GQM é norteada às metas para a <b>avaliação</b> de produtos e processos de software, que segue a definição <i>top-down</i> de um programa de avaliação que no decorrer vai se aperfeiçoando. A <b>análise</b> e a <b>interpretação</b> dos dados que seguem uma visão <i>bottom-up</i>. Os resultados são formulados ao finalizar a avaliação, após o relacionamento e comparação dos dados.
 
-Goals-
+* <p align = "justify"> <b>Objetivo</b>: Sua definição envolve o objeto, o propósito, o foco de qualidade, o ponto de vista e o ambiente.
+
+* <p align = "justify"> <b>Questão</b>: A questão anuncia a necessidade de se obter informações em uma linguagem natural, podendo-se formular uma ou mais questões para cada categoria de questões; quanto à resposta, deve estar de acordo com o objetivo.    
+
+* <p align = "justify"> <b>Métrica</b>: Sua função é especificar os dados ou as informações que se deseja obter durante as avaliações, em termos quantitativos e avaliáveis, podendo-se, utilizar uma ou mais métricas para cada questão. 
+
+
 
 # 2. Ciclo de Vida do Projeto
 # 3. Baselines
@@ -87,4 +93,4 @@ Uma lista de verificação é uma ferramenta estruturada, geralmente específica
 # 5. Planos e Gerenciamento
 # 6. Referências Bibliográficas
 
-SARAIVA, A. V.,<b>UTILIZAÇÃO DA ABORDAGEM GOAL-QUESTION-METRICS (GQM) NA ELABORAÇÃO E EXECUÇÃO DE PLANOS DE AVALIAÇÃO DE USABILIDADE DE SOFTWARE : UM ESTUDO EMPÍRICO SOBRE UM SOFTWARE AGROPECUÁRIO</b>. 2006
+SARAIVA, A. V.<i>UTILIZAÇÃO DA ABORDAGEM GOAL-QUESTION-METRICS (GQM) NA ELABORAÇÃO E EXECUÇÃO DE PLANOS DE AVALIAÇÃO DE USABILIDADE DE SOFTWARE : UM ESTUDO EMPÍRICO SOBRE UM SOFTWARE AGROPECUÁRIO</i>. 2006
