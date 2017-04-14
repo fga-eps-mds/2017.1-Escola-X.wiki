@@ -86,3 +86,5 @@ Uma lista de verificação é uma ferramenta estruturada, geralmente específica
 
 # 5. Planos e Gerenciamento
 # 6. Referências Bibliográficas
+
+SARAIVA, A. V.,<b>UTILIZAÇÃO DA ABORDAGEM GOAL-QUESTION-METRICS (GQM) NA ELABORAÇÃO E EXECUÇÃO DE PLANOS DE AVALIAÇÃO DE USABILIDADE DE SOFTWARE : UM ESTUDO EMPÍRICO SOBRE UM SOFTWARE AGROPECUÁRIO</b>. 2006
