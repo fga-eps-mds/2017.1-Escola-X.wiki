@@ -157,8 +157,10 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 <p align = "justify"> Foram realizadas pesquisas pela equipe de GPP para saber quais serviços e ferramentas se adequariam ao projeto e que atendesse a tecnologia utilizada. Por ter sido o primeiro contato da equipe com a tecnologia também foi buscado conselhos e opiniões de professores da Universidade da Brasília, coaches e alunos que entendem do assunto. </p>
 
-<p align = "justify"> </p>
+<p align = "justify"> Algumas das informações obtidas foram: </p>
 
+* Utilização de GQM para justificar a escolha das métricas;
+* A ferramenta de cobertura de teste CodeClimate;
 
 # 4. GQM
 
@@ -181,18 +183,35 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 # 5. Ferramentas
 
-## 5.1 CodeClimate
+**Logo** |  **Ferramenta**  |                           **Propósito**                               |
+:----:|:----------------:|:---------------------------------------------------------------------:|
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/wpplogo.png"  width="50">| _WhatsApp_        | Meio de comunicação textual principal                                 | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/drivelogo.png"  width="50">| _Google Drive_    | Armazenamento de arquivos e documentos produzidos pelo time           | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/hangoutslogo.png"  width="50">| _Google Hangouts_ | Meio de comunicação de reuniões não presenciais principal             | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/skypelogo.png"  width="50">| _Skype_           | Meio de comunicação de reuniões não presenciais secundário            | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/github.png"  width="50">| _GitHub_          | Versionamento do código e apresentação da Wiki                        | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/slacklogo.png"  width="50">| _Slack_        | Meio de comunicação utilizada na segunda fase do projeto por conta de suas funcionalidades que ajudam e agregam a aquipe  
+
+## 5.1. CodeClimate
 
 <p align = "justify"> O CodeClimate é a ferramenta utilizada para análise estática de código e coleta de métricas. O CodeClimate conta com o suporte de várias engines (plugins), que, basicamente, são ferramentas desacopladas desenvolvidas pelo próprio time do CodeClimate e por usuários externos. Esses plugins podem ser facilmente acoplados e desacoplados da aplicação do projeto por meio do arquivo de configuração <b>.codeclimate.yml</b>.</p>
 
 <p align = "justify"> As engines do CodeClimate utilizadas no projeto são <b>Rubocop</b> e <b>Reek</b>.
-  1. A engine <b>Rubocop</b> faz análise de atributos como complexidade ciclomática, tamanho de métodos, tamanho de módulos e tamanho de classes;
+
+1. A engine <b>Rubocop</b> faz análise de atributos como complexidade ciclomática, tamanho de métodos, tamanho de módulos e tamanho de classes;    
+
     * Complexidade Ciclomática
     * Tamanho de Métodos
     * Tamanho de Módulos
     * Tamanho de Classes
 
 2. A engine <b>Reek</b>
+
+## 5.2. Travis
+
+## 5.3. Coveralls
+
+## 5.4. Cucumber
 
 
 # 6. Monitoramento e Controle
