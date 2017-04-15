@@ -26,12 +26,24 @@
 
 ## 1.1. Qualidade dos artefatos
 
-~~ img
-Confeccionar artefatos>Revisar artefatos> ? Corrigir artefatos OU >Propor melhorias
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/processoartefato.PNG">
+
+<p align = "justify"> <b>Confeccionar artefatos</b>:
+<p align = "justify"> <b>Revisar artefatos</b>:
+<p align = "justify"> <b>Corrigir artefatos</b>:
+<p align = "justify"> <b>Propor melhorias</b>:
 
 ## 1.2. Qualidade do software
 
-Coletar dados>Interpretar dados de medição>Analisar resultados das medições> ? >Revisar código OU Refatorar código OU Propor melhorias
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/processocodigo1.PNG">
+
+<p align = "justify"> <b>Coletar dados</b>:
+<p align = "justify"> <b>Interpretar dados de medição</b>:
+<p align = "justify"> <b>Analisar resultados das medições</b>:
+<p align = "justify"> <b>Revisar código</b>:
+<p align = "justify"> <b>Refatorar código</b>:
+<p align = "justify"> <b>Propor melhorias</b>:
+
 
 # 2. Custo da Qualidade
 
