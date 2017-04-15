@@ -730,8 +730,8 @@
   </tr>
  <tr>
     <td align = "center"> Vinícius Oliveira </th>
-    <td align = "center"> :white_check_mark: </th>
-    <td align = "center"> </th>
+    <td align = "center">  </th>
+    <td align = "center"> :x: </th>
     <td align = "center"> <br></th>
   </tr>
 </table>
