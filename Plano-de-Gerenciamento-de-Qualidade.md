@@ -11,16 +11,19 @@
 1. [Introdução]()    
 2. [Ferramentas e Técnicas]()     
   2.1. [Ciclo PDCA]()    
-  2.2. [Custo da Qualidade]() 
+  2.2. [Custo da Qualidade]()    
   2.3. [Benchmarking]()    
-  2.4. [GQM]()    
+  2.4. [GQM]()     
+3. [Métricas de Qualidade]()
+4. [Monitoramento e Controle]()
+5. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#5-refer%C3%AAncias-bibliogr%C3%A1ficas)
    
 
 # 1. Introdução
 
-<p align = "justify"> O gerenciamento da qualidade do projeto inclui os processos e as atividades da organização executora que determinam as políticas de qualidade, os objetivos e as responsabilidades, de modo que o projeto satisfaça às necessidades para as quais foi empreendido. O gerenciamento da qualidade do projeto trabalha para garantir que os requisitos do projeto, incluindo os requisitos do produto, sejam cumpridos e validados (<a href="">PMBOK</a>, pág 227). </p>
+<p align = "justify"> O gerenciamento da qualidade do projeto inclui os processos e as atividades da organização executora que determinam as políticas de qualidade, os objetivos e as responsabilidades, de modo que o projeto satisfaça às necessidades para as quais foi empreendido. O gerenciamento da qualidade do projeto trabalha para garantir que os requisitos do projeto, incluindo os requisitos do produto, sejam cumpridos e validados (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#5-refer%C3%AAncias-bibliogr%C3%A1ficas">PMBOK</a>, pág 227). </p>
 
-<p align = "justify"> O projeto atual é o desenvolvimento de um software, e para este trabalho foram escolhidas ferramentas e técnicas que alcance a qualidade buscada pela equipe e o sucesso do projeto. Para o monitoramento e controle da qualidade do software serão realizados testes que serão comparados com as baselines das métricas definidas para o projeto. </p>
+<p align = "justify"> O projeto atual é o desenvolvimento de um software, e para este trabalho foram escolhidas ferramentas e técnicas que alcance a qualidade buscada pela equipe e o sucesso do projeto. Para o monitoramento e controle da qualidade do software serão realizados testes que serão comparados com as <i>baselines</i> das métricas definidas para o projeto. </p>
  
 # 2. Ferramentas e Técnicas
 
@@ -60,11 +63,11 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 ## 2.2. Custo de Qualidade (CDQ)
 
-<p align = "justify"> O custo da qualidade inclui todos os custos incorridos durante a vida do produto através de investimentos na prevenção do não-cumprimento dos requisitos, na avaliação do produto ou serviço quanto ao cumprimento dos requisitos, e ao não-cumprimento dos requisitos (retrabalho) (<a href="">PMBOK</a>, pág 235). </p>
+<p align = "justify"> O custo da qualidade inclui todos os custos incorridos durante a vida do produto através de investimentos na prevenção do não-cumprimento dos requisitos, na avaliação do produto ou serviço quanto ao cumprimento dos requisitos, e ao não-cumprimento dos requisitos (retrabalho) (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#5-refer%C3%AAncias-bibliogr%C3%A1ficas">PMBOK</a>, pág 235). </p>
 
 ## 2.3. Benchmarking 
 
-<p align = "justify"> Benchmarking envolve a comparação de práticas de projetos reais ou planejados com as de projetos comparáveis para identificar as melhores práticas, gerar idéias para melhorias e fornecer uma base para medir o desempenho (<a href="">PMBOK</a>, pág 239). </p>
+<p align = "justify"> Benchmarking envolve a comparação de práticas de projetos reais ou planejados com as de projetos comparáveis para identificar as melhores práticas, gerar idéias para melhorias e fornecer uma base para medir o desempenho (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#5-refer%C3%AAncias-bibliogr%C3%A1ficas">PMBOK</a>, pág 239). </p>
 
 ## 2.4. GQM
 
@@ -83,7 +86,7 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 # 3. Métricas de Qualidade
 
-<p align = "justify"> Uma métrica da qualidade especificamente descreve um atributo de projeto ou produto e como o processo de controle da qualidade o medirá. A medição é um valor real. A tolerância define as variações aceitáveis na métrica (<a href="">PMBOK</a>, pág. 242).
+<p align = "justify"> Uma métrica da qualidade especificamente descreve um atributo de projeto ou produto e como o processo de controle da qualidade o medirá. A medição é um valor real. A tolerância define as variações aceitáveis na métrica (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#5-refer%C3%AAncias-bibliogr%C3%A1ficas">PMBOK</a>, pág. 242).
 
 # 4. Monitoramento e Controle
 
@@ -92,7 +95,7 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 * <p align = "justify"> <b>1.</b> identificar as causas da baixa qualidade do processo ou do produto e recomendar e/ou tomar medidas para eliminá-las;</p>
 * <p align = "justify"> <b>2.</b> validar a conformidade das entregas e do trabalho do projeto com os requisitos necessários à aceitação final especificados pelas principais partes interessadas. </p>
 
-(<a href="">PMBOK</a>, pág. 248)
+(<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#5-refer%C3%AAncias-bibliogr%C3%A1ficas">PMBOK</a>, pág. 248)
 
 # 5. Referências Bibliográficas
 
