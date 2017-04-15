@@ -72,7 +72,7 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 ## 2.4. GQM
 
-<p align = "justify"> GQM (Goal-Question-Metric) representa uma abordagem sistemática, orientada para metas, que vem sendo empregado para elaboração de planos de avaliação de qualidade de software. É aplicada para definir os objetivos, baseados em um alto nível de associação de metas, e refinando-as para valores mensuráveis, que são as métricas, Em resumo cada meta ou objetivo definido, são refinadas questões, sendo que as métricas fornecem a informação para responder a essas questões.    
+<p align = "justify"> GQM (Goal-Question-Metric) representa uma abordagem sistemática, orientada para metas, que vem sendo empregado para elaboração de planos de avaliação de qualidade de software. É aplicada para definir os objetivos, baseados em um alto nível de associação de metas, e refinando-as para valores mensuráveis, que são as métricas. Em resumo cada meta ou objetivo definido, são refinadas questões, sendo que as métricas fornecem a informação para responder a essas questões.    
 
 <br>
 
