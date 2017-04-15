@@ -51,7 +51,7 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 **Fazer**
 
-<p align = "justify"> Nessa fase, após identificar os problemas e traçar as metas que devem ser alcançadas, o <b>plano de ação</b> é colocado em prática segundo o que foi planejado. Se não for possível executar o planejado, será preciso voltar à fase anterior e verificar os motivos de o planejamento ter falhado. Caso seja executada conforme o previso, deve-se partir para a próxima fase, encarando a análise dos resultados.  </p>
+<p align = "justify"> Nessa fase, após identificar os problemas e traçar as metas que devem ser alcançadas, o <b>plano de ação</b> é colocado em prática segundo o que foi planejado. Se não for possível executar o planejado, será preciso voltar à fase anterior e verificar os motivos de o planejamento ter falhado. Caso seja executado conforme o previsto, deve-se partir para a próxima fase, encarando a análise dos resultados.  </p>
 
 **Checar**
 
