@@ -60,7 +60,7 @@ Os treinamentos serão realizados para capacitar os alunos em ferramentas primor
 |**Plano de Riscos**     | Compreender e tirar dúvidas quanto ao plano de riscos para equipe de GPP.                            | Sabryna e Attany       |27/03/2017 |1h30                 |
 |**Rails**     | Introduzir mais conceitos de rails.         | Gabriel Viana       |30/03/2017 |1h40                 |
 |**Plano de Custos**     | Compreender e tirar dúvidas quanto ao plano de custos para equipe de GPP.                            | João       |04/04/2017 |1h20                 |
-|**Folha de Estilo**     | Apresentar e tirar dúvidas quanto a folha de estilo para a equipe de MDS.                            | Lucas Matiolli e Victor Hugo      |05/04/2017 |1h30                 |
+|**Folha de Estilo**     | Apresentar e tirar dúvidas quanto a folha de estilo para a equipe de MDS.                            | Lucas Matiolli e Victor Hugo      |05/04/2017 |1h40                 |
 |**Rails**     | Apresentar validação no rails.         | Gabriel Viana       |06/04/2017 |1h40                 |
 |**Testes**  | Mostrar os tipos de testes de software existentes, além de exemplificar os principais utilizados durante o desenvolvimento do projeto.                           | Daniel Henrique      |  11/04/2017         |1h30                 |
 |**Banco de Dados** | Mostrar conceitos iniciais de modelagem de banco de dados à equipe de MDS.    | Naiara Andrade e Victor Hugo       |      13/04/2017     |1h30                 |
