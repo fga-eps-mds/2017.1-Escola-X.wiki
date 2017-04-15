@@ -52,7 +52,7 @@
 <p align = "justify"> <b>Interpretar dados de medição</b>: Essa atividade consiste em interpretar os dados coletados.
 <p align = "justify"> <b>Analisar resultados das medições</b>: Essa atividade consiste em analisar os dados coletados, inferindo resultados. Caso a análise das medições estejam em conformidade com o planejado e obter a qualidade o software é concluído no fluxo principal. Caso contrário, será <i>revisado o código</i>.
 <p align = "justify"> <b>Revisar código</b>: Essa atividade consiste em Checar e revisar o código para saber que Ação tomar.
-<p align = "justify"> <b>Refatorar código</b>: Podendo ocorrer simultaneamente com a <i>proposta de melhorias</b> após a revisão do código, a refatoração de código é uma opção para se obter a qualidade do software. O processo retorna a atividade de <i>coleta de dados</i> e segue até se concluir o fluxo principal.
+<p align = "justify"> <b>Refatorar código</b>: Podendo ocorrer simultaneamente com a <i>proposta de melhorias</i> após a revisão do código, a refatoração de código é uma opção para se obter a qualidade do software. O processo retorna a atividade de <i>coleta de dados</i> e segue até se concluir o fluxo principal.
 <p align = "justify"> <b>Propor melhorias</b>: Podendo ocorrer simultaneamente com <i>refatorar código</i> a atividade de propor melhorias é uma proposta para que se alcance a qualidade planejada.
 
 
@@ -235,29 +235,92 @@ Q3.
 <p align = "justify"> Na release 2 com a utilização de métodos ágeis, o monitoramento vai ocorrer uma vez por semana, ao final de cada sprint.
 
 ## 6.2. Responsáveis
+
 <table>
+  <tr>
+    <th colspan="2"><h3>Qualidade dos artefatos</h3></th>
+  </tr>
   <tr>
     <th>Atividade</th>
     <th>Responsáveis<br></th>
   </tr>
   <tr>
-    <td rowspan="2"> Coletar dados referentes as métricas </td>
+    <td rowspan="2"> Confeccionar artefato </td>
     <td>Lucas Mattioli</td>
   </tr>
   <tr>
     <td>Victor Hugo</td>
   </tr>
   <tr>
-    <td rowspan="2"> Analisar dados </td>
+    <td rowspan="2"> Revisar artefato </td>
     <td>Matheus Figueiredo</td>
   </tr>
   <tr>
     <td>Naiara Andrade</td>
   </tr>
+  <tr>
+    <td rowspan="2"> Corrigir artefato </td>
+    <td>Matheus Figueiredo</td>
+  </tr>
+  <tr>
+    <td>Naiara Andrade</td>
+  </tr>
+  <tr>
+    <td rowspan="2"> Propor melhorias </td>
+    <td>Leonardo Arthur</td>
+  </tr>
+  <tr>
+    <td>Victor Hugo</td>
+  </tr>
+  <tr>
+    <th colspan="2"><h3> Qualidade de código</h3></th>
+  </tr>
+  <tr>
+    <th>Atividade</th>
+    <th>Responsáveis<br></th>
+  </tr>
+  <tr>
+    <td rowspan="2"> Coletar dados </td>
+    <td>Lucas Mattioli</td>
+  </tr>
+  <tr>
+    <td>Victor Hugo</td>
+  </tr>
+  <tr>
+    <td rowspan="2"> Interpretar dados </td>
+    <td>Matheus Figueiredo</td>
+  </tr>
+  <tr>
+    <td>Naiara Andrade</td>
+  </tr>
+  <tr>
+    <td rowspan="2"> Analisar resultados das medições </td>
+    <td>Matheus Figueiredo</td>
+  </tr>
+  <tr>
+    <td>Naiara Andrade</td>
+  </tr>
+  <tr>
+    <td rowspan="3"> Revisar código </td>
+    <td>Leonardo Arthur</td>
+  </tr>
+  <tr>
+    <td>Victor Hugo</td>
+  </tr>
+  <tr>
+    <td>Membro de MDS que não participou da elaboração do código</td>
+  </tr>
+  <tr>
+    <td rowspan="1"> Refatorar código </td>
+    <td>Membro(s) MDS/GPP que elaborou o código</td>
+  </tr>
+  <tr>
+    <td rowspan="1"> Propor melhorias </td>
+    <td>Qualquer membro da equipe</td>
+  </tr>
 </table>
 
 
-<p align = "justify"> Os responsáveis pela coleta dos dados referente as métricas serão: <b>Lucas Mattioli</b> e <b> Victor Hugo</b>.
 
 # 7. Referência Bibliográfica
 
