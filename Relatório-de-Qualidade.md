@@ -6,12 +6,36 @@
 
 ## Sumário
 
-1. [Custo da Qualidade]()
-2. [GQM]()
-3. [Baselines]()
-4. [Monitoramento e Controle]()
+1. [Processos de Qualidade]()    
+  1.1. [Qualidade dos artefatos]()    
+  1.2. [Qualidade do software]()  
+2. [Custo da Qualidade]()    
+  2.1. [Release 1]()    
+  2.2. [Release 2]()    
+3. [Benchmarking]()    
+4. [GQM]()     
+5. [Ferramentas]()
+6. [Monitoramento e Controle]()    
+  6.1. [Periodicidade]()    
+  6.2. [Responsáveis]()
 
-# 1. Custo da Qualidade
+
+# 1. Processos de Qualidade
+
+<p align = "justify"> O ciclo PDCA será utilizado durante todo o projeto e tem por objetivo da melhoria contínua  das etapas dos processos, visando a qualidade dos resultados obtidos. Resultados que serão periodicamente comparados as <i>baselines</i> dos artefatos e as métricas estipuladas de um software de qualidade.</p>
+
+## 1.1. Qualidade dos artefatos
+
+~~ img
+Confeccionar artefatos>Revisar artefatos> ? Corrigir artefatos OU >Propor melhorias
+
+## 1.2. Qualidade do software
+
+Coletar dados>Interpretar dados de medição>Analisar resultados das medições> ? >Revisar código OU Refatorar código OU Propor melhorias
+
+# 2. Custo da Qualidade
+
+## 2.1. Release 1
 
 <table>
   <tr>
@@ -106,9 +130,12 @@ Dinheiro gasto durante o projeto <b>para evitar falhas</b>
 
 Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
+## 2.2. Release 2
 
-# GQM
+# 3. Benchmarking
 
+
+# 4. GQM
 
 | Analisar | dsadsa  | 
 | :---: | :---: | 
@@ -117,3 +144,27 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | Com respeito a | 0.2 |
 | Sob o ponto de vista de | 0.2 |
 | No contexto de | 0.2 | 
+
+# 5. Ferramentas
+
+## 5.1 CodeClimate
+
+<p align = "justify"> O CodeClimate é a ferramenta utilizada para análise estática de código e coleta de métricas. O CodeClimate conta com o suporte de várias engines (plugins), que, basicamente, são ferramentas desacopladas desenvolvidas pelo próprio time do CodeClimate e por usuários externos. Esses plugins podem ser facilmente acoplados e desacoplados da aplicação do projeto por meio do arquivo de configuração <b>.codeclimate.yml</b>.</p>
+
+<p align = "justify"> As engines do CodeClimate utilizadas no projeto são <b>Rubocop</b> e <b>Reek</b>.
+  1. A engine <b>Rubocop</b> faz análise de atributos como complexidade ciclomática, tamanho de métodos, tamanho de módulos e tamanho de classes;
+    * Complexidade Ciclomática
+    * Tamanho de Métodos
+    * Tamanho de Módulos
+    * Tamanho de Classes
+
+2. A engine <b>Reek</b>
+
+
+# 6. Monitoramento e Controle
+
+## 6.1. Periodicidade
+
+## 6.2. Responsáveis
+
+
