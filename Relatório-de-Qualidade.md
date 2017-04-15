@@ -8,7 +8,7 @@
 
 1. [Processos de Qualidade]()    
   1.1. [Qualidade dos artefatos]()    
-  1.2. [Qualidade do software]()  
+  1.2. [Qualidade do código]()  
 2. [Custo da Qualidade]()    
   2.1. [Release 1]()    
   2.2. [Release 2]()    
@@ -26,25 +26,28 @@
 
 ## 1.1. Qualidade dos artefatos
 
-<p align = "justify"> Para o processo de qualidade dos artefatos é sequenciada as atividades, sabendo que o ciclo PDCA se encontra presente em uma ou mais atividades. </p>
+<p align = "justify"> Para o processo de qualidade dos artefatos é sequenciada as atividades a seguir, sabendo que o ciclo PDCA se encontra presente em uma ou mais atividades. </p>
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/processoartefato.PNG">
 
-<p align = "justify"> <b>Confeccionar artefatos</b>: Essa atividade engloba o planejamento e a elaboração dos artefatos. Os planos da gerência (GPP) para condução do projeto e os artefatos do time de desenvolvimento (MDS).
-<p align = "justify"> <b>Revisar artefatos</b>: Essa atividade consiste em verificar se os artefatos estão em conformidade. Caso estejam, como é mostrado na imagem o fluxo principal, o artefato é concluído. Caso contrário, é apontado os erros ou pontos de melhoria.
+<p align = "justify"> <b>Confeccionar artefatos</b>: Essa atividade engloba o planejamento e a elaboração dos artefatos (Planejar e Fazer). Os planos da gerência (GPP) para condução do projeto e os artefatos do time de desenvolvimento (MDS).
+<p align = "justify"> <b>Revisar artefatos</b>: Essa atividade consiste em Checar se os artefatos estão em conformidade. Caso estejam, como é mostrado na imagem o fluxo principal, o artefato é concluído. Caso contrário, é apontado os erros ou pontos de melhoria.
 <p align = "justify"> <b>Corrigir artefatos</b>: Essa atividade que pode acontecer simultaneamente com <i>propor melhorias</i> e consiste na correção dos artefatos, é a ação do PDCA. Seguindo, após a correção dos artefatos o processo retorna a <i>revisão dos artefatos</i> até que atingir a qualidade esperada.
 <p align = "justify"> <b>Propor melhorias</b>: Atividade que pode acontecer simultaneamente com <i>corrigir artefatos</i>, consiste em propor melhorias caso a qualidade ainda não tenha sido alcançada. Após a proposta, nesse fluxo alternativo, o processo retorna as atividades do início: confeccionar artefatos até que se tenha o artefato concluído.
 
-## 1.2. Qualidade do software
+## 1.2. Qualidade do código
+
+<p align = "justify"> Para o processo de qualidade do código é sequenciada as atividades a seguir, sabendo que o ciclo PDCA se encontra presente em uma ou mais atividades. </p>
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/processocodigo1.PNG">
 
-<p align = "justify"> <b>Coletar dados</b>:
-<p align = "justify"> <b>Interpretar dados de medição</b>:
-<p align = "justify"> <b>Analisar resultados das medições</b>:
-<p align = "justify"> <b>Revisar código</b>:
-<p align = "justify"> <b>Refatorar código</b>:
-<p align = "justify"> <b>Propor melhorias</b>:
+<p align = "justify"> <b>Definir métricas</b>: Como parte do Planejar, essa atividade engloba os dados que serão coletador e as métricas que serão analisadas no código.
+<p align = "justify"> <b>Coletar dados</b>: Após a confecção do código é realizado a coleta dos dados anteriormente definidos. Essa atividade faz parte do Fazer.
+<p align = "justify"> <b>Interpretar dados de medição</b>: Essa atividade consiste em interpretar os dados coletados.
+<p align = "justify"> <b>Analisar resultados das medições</b>: Essa atividade consiste em analisar os dados coletados. Caso a análise das medições estejam em conformidade com o planejado e ter qualidade o software é concluído no fluxo principal. Caso contrário, será <i>revisado o código</i>.
+<p align = "justify"> <b>Revisar código</b>: Essa atividade consiste em Checar e revisar o código para saber que Ação tomar.
+<p align = "justify"> <b>Refatorar código</b>: Podendo ocorrer simultaneamente com a <i>proposta de melhorias</b> após a revisão do código, a refatoração de código é uma opção para se obter a qualidade do software. O processo retorna a atividade de <i>coleta de dados</i> e segue até se concluir o fluxo principal.
+<p align = "justify"> <b>Propor melhorias</b>: Podendo ocorrer simultaneamente com <i>refatorar código</i> a atividade de propor melhorias é uma proposta para que se alcance a qualidade planejada... 
 
 
 # 2. Custo da Qualidade
