@@ -219,12 +219,15 @@ Q3.
 
 ## 5.2. Travis
 
+<p align = "justify"> </p>
+
 ## 5.3. Coveralls
 
-<p align = "justify"> O Coveralls funciona de forma semelhante ao Code Climate, porém tem um foco maior em testes. Ele exibe o histórico de cobertura e a diferença para cada arquivo a cada commit.
+<p align = "justify"> O Coveralls funciona de forma semelhante ao Code Climate, porém tem um foco maior em testes. Ele exibe o histórico de cobertura e a diferença para cada arquivo a cada commit. </p>
 
 ## 5.4. Cucumber
 
+<p align = "justify">  </p>
 
 # 6. Monitoramento e Controle
 
