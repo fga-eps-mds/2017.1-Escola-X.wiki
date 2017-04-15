@@ -15,14 +15,14 @@
 3. [Benchmarking](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#3-benchmarking)    
 4. [GQM](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#4-gqm)     
 5. [Ferramentas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#5-ferramentas)    
-  5.1. [CodeClimate]()   
-  5.2. [Travis]()   
-  5.3. [Coveralls]()   
-  5.4. [Cucumber]()   
-6. [Monitoramento e Controle]()    
-  6.1. [Periodicidade]()    
-  6.2. [Responsáveis]()    
-7. [Referência Bibliográfica]()    
+  5.1. [CodeClimate](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#51-codeclimate)   
+  5.2. [Travis](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#52-travis)   
+  5.3. [Coveralls](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#53-coveralls)   
+  5.4. [Cucumber](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#54-cucumber)   
+6. [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#6-monitoramento-e-controle)    
+  6.1. [Periodicidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#61-periodicidade)    
+  6.2. [Responsáveis](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#62-respons%C3%A1veis)    
+7. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#7-refer%C3%AAncia-bibliogr%C3%A1fica)    
 
 
 # 1. Processos de Qualidade
