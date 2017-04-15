@@ -30,7 +30,7 @@
 
 ## 2.1. Ciclo PDCA
 
-<p align = "justify"> O conceito da melhora contínua, ou ciclo <b>PDCA</b> (planejar-fazer-verificar-agir), será utilizado durante todo o projeto e tem por objetivo a melhoria contínua das etapas de um processo. O intuito é ajudar a entender não só como um problema surge, mas também como deve ser solucionado, focando na causa e não nas consequências. Uma vez identificada a oportunidade de melhoria, é hora de colocar em ação atitudes para promover a mudança necessária e, então, atingir os resultados desejados com mais qualidade e eficiência.
+<p align = "justify"> O conceito da melhora contínua, ou ciclo <b>PDCA</b> (planejar-fazer-verificar-agir), será utilizado durante todo o projeto e tem por objetivo a melhoria contínua das etapas de um processo. O intuito é ajudar a entender não só como um problema surge, mas também como deve ser solucionado, focando na causa e não nas consequências. Uma vez identificada a oportunidade de melhoria, é hora de agir para promover a mudança necessária e, então, atingir os resultados desejados com mais qualidade e eficiência.
 
 <p align = "justify">  Esse método de análise e mudança de processos parte do pressuposto de que o planejamento não é uma fase estanque — ou seja, não acontece uma única vez —, tampouco é absoluta. Por isso, no decorrer do projeto pode ser preciso mudar o planejamento. E o Ciclo PDCA ajuda a fazer exatamente esse controle, que é contínuo, contribuindo para que cada processo se desenvolva da melhor maneira possível. </p>
 
