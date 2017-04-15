@@ -12,7 +12,7 @@
 | 01/04/2017 | 2.0 | Revisão do Documento de Arquitetura | Lucas Mattioli e Victor Hugo |
 | 06/04/2017 | 2.1 | Parágrafos Justificados | Emanoel Belchior |
 | 14/04/2017 | 2.2 | Adiciona diagramas atualizados | André de Sousa |
-| 14/04/2017 | 2.3 | Adicionado novo ator e casos de uso | Emanoel Belchior |
+| 15/04/2017 | 2.3 | Adicionado novo ator e casos de uso | Emanoel Belchior |
 
 
 ## Sumário
