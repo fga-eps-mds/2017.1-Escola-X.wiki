@@ -56,7 +56,7 @@ Os treinamentos serão realizados para capacitar os alunos em ferramentas primor
 |**Rails**     | Introduzir os conceitos básicos de rails.                           | Fábio Texeira       |22/03/2017 |1h20                 |
 |**MVC**     | Introduzir os conceitos básicos da arquitetura Model-View-Controller para a equipe de MDS.                            | Victor Hugo       |23/03/2017 |1hr                 |
 |**UML**     | Demonstrar à equipe de MDS a linguagem de modelagem usada durante o desenvolvimento da primeira etapa do projeto.                            | Matheus Figueiredo|  23/03/2017        |1hr                      |
-|**MVC RAILS**     | Compreender o modelo Model-View-Controller para o Rails para a equipe de MDS/GPP.                            | Daniel Henrique       |27/03/2017 |1h30                 |
+|**MVC RAILS**     | Compreender o modelo Model-View-Controller para o Rails para a equipe de MDS.                            | Daniel Henrique       |27/03/2017 |1h30                 |
 |**Plano de Riscos**     | Compreender e tirar dúvidas quanto ao plano de riscos para equipe de GPP.                            | Sabryna e Attany       |27/03/2017 |1h30                 |
 |**Rails**     | Introduzir mais conceitos de rails.         | Gabriel Viana       |30/03/2017 |1h40                 |
 |**Plano de Custos**     | Compreender e tirar dúvidas quanto ao plano de custos para equipe de GPP.                            | João       |04/04/2017 |1h20                 |
