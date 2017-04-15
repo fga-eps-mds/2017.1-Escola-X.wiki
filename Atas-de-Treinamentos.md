@@ -80,7 +80,7 @@
   </tr>
 </table>
 
-[Início]()
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#sum%C3%A1rio)
 
 # 2. GIT
 
@@ -148,7 +148,7 @@
   </tr>
 </table>
 
-# Rails
+# 3. Rails
 
 <table>
   <tr>
@@ -250,7 +250,9 @@
   </tr>
 </table>
 
-# MVC
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#sum%C3%A1rio)
+
+# 4. MVC
 
 <table>
   <tr>
@@ -316,7 +318,9 @@
   </tr>
 </table>
 
-# UML
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#sum%C3%A1rio)
+
+# 5. UML
 
 <table>
   <tr>
@@ -382,7 +386,9 @@
   </tr>
 </table>
 
-# MVC Rails
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#sum%C3%A1rio)
+
+# 6. MVC Rails
 
 <table>
   <tr>
@@ -448,7 +454,9 @@
   </tr>
 </table>
 
-# Plano de Riscos
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#sum%C3%A1rio)
+
+# 7. Plano de Riscos
 
 <table>
   <tr>
@@ -502,7 +510,9 @@
   </tr>
 </table>
 
-# Rails
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#sum%C3%A1rio)
+
+# 8. Rails
 
 <table>
   <tr>
@@ -604,8 +614,9 @@
   </tr>
 </table>
 
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#sum%C3%A1rio)
 
-# Plano de Custos
+# 9. Plano de Custos
 
 <table>
   <tr>
@@ -659,7 +670,7 @@
   </tr>
 </table>
 
-# Folha de Estilo
+# 10. Folha de Estilo
 
 <table >
   <tr>
@@ -725,8 +736,9 @@
   </tr>
 </table>
 
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#sum%C3%A1rio)
 
-# Rails
+# 11. Rails
 
 <table>
   <tr>
@@ -828,7 +840,9 @@
   </tr>
 </table>
 
-# Testes
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#sum%C3%A1rio)
+
+# 12. Testes
 
 <table>
   <tr>
@@ -930,7 +944,9 @@
   </tr>
 </table>
 
-# Banco de Dados
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#sum%C3%A1rio)
+
+# 13. Banco de Dados
 
 <table>
   <tr>
@@ -1031,3 +1047,5 @@
     <td align = "center"> <br></th>
   </tr>
 </table>
+
+[Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#sum%C3%A1rio)
