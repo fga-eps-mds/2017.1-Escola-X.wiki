@@ -154,6 +154,7 @@ _Diagrama de casos de uso._
 | **UC11 - Registrar entrada/saída** | Registrar a hora de entrada ou saída do aluno. |
 | **UC12 - Notificar os Responsáveis** | Mandar SMS para os responsáveis após entrada/saída do aluno. |
 | **UC13 - Manter corpo docente** | Criar, alterar ou deletar um membro do corpo docente. |
+| **UC14 - Fazer login** | Acessar funcionalidades do sistema. |
 
 # 5. Visão Lógica
 
