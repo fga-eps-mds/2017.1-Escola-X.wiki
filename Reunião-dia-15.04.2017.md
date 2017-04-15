@@ -1,6 +1,6 @@
 ## Data e Duração
 
-A Reunião ocorreu no dia 15/04/2017, das 9:30h às 18:35,Setor Norte Gama (Casa da Naiara).
+A Reunião ocorreu no dia 15/04/2017, das 9:30h às 18:35h,Setor Norte Gama (Casa da Naiara).
 
 ## Pontos Abordados
 
