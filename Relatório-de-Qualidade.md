@@ -233,7 +233,8 @@ Q3.
 
 ## 6.1. Periodicidade
 
-<p align = "justify"> O monitoramento e controle até a release 1 após a finalização dos casos de uso e caso entre no fluxo alternativo será realizado até a melhoria do código e até a data de entrega.
+<p align = "justify"> O monitoramento e controle até a release 1 ocorrerá uma vez em caso do fluxo principal chegar até o fim sem nenhum erro, em caso de entrar em fluxos alternativos será realizado a melhoria de código e quantos monitoramentos e controle forem necessários até a data de entrega (19/04/17).    
+
 
 <p align = "justify"> Na release 2 com a utilização de métodos ágeis, o monitoramento vai ocorrer uma vez por semana, ao final de cada sprint.
 
