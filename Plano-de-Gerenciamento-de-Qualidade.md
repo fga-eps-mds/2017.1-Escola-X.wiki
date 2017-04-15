@@ -3,7 +3,8 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 06/04/2017 | 0.1 | Elaboração Inicial | Naiara Andrade |
-| 06/04/2017 | 0.2 | Ferramenta | Lucas Matiioli |
+| 06/04/2017 | 0.2 | Tópico 2 | Lucas Matiioli |
+| 14/04/2017 | 0.2 | Tópicos 2,3,4 | Naiara Andrade |
 | 14/04/2017 | 1.0 | Finalização do documento | Naiara Andrade |
 
 ## Sumário
