@@ -6,15 +6,19 @@
 
 ## Sumário
 
-1. [Processos de Qualidade]()    
-  1.1. [Qualidade dos artefatos]()    
-  1.2. [Qualidade do código]()  
-2. [Custo da Qualidade]()    
-  2.1. [Release 1]()    
-  2.2. [Release 2]()    
-3. [Benchmarking]()    
-4. [GQM]()     
-5. [Ferramentas]()
+1. [Processos de Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#1-processos-de-qualidade)    
+  1.1. [Qualidade dos artefatos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#11-qualidade-dos-artefatos)    
+  1.2. [Qualidade do código](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#12-qualidade-do-c%C3%B3digo)  
+2. [Custo da Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#2-custo-da-qualidade)    
+  2.1. [Release 1](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#21-release-1)    
+  2.2. [Release 2](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#22-release-2)    
+3. [Benchmarking](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#3-benchmarking)    
+4. [GQM](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#4-gqm)     
+5. [Ferramentas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#5-ferramentas)    
+  5.1. [CodeClimate]()   
+  5.2. [Travis]()   
+  5.3. [Coveralls]()   
+  5.4. [Cucumber]()   
 6. [Monitoramento e Controle]()    
   6.1. [Periodicidade]()    
   6.2. [Responsáveis]()    
@@ -185,9 +189,9 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 **Logo** |  **Ferramenta**  |                           **Propósito**                               |
 :----:|:----------------:|:---------------------------------------------------------------------:|
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/codeclimate.png"  width="50">| _CodeClimate_        | Coleta de métricas                                 | 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coveralls.png"  width="90">| _Coveralls_    | Cobertura de teste           | 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/travis.png"  width="50">| _Travis_           | Integração contínua            | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/codeclimate.png"  width="50">| _CodeClimate_        | Realiza coleta de métricas                                 | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/travis.png"  width="50">| _Travis_           | Realiza integração contínua            | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coveralls.png"  width="90">| _Coveralls_    | Realiza cobertura de teste           | 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cucumber.png"  width="50">| _Cucumber_ | Realiza testes de aceitação automatizados             | 
 
 
