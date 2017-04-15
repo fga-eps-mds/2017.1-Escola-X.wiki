@@ -519,8 +519,8 @@
   </tr>
  <tr>
     <td align = "center"> Emanoel Belchior </th>
+    <td align = "center"> :white_check_mark: </th>
     <td align = "center"> </th>
-    <td align = "center"> :x: </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
@@ -602,12 +602,12 @@
  <tr>
     <th colspan="1">Instrutor:</th>
    <td colspan="2" align = "center"> Gabriel Viana </th>
-    <td colspan="1" align = "center"> Data: 30/03/2017 </th>
+    <td colspan="1" align = "center"> Data: 06/04/2017 </th>
   </tr>
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Introduzir mais conceitos de rails <br/></th>
+   <td colspan="3"> Apresentar validação no rails <br/></th>
   </tr>
  <tr>
     <th colspan="4">MDS</th>
@@ -703,13 +703,13 @@
   </tr>
  <tr>
     <th colspan="1">Instrutor:</th>
-   <td colspan="2" align = "center"> Gabriel Viana </th>
-    <td colspan="1" align = "center"> Data: 06/04/2017 </th>
+   <td colspan="2" align = "center"> Daniel Henrique </th>
+    <td colspan="1" align = "center"> Data: 11/04/2017 </th>
   </tr>
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Apresentar validação no rails <br/></th>
+   <td colspan="3"> Mostrar os tipos de testes de software existentes, além de exemplificar os principais utilizados durante o desenvolvimento do projeto <br/></th>
   </tr>
  <tr>
     <th colspan="4">MDS</th>
@@ -728,8 +728,8 @@
   </tr>
  <tr>
     <td align = "center"> Emanoel Belchior </th>
+    <td align = "center"> :white_check_mark: </th>
     <td align = "center"> </th>
-    <td align = "center"> :x: </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
@@ -830,8 +830,8 @@
   </tr>
  <tr>
     <td align = "center"> Emanoel Belchior </th>
-    <td align = "center"> </th>
     <td align = "center"> :white_check_mark: </th>
+    <td align = "center">  </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
