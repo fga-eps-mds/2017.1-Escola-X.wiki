@@ -3,7 +3,9 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 14/04/2017 | 0.1 | Elaboração Inicial | Naiara Andrade |
-| 15/04/2017 | 1.0 | Finalização do Documento | Naiara Andrade, Matheus Figueiredo, Victor Hugo, Lucas Mattioli, Leonardo Arthur |
+| 15/04/2017 | 1.0 | Finalização do Documento | Naiara Andrade, Matheus Figueiredo, Victor Hugo, Lucas Mattioli, Leonardo Arthur |    
+|15/04/2017 | 1.1 | Revisão do documento | Leonardo Arthur |    
+
 
 ## Sumário
 
