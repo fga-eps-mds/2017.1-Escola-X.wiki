@@ -10,9 +10,10 @@
 
 1. [Introdução]()    
 2. [Ferramentas e Técnicas]()     
-  2.1. [Custo da Qualidade]()    
-  2.2. [Benchmarking]()    
-  2.3. [GQM]()    
+  2.1. [Ciclo PDCA]()    
+  2.2. [Custo da Qualidade]() 
+  2.3. [Benchmarking]()    
+  2.4. [GQM]()    
    
 
 # 1. Introdução
@@ -36,7 +37,7 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 * **C**: do verbo “Check”, checar, analisar ou verificar.
 * **A**: do verbo “Action”, agir de forma a corrigir eventuais erros ou falhas
 
-<img>
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/pdca.png">
 
 <p align = "justify"> Por mais que a teoria determine quatro fases para o Ciclo PDCA, isso não significa que elas aconteçam linearmente. Essa divisão serve de ilustração para entender como o processo de melhoria contínua acontece. </p>
 
@@ -57,7 +58,6 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 <p align = "justify"> Em caso de todas as metas terem sido atingidas, esta é a fase em que se adota o plano aplicado como padrão. Caso algo não tenha saído como planejado, é hora de agir corretivamente sobre os pontos que impossibilitaram o alcance de todas as metas estipuladas. </p>
 
-
 ## 2.2. Custo de Qualidade (CDQ)
 
 <p align = "justify"> O custo da qualidade inclui todos os custos incorridos durante a vida do produto através de investimentos na prevenção do não-cumprimento dos requisitos, na avaliação do produto ou serviço quanto ao cumprimento dos requisitos, e ao não-cumprimento dos requisitos (retrabalho) (<a href="">PMBOK</a>, pág 235). </p>
@@ -70,6 +70,9 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 <p align = "justify"> GQM (Goal-Question-Metric) representa uma abordagem sistemática, orientada para metas, que vem sendo empregado para elaboração de planos de avaliação de qualidade de software. É aplicada para definir os objetivos, baseados em um alto nível de associação de metas, e refinando-as para valores mensuráveis, que são as métricas, Em resumo cada meta ou objetivo definido, são refinadas questões, sendo que as métricas fornecem a informação para responder a essas questões. 
 
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gqm1.png" width="460">
+
 <p align = "justify"> A abordagem GQM é norteada às metas para a <b>avaliação</b> de produtos e processos de software, que segue a definição <i>top-down</i> de um programa de avaliação que no decorrer vai se aperfeiçoando. A <b>análise</b> e a <b>interpretação</b> dos dados que seguem uma visão <i>bottom-up</i>. Os resultados são formulados ao finalizar a avaliação, após o relacionamento e comparação dos dados.
 
 * <p align = "justify"> <b>Objetivo</b>: Sua definição envolve o objeto, o propósito, o foco de qualidade, o ponto de vista e o ambiente.
@@ -78,34 +81,20 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 * <p align = "justify"> <b>Métrica</b>: Sua função é especificar os dados ou as informações que se deseja obter durante as avaliações, em termos quantitativos e avaliáveis, podendo-se, utilizar uma ou mais métricas para cada questão. 
 
+# 3. Métricas de Qualidade
 
-
-# Métricas de Qualidade
-
-<p align = "justify"> Uma métrica da qualidade especificamente descreve um atributo de projeto ou produto e como o processo de controle da qualidade o medirá. A medição é um valor real. A tolerância define as variações aceitáveis na métrica. (PMBOK, pág. 242) 
-
-
-
-Lista de verificação da qualidade 
-Uma lista de verificação é uma ferramenta estruturada, geralmente específica do componente, usada para verificar se um conjunto de etapas necessárias foi executado. Com base nos requisitos do projeto e nas práticas, as listas de verificação podem ser simples ou complexas. ? (cobertura) ?
+<p align = "justify"> Uma métrica da qualidade especificamente descreve um atributo de projeto ou produto e como o processo de controle da qualidade o medirá. A medição é um valor real. A tolerância define as variações aceitáveis na métrica (<a href="">PMBOK</a>, pág. 242).
 
 # 4. Monitoramento e Controle
 
+<p align = "justify"> Controlar a qualidade é o processo de monitoramento e registro dos resultados da execução das atividades de qualidade para avaliar o desempenho e recomendar as mudanças necessárias. Os principais benefícios deste processo incluem: </p>
 
-<p align = "justify"> O CodeClimate é a ferramenta utilizada para análise estática de código e coleta de métricas. O CodeClimate conta com o suporte de várias engines (plugins), que, basicamente, são ferramentas desacopladas desenvolvidas pelo próprio time do CodeClimate e por usuários externos. Esses plugins podem ser facilmente acoplados e desacoplados da aplicação do projeto por meio do arquivo de configuração <b>.codeclimate.yml</b>.</p>
+* <p align = "justify"> <b>1.</b> identificar as causas da baixa qualidade do processo ou do produto e recomendar e/ou tomar medidas para eliminá-las;</p>
+* <p align = "justify"> <b>2.</b> validar a conformidade das entregas e do trabalho do projeto com os requisitos necessários à aceitação final especificados pelas principais partes interessadas. </p>
 
-<p align = "justify"> As engines do CodeClimate utilizadas no projeto são <b>Rubocop</b> e <b>Reek</b>.
-  1. A engine <b>Rubocop</b> faz análise de atributos como complexidade ciclomática, tamanho de métodos, tamanho de módulos e tamanho de classes;
-    * Complexidade Ciclomática
-    * Tamanho de Métodos
-    * Tamanho de Módulos
-    * Tamanho de Classes
+(<a href="">PMBOK</a>, pág. 248)
 
-2. A engine <b>Reek</b>
-
-
-
-# 6. Referências Bibliográficas
+# 5. Referências Bibliográficas
 
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 
