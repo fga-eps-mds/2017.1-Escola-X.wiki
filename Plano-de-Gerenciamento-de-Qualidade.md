@@ -3,7 +3,8 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 06/04/2017 | 0.1 | Elaboração Inicial | Naiara Andrade |
-| 06/04/2017 | 0.2 | Elaboração Inicial | Lucas Mattioli |
+| 06/04/2017 | 0.2 | Ferramenta | Lucas Matiioli |
+| 14/04/2017 | 1.0 | Finalização do documento | Naiara Andrade |
 
 ## Sumário
 
@@ -19,10 +20,25 @@
 <p align = "justify"> O gerenciamento da qualidade do projeto inclui os processos e as atividades da organização executora que determinam as políticas de qualidade, os objetivos e as responsabilidades, de modo que o projeto satisfaça às necessidades para as quais foi empreendido. O gerenciamento da qualidade do projeto trabalha para garantir que os requisitos do projeto, incluindo os requisitos do produto, sejam cumpridos e validados (<a href="">PMBOK</a>, pág 227). </p>
 
 <p align = "justify"> O projeto atual é o desenvolvimento de um software, e para este trabalho foram escolhidas ferramentas e técnicas que alcance a qualidade buscada pela equipe e o sucesso do projeto. Para o monitoramento e controle da qualidade do software serão realizados testes que serão comparados com as baselines das métricas definidas para o projeto. </p>
-
-<p align = "justify"> O conceito da melhora contínua, ou ciclo PDCA (planejar-fazer-verificar-agir) </p>
-
+ 
 # 2. Ferramentas e Técnicas
+
+## 2.1. Ciclo PDCA
+
+<p align = "justify"> O conceito da melhora contínua, ou ciclo <b>PDCA</b> (planejar-fazer-verificar-agir), será utilizado durante todo o projeto e tem por objetivo a melhoria contínua das etapas de um processo. O intuito é ajudar a entender não só como um problema surge, mas também como deve ser solucionado, focando na causa e não nas consequências. Uma vez identificada a oportunidade de melhoria, é hora de colocar em ação atitudes para promover a mudança necessária e, então, atingir os resultados desejados com mais qualidade e eficiência.
+
+<p align = "justify">  Esse método de análise e mudança de processos parte do pressuposto de que o planejamento não é uma fase estanque — ou seja, não acontece uma única vez —, tampouco é absoluta. Por isso, no decorrer do projeto pode ser preciso mudar o planejamento. E o Ciclo PDCA ajuda a fazer exatamente esse controle, que é contínuo, contribuindo para que cada processo se desenvolva da melhor maneira possível. </p>
+
+O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas que o compõem:
+
+* **P**: do verbo “Plan”, ou planejar.
+* **D**: do verbo “Do”, fazer ou executar.
+* **C**: do verbo “Check”, checar, analisar ou verificar.
+* **A**: do verbo “Action”, agir de forma a corrigir eventuais erros ou falhas
+
+<img>
+
+<p align = "justify"> O ciclo PDCA tem seu início pela etapa de planejamento (<b>Plan</b>), nessa etapa o objetivo é focar na parte </p>
 
 ## 2.1. Custo de Qualidade (CDQ)
 
@@ -84,3 +100,7 @@ Uma lista de verificação é uma ferramenta estruturada, geralmente específica
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 
 * SARAIVA, A. V. UTILIZAÇÃO DA ABORDAGEM GOAL-QUESTION-METRICS (GQM) NA ELABORAÇÃO E EXECUÇÃO DE PLANOS DE AVALIAÇÃO DE USABILIDADE DE SOFTWARE : UM ESTUDO EMPÍRICO SOBRE UM SOFTWARE AGROPECUÁRIO. 2006
+
+* [http://www.projectbuilder.com.br/blog-home/entry/pratica/ciclo-pdca-uma-ferramenta-imprescindivel-ao-gerente-de-projetos]()
+
+* [http://www.venki.com.br/blog/o-que-e-ciclo-pdca/](http://www.venki.com.br/blog/o-que-e-ciclo-pdca/)
