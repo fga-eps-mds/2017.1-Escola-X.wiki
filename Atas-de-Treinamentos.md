@@ -68,7 +68,6 @@
 
 # GIT
 
-
 <table>
   <tr>
     <th colspan="4">GIT</th>
@@ -137,18 +136,21 @@
 
 <table>
   <tr>
-    <th colspan="4">GIT</th>
+    <th colspan="4">Rails</th>
   </tr>
  <tr>
     <th colspan="1">Instrutor:</th>
-   <td colspan="2" align = "center"> Lucas Mattioli </th>
-    <td colspan="1" align = "center"> Data: 15/03/2017 </th>
+   <td colspan="2" align = "center"> Fábio Texeira </th>
+    <td colspan="1" align = "center"> Data: 22/03/2017 </th>
   </tr>
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Capacitar todos os integrantes de MDS a usarem o sistema<br/>  de versionamento GIT durante o desenvolvimento do software </th>
+   <td colspan="3"> Introduzir os conceitos básicos de rails <br/></th>
   </tr>
+ <tr>
+    <th colspan="4">MDS</th>
+ </tr>
  <tr>
     <th>Nome</th>
     <th>Presente</th>
@@ -163,8 +165,8 @@
   </tr>
  <tr>
     <td align = "center"> Emanoel Belchior </th>
-    <td align = "center"> :white_check_mark: </th>
     <td align = "center"> </th>
+    <td align = "center"> :x: </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
@@ -197,11 +199,172 @@
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>
+ <tr>
+    <th colspan="4">GPP</th>
+ </tr>
+ <tr>
+    <td align = "center"> Leonardo Arthur </th>
+    <td align = "center"> </th>
+    <td align = "center"> </th>
+    <td align = "center"> Reunião no Ministério. <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Mattioli </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Matheus Figueiredo </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Naiara Andrade </th>
+    <td align = "center"> :x: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Victor Hugo </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
 </table>
 
 # MVC
 
+<table>
+  <tr>
+    <th colspan="4">MVC</th>
+  </tr>
+ <tr>
+    <th colspan="1">Instrutor:</th>
+   <td colspan="2" align = "center"> Victor Hugo </th>
+    <td colspan="1" align = "center"> Data: 23/03/2017 </th>
+  </tr>
+ <tr>
+ <tr>
+    <th colspan="1">Objetivo:</th>
+   <td colspan="3"> Introduzir os conceitos básicos da arquitetura <br/> Model-View-Controller para a equipe de MDS. </th>
+  </tr>
+ <tr>
+    <th>Nome</th>
+    <th>Presente</th>
+    <th>Falta</th>
+    <th>Falta Justificada<br></th>
+  </tr>
+ <tr>
+    <td align = "center"> André de Sousa </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Emanoel Belchior </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Filipe Coelho </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Guilherme Willer </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center">  </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Igor Araújo </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Matheus Batista </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Vinícius Oliveira </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+</table>
+
 # UML
+
+<table>
+  <tr>
+    <th colspan="4">UML</th>
+  </tr>
+ <tr>
+    <th colspan="1">Instrutor:</th>
+   <td colspan="2" align = "center"> Matheus Figueiredo </th>
+    <td colspan="1" align = "center"> Data: 23/03/2017 </th>
+  </tr>
+ <tr>
+ <tr>
+    <th colspan="1">Objetivo:</th>
+   <td colspan="3"> Demonstrar à equipe de MDS a linguagem de modelagem usada durante o desenvolvimento da primeira etapa do projeto </th>
+  </tr>
+ <tr>
+    <th>Nome</th>
+    <th>Presente</th>
+    <th>Falta</th>
+    <th>Falta Justificada<br></th>
+  </tr>
+ <tr>
+    <td align = "center"> André de Sousa </th>
+    <td align = "center">  </th>
+    <td align = "center"> :x: </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Emanoel Belchior </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Filipe Coelho </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Guilherme Willer </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center">  </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Igor Araújo </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Matheus Batista </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Vinícius Oliveira </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+</table>
 
 # MVC Rails
 
