@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 14/04/2017 | 0.1 | Elaboração Inicial | Naiara Andrade |
+| 14/04/2017 | 0.2 |  | Naiara Andrade, Matheus Figueiredo, Victor Hugo, Lucas Mattioli |
 
 ## Sumário
 
@@ -168,22 +169,18 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 # 4. GQM
 
-| Analisar | dsadsa  | 
-| :---: | :---: | 
-| Analisar | 0.1 | 
-| Com o propósito de | 0.2 |
-| Com respeito a | 0.2 |
-| Sob o ponto de vista de | 0.2 |
-| No contexto de | 0.2 | 
+## 4.1. Objetivos
+
+| Analisar | código produzido  | 
+| :---: | :---: |  
+| Com o propósito de | melhorar |
+| Com respeito a | qualidade de código |
+| Sob o ponto de vista da | equipe de gerência (GPP) |
+| No contexto | projeto Escola X | 
+
+## 4.2. Questões
 
 
-| Analisar | dsadsa  | 
-| :---: | :---: | 
-| Analisar | 0.1 | 
-| Com o propósito de | 0.2 |
-| Com respeito a | 0.2 |
-| Sob o ponto de vista de | 0.2 |
-| No contexto de | 0.2 | 
 
 # 5. Ferramentas
 
@@ -214,6 +211,8 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 ## 5.2. Travis
 
 ## 5.3. Coveralls
+
+<p align = "justify"> O Coveralls funciona de forma semelhante ao Code Climate, porém tem um foco maior em testes. Ele exibe o histórico de cobertura e a diferença para cada arquivo a cada commit.
 
 ## 5.4. Cucumber
 
