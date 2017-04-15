@@ -245,33 +245,32 @@ Q3.
     <th>Responsáveis<br></th>
   </tr>
   <tr>
-    <td rowspan="2"> Confeccionar artefato </td>
-    <td>Lucas Mattioli</td>
-  </tr>
-  <tr>
-    <td>Victor Hugo</td>
+    <td rowspan="1"> Confeccionar artefato </td>
+    <td>Todos os membros</td>
   </tr>
   <tr>
     <td rowspan="2"> Revisar artefato </td>
-    <td>Matheus Figueiredo</td>
+    <td>GPP</td>
   </tr>
   <tr>
-    <td>Naiara Andrade</td>
+    <td>Coaches</td>
   </tr>
   <tr>
-    <td rowspan="2"> Corrigir artefato </td>
-    <td>Matheus Figueiredo</td>
+    <td rowspan="1"> Corrigir artefato </td>
+    <td>Membros que elaboraram artefato</td>
   </tr>
   <tr>
-    <td>Naiara Andrade</td>
+    <td rowspan="3"> Propor melhorias </td>
+    <td>Todos os membros</td>
   </tr>
   <tr>
-    <td rowspan="2"> Propor melhorias </td>
-    <td>Leonardo Arthur</td>
+    <td>Coaches</td>
   </tr>
   <tr>
-    <td>Victor Hugo</td>
+    <td>Professor</td>
   </tr>
+<tr>
+</tr>
   <tr>
     <th colspan="2"><h3> Qualidade de código</h3></th>
   </tr>
