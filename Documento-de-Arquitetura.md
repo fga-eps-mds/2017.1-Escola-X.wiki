@@ -134,7 +134,8 @@ _Diagrama de casos de uso._
 | **Adm(Diretor)** | O adm irá manter os dados do corpo docente, dos alunos e poderá consultar os dados dos alunos |
 | **Aluno** | O aluno irá registrar sua entrada e saída e poderá consultar seus dados |
 | **Responsável** | O responsável pode consultar os dados do aluno e será notificado da sua entrada e saída |
-| **Professor** | O professor pode registrar notas e consultar dados dos alunos |
+| **Professor** | O professor pode consultar dados dos alunos e gerar notificação |
+| **Secretário** | O secretário pode registrar nota e consultar dados dos aluno |
 
 ## 4.2 Descrições de Casos de Uso
 
