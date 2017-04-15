@@ -22,9 +22,16 @@
 
 # 1. Processos de Qualidade
 
+<p align = "justify"> O ciclo PDCA será utilizado durante todo o projeto e tem por objetivo da melhoria contínua  das etapas dos processos, visando a qualidade dos resultados obtidos. Resultados que serão periodicamente comparados as <i>baselines</i> dos artefatos e as métricas estipuladas de um software de qualidade.</p>
+
 ## 1.1. Qualidade dos artefatos
 
+~~ img
+Confeccionar artefatos>Revisar artefatos> ? Corrigir artefatos OU >Propor melhorias
+
 ## 1.2. Qualidade do software
+
+Coletar dados>Interpretar dados de medição>Analisar resultados das medições> ? >Revisar código OU Refatorar código OU Propor melhorias
 
 # 2. Custo da Qualidade
 
@@ -223,7 +230,6 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 # 4. GQM
 
-
 | Analisar | dsadsa  | 
 | :---: | :---: | 
 | Analisar | 0.1 | 
@@ -234,7 +240,7 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 # 5. Ferramentas
 
-# 5.1 CodeClimate
+## 5.1 CodeClimate
 
 <p align = "justify"> O CodeClimate é a ferramenta utilizada para análise estática de código e coleta de métricas. O CodeClimate conta com o suporte de várias engines (plugins), que, basicamente, são ferramentas desacopladas desenvolvidas pelo próprio time do CodeClimate e por usuários externos. Esses plugins podem ser facilmente acoplados e desacoplados da aplicação do projeto por meio do arquivo de configuração <b>.codeclimate.yml</b>.</p>
 
