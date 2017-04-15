@@ -42,19 +42,21 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 **Planejar**
 
-<p align = "justify"> Na fase de planejamento são estabelecidos os objetivos e as metas do ciclo, os indicadores que mostrarão o quão próximo os valores reais estão do planejado. Os indicadores são um meio claro pelo qual é possível avaliar o andamento dos resultados. Trata-se de uma medida, quantitativa ou qualitativa, capaz de captar informações relevantes sobre a evolução do projeto observado. </p>
+<p align = "justify"> Na fase de planejamento são estabelecidos os <b>objetivos e as metas</b> do ciclo, os indicadores que mostrarão o quão próximo os valores reais estão do planejado. Os indicadores são um meio claro pelo qual é possível avaliar o andamento dos resultados. Trata-se de uma medida, quantitativa ou qualitativa, capaz de captar informações relevantes sobre a evolução do projeto observado. </p>
 
 **Fazer**
 
-<p align = "justify"> </p>
+<p align = "justify"> Nessa fase após identificar os problemas e traçar as metas que devem ser alcançadas, o <b>plano de ação</b> é colocado em prática segundo o que foi planejado. Se não for possível executar o planejado, será preciso voltar à fase anterior e verificar os motivos de o planejamento ter falhado. Caso seja executada conforme o previso, deve-se partir para a próxima fase, encarando a análise dos resultados.  </p>
+
+**Checar**
+
+<p align = "justify"> A fase de checagem começa juntamente com a fase de <b>implementação do plano de ação</b>,
+ afinal, quanto mais cedo os resultados forem acompanhados, mais rapidamente saberá se o planejamento deu mesmo certo e se os resultados serão atingidos. Nessa fase é preciso fazer um monitoramento e comparar o previsto com o realizado, identificando <i>gaps</i> que podem ser sanados em um próximo ciclo, assim como oportunidades de melhoria que podem ser adotadas futuramente. </p>
 
 **Agir**
 
 <p align = "justify"> </p>
 
-**Checar**
-
-<p align = "justify"> </p>
 
 ## 2.1. Custo de Qualidade (CDQ)
 
