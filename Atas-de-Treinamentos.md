@@ -14,7 +14,7 @@
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Dar uma iniciação da metodologia de desenvolvimento<br/>  tradicional, juntamente das etapas nele existentes, além da<br/>  inserção da equipe de desenvolvimento nela </th>
+   <td colspan="3"> Dar uma iniciação da metodologia de desenvolvimento<br/>  tradicional, juntamente das etapas nele existentes,<br/>  além da inserção da equipe de desenvolvimento </th>
   </tr>
  <tr>
     <th>Nome</th>
@@ -80,7 +80,7 @@
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Capacitar todos os integrantes de MDS a usarem o sistema<br/>  de versionamento GIT durante o desenvolvimento do software </th>
+   <td colspan="3"> Capacitar todos os integrantes de MDS a<br/> usarem o sistema  de versionamento GIT<br/> durante o desenvolvimento do software </th>
   </tr>
  <tr>
     <th>Nome</th>
@@ -314,7 +314,7 @@
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Demonstrar à equipe de MDS a linguagem de modelagem usada durante o desenvolvimento da primeira etapa do projeto </th>
+   <td colspan="3"> Demonstrar à equipe de MDS a linguagem<br/> de modelagem usada durante o <br/>desenvolvimento da primeira etapa do projeto </th>
   </tr>
  <tr>
     <th>Nome</th>
@@ -380,7 +380,7 @@
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Compreender o modelo Model-View-Controller para o Rails para a equipe de MDS </th>
+   <td colspan="3"> Compreender o modelo Model-View-Controller<br/> para o Rails para a equipe de MDS </th>
   </tr>
  <tr>
     <th>Nome</th>
@@ -446,7 +446,7 @@
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Compreender e tirar dúvidas quanto ao plano de riscos para equipe de GPP <br/></th>
+   <td colspan="3"> Compreender e tirar dúvidas quanto<br/> ao plano de riscos para equipe de GPP <br/></th>
   </tr>
  <tr>
     <th>Nome</th>
@@ -603,7 +603,7 @@
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Compreender e tirar dúvidas quanto ao plano de custos para equipe de GPP <br/></th>
+   <td colspan="3"> Compreender e tirar dúvidas quanto<br/> ao plano de custos para equipe de GPP <br/></th>
   </tr>
  <tr>
     <th>Nome</th>
@@ -657,7 +657,7 @@
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Apresentar e tirar dúvidas quanto a folha de estilo para a equipe de MDS </th>
+   <td colspan="3"> Apresentar e tirar dúvidas quanto<br/> a folha de estilo para a equipe de MDS </th>
   </tr>
  <tr>
     <th>Nome</th>
@@ -826,7 +826,7 @@
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Mostrar os tipos de testes de software existentes, além de exemplificar os principais utilizados durante o desenvolvimento do projeto <br/></th>
+   <td colspan="3"> Mostrar os tipos de testes de software<br/> existentes, além de exemplificar os<br/> principais utilizados durante o <br/>desenvolvimento do projeto <br/></th>
   </tr>
  <tr>
     <th colspan="4">MDS</th>
@@ -928,7 +928,7 @@
  <tr>
  <tr>
     <th colspan="1">Objetivo:</th>
-   <td colspan="3"> Mostrar conceitos iniciais de modelagem de banco de dados à equipe de MDS e discutir com toda a equipe as possíveis dúvidas do atual modelo de BD (MDS/GPP) <br/></th>
+   <td colspan="3"> Mostrar conceitos iniciais de modelagem<br/> de banco de dados à equipe de MDS<br/> e discutir com toda a equipe as possíveis<br/> dúvidas do atual modelo de BD (MDS/GPP) <br/></th>
   </tr>
  <tr>
     <th colspan="4">MDS</th>
