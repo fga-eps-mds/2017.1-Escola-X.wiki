@@ -180,6 +180,16 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 ## 4.2. Questões
 
+Q1. 
+
+- complexidade ciclomática
+
+Q2. 
+
+
+Q3.
+
+## 4.3. Métricas
 
 
 # 5. Ferramentas
@@ -190,7 +200,6 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/travis.png"  width="50">| _Travis_           | Realiza integração contínua            | 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coveralls.png"  width="90">| _Coveralls_    | Realiza cobertura de teste           | 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cucumber.png"  width="50">| _Cucumber_ | Realiza testes de aceitação automatizados             | 
-
 
 
 ## 5.1. CodeClimate
@@ -221,7 +230,34 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 ## 6.1. Periodicidade
 
+<p align = "justify"> O monitoramento e controle até a release 1 após a finalização dos casos de uso e caso entre no fluxo alternativo será realizado até a melhoria do código e até a data de entrega.
+
+<p align = "justify"> Na release 2 com a utilização de métodos ágeis, o monitoramento vai ocorrer uma vez por semana, ao final de cada sprint.
+
 ## 6.2. Responsáveis
+<table>
+  <tr>
+    <th>Atividade</th>
+    <th>Responsáveis<br></th>
+  </tr>
+  <tr>
+    <td rowspan="2"> Coletar dados referentes as métricas </td>
+    <td>Lucas Mattioli</td>
+  </tr>
+  <tr>
+    <td>Victor Hugo</td>
+  </tr>
+  <tr>
+    <td rowspan="2"> Analisar dados </td>
+    <td>Matheus Figueiredo</td>
+  </tr>
+  <tr>
+    <td>Naiara Andrade</td>
+  </tr>
+</table>
+
+
+<p align = "justify"> Os responsáveis pela coleta dos dados referente as métricas serão: <b>Lucas Mattioli</b> e <b> Victor Hugo</b>.
 
 # 7. Referência Bibliográfica
 
