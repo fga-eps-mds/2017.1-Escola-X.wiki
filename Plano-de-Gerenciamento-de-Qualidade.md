@@ -55,27 +55,20 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 **Agir**
 
-<p align = "justify"> </p>
+<p align = "justify"> Em caso de todas as metas terem sido atingidas, esta é a fase em que se adota o plano aplicado como padrão. Caso algo não tenha saído como planejado, é hora de agir corretivamente sobre os pontos que impossibilitaram o alcance de todas as metas estipuladas. </p>
 
 
-## 2.1. Custo de Qualidade (CDQ)
+## 2.2. Custo de Qualidade (CDQ)
 
 <p align = "justify"> O custo da qualidade inclui todos os custos incorridos durante a vida do produto através de investimentos na prevenção do não-cumprimento dos requisitos, na avaliação do produto ou serviço quanto ao cumprimento dos requisitos, e ao não-cumprimento dos requisitos (retrabalho) (<a href="">PMBOK</a>, pág 235). </p>
 
-## 2.2. Benchmarking 
+## 2.3. Benchmarking 
 
 <p align = "justify"> Benchmarking envolve a comparação de práticas de projetos reais ou planejados com as de projetos comparáveis para identificar as melhores práticas, gerar idéias para melhorias e fornecer uma base para medir o desempenho (<a href="">PMBOK</a>, pág 239). </p>
 
-## 2.3. GQM
+## 2.4. GQM
 
-Qualidade de software é definida segundo (PFLEEGER, 1998) como:
-
-"[...] conformidade a requisitos funcionais e de desempenho explicitamente declarados, a padrões de desenvolvimento claramente  documentados e as características implícitas que são esperadas de todo software profissionalmente desenvolvido."
-
-Pfleeger apresenta algumas considerações a respeito de qualidade como qualidade é algo que se reconhece, mas não se se define, qualidade é atingir objetivos e está relacionada à características do produto
-
-
-<p align = "justify"> GQM representa uma abordagem sistemática, orientada para metas, que vem sendo empregado para elaboração de planos de avaliação de qualidade de software. É aplicada para definir os objetivos, baseados em um alto nível de associação de metas, e refinando-as para valores mensuráveis, que são as métricas, Em resumo cada meta ou objetivo definid, são refinadas questões, sendo que as métricas fornecem a informação para responder a essas questões. 
+<p align = "justify"> GQM (Goal-Question-Metric) representa uma abordagem sistemática, orientada para metas, que vem sendo empregado para elaboração de planos de avaliação de qualidade de software. É aplicada para definir os objetivos, baseados em um alto nível de associação de metas, e refinando-as para valores mensuráveis, que são as métricas, Em resumo cada meta ou objetivo definido, são refinadas questões, sendo que as métricas fornecem a informação para responder a essas questões. 
 
 <p align = "justify"> A abordagem GQM é norteada às metas para a <b>avaliação</b> de produtos e processos de software, que segue a definição <i>top-down</i> de um programa de avaliação que no decorrer vai se aperfeiçoando. A <b>análise</b> e a <b>interpretação</b> dos dados que seguem uma visão <i>bottom-up</i>. Os resultados são formulados ao finalizar a avaliação, após o relacionamento e comparação dos dados.
 
@@ -84,7 +77,6 @@ Pfleeger apresenta algumas considerações a respeito de qualidade como qualidad
 * <p align = "justify"> <b>Questão</b>: A questão anuncia a necessidade de se obter informações em uma linguagem natural, podendo-se formular uma ou mais questões para cada categoria de questões; quanto à resposta, deve estar de acordo com o objetivo.    
 
 * <p align = "justify"> <b>Métrica</b>: Sua função é especificar os dados ou as informações que se deseja obter durante as avaliações, em termos quantitativos e avaliáveis, podendo-se, utilizar uma ou mais métricas para cada questão. 
-
 
 
 
@@ -112,13 +104,15 @@ Uma lista de verificação é uma ferramenta estruturada, geralmente específica
 2. A engine <b>Reek</b>
 
 
-# 5. Planos e Gerenciamento
+
 # 6. Referências Bibliográficas
 
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 
 * SARAIVA, A. V. UTILIZAÇÃO DA ABORDAGEM GOAL-QUESTION-METRICS (GQM) NA ELABORAÇÃO E EXECUÇÃO DE PLANOS DE AVALIAÇÃO DE USABILIDADE DE SOFTWARE : UM ESTUDO EMPÍRICO SOBRE UM SOFTWARE AGROPECUÁRIO. 2006
 
-* [http://www.projectbuilder.com.br/blog-home/entry/pratica/ciclo-pdca-uma-ferramenta-imprescindivel-ao-gerente-de-projetos]()
+* BUILDER, Project. Ciclo PDCA: uma ferramenta imprescindível ao gerente de projetos!.
+ Disponível em <[http://www.projectbuilder.com.br/blog-home/entry/pratica/ciclo-pdca-uma-ferramenta-imprescindivel-ao-gerente-de-projetos](http://www.projectbuilder.com.br/blog-home/entry/pratica/ciclo-pdca-uma-ferramenta-imprescindivel-ao-gerente-de-projetos)>. Acesso em 14/04/2017.
 
-* [http://www.venki.com.br/blog/o-que-e-ciclo-pdca/](http://www.venki.com.br/blog/o-que-e-ciclo-pdca/)
+* VENKI. Entenda o que ciclo PDCA e como aplicá-lo na gestão de melhoria e qualidade na sua empresa.
+ Disponível em <[http://www.venki.com.br/blog/o-que-e-ciclo-pdca/](http://www.venki.com.br/blog/o-que-e-ciclo-pdca/)>. Acesso em 14/04/2017
