@@ -49,7 +49,7 @@
 
 <p align = "justify"> <b>Definir métricas</b>: Como parte do Planejar, essa atividade engloba os dados que serão coletados e as métricas que serão analisadas no código.
 <p align = "justify"> <b>Coletar dados</b>: Após a confecção do código é realizado a coleta dos dados anteriormente definidos. Essa atividade faz parte do Fazer.
-<p align = "justify"> <b>Interpretar dados de medição</b>: Essa atividade consiste em interpretar os dados coletados.
+<p align = "justify"> <b>Interpretar dados</b>: Essa atividade consiste em interpretar os dados coletados.
 <p align = "justify"> <b>Analisar resultados das medições</b>: Essa atividade consiste em analisar os dados coletados, inferindo resultados. Caso a análise das medições estejam em conformidade com o planejado e obter a qualidade o software é concluído no fluxo principal. Caso contrário, será <i>revisado o código</i>.
 <p align = "justify"> <b>Revisar código</b>: Essa atividade consiste em Checar e revisar o código para saber que Ação tomar.
 <p align = "justify"> <b>Refatorar código</b>: Podendo ocorrer simultaneamente com a <i>proposta de melhorias</i> após a revisão do código, a refatoração de código é uma opção para se obter a qualidade do software. O processo retorna a atividade de <i>coleta de dados</i> e segue até se concluir o fluxo principal.
