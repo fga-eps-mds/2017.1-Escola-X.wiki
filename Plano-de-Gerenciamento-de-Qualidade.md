@@ -7,43 +7,32 @@
 
 ## Sumário
 
-1. [Introdução]()
-
-<p align = "justify">
-
-
-2. [Ciclo de Vida do Projeto]()
-3. [Baselines]()
-4. [Monitoramento e Controle]()
-5. [Planos de Gerenciamento]()
-6. [Referências Bibliográficas]()
+1. [Introdução]()    
+2. [Ferramentas e Técnicas]()     
+  2.1. [Custo da Qualidade]()    
+  2.2. [Benchmarking]()    
+  2.3. [GQM]()    
    
+
 # 1. Introdução
 
-<p align = "justify"> O gerenciamento da qualidade do projeto inclui os processos e as atividades da organização executora que determinam as políticas de qualidade, os objetivos e as responsabilidades, de modo que o projeto satisfaça às necessidades para as quais foi empreendido. O gerenciamento da qualidade do projeto trabalha para garantir que os requisitos do projeto, incluindo os requisitos do produto, sejam cumpridos e validados. (<a href="">PMBOK</a>, pág 227)
+<p align = "justify"> O gerenciamento da qualidade do projeto inclui os processos e as atividades da organização executora que determinam as políticas de qualidade, os objetivos e as responsabilidades, de modo que o projeto satisfaça às necessidades para as quais foi empreendido. O gerenciamento da qualidade do projeto trabalha para garantir que os requisitos do projeto, incluindo os requisitos do produto, sejam cumpridos e validados (<a href="">PMBOK</a>, pág 227). </p>
+
+<p align = "justify"> O projeto atual é o desenvolvimento de um software, e para este trabalho foram escolhidas ferramentas e técnicas que alcance a qualidade buscada pela equipe e o sucesso do projeto. Para o monitoramento e controle da qualidade do software serão realizados testes que serão comparados com as baselines das métricas definidas para o projeto. </p>
+
+<p align = "justify"> O conceito da melhora contínua, ou ciclo PDCA (planejar-fazer-verificar-agir) </p>
 
 # 2. Ferramentas e Técnicas
 
-# análise de custo-benefício 
+## 2.1. Custo de Qualidade (CDQ)
 
+<p align = "justify"> O custo da qualidade inclui todos os custos incorridos durante a vida do produto através de investimentos na prevenção do não-cumprimento dos requisitos, na avaliação do produto ou serviço quanto ao cumprimento dos requisitos, e ao não-cumprimento dos requisitos (retrabalho) (<a href="">PMBOK</a>, pág 235). </p>
 
-# Custo de Qualidade (CDQ)
+## 2.2. Benchmarking 
 
-O custo da qualidade inclui todos os custos incorridos durante a vida do produto através de investimentos
-na prevenção do não-cumprimento dos requisitos, na avaliação do produto ou serviço quanto ao cumprimento
-dos requisitos, e ao não-cumprimento dos requisitos (retrabalho). 235
+<p align = "justify"> Benchmarking envolve a comparação de práticas de projetos reais ou planejados com as de projetos comparáveis para identificar as melhores práticas, gerar idéias para melhorias e fornecer uma base para medir o desempenho (<a href="">PMBOK</a>, pág 239). </p>
 
-# Ferramentas de qualidade básicas
-
-## Fluxograma
-
-também chamados de mapas de processos, porque eles mostram a sequência de etapas e as possibilidades ramificadas existentes para um processo que transforma uma ou mais entradas em uma ou mais saídas. Os fluxogramas mostram as atividades, os pontos de decisão, os loops de ramificação, os caminhos paralelos e a ordem geral do processamento, através do mapeamento dos detalhes operacionais de procedimentos que existem dentro de uma cadeia de valor com elos horizontais de um modelo SIPOC (Figura 8-6). Os fluxogramas podem ser úteis na compreensão e na estimativa do custo da qualidade de um processo. Isso é obtido através do uso da lógica de ramificação e frequências das ocorrências relativas associadas do fluxograma para estimar o valor monetário esperado para o trabalho de conformidade e não conformidade requerido para entregar a saída com a conformidade esperada (236) melhorar (bpm)
-
-## Benchmarking 
-
-Benchmarking envolve a comparação de práticas de projetos reais ou planejados com as de projetos comparáveis para identificar as melhores práticas, gerar idéias para melhorias e fornecer uma base para medir o desempenho. (239)
-
-# GQM
+## 2.3. GQM
 
 Qualidade de software é definida segundo (PFLEEGER, 1998) como:
 
@@ -63,9 +52,6 @@ Pfleeger apresenta algumas considerações a respeito de qualidade como qualidad
 * <p align = "justify"> <b>Métrica</b>: Sua função é especificar os dados ou as informações que se deseja obter durante as avaliações, em termos quantitativos e avaliáveis, podendo-se, utilizar uma ou mais métricas para cada questão. 
 
 
-
-# 2. Ciclo de Vida do Projeto
-# 3. Baselines
 
 
 # Métricas de Qualidade
@@ -95,4 +81,6 @@ Uma lista de verificação é uma ferramenta estruturada, geralmente específica
 # 5. Planos e Gerenciamento
 # 6. Referências Bibliográficas
 
-SARAIVA, A. V.<i>UTILIZAÇÃO DA ABORDAGEM GOAL-QUESTION-METRICS (GQM) NA ELABORAÇÃO E EXECUÇÃO DE PLANOS DE AVALIAÇÃO DE USABILIDADE DE SOFTWARE : UM ESTUDO EMPÍRICO SOBRE UM SOFTWARE AGROPECUÁRIO</i>. 2006
+* PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
+
+* SARAIVA, A. V. UTILIZAÇÃO DA ABORDAGEM GOAL-QUESTION-METRICS (GQM) NA ELABORAÇÃO E EXECUÇÃO DE PLANOS DE AVALIAÇÃO DE USABILIDADE DE SOFTWARE : UM ESTUDO EMPÍRICO SOBRE UM SOFTWARE AGROPECUÁRIO. 2006
