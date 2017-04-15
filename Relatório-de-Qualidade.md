@@ -17,7 +17,8 @@
 5. [Ferramentas]()
 6. [Monitoramento e Controle]()    
   6.1. [Periodicidade]()    
-  6.2. [Responsáveis]()
+  6.2. [Responsáveis]()    
+7. Referência Bibliográfica    
 
 
 # 1. Processos de Qualidade
@@ -152,7 +153,11 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 # 3. Benchmarking
 
-<p align = "justify"> Partindo da técnica de benchmarking para uma maior agregação do grupo, para que entenda as boas práticas realizadas por outros projetos da disciplina, seus erros cometidos e as ferramentas utilizadas. Os projetos que foram utilizados nessa técnica foram a <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki">Missão Nascente</a>, <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki">WikiLegis</a> e <a href="https://github.com/fga-gpp-mds/2016.2-Owla/wiki">Owla</a>.
+<p align = "justify"> Partindo da técnica de benchmarking para uma maior agregação do grupo, para que entenda as boas práticas realizadas por outros projetos da disciplina, seus erros cometidos e as ferramentas utilizadas. Os projetos que foram utilizados nessa técnica foram a <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki">Missão Nascente</a>, <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki">WikiLegis</a> e <a href="https://github.com/fga-gpp-mds/2016.2-Owla/wiki">Owla</a>. 
+
+<p align = "justify"> Foram realizadas pesquisas pela equipe de GPP para saber quais serviços e ferramentas se adequariam ao projeto e que atendesse a tecnologia utilizada. Por ter sido o primeiro contato da equipe com a tecnologia também foi buscado conselhos e opiniões de professores da Universidade da Brasília, coaches e alunos que entendem do assunto. </p>
+
+<p align = "justify"> </p>
 
 
 # 4. GQM
@@ -196,4 +201,8 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 ## 6.2. Responsáveis
 
+# 7. Referência Bibliográfica
 
+* Disponível em <[https://blog.guilhermegarnier.com/2014/11/ferramentas-para-avaliacao-de-qualidade-de-codigo-ruby/](https://blog.guilhermegarnier.com/2014/11/ferramentas-para-avaliacao-de-qualidade-de-codigo-ruby/)>. Acesso em 15/04/2017
+
+* Disponível em <[https://docs.codeclimate.com/v1.0/docs/list-of-engines](https://docs.codeclimate.com/v1.0/docs/list-of-engines)>. Acesso em 15/04/2017
