@@ -187,7 +187,6 @@ R$ 42.840,00                  |              R$ 28.912,67            |       R$ 
 |---|:---:| ---|--- |
 |Daniel Henrique|MDS|danielhmarinho@gmail.com|[@danielhmarinho](https://github.com/danielhmarinho)|
 |Gabriel Viana|MDS|gabrielv14@gmail.com|[@GabrielDViana](https://github.com/GabrielDViana)|
-|João Henrique|GPP|joaohenrique.p.almeida@gmail.com|[@joaohenriquepda](https://github.com/joaohenriquepda)|  
 |Pedro Ivo|GPP|andradepedroivo@gmail.com|[@freemanpivo](https://github.com/freemanpivo)|
 
 # 11. Referência Bibliográfica
