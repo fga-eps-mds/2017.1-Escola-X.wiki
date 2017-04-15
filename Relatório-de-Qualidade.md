@@ -2,15 +2,109 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 06/04/2017 | 0.1 | Elaboração Inicial | Naiara Andrade |
-| 06/04/2017 | 0.2 | Elaboração Inicial | Lucas Mattioli |
+| 14/04/2017 | 0.1 | Elaboração Inicial | Naiara Andrade |
 
 ## Sumário
 
-1. [Introdução]()
-2. [Ciclo de Vida do Projeto]()
+1. [Custo da Qualidade]()
+2. [GQM]()
 3. [Baselines]()
 4. [Monitoramento e Controle]()
+
+# 1. Custo da Qualidade
+
+<table>
+  <tr>
+    <th colspan="3">Custo de Conformidade</th>
+  </tr>
+ <tr>
+    <th colspan="3">Prevenção de Custos</th>
+  </tr>
+ <tr>
+    <th></th>
+    <th>Horas Gastas</th>
+    <th>Valor<br></th>
+  </tr>
+ <tr>
+    <th>Treinamento</th>
+    <td align = "center"> 30 h</th>
+    <td align = "center"> 500,00 <br></th>
+  </tr>
+ <tr>
+    <th>Ambiente</th>
+    <td align = "center">30 h</th>
+    <td align = "center"> 500,00 <br></th>
+  </tr>
+ <tr>
+    <th>Equipamento</th>
+    <td align = "center"> 30 h</th>
+    <td align = "center"> 500,00 <br></th>
+  </tr>
+ <tr>
+    <th>Documentação</th>
+    <td align = "center"> 30 h</th>
+    <td align = "center"> 500,00 <br></th>
+  </tr>
+ <tr>
+    <th>Desenvolvimento</th>
+    <td align = "center"> 30 h</td>
+    <td align = "center"> 500,00 <br></td>
+  </tr>
+ <tr>
+    <th>Valor </th>
+    <td align = "center"> 300 h</td>
+    <td align = "center"> 5000,00 <br></td>
+  </tr>
+ <tr>
+    <th colspan="3"></th>
+  </tr>
+ <tr>
+    <th colspan="3">Custos de Avaliação</th>
+  </tr>
+ <tr>
+    <th>Testes</th>
+    <td align = "center"> 30 h</td>
+    <td align = "center"> 500,00 <br></td>
+  </tr>
+ <tr>
+    <th>Inspeção</th>
+    <td align = "center"> 30 h</td>
+    <td align = "center"> 500,00 <br></td>
+  </tr>
+ <tr>
+    <th>Valor </th>
+    <td align = "center"> 300 h</td>
+    <td align = "center"> 5000,00 <br></td>
+  </tr> 
+</table>
+
+Dinheiro gasto durante o projeto <b>para evitar falhas</b>
+
+<table>
+  <tr>
+    <th colspan="3">Custo da falta de Conformidade</th>
+  </tr>
+ <tr>
+    <th colspan="3">Custos de falha interna</th>
+  </tr>
+ <tr>
+    <th></th>
+    <th>Horas Gastas</th>
+    <th>Valor<br></th>
+  </tr>
+ <tr>
+    <th>Refatoração</th>
+    <td align = "center"> 30 h</th>
+    <td align = "center"> 500,00 <br></th>
+  </tr>
+ <tr>
+    <th>Valor</th>
+    <td align = "center">30 h</th>
+    <td align = "center"> 500,00 <br></th>
+  </tr>
+</table>
+
+Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 
 # GQM
