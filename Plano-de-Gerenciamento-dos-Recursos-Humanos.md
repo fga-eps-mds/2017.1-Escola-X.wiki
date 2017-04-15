@@ -21,15 +21,15 @@
 7. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-dos-Recursos-Humanos#7-refer%C3%AAncia-bibliogr%C3%A1fica)
 
 # 1. Introdução
-<p align="justify">Este documento fornece orientação sobre como os recursos humanos do projeto devem ser alocados, definidos, gerenciados e monitorados. Além de identificar o papel e as funções de cada recurso.</p>
+<p align="justify"> Este documento fornece orientação sobre como os recursos humanos do projeto devem ser alocados, definidos, gerenciados e monitorados. Além de identificar o papel e as funções de cada recurso.</p>
 
 # 2. Origem dos recursos
 
-<p align="justify">Para a elaboração deste projeto, ao todo serão 12 alunos que participarão diretamente em sua elaboração. São alunos das disciplinas de Métodos de Desenvolvimento de Software (MDS) e Gestão de Projetos e Portfólios (GPP) da Universidade de Brasília - Faculdade Gama, e possuem tarefas distintas. Cada disciplina tem um foco, o desenvolvimento do software, que conta com 7 alunos, e o gerenciamento do projeto, que contabiliza 5 alunos.</p>
+<p align="justify"> Para a elaboração deste projeto, ao todo serão 12 alunos que participarão diretamente em sua elaboração. São alunos das disciplinas de Métodos de Desenvolvimento de Software (MDS) e Gestão de Projetos e Portfólios (GPP) da Universidade de Brasília - Faculdade Gama, e possuem tarefas distintas. Cada disciplina tem um foco, o desenvolvimento do software, que conta com 7 alunos, e o gerenciamento do projeto, que contabiliza 5 alunos.</p>
 
 # 3. Ciclo de vida 
 
-O projeto contará com 2 marcos principais e, respectivamente duas fases, explicados no [Plano de Gerenciamento de Projetos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto). A primeira fase realizada por meio de metodologia tradicional terá seus recursos humanos divididos em equipe de desenvolvimento e equipe de gerência de projetos, contando respectivamente com os 7 e 5 alunos em cada equipe. Na segunda fase embasada em metodologia ágil, os planos realizados na primeira fase continuam a ser executados pela equipe de gerência, entretanto, pelo que a metodologia segue todos passam a ser desenvolvedores, contando com os 12 alunos neste papel e a permanência da equipe de gerência. 
+<p align="justify"> O projeto contará com 2 marcos principais e, respectivamente duas fases, explicados no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto"> Plano de Gerenciamento de Projetos</a>. A primeira fase realizada por meio de metodologia tradicional terá seus recursos humanos divididos em equipe de desenvolvimento e equipe de gerência de projetos, contando respectivamente com os 7 e 5 alunos em cada equipe. Na segunda fase embasada em metodologia ágil, os planos realizados na primeira fase continuam a ser executados pela equipe de gerência, entretanto, pelo que a metodologia segue todos passam a ser desenvolvedores, contando com os 12 alunos neste papel e a permanência da equipe de gerência. 
 
 # 4. Equipe e Responsabilidades
 
@@ -57,8 +57,7 @@ O projeto contará com 2 marcos principais e, respectivamente duas fases, explic
 
 ## 4.3 Matriz de Responsabilidade
 
-Matriz de responsabilidade define as responsabilidades dentro do projeto. Relaciona as entregas e/ou grandes blocos da EAP com os recursos humanos responsáveis pela execução e aprovação dos trabalhos, bem como as partes interessadas que devem
-ser informadas e consultadas. Popularmente conhecida como matriz RACI. Onde as letras tem o seguinte significado:
+<p align="justify">  Matriz de responsabilidade define as responsabilidades dentro do projeto. Relaciona as entregas e/ou grandes blocos da EAP com os recursos humanos responsáveis pela execução e aprovação dos trabalhos, bem como as partes interessadas que devem ser informadas e consultadas. Popularmente conhecida como matriz RACI. Onde as letras tem o seguinte significado:
 
 | Letra | Definição | 
 | :---: | :---: | 
@@ -68,7 +67,7 @@ ser informadas e consultadas. Popularmente conhecida como matriz RACI. Onde as l
 | **I** | Informado: Precisa ser informado dos resultados da entrega | 
 
 
-Observação: Para a matriz de responsabilidade do projeto, a mesma foi adaptada com o acréscimo da letra **T** , que significa o responsável por testar as funcionalidades, pois as mesmas só são aprovadas e completadas com o teste.
+<p align="justify"> Observação: Para a matriz de responsabilidade do projeto, a mesma foi adaptada com o acréscimo da letra <b>T</b> , que significa o responsável por testar as funcionalidades, pois as mesmas só são aprovadas e completadas com o teste.
 
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/matrizresponsabilidade1.png"  width="450">
@@ -77,13 +76,13 @@ Observação: Para a matriz de responsabilidade do projeto, a mesma foi adaptada
 
 # 5. Treinamentos
 
-Os treinamentos serão realizados a fim de que tanto a equipe de desenvolvimento quanto a equipe de gerenciamento possuam o conhecimento das tecnologias necessárias para que o projeto seja realizado com sucesso.
+<p align="justify"> Os treinamentos serão realizados a fim de que tanto a equipe de desenvolvimento quanto a equipe de gerenciamento possuam o conhecimento das tecnologias necessárias para que o projeto seja realizado com sucesso.
 
 <p align="justify"> <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento">Plano de Treinamento</a> detalha todo o procedimento e planejamento para a execução dos treinamentos.
 
 # 6. Reconhecimento e recompensas
  
-Cada membro deve trabalhar 10 horas semanais, para que todos os artefatos sejam entregues no prazo e se obtenha o sucesso do projeto. A integração entre os membros é uma questão importante para que se tenha uma maior produtividade, além da minimização dos riscos de comunicação que geralmente é um dos mais citados nos trabalhos anteriores.
+<p align="justify">  Cada membro deve trabalhar 13 horas semanais, para que todos os artefatos sejam entregues no prazo e se obtenha o sucesso do projeto. A integração entre os membros é uma questão importante para que se tenha uma maior produtividade, além da minimização dos riscos de comunicação que geralmente é um dos mais citados nos trabalhos anteriores.
 
 # 7. Referência Bibliográfica
 
