@@ -149,7 +149,10 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 ## 2.2. Release 2
 
+
 # 3. Benchmarking
+
+<p align = "justify"> Partindo da técnica de benchmarking para uma maior agregação do grupo, para que entenda as boas práticas realizadas por outros projetos da disciplina, seus erros cometidos e as ferramentas utilizadas. Os projetos que foram utilizados nessa técnica foram a <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki">Missão Nascente</a>, <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki">WikiLegis</a> e <a href="https://github.com/fga-gpp-mds/2016.2-Owla/wiki">Owla</a>.
 
 
 # 4. GQM
