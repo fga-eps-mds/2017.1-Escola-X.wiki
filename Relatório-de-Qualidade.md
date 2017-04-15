@@ -8,7 +8,7 @@
 
 1. [Processos de Qualidade]()    
   1.1. [Qualidade dos artefatos]()    
-  1.2. [Qualidade do software]()  
+  1.2. [Qualidade do código]()  
 2. [Custo da Qualidade]()    
   2.1. [Release 1]()    
   2.2. [Release 2]()    
@@ -17,7 +17,8 @@
 5. [Ferramentas]()
 6. [Monitoramento e Controle]()    
   6.1. [Periodicidade]()    
-  6.2. [Responsáveis]()
+  6.2. [Responsáveis]()    
+7. Referência Bibliográfica    
 
 
 # 1. Processos de Qualidade
@@ -26,12 +27,29 @@
 
 ## 1.1. Qualidade dos artefatos
 
-~~ img
-Confeccionar artefatos>Revisar artefatos> ? Corrigir artefatos OU >Propor melhorias
+<p align = "justify"> Para o processo de qualidade dos artefatos é sequenciada as atividades a seguir, sabendo que o ciclo PDCA se encontra presente em uma ou mais atividades. </p>
 
-## 1.2. Qualidade do software
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/processoartefato.PNG">
 
-Coletar dados>Interpretar dados de medição>Analisar resultados das medições> ? >Revisar código OU Refatorar código OU Propor melhorias
+<p align = "justify"> <b>Confeccionar artefatos</b>: Essa atividade engloba o planejamento e a elaboração dos artefatos (Planejar e Fazer). Os planos da gerência (GPP) para condução do projeto e os artefatos do time de desenvolvimento (MDS).
+<p align = "justify"> <b>Revisar artefatos</b>: Essa atividade consiste em Checar se os artefatos estão em conformidade. Caso estejam, como é mostrado na imagem o fluxo principal, o artefato é concluído. Caso contrário, é apontado os erros ou pontos de melhoria.
+<p align = "justify"> <b>Corrigir artefatos</b>: Essa atividade que pode acontecer simultaneamente com <i>propor melhorias</i> e consiste na correção dos artefatos, é a ação do PDCA. Seguindo, após a correção dos artefatos o processo retorna a <i>revisão dos artefatos</i> até que atingir a qualidade esperada.
+<p align = "justify"> <b>Propor melhorias</b>: Atividade que pode acontecer simultaneamente com <i>corrigir artefatos</i>, consiste em propor melhorias caso a qualidade ainda não tenha sido alcançada. Após a proposta, nesse fluxo alternativo, o processo retorna as atividades do início: confeccionar artefatos até que se tenha o artefato concluído.
+
+## 1.2. Qualidade do código
+
+<p align = "justify"> Para o processo de qualidade do código é sequenciada as atividades a seguir, sabendo que o ciclo PDCA se encontra presente em uma ou mais atividades. </p>
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/processocodigo1.PNG">
+
+<p align = "justify"> <b>Definir métricas</b>: Como parte do Planejar, essa atividade engloba os dados que serão coletados e as métricas que serão analisadas no código.
+<p align = "justify"> <b>Coletar dados</b>: Após a confecção do código é realizado a coleta dos dados anteriormente definidos. Essa atividade faz parte do Fazer.
+<p align = "justify"> <b>Interpretar dados de medição</b>: Essa atividade consiste em interpretar os dados coletados.
+<p align = "justify"> <b>Analisar resultados das medições</b>: Essa atividade consiste em analisar os dados coletados, inferindo resultados. Caso a análise das medições estejam em conformidade com o planejado e obter a qualidade o software é concluído no fluxo principal. Caso contrário, será <i>revisado o código</i>.
+<p align = "justify"> <b>Revisar código</b>: Essa atividade consiste em Checar e revisar o código para saber que Ação tomar.
+<p align = "justify"> <b>Refatorar código</b>: Podendo ocorrer simultaneamente com a <i>proposta de melhorias</b> após a revisão do código, a refatoração de código é uma opção para se obter a qualidade do software. O processo retorna a atividade de <i>coleta de dados</i> e segue até se concluir o fluxo principal.
+<p align = "justify"> <b>Propor melhorias</b>: Podendo ocorrer simultaneamente com <i>refatorar código</i> a atividade de propor melhorias é uma proposta para que se alcance a qualidade planejada.
+
 
 # 2. Custo da Qualidade
 
@@ -132,8 +150,17 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 ## 2.2. Release 2
 
+
 # 3. Benchmarking
 
+<p align = "justify"> Partindo da técnica de benchmarking para uma maior agregação do grupo, para que entenda as boas práticas realizadas por outros projetos da disciplina, seus erros cometidos e as ferramentas utilizadas. Os projetos que foram utilizados nessa técnica foram a <a href="https://github.com/fga-gpp-mds/2016.2-MissaoNascente/wiki">Missão Nascente</a>, <a href="https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki">WikiLegis</a> e <a href="https://github.com/fga-gpp-mds/2016.2-Owla/wiki">Owla</a>. 
+
+<p align = "justify"> Foram realizadas pesquisas pela equipe de GPP para saber quais serviços e ferramentas se adequariam ao projeto e que atendesse a tecnologia utilizada. Por ter sido o primeiro contato da equipe com a tecnologia também foi buscado conselhos e opiniões de professores da Universidade da Brasília, coaches e alunos que entendem do assunto. </p>
+
+<p align = "justify"> Algumas das informações obtidas foram: </p>
+
+* Utilização de GQM para justificar a escolha das métricas;
+* A ferramenta de cobertura de teste CodeClimate;
 
 # 4. GQM
 
@@ -145,20 +172,46 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | Sob o ponto de vista de | 0.2 |
 | No contexto de | 0.2 | 
 
+
+| Analisar | dsadsa  | 
+| :---: | :---: | 
+| Analisar | 0.1 | 
+| Com o propósito de | 0.2 |
+| Com respeito a | 0.2 |
+| Sob o ponto de vista de | 0.2 |
+| No contexto de | 0.2 | 
+
 # 5. Ferramentas
 
-## 5.1 CodeClimate
+**Logo** |  **Ferramenta**  |                           **Propósito**                               |
+:----:|:----------------:|:---------------------------------------------------------------------:|
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/wpplogo.png"  width="50">| _WhatsApp_        | Meio de comunicação textual principal                                 | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/drivelogo.png"  width="50">| _Google Drive_    | Armazenamento de arquivos e documentos produzidos pelo time           | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/hangoutslogo.png"  width="50">| _Google Hangouts_ | Meio de comunicação de reuniões não presenciais principal             | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/skypelogo.png"  width="50">| _Skype_           | Meio de comunicação de reuniões não presenciais secundário            | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/github.png"  width="50">| _GitHub_          | Versionamento do código e apresentação da Wiki                        | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/slacklogo.png"  width="50">| _Slack_        | Meio de comunicação utilizada na segunda fase do projeto por conta de suas funcionalidades que ajudam e agregam a aquipe  
+
+## 5.1. CodeClimate
 
 <p align = "justify"> O CodeClimate é a ferramenta utilizada para análise estática de código e coleta de métricas. O CodeClimate conta com o suporte de várias engines (plugins), que, basicamente, são ferramentas desacopladas desenvolvidas pelo próprio time do CodeClimate e por usuários externos. Esses plugins podem ser facilmente acoplados e desacoplados da aplicação do projeto por meio do arquivo de configuração <b>.codeclimate.yml</b>.</p>
 
 <p align = "justify"> As engines do CodeClimate utilizadas no projeto são <b>Rubocop</b> e <b>Reek</b>.
-  1. A engine <b>Rubocop</b> faz análise de atributos como complexidade ciclomática, tamanho de métodos, tamanho de módulos e tamanho de classes;
+
+1. A engine <b>Rubocop</b> faz análise de atributos como complexidade ciclomática, tamanho de métodos, tamanho de módulos e tamanho de classes;    
+
     * Complexidade Ciclomática
     * Tamanho de Métodos
     * Tamanho de Módulos
     * Tamanho de Classes
 
 2. A engine <b>Reek</b>
+
+## 5.2. Travis
+
+## 5.3. Coveralls
+
+## 5.4. Cucumber
 
 
 # 6. Monitoramento e Controle
@@ -167,4 +220,8 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 ## 6.2. Responsáveis
 
+# 7. Referência Bibliográfica
 
+* Disponível em <[https://blog.guilhermegarnier.com/2014/11/ferramentas-para-avaliacao-de-qualidade-de-codigo-ruby/](https://blog.guilhermegarnier.com/2014/11/ferramentas-para-avaliacao-de-qualidade-de-codigo-ruby/)>. Acesso em 15/04/2017
+
+* Disponível em <[https://docs.codeclimate.com/v1.0/docs/list-of-engines](https://docs.codeclimate.com/v1.0/docs/list-of-engines)>. Acesso em 15/04/2017
