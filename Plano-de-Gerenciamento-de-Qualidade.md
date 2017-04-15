@@ -38,7 +38,23 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 <img>
 
-<p align = "justify"> O ciclo PDCA tem seu início pela etapa de planejamento (<b>Plan</b>), nessa etapa o objetivo é focar na parte </p>
+<p align = "justify"> Por mais que a teoria determine quatro fases para o Ciclo PDCA, isso não significa que elas aconteçam linearmente. Essa divisão serve de ilustração para entender como o processo de melhoria contínua acontece. </p>
+
+**Planejar**
+
+<p align = "justify"> Na fase de planejamento são estabelecidos os objetivos e as metas do ciclo, os indicadores que mostrarão o quão próximo os valores reais estão do planejado. Os indicadores são um meio claro pelo qual é possível avaliar o andamento dos resultados. Trata-se de uma medida, quantitativa ou qualitativa, capaz de captar informações relevantes sobre a evolução do projeto observado. </p>
+
+**Fazer**
+
+<p align = "justify"> </p>
+
+**Agir**
+
+<p align = "justify"> </p>
+
+**Checar**
+
+<p align = "justify"> </p>
 
 ## 2.1. Custo de Qualidade (CDQ)
 
