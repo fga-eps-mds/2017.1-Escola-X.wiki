@@ -1,18 +1,18 @@
 ## Sumário
 
-1. [RUP](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#1-introdu%C3%A7%C3%A3o)
-2. [GIT](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#2-o-que-ser%C3%A1-feito)
-3. [Rails](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#3-quem-ir%C3%A1-fazer)
-4. [MVC](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#4-quando-ser%C3%A1-feito)
-5. [UML](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#5-por-que-ser%C3%A1-feito)
-6. [MVC Rails](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Treinamento#6-como-ser%C3%A1-feito)
-7. [Plano de Riscos]()
-8. [Rails]()
-9. [Plano de Custos]()
-10. [Folha de Estilo]()
-11. [Rails]()
-12. [Testes]()
-13. [Banco de Dados]()
+1. [RUP](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#1-rup)
+2. [GIT](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#2-git)
+3. [Rails](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#3-rails)
+4. [MVC](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#4-mvc)
+5. [UML](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#5-uml)
+6. [MVC Rails](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#6-mvc-rails)
+7. [Plano de Riscos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#7-plano-de-riscos)
+8. [Rails](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#8-rails)
+9. [Plano de Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#9-plano-de-custos)
+10. [Folha de Estilo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#10-folha-de-estilo)
+11. [Rails](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#11-rails)
+12. [Testes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#12-testes)
+13. [Banco de Dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Atas-de-Treinamentos#13-banco-de-dados)
 
 # 1. RUP
 
