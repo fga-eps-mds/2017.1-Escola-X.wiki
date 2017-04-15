@@ -474,7 +474,7 @@
   </tr>
  <tr>
     <td align = "center"> Naiara Andrade </th>
-    <td align = "center"> :x: </th>
+    <td align = "center"> :white_check_mark: </th>
     <td align = "center"> </th>
     <td align = "center"> <br></th>
   </tr>
@@ -590,6 +590,58 @@
 
 
 # Plano de Custos
+
+<table>
+  <tr>
+    <th colspan="4">Plano de Custos</th>
+  </tr>
+ <tr>
+    <th colspan="1">Instrutor:</th>
+   <td colspan="2" align = "center"> João </th>
+    <td colspan="1" align = "center"> Data: 04/04/2017 </th>
+  </tr>
+ <tr>
+ <tr>
+    <th colspan="1">Objetivo:</th>
+   <td colspan="3"> Compreender e tirar dúvidas quanto ao plano de custos para equipe de GPP <br/></th>
+  </tr>
+ <tr>
+    <th>Nome</th>
+    <th>Presente</th>
+    <th>Falta</th>
+    <th>Falta Justificada<br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Leonardo Arthur </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center">  <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Lucas Mattioli </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Matheus Figueiredo </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Naiara Andrade </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+ <tr>
+    <td align = "center"> Victor Hugo </th>
+    <td align = "center"> :white_check_mark: </th>
+    <td align = "center"> </th>
+    <td align = "center"> <br></th>
+  </tr>
+</table>
 
 # Folha de Estilo
 
