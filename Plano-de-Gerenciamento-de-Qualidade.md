@@ -8,14 +8,14 @@
 
 ## Sumário
 
-1. [Introdução]()    
-2. [Ferramentas e Técnicas]()     
-  2.1. [Ciclo PDCA]()    
-  2.2. [Custo da Qualidade]()    
-  2.3. [Benchmarking]()    
-  2.4. [GQM]()     
-3. [Métricas de Qualidade]()
-4. [Monitoramento e Controle]()
+1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#1-introdu%C3%A7%C3%A3o)    
+2. [Ferramentas e Técnicas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#2-ferramentas-e-t%C3%A9cnicas)     
+  2.1. [Ciclo PDCA](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#21-ciclo-pdca)    
+  2.2. [Custo da Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#22-custo-de-qualidade-cdq)    
+  2.3. [Benchmarking](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#23-benchmarking)    
+  2.4. [GQM](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#24-gqm)     
+3. [Métricas de Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#3-m%C3%A9tricas-de-qualidade)
+4. [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#4-monitoramento-e-controle)
 5. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#5-refer%C3%AAncias-bibliogr%C3%A1ficas)
    
 
@@ -71,10 +71,13 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 ## 2.4. GQM
 
-<p align = "justify"> GQM (Goal-Question-Metric) representa uma abordagem sistemática, orientada para metas, que vem sendo empregado para elaboração de planos de avaliação de qualidade de software. É aplicada para definir os objetivos, baseados em um alto nível de associação de metas, e refinando-as para valores mensuráveis, que são as métricas, Em resumo cada meta ou objetivo definido, são refinadas questões, sendo que as métricas fornecem a informação para responder a essas questões. 
+<p align = "justify"> GQM (Goal-Question-Metric) representa uma abordagem sistemática, orientada para metas, que vem sendo empregado para elaboração de planos de avaliação de qualidade de software. É aplicada para definir os objetivos, baseados em um alto nível de associação de metas, e refinando-as para valores mensuráveis, que são as métricas, Em resumo cada meta ou objetivo definido, são refinadas questões, sendo que as métricas fornecem a informação para responder a essas questões.    
 
+<br>
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gqm1.png" width="460">
+
+<br>
 
 <p align = "justify"> A abordagem GQM é norteada às metas para a <b>avaliação</b> de produtos e processos de software, que segue a definição <i>top-down</i> de um programa de avaliação que no decorrer vai se aperfeiçoando. A <b>análise</b> e a <b>interpretação</b> dos dados que seguem uma visão <i>bottom-up</i>. Os resultados são formulados ao finalizar a avaliação, após o relacionamento e comparação dos dados.
 
