@@ -139,7 +139,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 ## 4.1 Riscos Negativos 
 
-| **Cat** | **Subcategoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
+| **Categoria** | **Subcategoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | Técnico | Complexidade | Nova tecnologia | R01 | Inexperiência da equipe com a tecnologia | Qualidade no sistema entregue |
 | | Requisitos | Novas funcionalidades | R02 | Aumento do escopo | O atraso na entrega do sistema ou sobrecarga de trabalho para a equipe |
@@ -170,8 +170,8 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 ## 4.2 Riscos Positivos 
 
-| **Categoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
-| :---: | :---: | :---: | :---: | :---: |
+| **Categoria** | **Subcategoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 | Técnico | Tecnologia | Experiência de monitores | R27 | Monitores com conhecimento da tecnologia | No conhecimento da equipe |
 | | Tecnologia | Qualificação de membro | R28 | Membro do grupo ser designer | Usabilidade e design do sistema |
 | Externo | Cliente | Satisfação do cliente | R29 | Aderência do cliente ao sistema | Reconhecimento do trabalho realizado | 
