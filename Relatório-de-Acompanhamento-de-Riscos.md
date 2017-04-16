@@ -45,11 +45,11 @@
 
 | **Responsável** | **Descrição** | 
 | :---: | --- | 
-| Leonardo | Responsável por acompanhar os riscos de desempenho, mercado, cliente, dependências, controle | 
-| Lucas | Responsável por acompanhar os riscos de desempenho, tecnologia, qualidade, estimativa, controle | 
-| Matheus | Responsável por acompanhar os riscos de qualidade , estimativa, planejamento, requisitos, controle | 
-| Naiara |  Responsável por acompanhar os riscos de requisitos, recursos, comunicação, planejamento, controle | 
-| Victor |  Responsável por acompanhar os riscos de tecnologia, complexidade, qualidade, dependências, controle | 
+| Leonardo | Responsável por acompanhar os requisitos e planejamento | 
+| Lucas | Responsável por acompanhar os riscos de complexidade, tecnologia e controle | 
+| Matheus | Responsável por acompanhar os riscos de qualidade e comunicação | 
+| Naiara |  Responsável por acompanhar os riscos de cliente e recursos | 
+| Victor |  Responsável por acompanhar os riscos de desempenho, mercado e estimativa | 
 
 [Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
 
