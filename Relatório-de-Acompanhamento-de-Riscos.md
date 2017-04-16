@@ -157,35 +157,35 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | Organizacional | Recursos | Tamanho da equipe | R14 | A equipe tem muitos membros | Dificuldade de gerenciamento e manter uma boa comunicação | 
 | | Dependências | Recurso de trabalho | R15 | Membro não possuir notebook | Atraso na entrega das funcionalidades | 
 | | Recursos | Não atender as expectativas da equipe | R16 | Desmotivação de membros | Baixa produtividade | 
-| | Membro não se sentir parte do grupo | Recursos | R17 | Falta de integração na equipe | Falha de comunicação | 
-| | Sobrecarga de matérias | Recursos | R18 | Desistência de membro | Redistribuição de tarefas | 
-| | Desmotivação | Recursos | R19 | Baixa produtividade da equipe | Atraso na entrega das funcionalidades | 
-| Gerenciamento de Projetos | Membro não se sentir parte do grupo | Comunicação | R20 | Falha na comunicação da equipe | A baixa qualidade do projeto como um todo | 
-| | Não seguir os planos | Planejamento | R21 | Falha no planejamento | Replanejamento e monitoramento | 
-| | Mal gerenciamento de recursos humanos | Planejamento | R22 | Membro ocioso | Sobrecarga de tarefas para alguns membros | 
-| | Não seguir planos de monitoramento | Controle | R23 | Controle e monitoramento não realizados corretamente | Atraso na entrega, baixa qualidade e replanejamento | 
-| | Não seguir planos de monitoramento | Controle | R24 | Não tomada de ação frente ao risco/mudança | Atraso na entrega, baixa qualidade e replanejamento | 
-| | Atraso do cronograma | Estimativa | R25 | Atraso na entrega das funcionalidades | Sobrecarga de tarefas | 
-| | Não seguir planos de monitoramento | Controle | R26 | Gráfico de commits instável | Replanejamento de monitoramento | 
+| | Recursos | Membro não se sentir parte do grupo | R17 | Falta de integração na equipe | Falha de comunicação | 
+| | Recursos | Sobrecarga de matérias | R18 | Desistência de membro | Redistribuição de tarefas | 
+| | Recursos | Desmotivação | R19 | Baixa produtividade da equipe | Atraso na entrega das funcionalidades | 
+| Gerenciamento de Projetos | Comunicação | Membro não se sentir parte do grupo | R20 | Falha na comunicação da equipe | A baixa qualidade do projeto como um todo | 
+| | Planejamento | Não seguir os planos | R21 | Falha no planejamento | Replanejamento e monitoramento | 
+| | Planejamento | Mal gerenciamento de recursos humanos | R22 | Membro ocioso | Sobrecarga de tarefas para alguns membros | 
+| | Controle | Não seguir planos de monitoramento | R23 | Controle e monitoramento não realizados corretamente | Atraso na entrega, baixa qualidade e replanejamento | 
+| | Controle | Não seguir planos de monitoramento | R24 | Não tomada de ação frente ao risco/mudança | Atraso na entrega, baixa qualidade e replanejamento | 
+| | Estimativa | Atraso do cronograma | R25 | Atraso na entrega das funcionalidades | Sobrecarga de tarefas | 
+| | Controle | Não seguir planos de monitoramento | R26 | Gráfico de commits instável | Replanejamento de monitoramento | 
 
 ## 4.2 Riscos Positivos 
 
 | **Categoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
 | :---: | :---: | :---: | :---: | :---: |
-| Técnico | Experiência de monitores | Tecnologia | R27 | Monitores com conhecimento da tecnologia | No conhecimento da equipe |
-| | Qualificação de membro | Tecnologia | R28 | Membro do grupo ser designer | Usabilidade e design do sistema |
-| Externo | Satisfação do cliente | Cliente | R29 | Aderência do cliente ao sistema | Reconhecimento do trabalho realizado | 
-| | Reconhecimento do trabalho realizado | Mercado | R30 | Sistema ser usado por outras escolas | Motivação da equipe em manter o projeto | 
-| | Reconhecimento do trabalho realizado | Mercado | R31 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |  
-| | Cliente trabalha na própria escola | Cliente | R32 | Boa comunicação com cliente | Rápidas validações e possibilidade de reuniões urgentes |  
-| Organizacional | Boa integração do time | Recursos | R33 | Alta produtividade da equipe | Entregas antecipadas das funcionalidades | 
-| | Motivação de membros | Recursos | R34 | Integração da equipe | Alinhamento de conhecimento e alta produtividade | 
-| | Membros da equipe já trabalharam juntos | Recursos | R35 | Boa relação da equipe de gerência | Boa comunicação entre a equipe de gerência | 
-| | Entender a importância da gestão de pessoas | Recursos | R36 | Preocupação com gestão de pessoas | Busca por manter os membros motivados | 
-| Gerenciamento de Projetos | Muitos membros na equipe | Planejamento | R37 | Motivar grupo por meio de concorrência | Desafiar e motivar a equipe | 
-| | Alta produtividade da equipe | Controle | R38 | Entrega antecipada de funcionalidades | Maior tempo para focar na qualidade da entrega | 
-| | Organização da gerência | Planejamento | R39 | Planejamentos serem seguidos | Não atraso do cronograma | 
-| | Monitoramento e controle do projeto serem seguidos | Controle | R40 | Resposta a mudanças | Replanejamento dos planos | 
+| Técnico | Tecnologia | Experiência de monitores | R27 | Monitores com conhecimento da tecnologia | No conhecimento da equipe |
+| | Tecnologia | Qualificação de membro | R28 | Membro do grupo ser designer | Usabilidade e design do sistema |
+| Externo | Cliente | Satisfação do cliente | R29 | Aderência do cliente ao sistema | Reconhecimento do trabalho realizado | 
+| | Mercado | Reconhecimento do trabalho realizado | R30 | Sistema ser usado por outras escolas | Motivação da equipe em manter o projeto | 
+| | Mercado | Reconhecimento do trabalho realizado | R31 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |  
+| | Cliente | Cliente trabalha na própria escola | R32 | Boa comunicação com cliente | Rápidas validações e possibilidade de reuniões urgentes |  
+| Organizacional | Recursos | Boa integração do time | R33 | Alta produtividade da equipe | Entregas antecipadas das funcionalidades | 
+| | Recursos | Motivação de membros | R34 | Integração da equipe | Alinhamento de conhecimento e alta produtividade | 
+| | Recursos | Membros da equipe já trabalharam juntos | R35 | Boa relação da equipe de gerência | Boa comunicação entre a equipe de gerência | 
+| | Recursos | Entender a importância da gestão de pessoas | R36 | Preocupação com gestão de pessoas | Busca por manter os membros motivados | 
+| Gerenciamento de Projetos | Planejamento | Muitos membros na equipe | R37 | Motivar grupo por meio de concorrência | Desafiar e motivar a equipe | 
+| | Controle | Alta produtividade da equipe | R38 | Entrega antecipada de funcionalidades | Maior tempo para focar na qualidade da entrega | 
+| | Planejamento | Organização da gerência | R39 | Planejamentos serem seguidos | Não atraso do cronograma | 
+| | Controle | Monitoramento e controle do projeto serem seguidos | R40 | Resposta a mudanças | Replanejamento dos planos | 
 
 [Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
 
