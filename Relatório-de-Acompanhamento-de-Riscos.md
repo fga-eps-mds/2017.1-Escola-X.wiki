@@ -6,6 +6,7 @@
 | 30/03/2017 | 0.2 | Análise SWOT, análise de listas de verificação | Naiara Andrade |
 | 31/03/2017 | 0.3 | Análise qualitativa | Naiara Andrade |
 | 05/04/2017 | 0.4 | Análise qualitativa | Naiara Andrade |
+| 16/04/2017 | 1.0 | Finalização do documento | Naiara Andrade |
 
 ## Sumário
 
@@ -140,40 +141,40 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 | **Categoria** | **Subcategoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| Técnico | Nova tecnologia | R01 | Inexperiência da equipe com a tecnologia | Qualidade no sistema entregue |
-| | Novas funcionalidades | R02 | Aumento do escopo | O atraso na entrega do sistema ou sobrecarga de trabalho para a equipe |
-|  | Funcionalidades não atende o cliente | R03 | Mudança de escopo | Replanejamento dos planos e alteração de cronograma |
-|  | Levantamento falho de requisitos | R04 | Requisitos não compreendidos corretamente | Insatisfação quanto as funcionalidades entregue ao cliente | 
-|  | Não atender as expectativas do cliente | R05 | Interface do sistema não amigável | Não utilização do sistema pelo cliente |
-| | O sistema não funcionar corretamente | R06 | Dificuldade na integração do sistema e do código leitor | Insatisfação do cliente por não ter o sistema funcionando | 
-| | Padronização de ambiente | R07 | Ambiente de desenvolvimento instável | Atraso na entrega das funcionalidades | 
-| | Sistema não agradável | R08 | Inexperiência da equipe com design e usabilidade | Baixa qualidade do sistema | 
-| | Desconhecimento de testes na tecnologia utilizada | R09 | Não conseguir completar a cobertura de 90% de testes | Baixa qualidade do sistema | 
-| Externo | Mudança do calendário pelo professor | R10 | Alteração no calendário acadêmico | Sobrecarga de trabalho | 
-| | Insatisfação de professores/técnicos da UnB | R11 | Greve na universidade | Interrupção do projeto, desmotivação da equipe | 
-| | Insatisfação de professores/técnicos de escolas públicas do DF | R12 | Diretor(cliente) aderir greve | Falta de comunicação com o cliente | 
-| | Levantamento falho de requisitos | R13 | Sistema não atender as expectativas do cliente | Insatisfação do cliente | 
-| Organizacional | Tamanho da equipe| R14 | A equipe tem muitos membros | Dificuldade de gerenciamento e manter uma boa comunicação | 
-| | Recurso de trabalho | R15 | Membro não possuir notebook | Atraso na entrega das funcionalidades | 
-| | Não atender as expectativas da equipe | R16 | Desmotivação de membros | Baixa produtividade | 
-| | Membro não se sentir parte do grupo | R17 | Falta de integração na equipe | Falha de comunicação | 
-| | Sobrecarga de matérias | R18 | Desistência de membro | Redistribuição de tarefas | 
-| | Desmotivação | R19 | Baixa produtividade da equipe | Atraso na entrega das funcionalidades | 
-| Gerenciamento de Projetos | Membro não se sentir parte do grupo | R20 | Falha na comunicação da equipe | A baixa qualidade do projeto como um todo | 
-| | Não seguir os planos | R21 | Falha no planejamento | Replanejamento e monitoramento | 
-| | Mal gerenciamento de recursos humanos | R22 | Membro ocioso | Sobrecarga de tarefas para alguns membros | 
-| | Não seguir planos de monitoramento | R23 | Controle e monitoramento não realizados corretamente | Atraso na entrega, baixa qualidade e replanejamento | 
-| | Não seguir planos de monitoramento | R24 | Não tomada de ação frente ao risco/mudança | Atraso na entrega, baixa qualidade e replanejamento | 
-| | Atraso do cronograma | R25 | Atraso na entrega das funcionalidades | Sobrecarga de tarefas | 
-| | Não seguir planos de monitoramento | R26 | Gráfico de commits instável | Replanejamento de monitoramento | 
+| Técnico | Complexidade | Nova tecnologia | R01 | Inexperiência da equipe com a tecnologia | Qualidade no sistema entregue |
+| | Novas funcionalidades | Requisitos | R02 | Aumento do escopo | O atraso na entrega do sistema ou sobrecarga de trabalho para a equipe |
+|  | Funcionalidades não atende o cliente | Requisitos | R03 | Mudança de escopo | Replanejamento dos planos e alteração de cronograma |
+|  | Levantamento falho de requisitos | Requisitos | R04 | Requisitos não compreendidos corretamente | Insatisfação quanto as funcionalidades entregue ao cliente | 
+|  | Não atender as expectativas do cliente | Qualidade | R05 | Interface do sistema não amigável | Não utilização do sistema pelo cliente |
+| | O sistema não funcionar corretamente | Desempenho | R06 | Dificuldade na integração do sistema e do código leitor | Insatisfação do cliente por não ter o sistema funcionando | 
+| | Padronização de ambiente | Tecnologia | R07 | Ambiente de desenvolvimento instável | Atraso na entrega das funcionalidades | 
+| | Sistema não agradável | Qualidade | R08 | Inexperiência da equipe com design e usabilidade | Baixa qualidade do sistema | 
+| | Desconhecimento de testes na tecnologia utilizada | Qualidade | R09 | Não conseguir completar a cobertura de 90% de testes | Baixa qualidade do sistema | 
+| Externo | Mudança do calendário pelo professor | Mercado | R10 | Alteração no calendário acadêmico | Sobrecarga de trabalho | 
+| | Insatisfação de professores/técnicos da UnB | Mercado | R11 | Greve na universidade | Interrupção do projeto, desmotivação da equipe | 
+| | Insatisfação de professores/técnicos de escolas públicas do DF | Mercado | R12 | Diretor(cliente) aderir greve | Falta de comunicação com o cliente | 
+| | Levantamento falho de requisitos | Cliente | R13 | Sistema não atender as expectativas do cliente | Insatisfação do cliente | 
+| Organizacional | Tamanho da equipe | Recursos | R14 | A equipe tem muitos membros | Dificuldade de gerenciamento e manter uma boa comunicação | 
+| | Recurso de trabalho | Dependências | R15 | Membro não possuir notebook | Atraso na entrega das funcionalidades | 
+| | Não atender as expectativas da equipe | Recursos | R16 | Desmotivação de membros | Baixa produtividade | 
+| | Membro não se sentir parte do grupo | Recursos | R17 | Falta de integração na equipe | Falha de comunicação | 
+| | Sobrecarga de matérias | Recursos | R18 | Desistência de membro | Redistribuição de tarefas | 
+| | Desmotivação | Recursos | R19 | Baixa produtividade da equipe | Atraso na entrega das funcionalidades | 
+| Gerenciamento de Projetos | Membro não se sentir parte do grupo | Comunicação | R20 | Falha na comunicação da equipe | A baixa qualidade do projeto como um todo | 
+| | Não seguir os planos | Planejamento | R21 | Falha no planejamento | Replanejamento e monitoramento | 
+| | Mal gerenciamento de recursos humanos | Planejamento | R22 | Membro ocioso | Sobrecarga de tarefas para alguns membros | 
+| | Não seguir planos de monitoramento | Controle | R23 | Controle e monitoramento não realizados corretamente | Atraso na entrega, baixa qualidade e replanejamento | 
+| | Não seguir planos de monitoramento | Controle | R24 | Não tomada de ação frente ao risco/mudança | Atraso na entrega, baixa qualidade e replanejamento | 
+| | Atraso do cronograma | Estimativa | R25 | Atraso na entrega das funcionalidades | Sobrecarga de tarefas | 
+| | Não seguir planos de monitoramento | Controle | R26 | Gráfico de commits instável | Replanejamento de monitoramento | 
 
 ## 4.2 Riscos Positivos 
 
 | **Categoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
 | :---: | :---: | :---: | :---: | :---: |
-| Técnico | Experiência de monitores | R27 | Monitores com conhecimento da tecnologia | No conhecimento da equipe |
-| | Qualificação de membro | R28 | Membro do grupo ser designer | Usabilidade e design do sistema |
-| Externo | Satisfação do cliente | R29 | Aderência do cliente ao sistema | Reconhecimento do trabalho realizado | 
+| Técnico | Experiência de monitores | Tecnologia | R27 | Monitores com conhecimento da tecnologia | No conhecimento da equipe |
+| | Qualificação de membro | Tecnologia | R28 | Membro do grupo ser designer | Usabilidade e design do sistema |
+| Externo | Satisfação do cliente | Cliente | R29 | Aderência do cliente ao sistema | Reconhecimento do trabalho realizado | 
 | | Reconhecimento do trabalho realizado | R30 | Sistema ser usado por outras escolas | Motivação da equipe em manter o projeto | 
 | | Reconhecimento do trabalho realizado | R31 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |  
 | | Cliente trabalha na própria escola | R32 | Boa comunicação com cliente | Rápidas validações e possibilidade de reuniões urgentes |  
