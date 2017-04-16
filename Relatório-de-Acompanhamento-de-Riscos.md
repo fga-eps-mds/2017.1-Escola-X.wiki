@@ -175,17 +175,17 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | Técnico | Experiência de monitores | Tecnologia | R27 | Monitores com conhecimento da tecnologia | No conhecimento da equipe |
 | | Qualificação de membro | Tecnologia | R28 | Membro do grupo ser designer | Usabilidade e design do sistema |
 | Externo | Satisfação do cliente | Cliente | R29 | Aderência do cliente ao sistema | Reconhecimento do trabalho realizado | 
-| | Reconhecimento do trabalho realizado | R30 | Sistema ser usado por outras escolas | Motivação da equipe em manter o projeto | 
-| | Reconhecimento do trabalho realizado | R31 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |  
-| | Cliente trabalha na própria escola | R32 | Boa comunicação com cliente | Rápidas validações e possibilidade de reuniões urgentes |  
-| Organizacional | Boa integração do time | R33 | Alta produtividade da equipe | Entregas antecipadas das funcionalidades | 
-| | Motivação de membros | R34 | Integração da equipe | Alinhamento de conhecimento e alta produtividade | 
-| | Membros da equipe já trabalharam juntos | R35 | Boa relação da equipe de gerência | Boa comunicação entre a equipe de gerência | 
-| | Entender a importância da gestão de pessoas | R36 | Preocupação com gestão de pessoas | Busca por manter os membros motivados | 
-| Gerenciamento de Projetos | Muitos membros na equipe | R37 | Motivar grupo por meio de concorrência | Desafiar e motivar a equipe | 
-| | Alta produtividade da equipe | R38 | Entrega antecipada de funcionalidades | Maior tempo para focar na qualidade da entrega | 
-| | Organização da gerência | R39 | Planejamentos serem seguidos | Não atraso do cronograma | 
-| | Monitoramento e controle do projeto serem seguidos | R40 | Resposta a mudanças | Replanejamento dos planos | 
+| | Reconhecimento do trabalho realizado | Mercado | R30 | Sistema ser usado por outras escolas | Motivação da equipe em manter o projeto | 
+| | Reconhecimento do trabalho realizado | Mercado | R31 | Ganhar incentivo financeiro | Motivação da equipe em manter o projeto |  
+| | Cliente trabalha na própria escola | Cliente | R32 | Boa comunicação com cliente | Rápidas validações e possibilidade de reuniões urgentes |  
+| Organizacional | Boa integração do time | Recursos | R33 | Alta produtividade da equipe | Entregas antecipadas das funcionalidades | 
+| | Motivação de membros | Recursos | R34 | Integração da equipe | Alinhamento de conhecimento e alta produtividade | 
+| | Membros da equipe já trabalharam juntos | Recursos | R35 | Boa relação da equipe de gerência | Boa comunicação entre a equipe de gerência | 
+| | Entender a importância da gestão de pessoas | Recursos | R36 | Preocupação com gestão de pessoas | Busca por manter os membros motivados | 
+| Gerenciamento de Projetos | Muitos membros na equipe | Planejamento | R37 | Motivar grupo por meio de concorrência | Desafiar e motivar a equipe | 
+| | Alta produtividade da equipe | Controle | R38 | Entrega antecipada de funcionalidades | Maior tempo para focar na qualidade da entrega | 
+| | Organização da gerência | Planejamento | R39 | Planejamentos serem seguidos | Não atraso do cronograma | 
+| | Monitoramento e controle do projeto serem seguidos | Controle | R40 | Resposta a mudanças | Replanejamento dos planos | 
 
 [Início](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#sum%C3%A1rio)
 
