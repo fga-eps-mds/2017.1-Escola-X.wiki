@@ -139,7 +139,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 
 ## 4.1 Riscos Negativos 
 
-| **Categoria** | **Subcategoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
+| **Cat** | **Subcategoria** | **Causa** | **Risco** | **Descrição** | **Cujo impacto é** |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | Técnico | Complexidade | Nova tecnologia | R01 | Inexperiência da equipe com a tecnologia | Qualidade no sistema entregue |
 | | Novas funcionalidades | Requisitos | R02 | Aumento do escopo | O atraso na entrega do sistema ou sobrecarga de trabalho para a equipe |
