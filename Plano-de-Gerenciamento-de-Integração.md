@@ -54,19 +54,18 @@ O Plano de gerenciamento de integração possui em seu âmbito a melhor escolha 
 
 <p align="justify"> Orientar e Gerenciar é feito pela equipe de gerência, pois é esta que deve possuir a liderança sobre o projeto e estar aberta as mudanças que podem ocorrer durante o projeto. Para melhor atender este processo, a equipe de gerenciamento possui o dever de : </p>
 
-<p align="justify">
-	* Fornecer, treinar e gerenciar os membros da equipe de desenvolvimento;
+* Fornecer, treinar e gerenciar os membros da equipe de desenvolvimento;
 
-	* Obter, gerenciar e usar recursos da melhor forma possível;
+* Obter, gerenciar e usar recursos da melhor forma possível;
 
-	* Estabelecer os canais de comunicação entre os membros das equipes de gerenciamento e desenvolvimento com o cliente;
+* Estabelecer os canais de comunicação entre os membros das equipes de gerenciamento e desenvolvimento com o cliente;
 
-	* Coletar os dados de desempenho, como custo e cronograma;
+* Coletar os dados de desempenho, como custo e cronograma;
 
-	* Estar pronta para mudanças no escopo;
+* Estar pronta para mudanças no escopo;
 
-	* Verificar se as partes interessadas no projeto estão engajadas;
-</p>
+* Verificar se as partes interessadas no projeto estão engajadas;
+
 
 ## 3.4 Monitorar e Controlar
 
@@ -74,12 +73,11 @@ O Plano de gerenciamento de integração possui em seu âmbito a melhor escolha 
 
 <p align="justify"> Este processo pode ser detalhado da seguinte maneira : </p>
 
-<p align="justify">
-	* Verificar se o progresso real do projeto está de acordo com o plano de gerenciamento do projeto;
 
+* Verificar se o progresso real do projeto está de acordo com o plano de gerenciamento do projeto;
 
-	* Monitoramento da execução das mudanças aprovadas à medida com que elas ocorrem.
-</p>
+* Monitoramento da execução das mudanças aprovadas à medida com que elas ocorrem.
+
 
 <p align="justify"> O Detalhamento deste processo pode ser encontrado clicando no seguinte link: <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-do-Projeto#4-monitoramento-e-controle">Monitoramento e Controle </a></p>
 
