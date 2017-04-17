@@ -154,7 +154,7 @@
 - Todos os sistemas operacionais que possuem suporte a navegadores e acesso a internet.
 - Navegadores de internet, sendo recomendado o Google Chrome versão 57.0.2987.110 ou superiores.
 
-# 8. Observações Legais, de Direitos Autorais etc
+# 8. Observações Legais, Direitos Autorais
 
 <p align="justify">Este programa é um software livre; você pode redistribuí-lo e/ou modificá-lo sob os termos da Licença Pública Geral GNU como publicada pela Fundação do Software Livre (FSF); na versão 3 da Licença, ou (a seu critério) qualquer versão posterior.</p>
 <p align="justify">Este programa é distribuído na esperança de que possa ser útil, mas SEM NENHUMA GARANTIA; sem uma garantia implícita de ADEQUAÇÃO a qualquer MERCADO ou APLICAÇÃO EM PARTICULAR. Veja a Licença Pública Geral GNU para mais detalhes.</p>
