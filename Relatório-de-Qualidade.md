@@ -19,7 +19,7 @@
 4. [GQM](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#4-gqm)     
 5. [Ferramentas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#5-ferramentas)    
   5.1. [CodeClimate](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#51-codeclimate)   
-  5.2. [Travis](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#52-travis)   
+  5.2. [Travis CI](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#52-travis)   
   5.3. [Coveralls](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#53-coveralls)   
   5.4. [Cucumber](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#54-cucumber)   
 6. [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#6-monitoramento-e-controle)    
@@ -199,7 +199,7 @@ Q3.
 **Logo** |  **Ferramenta**  |                           **Propósito**                               |
 :----:|:----------------:|:---------------------------------------------------------------------:|
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/codeclimate.png"  width="50">| _CodeClimate_        | Realiza coleta de métricas                                 | 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/travis.png"  width="50">| _Travis_           | Realiza integração contínua            | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/travis.png"  width="50">| _Travis CI_           | Realiza integração contínua            | 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coveralls.png"  width="90">| _Coveralls_    | Realiza cobertura de teste           | 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cucumber.png"  width="50">| _Cucumber_ | Realiza testes de aceitação automatizados             | 
 
