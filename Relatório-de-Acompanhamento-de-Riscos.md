@@ -283,7 +283,20 @@ Riscos que aconteceram no período da R1
    - <p align="justify"> Várias pessoas de MDS não se conheciam, e nem MDS e GPP. Para evitar essa falta de integração da equipe e buscando uma aproximação maior entre os membros MDS e MDS/GPP, foram realizados <b> eventos de integração</b> MDS/GPP como churrascs, amigolate e dinâmicas.    
    - <p align="justify"> A fim de amenizar a distância entre MDS e GPP e poder se ter um conhecimento maior das dúvidas, dos trabalhos, foi aplicado uma <b>técnica de apadrinhamento</b> entre os membros de GPP e MDS. Funcionou bem o apadrinhamento com alguns GPPs, entretanto, com alguns gaps ainda foram realizadas algumas <b>conversas</b> com os membros visando o entendimento de suas dificuldades possíveis quanto a integração e falta de motivação na disciplina.
 
-- Equipe grande
- i. Dificuldade de alinhamento
-   - <p align="justify"> A equipe de desenvolvimento possui sete membros, e como apontado desde o início do projeto, o tamanho da equipe é um risco para o projeto. E pensando na melhor forma de alinhar e de padronizar conhecimentos necessários, foram realizados vários treinamentos com MDS.
+- Equipe grande    
+
+   i. Dificuldade de alinhamento
+   - <p align="justify"> A equipe de desenvolvimento possui sete membros, e como apontado desde o início do projeto, o tamanho da equipe é um risco. E pensando na melhor forma de alinhar e de padronizar conhecimentos necessários, foram realizados vários treinamentos com MDS.    
+
+   ii. Comunicação
+   - <p align="justify"> A comunicação é um problema as vezes. É realizada principalmente por grupo do <i>Whatsapp</i> e muitos membros não respondem, falam, não se comunicam. Assim, foi repassado para todos os membros a importância da comunicação principalmente para os membros de MDS. Na iteração 3, a fim de minimizar dificuldades quanto ao grande número de mensagens nos grupos, foi criado outro grupo: um para assuntos da matéria e outro para falar coisas aleatórias. Evitando assim desculpas de não ler o grupo por não saber da importância do assunto.
+
+
+- Escolha da tecnologia    
+
+   i. Cliente
+   - <p align="justify"> A tecnologia escolhida é nova para a maioria dos membros, entretanto, foi escolhida a melhor opção que melhor atendesse as necessidades do cliente. Outras tecnologias foram discutidas e pesadas (quem poderia ajudar, monitores, coaches, entre outros) e foi decidido entre todos MDS/GPP a opção atual.      
+
+   ii. Comunicação
+   - <p align="justify"> A equipe de desenvolvimento possui sete membros, e como apontado desde o início do projeto, o tamanho da equipe é um risco. E pensando na melhor forma de alinhar e de padronizar conhecimentos necessários, foram realizados vários treinamentos com MDS.
 
