@@ -39,7 +39,7 @@
   7.1. [Interfaces de Usuário](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#71-interfaces-de-usu%C3%A1rio)  
   7.2. [Interfaces de Hardware](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#72-interfaces-de-hardware)  
   7.3. [Interfaces de Software](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#73-interfaces-de-software)  
-8. [Observações Legais, de Direitos Autorais etc](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#8-observa%C3%A7%C3%B5es-legais-de-direitos-autorais-etc)  
+8. [Observações Legais, Direitos Autorais](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#8-observa%C3%A7%C3%B5es-legais-direitos-autorais)  
 
 ***
 
@@ -82,7 +82,7 @@
 
 ## 2.1 Entrada dos alunos
 
-<p align="justify">Os alunos deverão receber da direção uma carteirinha com um código de barras impresso para realizarem o _check-in_ e _check-out_ na escola. Para validar sua entrada ou saída o aluno deverá colocar sua carteirinha em frente ao leitor instalado na escola.</p>
+<p align="justify">Os alunos deverão receber da direção uma carteirinha com um código de barras impresso para realizarem o <i>check-in</i> e <i>check-out</i> na escola. Para validar sua entrada ou saída o aluno deverá colocar sua carteirinha em frente ao leitor instalado na escola.</p>
 
 ## 2.2 Facilidade de uso
 
@@ -158,4 +158,4 @@
 
 <p align="justify">Este programa é um software livre; você pode redistribuí-lo e/ou modificá-lo sob os termos da Licença Pública Geral GNU como publicada pela Fundação do Software Livre (FSF); na versão 3 da Licença, ou (a seu critério) qualquer versão posterior.</p>
 <p align="justify">Este programa é distribuído na esperança de que possa ser útil, mas SEM NENHUMA GARANTIA; sem uma garantia implícita de ADEQUAÇÃO a qualquer MERCADO ou APLICAÇÃO EM PARTICULAR. Veja a Licença Pública Geral GNU para mais detalhes.</p>
-<p align="justify">Você deve ter recebido uma cópia da Licença Pública Geral GNU junto com este programa. Se não, veja http://www.gnu.org/licenses.</p>
+<p align="justify">Você deve ter recebido uma cópia da Licença Pública Geral GNU junto com este programa. Se não, veja <a href="http://www.gnu.org/licenses">http://www.gnu.org/licenses</a>.</p>
