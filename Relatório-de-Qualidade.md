@@ -219,13 +219,13 @@ Q3.
 
 2. A engine <b>Reek</b>
 
-## 5.2. Travis
+## 5.2. Travis CI
 
-<p align = "justify"> </p>
+<p align = "justify">A ferramenta <b>Travis CI</b> é responsável por verificar se toda modificação feita em código gera uma <i>build</i> funcional. Isto é, a cada <i>commit</i>, são verificados erros de sintaxe, erros de configuração, falha nos testes etc. Caso nada disso aconteça, a <i>build</i> é dita como "aceita" e o desenvolvedor tem o indicativo de que a sua alteração está, provavelmente, correta.</p>
 
 ## 5.3. Coveralls
 
-<p align = "justify"> O Coveralls funciona de forma semelhante ao Code Climate, porém tem um foco maior em testes. Ele exibe o histórico de cobertura e a diferença para cada arquivo a cada commit. </p>
+<p align = "justify"> Para este projeto, a ferramenta <b>Coveralls</b> será utilizada para fazer a cobertura de testes. Com o auxílio do <b>Travis CI</b>, o <b>Coveralls</b> indica, em porcentagem, a quantidade de linhas testadas para cada arquivo do projeto, além da cobertura de testes geral do projeto.</p>
 
 ## 5.4. Cucumber
 
