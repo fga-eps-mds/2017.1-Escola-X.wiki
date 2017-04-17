@@ -250,7 +250,7 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 | R23 | Controle e monitoramento não realizados corretamente | Moderada (3) | Alto (4) | Média (12) | Prevenir |
 | R24 | Não tomada de ação frente ao risco/mudança | Baixa (2) | Moderado (3) | Média (6) | Prevenir |
 | R25 | Atraso na entrega das funcionalidades | Moderada (3) | Moderado (3) | Média (9) | Mitigar |
-| R26 | Inexperiência da equipe com a tecnologia | Alta (4) | Moderado (3) | Média (12) | Mitigar |
+| R26 | Gráfico de commits instável | Alta (4) | Moderado (3) | Média (12) | Mitigar |
 
 ## 6.2 Riscos Positivos
 
