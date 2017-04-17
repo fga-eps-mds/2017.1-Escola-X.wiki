@@ -193,8 +193,8 @@
   </tr>
  <tr>
     <td align = "center"> Guilherme Willer </th>
-    <td align = "center">  </th>
     <td align = "center"> :white_check_mark: </th>
+    <td align = "center">  </th>
     <td align = "center"> <br></th>
   </tr>
  <tr>
