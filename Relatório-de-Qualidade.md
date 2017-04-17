@@ -208,7 +208,7 @@ Q3.
 
 <p align = "justify"> O CodeClimate é a ferramenta utilizada para análise estática de código e coleta de métricas. O CodeClimate conta com o suporte de várias engines (plugins), que, basicamente, são ferramentas desacopladas desenvolvidas pelo próprio time do CodeClimate e por usuários externos. Esses plugins podem ser facilmente acoplados e desacoplados da aplicação do projeto por meio do arquivo de configuração <b>.codeclimate.yml</b>.</p>
 
-<p align = "justify"> A principal engine do CodeClimate utilizada no projeto é a <b>Rubocop</b>. Esta faz análise de atributos como complexidade ciclomática, tamanho de métodos, tamanho de módulos e tamanho de classes;
+<p align = "justify"> A principal engine do CodeClimate utilizada no projeto é a <b>Rubocop</b>. Esta faz análise de atributos como complexidade ciclomática, tamanho de métodos, tamanho de módulos e tamanho de classes.
 
 ## 5.2. Travis CI
 
