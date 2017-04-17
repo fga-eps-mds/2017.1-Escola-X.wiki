@@ -25,7 +25,7 @@ Cada atividade desse pequeno processo está sendo explicado ao longo deste docum
 
 # 2. Referências
 
-<p align = "justify"> * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013 </p>
+ * PMI. <i>Um guia do conhecimento em gerenciamento de projetos</i>. Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013 </p>
 
 # 3. Identificar as Partes Interessadas?
 
@@ -58,7 +58,7 @@ Cada atividade desse pequeno processo está sendo explicado ao longo deste docum
 |  5 - 7  | Possui bom interesse no projeto | Possui autoridade para requisitar pequenas alterações no projeto | Informado | Possui impacto nas decisões do projeto |
 |  8 - 10 | Possui um alto interesse no projeto | Possui autoridade para requisitar grandes alterações no projeto | Informado | Possui impacto nas decisões do projeto |
 
-A seguir é mostrada a tabela contendo o quanto as partes interessadas no projeto possuem em questão de poder,influência,impacto e o resultado que é a média aritmética dos valores anteriores.
+<p align = "justify"> A seguir é mostrada a tabela contendo o quanto as partes interessadas no projeto possuem em questão de poder, influência, impacto e o resultado que é a média aritmética dos valores anteriores.
  
 |ID| Interesse | Poder | Influência | Impacto | Resultado |
 |--|-----------|-------|------------|---------|-----------|
