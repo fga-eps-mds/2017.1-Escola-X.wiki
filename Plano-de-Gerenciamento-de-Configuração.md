@@ -4,6 +4,7 @@
 ---------|------------|---------------|---------------
 26/03/2017 | 1.0      | Iniciação | Lucas Mattioli
 29/03/2017 | 1.1      | Code Climate | Lucas Mattioli
+17/04/2017 | 1.2      | Deploy | Lucas Mattioli
 
 
 ## Sumário
@@ -43,3 +44,7 @@
 # 4. Análise Estática de Código
 
 <p align = "justify"> A ferramenta <b>Code Climate</b> será utilizada para realizar a análise estática de código. O <b>Code Climate</b> mantém uma nota, que varia de 0.0 até 4.0, que representa a qualidade do código do projeto. Essa nota é baseada em atributos do código, como: complexidade, duplicação, segurança e estilo. Além disso, uma lista de pendências a serem melhoradas é mantida pela ferramenta, a qual é atualizada a cada <i>commit</i> feito. Com base nessa nota e na lista de pendências, a equipe tomará medidas para resolver tais situações. Para verificar a nota do código do projeto, basta checar a <i>badge</i> na descrição do repositório.
+
+# 5. Deployment Automático
+
+<p align = "justify"> Toda alteração feita na <i>master</i> (via <i>pull requests</i>) é colocada automaticamente em um servidor de homologação, com o auxílio da plataforma <b>Heroku</b>. Com as revisões dos <i>pull requests</i> feitas pela equipe de GPP e o auxílio da ferramenta de integração contínua <b>Travis CI</b>, as <i>builds</i> colocadas em homologação estarão, muito provavelmente, estáveis.
