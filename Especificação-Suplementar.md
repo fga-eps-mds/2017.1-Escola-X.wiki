@@ -1,4 +1,4 @@
-HISTÓRICO DE REVISÃO
+### Histórico de Versão
 
 | Data | Versão | Descrição | Autor(es) |
 | --- | --- | --- | --- |
@@ -12,7 +12,7 @@ HISTÓRICO DE REVISÃO
 | 30/03/2017 | 1.0 | Liberação baseline | André de Sousa |
 | 06/04/2017 | 1.1 | Parágrafos justificados | Emanoel Belchior |
 
-# Sumário
+## Sumário
 
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#1-introdu%C3%A7%C3%A3o)  
   1.1. [Finalidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-Suplementar#11-finalidade)  
