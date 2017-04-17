@@ -30,11 +30,6 @@
    6.2. [Riscos Positivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Acompanhamento-de-Riscos#62-riscos-positivos)    
 7. [Gerência de mudanças]()
 
----------------
-
-5. [Respostas aos Riscos]()
-6. [Controlar os Riscos]()
-   * [3.2. Avaliação de qualidade dos dados sobre riscos]()
 
 
 # 1. Processo de gerenciamento dos riscos
@@ -285,10 +280,10 @@ Da análise dos outros projetos ainda podemos identificar mais alguns riscos:
 Riscos que aconteceram no período da R1
 
 - Falta de integração
-   - <p align="justify"> Várias pessoas de MDS não se conheciam, e nem MDS e GPP. Para evitar essa falta de integração da equipe e buscando uma aproximação maior entre os membros MDS e MDS/GPP, foram realizados <b> eventos de integração</b> MDS/GPP.    
+   - <p align="justify"> Várias pessoas de MDS não se conheciam, e nem MDS e GPP. Para evitar essa falta de integração da equipe e buscando uma aproximação maior entre os membros MDS e MDS/GPP, foram realizados <b> eventos de integração</b> MDS/GPP como churrascs, amigolate e dinâmicas.    
    - <p align="justify"> A fim de amenizar a distância entre MDS e GPP e poder se ter um conhecimento maior das dúvidas, dos trabalhos, foi aplicado uma <b>técnica de apadrinhamento</b> entre os membros de GPP e MDS. Funcionou bem o apadrinhamento com alguns GPPs, entretanto, com alguns gaps ainda foram realizadas algumas <b>conversas</b> com os membros visando o entendimento de suas dificuldades possíveis quanto a integração e falta de motivação na disciplina.
 
-- Time 
-
-
+- Equipe grande
+ i. Dificuldade de alinhamento
+   - <p align="justify"> A equipe de desenvolvimento possui sete membros, e como apontado desde o início do projeto, o tamanho da equipe é um risco para o projeto. E pensando na melhor forma de alinhar e de padronizar conhecimentos necessários, foram realizados vários treinamentos com MDS.
 
