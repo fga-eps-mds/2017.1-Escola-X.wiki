@@ -12,6 +12,8 @@
 5. [Regras de Negócio](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC-02-Login-Usu%C3%A1rio#5-regras-de-neg%C3%B3cio)          
 5.1. [Login de usuário](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC-02-Login-Usu%C3%A1rio#51-login-de-usu%C3%A1rio)        
 
+[Voltar](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
+
 # 1. UC02 - Login Usuário
 
 ## 1.1 Breve Descrição  
