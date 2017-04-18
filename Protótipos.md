@@ -39,3 +39,6 @@
 ## Tela de Criar Usuário
 ![create high mobile](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prototypes/high_fidelity/mobile_create_user.jpg)
 ![create high desktop](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/prototypes/high_fidelity/creation_bench.jpeg)
+
+#### Observações:
+<p align="justify" font-size="0.4em">Os protótipos podem sofrer leves alterações ao decorrer do projeto por conta do acréscimo e/ou decréscimo de funcionalidades no sistema.</p>
