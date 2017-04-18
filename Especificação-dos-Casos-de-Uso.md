@@ -28,4 +28,6 @@
 
 # 3. [UC02 - Login Usuário](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC-02-Login-Usu%C3%A1rio)
 
+# 4. [UC03 - Manter Responsavel](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC-02-Login-Usu%C3%A1rio)
+
  
