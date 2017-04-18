@@ -11,6 +11,7 @@
 | 30/03/2017 | 0.7 | Seção 6 | André de Sousa, Guilherme Willer |
 | 30/03/2017 | 1.0 | Liberação baseline | André de Sousa |
 | 06/04/2017 | 1.1 | Parágrafos justificados | Emanoel Belchior |
+| 18/04/2017 | 1.2 | Revisão | André de Sousa |
 
 ## Sumário
 
@@ -47,25 +48,25 @@
 
 ## 1.1 Finalidade
 
-<p align="justify">Este artefato possui como finalidade a documentação das especificações suplementares e requisitos não funcionais relacionados ao projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de _Software_ e Gestão de Portfólios e Projetos de _Software_ no primeiro semestre do ano de 2017, que possui principal cliente a coordenação da escola CEM 01 do Gama.</p>
+<p align="justify">Este artefato possui como finalidade a documentação das especificações suplementares e requisitos não funcionais relacionados ao projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de <i>Software</i> e Gestão de Portfólios e Projetos de <i>Software</i> no primeiro semestre do ano de 2017, que possui principal cliente a coordenação da escola CEM 01 do Gama.</p>
 
 ## 1.2 Escopo
 
-<p align="justify">Este artefato documenta os requisitos não funcionais a serem implementados na solução em software, abrangendo assim assuntos relacionados às funcionalidades não utilizáveis como desempenho e qualidade.</p>
+<p align="justify">Este artefato documenta os requisitos não funcionais a serem implementados na solução em <i>software</i>, abrangendo assim assuntos relacionados às funcionalidades não utilizáveis como desempenho e qualidade.</p>
 
 ## 1.3 Definições, Acrônimos e Abreviações
 
 <p align="justify">Alguns dos acrônimos, definições e abreviações usados neste documento são:</p>
 
 - CEM 01 - Centro de Ensino Médio 01 do Gama (CG).
-- DF - Distrito Federal_._
+- DF - Distrito Federal.
 - MDS - disciplina Métodos de Desenvolvimento de Software.
 - GPP - disciplina Gestão de Portfólios e Projetos de Software.
-- MVC - Arquitetura padrão _Model View Controller_.
-- HTML - _HyperText Markup Language_, linguagem padrão para construção de páginas web.
-- SMS - _Short Message Service_.
-- RoR - _Ruby on Rails_, _framework_ de criação de aplicações web.
-- UX - _User Experience_, refere-se à experiência do usuário ao usar a aplicação, como por exemplo uma interface amigável e conforto visual.
+- MVC - Arquitetura padrão <i>Model View Controller</i>.
+- HTML - <i>HyperText Markup Language</i>, linguagem padrão para construção de páginas web.
+- SMS - <i>Short Message Service</i>.
+- RoR - <i>Ruby on Rails, framework</i> de criação de aplicações web.
+- UX - <i>User Experience</i>, refere-se à experiência do usuário ao usar a aplicação, como por exemplo uma interface amigável e conforto visual.
 
 ## 1.4 Referências
 
