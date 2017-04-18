@@ -208,6 +208,17 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 ## 4.3. Métricas
 As métricas a serem medidas no projeto são: <b>Tamanho de Bloco</b>, <b>Tamanho de Classe</b>, <b>Complexidade Ciclomática</b> e <b>Tamanho de Método</b>. Abaixo segue o detalhamento de cada uma das ditas métricas.
 
+
+
+| Métrica | M3.1.1 - Cobertura de teste  | 
+| :---: | :---: |  
+| Objetivo da medição | melhorar |
+| Fórmula | manutenibilidade do software |
+| Escala da medição | equipe do projeto |
+| Coleta | projeto Escola X | 
+| Análise | projeto Escola X | 
+| Meta | projeto Escola X | 
+
 ### 4.3.1. Tamanho de Bloco
 TODO
 ### 4.3.2. Tamanho de Classe
