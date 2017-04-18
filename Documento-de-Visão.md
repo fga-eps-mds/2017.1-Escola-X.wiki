@@ -13,6 +13,7 @@
 |01/04/2017  |  1.2  | Revisão do documento de visão | Leonardo Arthur e Matheus Figueiredo |
 |03/04/2017  |  1.3  | Adicionada seções 3.8.3 e 3.8.4 | Guilherme Willer |
 |06/04/2017  |  1.4  | Parágrafos justificados | Emanoel Belchior |
+|18/04/2017  |  1.5  | Revisão | André de Sousa |
 
 
 ## Sumário
@@ -274,7 +275,7 @@ de cobrança de mensalidade para as escola particulares. Todos os seus serviços
 
 # 5. Recursos do produto
 
-## 5.1 Manter Aluno, Pais, Professores e Direção
+## 5.1 Manter Aluno, Responsável, Professor e Diretor
 
 <p align="justify">O sistema vai manter o cadastro dos alunos, responsáveis, professores e direção.</p>
 
@@ -282,9 +283,9 @@ de cobrança de mensalidade para as escola particulares. Todos os seus serviços
 
 <p align="justify">Controlar entrada e saída dos alunos, utilizando-se de cartão identificador e leitor de código de barras, e manter essa informação no sistema.</p>
 
-## 5.3 Notificar os responsáveis
+## 5.3 Notificar o responsável
 
-<p align="justify">Notifica os responsáveis sobre a entrada e saída dos alunos,advertências e suspensões, reuniões e outras notificações em geral.</p>
+<p align="justify">Notifica o responsável cadastrado sobre a entrada e saída dos alunos, advertências e suspensões, reuniões e outras notificações em geral.</p>
 
 ## 5.4 Armazenar notas
 
@@ -292,7 +293,7 @@ de cobrança de mensalidade para as escola particulares. Todos os seus serviços
 
 ## 5.5 Consultar aluno
 
-<p align="justify"> Os responsáveis terão acesso ao histórico escolar do aluno, que fornecerá as seguintes informações: número de faltas, boletim escolar, advertências e suspensões.</p>
+<p align="justify"> Os responsáveis terão acesso ao histórico escolar dos alunos, que fornecerá as seguintes informações: número de faltas, boletim escolar, advertências e suspensões.</p>
 
 # 6. Restrições
 
