@@ -11,4 +11,22 @@
 
 ## Descrição
 
-<p align="justify"> Como </p>
+<p align="justify"> No Postmortem é comum que as experiências e os aprendizados de todos da equipe sejam demonstrados, porém há muitas pessoas na equipe e conciliar todas as opiniões é algo complicado de se realizar, por isso fora feito um questionário com 10 itens onde cada pessoa votaria entre 1 e 10, onde <b>1</b> significaria que a pessoa não gostou do item ou que o mesmo não ocorreu durante o projeto, já <b>10</b> representa que a pessoa concorda totalmente com o item e que ele ocorreu sem obstruções durante o desenvolvimento do projeto.</p>
+
+
+<p align="justify"> Após todos os integrantes terem atribuído as suas notas em relação a equipe fora feita uma média entre todas as notas obtidas foram: </p>
+
+
+| Elemento | Nota |
+| :---: | :---: |
+| Comprometimento | 1.0 |
+| Integração | 1.0 |
+| Comunicação | 1.0 |
+| Desempenho de MDS | 1.0 |
+| Desempenho de GPP | 1.0 |
+| Produtividade | 1.0 |
+| Ajuda dos Coaches | 1.0 |
+| Metodologia RUP | 1.0 |
+| Disciplina (Ponto de Vista de MDS) | 1.0 |
+| Disciplina (Ponto de Vista de GPP) | 1.0 |
+| Ruby/Rails | 1.0 |
