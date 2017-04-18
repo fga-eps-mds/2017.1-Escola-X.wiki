@@ -26,10 +26,19 @@
 
 <p align = "justify"> A configuração da virtualização é feita pelo arquivo <b>Vagrantfile</b> na raiz do projeto. Quando o repositório do projeto for clonado, o simples comando `vagrant up` criará uma <i>box</i> (ambiente virtual) contendo a distro <b>Ubuntu 14.04</b>; dentro dessa <i>box</i> serão instaladas, com o auxílio de <i>scripts</i>, as tecnologias necessárias para desenvolvimento: <b>Ruby 2.3.1</b> e <b>Rails 5.0.1</b>.
 
-## 2.1 Vagrant
+## 2.1 Instalação do Vagrant
 
-<p align = "justify"> Agora serão mostrados os comandos necessários para a instalação do Vagrant.
+<p align = "justify"> Agora serão mostrados os comandos necessários para a instalação do Vagrant:
 
+**Observação: os comandos abaixo desde baixar o repositório até a instalação desta ferramenta, foram voltados para usuários que utilizam o sistema operacional Linux.**
+
+* O primeiro passo para a instalação do vagrant é baixar o repositório deste projeto, basta clicar nesse link : <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X">Projeto Escola-X</a>. 
+
+* Após entrar no repositório deste projeto, é necessário clonar o repositório. A imagem a seguir mostrará onde fica localizado o link para clonar o repositório.
+
+
+
+![VagrantFile](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/vagrantUp.png)
 
 # 3. Versionamento
 
