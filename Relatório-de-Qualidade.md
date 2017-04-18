@@ -176,20 +176,21 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | Analisar | código produzido  | 
 | :---: | :---: |  
 | Com o propósito de | melhorar |
-| Com respeito a | qualidade de código |
-| Sob o ponto de vista da | equipe de gerência (GPP) |
+| Com respeito a | qualidade do software |
+| Sob o ponto de vista da | equipe do projeto |
 | No contexto | projeto Escola X | 
 
 ## 4.2. Questões
 
-Q1. 
+| **Foco da Qualidade** | **Fatores de Variação**  | 
+| :---: | :---: |  
+## manutenibilidade Qual a facilidade do sistema ser modificado?
+| Q1. O quão fácil é diagnosticar eventuais problemas e identificar as causas das deficiências ou falhas?
+Q2. Qual a capacidade de se testar sistema modificado?
 
-- complexidade ciclomática
-
-Q2. 
-
-
-Q3.
+<ul> <li>Coffee</li>   <li>Tea</li>   <li>Milk</li> </ul>   | melhorar |
+| **Hipóteses de Baselines** | **Impacto na Hipótese de Baselines**  |
+| Com o propósito de | melhorar |
 
 ## 4.3. Métricas
 As métricas a serem medidas no projeto são: <b>Tamanho de Bloco</b>, <b>Tamanho de Classe</b>, <b>Complexidade Ciclomática</b> e <b>Tamanho de Método</b>. Abaixo segue o detalhamento de cada uma das ditas métricas.
