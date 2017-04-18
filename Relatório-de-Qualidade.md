@@ -180,6 +180,13 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | Sob o ponto de vista da | equipe do projeto |
 | No contexto | projeto Escola X | 
 
+| Analisar | produto  | 
+| :---: | :---: |  
+| Com o propósito de | entender e melhorar |
+| Com respeito a | confiabilidade do sistema  |
+| Sob o ponto de vista da | equipe do projeto |
+| No contexto | projeto Escola X | 
+
 ## 4.2. Questões
 
 ## manutenibilidade Qual a facilidade do sistema ser modificado?
@@ -190,6 +197,13 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | Q1. O quão fácil é diagnosticar eventuais problemas e identificar as causas das falhas? <br/> Q2. Qual a capacidade de se testar sistema modificado?  <br/> Q3. O produto se mantém no nível de desempenho nas condições estabelecidas?   | melhorar |
 | **Hipóteses de Baselines** | **Impacto na Hipótese de Baselines**  |
 | Q1.1. Alta coesão <br/>Q1.2. Baixo acoplamento  <br/> Q2.1. Complexidade ciclomática (0-3 MEZURO)  <br/>Q3.1 Release 1: Cobertura de teste > 30% e Release 2: Cobertura de teste > 90%   | melhorar |
+
+| **Foco da Qualidade** | **Fatores de Variação**  | 
+| :---: | :---: |  
+| <br/> Q3. O produto se mantém no nível de desempenho nas condições estabelecidas?   | melhorar |
+| **Hipóteses de Baselines** | **Impacto na Hipótese de Baselines**  |
+| <br/>Q3.1 Release 1: Cobertura de teste > 30% e Release 2: Cobertura de teste > 90%   | melhorar |
+
 
 ## 4.3. Métricas
 As métricas a serem medidas no projeto são: <b>Tamanho de Bloco</b>, <b>Tamanho de Classe</b>, <b>Complexidade Ciclomática</b> e <b>Tamanho de Método</b>. Abaixo segue o detalhamento de cada uma das ditas métricas.
