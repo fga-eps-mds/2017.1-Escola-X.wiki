@@ -176,7 +176,7 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | Analisar | código produzido  | 
 | :---: | :---: |  
 | Com o propósito de | melhorar |
-| Com respeito a | qualidade do software |
+| Com respeito a | manutenibilidade do software |
 | Sob o ponto de vista da | equipe do projeto |
 | No contexto | projeto Escola X | 
 
