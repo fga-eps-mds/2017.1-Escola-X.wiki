@@ -31,9 +31,9 @@ Diretor.
 
 Esse fluxo se inicia quando o diretor pretende cadastrar um novo aluno no sistema.
 
-1-O diretor seleciona a opção &quot;cadastrar aluno&quot;.[FA01][FA02]
+1-O diretor seleciona a opção &quot;criar aluno&quot;.[FA01][FA02]
 
-2-Na página de cadastro de aluno são requeridos os campos:matricula, nome, sexo, endereço(opcional), telefone, turma, turno, data de nascimento e nome do responsável.[FE01][FE02][FE03][FE04][FE05][FE06][FE07]
+2-Na página de cadastro de aluno são requeridos os campos: matricula, nome, sexo, endereço, telefone, turno, data de nascimento.[FE01][FE02][FE03][FE04][FE05][FE06][FE07]
 
 3-O diretor preenche os campos.
 
@@ -45,9 +45,9 @@ Esse fluxo se inicia quando o diretor pretende cadastrar um novo aluno no sistem
 
 #### [FA01] Esse Fluxo é iniciado quando o diretor pretende alterar o cadastro de um aluno.
 
-1- O diretor pesquisa o aluno.
+1- O diretor escolhe o aluno.
 
-2-Na página do aluno o diretor seleciona &quot;alterar cadastro&quot; e é redirecionado para a página de cadastro do aluno.
+2-Na página do aluno o diretor seleciona &quot;Editar&quot; e é redirecionado para a página de cadastro do aluno.
 
 3-O diretor altera as informações nos campos desejados.
 
@@ -59,7 +59,7 @@ Esse fluxo se inicia quando o diretor pretende cadastrar um novo aluno no sistem
 
 1- O diretor pesquisa o aluno.
 
-2- Na página do aluno o diretor seleciona a opção &quot;excluir cadastro&quot;.
+2- Na página do aluno o diretor seleciona a opção &quot;Excluir&quot;.
 
 3- O diretor confirma a exclusão.
 
@@ -79,15 +79,15 @@ No passo 3 do fluxo básico o diretor preenche o campo de nome de forma inválid
 
 No passo 3 do fluxo básico o diretor preenche o campo de telefone de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
 
-#### [FE04] Validação de Turma.
+#### [FE04] Validação de endereço.
 
-No passo 3 do fluxo básico o diretor preenche o campo de turma de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
+No passo 3 do fluxo básico o diretor preenche o campo de endereço de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
 
 #### [FE05] Validação da Data de Nascimento.
 
 No passo 3 do fluxo básico o diretor preenche o campo de data de nascimento de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
 
-#### [FE06] Validação do Nome do Responsável.
+#### [FE06] Validação de Turno.
 
 No passo 3 do fluxo básico o diretor preenche o campo de nome do responsável de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
 
@@ -115,16 +115,9 @@ Ao final do caso de uso:
 | --- | --- | --- | --- |
 | Matrícula | Inteiro de até \*\*\* caracteres | Sim |   |
 | Senha | String de até 20 caracteres | Sim |    |
-| Nome do aluno | String de até 64 caracteres | Sim |   |
-| Turma do aluno | String de até 1 caractere | Sim | A, B, C, etc. |
-| Turno do aluno | String de até 1 caractere | Sim | M ou V |
-| Endereço do aluno | String de até 20 caracteres | Não |   |
-| Telefone do aluno | String de até 11 caracteres | Sim | 61999999999 |
-| Data de Nascimento do aluno | String de até 10 caracteres | Sim | dd/mm/yyyy |
-| Sexo do aluno | String de até 1 caractere | Sim | M ou F |
-| CPF do responsável | Inteiro de até 11 caracteres | Sim | 77788899920 |
-| Nome do responsável | String de até 64 caracteres | Sim |   |
-| Endereço do responsável | String de até 20 caracteres | Sim |   |
-| Telefone do responsável | String de até 11 caracteres | Sim | 61999999999 |
-| Sexo do responsável | String de até 1 caractere | Sim | M ou F |
-| RG do responsável | String de até 7 caracteres | Sim | 9999999 |
+| Nome do aluno | String de 5 à 64 caracteres | Sim |   |
+| Turno do aluno | String de 7 à 11 caracteres | Sim | Matutino, Vespertino ou Noturno |
+| Endereço do aluno | String de no mínimo 5 caracteres | Sim |   |
+| Telefone do aluno | String de 10 ou 11 caracteres | Sim | 61999999999 |
+| Data de Nascimento do aluno | Data de 10 caracteres | Sim | dd/mm/yyyy |
+| Sexo do aluno | String de 8 ou 9 caracteres | Sim | Masculino ou Feminino |
