@@ -215,9 +215,9 @@ As métricas a serem medidas no projeto são: <b>Tamanho de Bloco</b>, <b>Tamanh
 | Objetivo da medição | Garantir que produto mantenha no nível de desempenho nas condições estabelecidas |
 | Fórmula | Cobertura = Linhas testadas/Total de linhas de código |
 | Escala da medição | Racional |
-| Coleta | Responsável: Lucas Mattioli <br/> Periodicidade ou Evento: Release 1: Após a finalização dos casos de usos Release 2: Ao final de cada sprint <br/> Procedimentos: Coveralls <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
-| Análise | projeto Escola X | 
-| Meta | projeto Escola X | 
+| Coleta | Responsável: Lucas Mattioli <br/> Periodicidade ou Evento: <br/>Release 1: Após a finalização dos casos de usos <br/>Release 2: Ao final de cada sprint <br/> Ferramenta: Coveralls <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
+| Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Fazer um histórico de porcentagem de testes das histórias e buscar entender padrões e causas de desvio da meta. | 
+| Meta | Release 01: <br/> Esperado: > 30% <br/> Release 02: <br/> Esperado > 90% | 
 
 ### 4.3.1. Tamanho de Bloco
 TODO
