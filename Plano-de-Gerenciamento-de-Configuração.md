@@ -59,13 +59,13 @@
 
 <p align = "justify"> Os seguintes comandos são elementares para se utilizar os recursos do vagrant juntamente com a virtualbox. Todos devem ser utilizados no terminal na pasta do projeto.</p>
 
-<p align = "justify"> * vagrant up - liga uma box (Utilizar toda vez que começar a programar no projeto);</p>
+* <p align = "justify"> vagrant up - liga uma box (Utilizar toda vez que começar a programar no projeto);</p>
 
-<p align = "justify"> * vagrant ssh - se conecta a maquina virtual;</p>
+* <p align = "justify"> vagrant ssh - se conecta a maquina virtual;</p>
 
-<p align = "justify"> * exit - sai da maquina virtual;</p>
+* <p align = "justify"> exit - sai da máquina virtual;</p>
 
-<p align = "justify"> * vagrant halt - desliga a maquina virtual (Utilizar toda vez que parar de programar no projeto).</p>
+* <p align = "justify"> vagrant halt - desliga a maquina virtual (Utilizar toda vez que parar de programar no projeto).</p>
 
 # 3. Versionamento
 
