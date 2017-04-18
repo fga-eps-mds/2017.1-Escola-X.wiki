@@ -33,7 +33,7 @@ Esse fluxo se inicia quando o diretor pretende cadastrar um novo aluno no sistem
 
 1-O diretor seleciona a opção &quot;criar aluno&quot;.[FA01][FA02]
 
-2-Na página de cadastro de aluno são requeridos os campos: matricula, nome, sexo, endereço, telefone, turno, data de nascimento.[FE01][FE02][FE03][FE04][FE05][FE06][FE07]
+2-Na página de cadastro de aluno são requeridos os campos: matricula, nome, sexo, endereço, telefone, turno, data de nascimento.[FE01][FE02][FE03][FE04][FE05][FE06]
 
 3-O diretor preenche os campos.
 
@@ -113,11 +113,11 @@ Ao final do caso de uso:
 
 | Campo | Formato | Obrigatoriedade | Valor |
 | --- | --- | --- | --- |
-| Matrícula | Inteiro de até \*\*\* caracteres | Sim |   |
-| Senha | String de até 20 caracteres | Sim |    |
+| Matrícula | Inteiro de 5 ou 6 caracteres | Sim |   |
+| Senha | String de no mínimo 8 caracteres | Sim |    |
 | Nome do aluno | String de 5 à 64 caracteres | Sim |   |
 | Turno do aluno | String de 7 à 11 caracteres | Sim | Matutino, Vespertino ou Noturno |
-| Endereço do aluno | String de no mínimo 5 caracteres | Sim |   |
+| Endereço do aluno | String de 5 à 64 caracteres | Sim |   |
 | Telefone do aluno | String de 10 ou 11 caracteres | Sim | 61999999999 |
 | Data de Nascimento do aluno | Data de 10 caracteres | Sim | dd/mm/yyyy |
 | Sexo do aluno | String de 8 ou 9 caracteres | Sim | Masculino ou Feminino |
