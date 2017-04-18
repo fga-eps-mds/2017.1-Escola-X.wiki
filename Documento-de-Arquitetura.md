@@ -13,6 +13,7 @@
 | 06/04/2017 | 2.1 | Parágrafos Justificados | Emanoel Belchior |
 | 14/04/2017 | 2.2 | Adiciona diagramas atualizados | André de Sousa |
 | 15/04/2017 | 2.3 | Adicionado novo ator e casos de uso | Emanoel Belchior |
+|18/04/2017  |  2.4  | Revisão | André de Sousa |
 
 
 ## Sumário
@@ -59,7 +60,7 @@
 - DF - Distrito Federal.
 - MDS - disciplina Métodos de Desenvolvimento de Software.
 - GPP - disciplina Gestão de Portfólios e Projetos de Software.
-- MVC - Arquitetura padrão _Model View Controller_.
+- MVC - Arquitetura padrão <i>Model View Controller</i>.
 - HTML - <i>HyperText Markup Language</i>, linguagem padrão para construção de páginas web.
 - XML - <i>Extensible Markup Language</i>, linguagem de marcação usada para diversas finalidades de estruturação de ambientes visuais ou interfaces.
 - SMS - <i>Short Message Service</i>.
@@ -92,7 +93,7 @@
 
 <p align="justify">A camada de modelo é o lugar onde os dados são estruturados, consultados e validados. Ela se conecta diretamente com a camada de controle pois a camada de controle que, através do input da camada de visão, irá definir quais dados serão consultados para que a camada de modelo faça conexão com a base de dados, e retorne sua resposta baseando-se nos dados analisados ou alterados. Um exemplo de classe da camada de modelo é a verificação de login, pois é uma ação requisitada por um ator que passa pela camada de visão, controle e, por fim, chega na camada de modelo para ser validada ou não.</p>
 
-<p align="justify">A camada de visão é a responsável por todas as interações com o usuário e também fará contato com a camada de controle para definir quais informações serão mostradas para o usuário. As principais funções da camada de visão são mostrar a interface gráfica para os usuários e fazer a comunicação com a camada de controle. Um exemplo de classe é notificação de responsáveis via SMS.</p>
+<p align="justify">A camada de visão é a responsável por todas as interações com o usuário e também fará contato com a camada de controle para definir quais informações serão mostradas para o usuário. As principais funções da camada de visão são mostrar a interface gráfica para os usuários e fazer a comunicação com a camada de controle. Um exemplo dessa camada é a interface do usuário na aplicação.</p>
 
 <p align="justify">A camada de controle é a camada que faz a ligação entre usuário e os dados, tendo vital importância dentro da arquitetura de nosso sistema. Os principais métodos que serão implementados estão na camada de controle. Para que essa camada execute os métodos ela recebe os comandos passados pelo usuário através da camada de visão e manipula os dados recebidos da camada de modelo.</p>
 
