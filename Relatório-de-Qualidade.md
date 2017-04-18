@@ -212,10 +212,10 @@ As métricas a serem medidas no projeto são: <b>Tamanho de Bloco</b>, <b>Tamanh
 
 | Métrica | M3.1.1 - Cobertura de teste  | 
 | :---: | :---: |  
-| Objetivo da medição | melhorar |
-| Fórmula | manutenibilidade do software |
-| Escala da medição | equipe do projeto |
-| Coleta | projeto Escola X | 
+| Objetivo da medição | Garantir que produto mantenha no nível de desempenho nas condições estabelecidas |
+| Fórmula | Cobertura = Linhas testadas/Total de linhas de código |
+| Escala da medição | Racional |
+| Coleta | Responsável: Lucas Mattioli <br/> Periodicidade ou Evento: Release 1: Após a finalização dos casos de usos Release 2: Ao final de cada sprint <br/> Procedimentos: Coveralls <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
 | Análise | projeto Escola X | 
 | Meta | projeto Escola X | 
 
