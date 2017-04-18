@@ -220,7 +220,7 @@ Q3.
 
 ## 5.4. Cucumber
 
-<p align = "justify">  </p>
+<p align = "justify"><b>Cucumber</b> é uma ferramenta que permite times de desenvolvimento descrever, em texto, como o <i>software</i> deve se comportar. O texto é escrito em uma linguagem de domínio específica e serve como documentação e instruções para os testes automatizados</p>
 
 # 6. Monitoramento e Controle
 
