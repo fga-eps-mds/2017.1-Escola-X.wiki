@@ -89,6 +89,47 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 * <p align = "justify"> <b>Métrica</b>: Sua função é especificar os dados ou as informações que se deseja obter durante as avaliações, em termos quantitativos e avaliáveis, podendo-se, utilizar uma ou mais métricas para cada questão. 
 
+## 2.5 ISO 9126
+
+As normas ISO/IEC 9126 trata de qualidade de produto de software e é composta por um total de 
+
+
+6.1 Funcionalidade
+Capacidade do produto de software de prover funções que atendam às necessidades explícitas e implícitas, quando o
+software estiver sendo utilizado sob condições especificadas.
+
+6.2 Confiabilidade
+Capacidade do produto de software de manter um nível de desempenho especificado, quando usado em condições
+especificadas.
+
+6.3 Usabilidade
+Capacidade do produto de software de ser compreendido, aprendido, operado e atraente ao usuário, quando usado sob
+condições especificadas.
+
+6.4 Eficiência
+Capacidade do produto de software de apresentar desempenho apropriado, relativo à quantidade de recursos usados, sob
+condições especificadas
+
+6.6 Portabilidade
+Capacidade do produto de software de ser transferido de um ambiente para outro.
+
+
+6.5 Manutenibilidade
+Capacidade do produto de software de ser modificado. As modificações podem incluir correções, melhorias ou adaptações
+do software devido a mudanças no ambiente e nos seus requisitos ou especificações funcionais.
+6.5.1 Analisabilidade
+Capacidade do produto de software de permitir o diagnóstico de deficiências ou causas de falhas no software, ou a
+identificação de partes a serem modificadas.
+6.5.2 Modificabilidade
+Capacidade do produto de software de permitir que uma modificação especificada seja implementada.
+NOTAS
+1 Implementação inclui modificações no código, projeto e documentação.
+2 Se o software for modificável pelo usuário final, a modificabilidade pode afetar a operacionalidade.
+6.5.3 Estabilidade
+Capacidade do produto de software de evitar efeitos inesperados decorrentes de modificações no software.
+6.5.4 Testabilidade
+Capacidade do produto de software de permitir que o software, quando modificado, seja validado.
+
 # 3. Métricas de Qualidade
 
 <p align = "justify"> Uma métrica da qualidade especificamente descreve um atributo de projeto ou produto e como o processo de controle da qualidade o medirá. A medição é um valor real. A tolerância define as variações aceitáveis na métrica (<a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#5-refer%C3%AAncias-bibliogr%C3%A1ficas">PMBOK</a>, pág. 242).
