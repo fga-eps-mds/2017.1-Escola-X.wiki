@@ -49,3 +49,7 @@
 
 ### Melhorias pra R2
 
+* *Planejamento dos artefatos*: Haverá um conhecimento maior das fraquezas e dificuldades de todos da equipe para que assim possa realizar os dojos apropriados com antecedência
+* *Falta de experiência*: Realização de mais dojos e cursos online da linguagem e do Framework utilizado
+* *Falta de auxílio de GPP*: Mais estudo na tecnologia utilizada além da realização de cursos na área
+* *Atraso de artefatos*: Auto-planejamento melhor para que nenhum artefato seja feito tardiamente 
