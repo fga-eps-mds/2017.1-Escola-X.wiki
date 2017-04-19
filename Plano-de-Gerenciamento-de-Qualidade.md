@@ -104,26 +104,10 @@ Capacidade do produto de software de manter um nível de desempenho especificado
 6.3 Usabilidade
 Capacidade do produto de software de ser compreendido, aprendido, operado e atraente ao usuário, quando usado sob condições especificadas.
 
-6.4 Eficiência
-Capacidade do produto de software de apresentar desempenho apropriado, relativo à quantidade de recursos usados, sob condições especificadas
-
-6.6 Portabilidade
-Capacidade do produto de software de ser transferido de um ambiente para outro.
-
-
-6.5 Manutenibilidade
-Capacidade do produto de software de ser modificado. As modificações podem incluir correções, melhorias ou adaptações do software devido a mudanças no ambiente e nos seus requisitos ou especificações funcionais.
-6.5.1 Analisabilidade
-Capacidade do produto de software de permitir o diagnóstico de deficiências ou causas de falhas no software, ou a identificação de partes a serem modificadas.
-6.5.2 Modificabilidade
-Capacidade do produto de software de permitir que uma modificação especificada seja implementada.
-NOTAS
-1 Implementação inclui modificações no código, projeto e documentação.
-2 Se o software for modificável pelo usuário final, a modificabilidade pode afetar a operacionalidade.
-6.5.3 Estabilidade
-Capacidade do produto de software de evitar efeitos inesperados decorrentes de modificações no software.
-6.5.4 Testabilidade
-Capacidade do produto de software de permitir que o software, quando modificado, seja validado.
+* <p align = "justify"> <b>Analisabilidade</b> - Capacidade do produto de software de permitir o diagnóstico de deficiências ou causas de falhas no software, ou a identificação de partes a serem modificadas.
+* <p align = "justify">  <b> Modificabilidade </b> - Capacidade do produto de software de permitir que uma modificação especificada seja implementada. (NOTA: Implementação inclui modificações no código, projeto e documentação.)
+* <p align = "justify">  <b> Estabilidade</b> - Capacidade do produto de software de evitar efeitos inesperados decorrentes de modificações no software.
+* <p align = "justify">  <b> Testabilidade</b> - Capacidade do produto de software de permitir que o software, quando modificado, seja validado.
 
 # 3. Métricas de Qualidade
 
