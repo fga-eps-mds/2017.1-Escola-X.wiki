@@ -3,7 +3,7 @@
 </p></br>
 
 ## Projeto Escola X
-Bem vindo à Wiki do Projeto do Centro de Ensino Médio 01 do Gama (CG)!
+Bem vindo à Wiki do Projeto do Centro de Ensino Médio 01 do Gama (CG)! Clique <a href="http://murmuring-mountain-86195.herokuapp.com/">aqui</a> para checar o servidor de homologação da aplicação.
 
 ## Equipe de Gerência
 
