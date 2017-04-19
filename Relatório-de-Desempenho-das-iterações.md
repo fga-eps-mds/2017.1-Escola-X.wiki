@@ -5,6 +5,7 @@
 | 05/04/2017 | 1.0 | Criação do documento e adição das referências| Matheus Figueiredo |
 | 06/04/2017 | 1.1 | Adição do Sumário e estruturação do *template*| Matheus Figueiredo |
 | 06/04/2017 | 1.2 | Adição da Análise de Indicadores| Matheus Figueiredo |
+| 19/04/2017 | 2.0 | Adição do último tópico e finalização do documento| Matheus Figueiredo |
 
 # Sumário
 
@@ -43,7 +44,7 @@
 
 # 3. Desempenho
 
-<p align = "justify"> As secções abaixo foram dividas nas iterações que ocorerram durante o desenvolvimento do projeto <b>Escola X</b>. Há três subtópicos em cada iteração; na parte de <i>Descrição</i>, como o próprio nome já sugere, faz a descrição daquela iteração, com seus propósitos, datas e artefatos com maior valor ao cliente; na parte de <i>Indicadores e Custos</i> há os valores referentes à iteração, as horas referentes aos integrantes e os indicadores de valor agregado; já na parte de <i>Problemas e Aprendizados</i> são apresentados todos os riscos ocorridos, juntamente com seus problemas relacionados além das lições aprendidas pela equipe. </p>
+<p align = "justify"> As secções abaixo foram dividas nas iterações que ocorreram durante o desenvolvimento do projeto <b>Escola X</b>. Há três subtópicos em cada iteração; na parte de <i>Descrição</i>, como o próprio nome já sugere, faz a descrição daquela iteração, com seus propósitos, datas e artefatos com maior valor ao cliente; na parte de <i>Indicadores e Custos</i> há os valores referentes à iteração, as horas referentes aos integrantes e os indicadores de valor agregado; já na parte de <i>Problemas e Aprendizados</i> são apresentados todos os riscos ocorridos, juntamente com seus problemas relacionados além das lições aprendidas pela equipe. </p>
 
 ## Iteração 0
 
@@ -173,4 +174,16 @@ Como descrito na secção [<i>Análise Tempo X Orçamento</i>](https://github.co
 
 ### Análise de Indicadores
 
+
+<p align = "justify"> A iteração 3 foi a melhor etapa do projeto, em relação ao custo e ao prazo. O <i>IDC</i> ficou em <b>1,11</b>, o que significa que o projeto teve o custo mais baixo que o planejado. E o <i>IDP</i> ficou em torno de <b>1,44</b>, o que significa que o projeto estava adiantado. O <i>IDP</i> teve esse valor tão bom devido a realização de atividades que não foram planejadas no começo (Desenvolvimento e Teste de mais um <b>Caso de Uso</b>), isso agregou mais valor ao projeto, porém afetou significativamente o custo real do projeto no final.</p>
+
+<p align = "justify"> Como ambos índices estavam acima do planejado, o projeto, em sua última iteração, foi um sucesso, já que conseguiu realizar tudo aquilo que foi planejado além de atividades fora do escopo inicial.</p>
+
+![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao1.png)
+
 ### Problemas e Aprendizados
+
+* Todos os artefatos que estavam em débito foram confeccionados.
+* Fora proposto o desenvolvimento de mais um Caso de Uso, e ao final da iteração o mesmo estava desenvolvido com a porcentagem de cobertura de testes exigido pela disciplina.
+* Em diversas atividades foram gastas mais horas que o planejado, o que ocasionou num gasto real maior.
+* O projeto, antes de sua finalização, fora completamente validado pelo cliente, com isso tempo gasto com possíveis mudanças foi dispensado.
