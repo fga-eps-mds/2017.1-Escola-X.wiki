@@ -90,6 +90,17 @@ CPF inválido ou com número de caracteres diferente de 11.|
 
 
 
+## 3.1 Classes de Equivalência
+
+| CT |  Entrada  | Classes de Equivalência Válidas |   Classes de Equivalência Inválidas  |  
+|---|:---:|---|--- |
+|CT01|CPF |CPF válido de 11 dígitos|CPF inválido ou com número de caracteres diferente de 11.| 
+|CT02| Nome |nome entre 5 ou 64 caracteres|nome com menos de 5 ou mais de 64 caracteres| 
+|CT03|Sexo| Sexo deve ser ou masculino ou feminino e não pode ser nulo,deve se escolher um dos 2 check box |Sexo estar em branco.| 
+|CT04|Endereço|endereço deve ter entre 5 e 64 caracteres|Endereço com menos de 5 ou mais de 64 caracteres| 
+|CT05|Telefone|Telefone deve possuir entre 10 e 11 caracteres|Telefone  com menos de 10 e mais de 11 caracteres| 
+|CT07|Senha|Senha com no mínimo 8 caracteres.|Senha com menos que 8 caracteres.| 
+|CT08|Data de nascimento|xx/xx/xxxx caracteres |xx/xx/xxxx caracteres | 
 
 
 ## 3.2 Análise de Resultados
