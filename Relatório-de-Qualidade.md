@@ -182,10 +182,7 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | :---: | :---: |  
 | Q1. O quão fácil é diagnosticar eventuais problemas e identificar as causas das falhas? <br/> Q2. Qual a capacidade de se testar sistema modificado?  <br/> Q3. O produto se mantém no nível de desempenho nas condições estabelecidas?   | - O código se torner complexo a nível dos desenvolvedores não conseguirem dar manutenção <br/> - Ferramentas para debuggar código não estarem funcionando <br/> - Ocorrerem mudanças continuamente no projeto de modo que não seja possível terminar de rodar os testes. <br/> - O volume de acessos simultâneos no banco de dados aumentar .<br/> - O volume de usuários aumentar consideravelmente no sistema.<br/> |
 | **Hipóteses de Baselines** | **Impacto na Hipótese de Baselines**  |
-| <b>Q1.1.</b> Alta coesão <br/><b>Q1.2.</b> Baixo acoplamento  <br/> <b>Q2.1.</b> Complexidade ciclomática (0-3 MEZURO)  <br/><b>Q3.1.</b> <i>Release 1:</i> Cobertura de teste > 30% e <i>Release 2:</i> Cobertura de teste > 90%   | - Falta de conhecimento da equipe para aplicar os padrões GRASP diminuirá coesão e aumentará acoplamento.<br/>
-- Falta de conhecimento da equipe de GPP em ruby on rails poderá diminuir coesão e acoplamento no código<br/>
-- A cobertura de testes não alcançar 30% na release 1 demandará mais tempo do time para testes. <br/>
-- Falta de conhecimento da equipe em testes demandará um esforço maior e tempo em testes. <br/> |
+| <b>Q1.1.</b> Alta coesão <br/><b>Q1.2.</b> Baixo acoplamento  <br/> <b>Q2.1.</b> Complexidade ciclomática (0-3 MEZURO)  <br/><b>Q3.1.</b> <i>Release 1:</i> Cobertura de teste > 30% e <i>Release 2:</i> Cobertura de teste > 90%   | - Falta de conhecimento da equipe para aplicar os padrões GRASP diminuirá coesão e aumentará acoplamento.<br/> - Falta de conhecimento da equipe de GPP em ruby on rails poderá diminuir coesão e acoplamento no código<br/> - A cobertura de testes não alcançar 30% na release 1 demandará mais tempo do time para testes. <br/> - Falta de conhecimento da equipe em testes demandará um esforço maior e tempo em testes. <br/> |
 
 ## 4.3. Métricas
 
