@@ -248,6 +248,7 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 **Logo** |  **Ferramenta**  |                           **Propósito**                               |
 :----:|:----------------:|:---------------------------------------------------------------------:|
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/codeclimate.png"  width="50">| _CodeClimate_        | Realiza coleta de métricas                                 | 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/rubocop-logo.png"  width="80">| _Rubocop_        | Realiza coleta de métricas                                 | 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/travis.png"  width="50">| _Travis CI_           | Realiza integração contínua            | 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coveralls.png"  width="90">| _Coveralls_    | Realiza cobertura de teste           | 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cucumber.png"  width="50">| _Cucumber_ | Realiza testes de aceitação automatizados             | 
