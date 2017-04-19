@@ -36,11 +36,16 @@
 ### Pontos Fortes
 
 * [Integração entre todos os membros da equipe](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/amigolate.jpeg)
-* 
+* Comprometimento 
+* Ajuda dos Coaches
+* Monitoramento constante através do **apadrinhamento**
 
 ### Pontos Fracos
 
-
+* Realização tardia de alguns treinamentos essenciais para a equipe de desenvolvimento
+* Falta de experiência da maioria dos membros com a tecnologia usada
+* Falta de auxílio de GPP para MDS em relação à linguagem
+* Alguns artefatos virando dívida de outras iterações (atraso na realização de artefatos)
 
 ### Melhorias pra R2
 
