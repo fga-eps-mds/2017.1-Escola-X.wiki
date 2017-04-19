@@ -5,6 +5,7 @@
 | 14/04/2017 | 0.1 | Elaboração Inicial | Naiara Andrade |
 | 15/04/2017 | 1.0 | Finalização do Documento | Naiara Andrade, Matheus Figueiredo, Victor Hugo, Lucas Mattioli, Leonardo Arthur |    
 |15/04/2017 | 1.1 | Revisão do documento | Leonardo Arthur |    
+|19/04/2017 | 2.0 | Tópico 4, Finalização do Documento | Naiara Andrade e Lucas Mattioli |    
 
 
 ## Sumário
@@ -189,9 +190,6 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 ## 4.2. Questões
 
-## manutenibilidade Qual a facilidade do sistema ser modificado?
-<ul> <li>Coffee</li>   <li>Tea</li>   <li>Milk</li> </ul>
-
 | **Foco da Qualidade** | **Fatores de Variação**  | 
 | :---: | :---: |  
 | Q1. O quão fácil é diagnosticar eventuais problemas e identificar as causas das falhas? <br/> Q2. Qual a capacidade de se testar sistema modificado?  <br/> Q3. O produto se mantém no nível de desempenho nas condições estabelecidas?   | melhorar |
@@ -207,41 +205,42 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 ## 4.3. Métricas
 
-| Métrica | M3.1.1 - Cobertura de teste  | 
-| :---: | :---: |  
-| Objetivo da medição | Garantir que produto mantenha no nível de desempenho nas condições estabelecidas |
-| Fórmula | Cobertura = Linhas testadas/Total de linhas de código |
-| Escala da medição | Racional |
-| Coleta | Responsável: Lucas Mattioli <br/> Periodicidade ou Evento: <br/>Release 1: Após a finalização dos casos de usos <br/>Release 2: Ao final de cada sprint <br/> Ferramenta: Coveralls <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
-| Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Fazer um histórico de porcentagem de testes das histórias e buscar entender padrões e causas de desvio da meta. | 
-| Meta | Release 01: <br/> Esperado: > 30% <br/> Release 02: <br/> Esperado > 90% | 
-
-| Métrica | M2.1.1 - Complexidade Ciclomática  | 
-| :---: | :---: |  
-| Objetivo da medição | Garantir que a testabilidade ([fonte](http://www.mccabe.com/pdf/mccabe-nist235r.pdf)) e a coesão ([fonte](http://thescipub.com/PDF/jcssp.2005.137.144.pdf)) do <i>software</i> estejam boas |
-| Fórmula | M = E - N + 2P, onde M é a complexidade ciclomática, E é o número de arestas do digrafo de fluxo de controle, N é o número de nós do digrafo e P é a quantidade de componentes fortemente conectados no digrafo |
-| Escala da medição | Nominal |
-| Coleta | Responsável: Lucas Mattioli <br/> Periodicidade ou Evento: <br/>Release 1: Após a finalização dos casos de usos <br/>Release 2: Ao final de cada sprint <br/> Ferramenta: Code Climate/Rubocop <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
-| Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Analisar os pontos do código em que a complexidade está alta e agir para que tais pontos sejam refatorados. | 
-| Meta | Baseando-se nos [limites](http://mezuro.org/pt/kalibro_configurations/1/metric_configurations/2) da ferramenta Mezuro:<br/> Excelente - [0, 3) <br/> Bom - [3, 5) <br/> Regular - [5, 7) <br/> Ruim - [7, INF)| 
-
 | Métrica | M1.1.1 - Tamanho de Classe  | 
 | :---: | :---: |  
-| Objetivo da medição | Garantir que a coesão do código esteja boa |
-| Fórmula | Total de linhas da classe |
-| Escala da medição | Ordinal |
-| Coleta | Responsável: Lucas Mattioli <br/> Periodicidade ou Evento: <br/>Release 1: Após a finalização dos casos de usos <br/>Release 2: Ao final de cada sprint <br/> Ferramenta: Code Climate/Rubocop <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
-| Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Verificar se o limite estipulado foi ultrapassado. Se sim, providenciar refatoração da classe | 
-| Meta | O número máximo de linhas de uma classe recomendado pelo Rubocop é 100. Logo, uma dada classe será considerada boa em relação a essa métrica caso seu tamanho não ultrapasse 100.| 
+| **Objetivo da medição** | Garantir que a coesão do código esteja boa |
+| **Fórmula** | Total de linhas da classe |
+| **Escala da medição** | Ordinal |
+| **Coleta** | <b>Responsável:</b> Lucas Mattioli <br/> <b>Periodicidade ou Evento:</b> <br/><i>Release 1:</i> Após a finalização dos casos de usos <br/><i>Release 2:</i> Ao final de cada sprint <br/> <b>Ferramenta:</b> Code Climate/Rubocop <br/> <b>Armazenamento:</b> Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
+| **Análise** | <b>Responsável:</b> Matheus Figueiredo <br/> <b>Procedimentos:</b> Verificar se o limite estipulado foi ultrapassado. Se sim, providenciar refatoração da classe | 
+| **Meta** | O número máximo de linhas de uma classe recomendado pelo Rubocop é 100. Logo, uma dada classe será considerada boa em relação a essa métrica caso seu tamanho não ultrapasse 100.| 
 
 | Métrica | M1.2.1 - ABC Metric  | 
 | :---: | :---: |  
-| Objetivo da medição | Garantir que o número de atribuições, condicionais e <i>branches</i> de métodos não sejam elevados, garantindo, então, um menor acoplamento de código ([fonte](http://www.softwarerenovation.com/ABCMetric.pdf)). A ferramenta Rubocop adaptou tal métrica para códigos Ruby. |
-| Fórmula | <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/abc_metric.png"  width="500"> <br/> sendo A o número de atribuições em um método, B o número de <i>branches</i> e C o número de condicionais. |
-| Escala da medição | Racional |
-| Coleta | Responsável: Lucas Mattioli <br/> Periodicidade ou Evento: <br/>Release 1: Após a finalização dos casos de usos <br/>Release 2: Ao final de cada sprint <br/> Ferramenta: Code Climate/Rubocop <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
-| Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Verificar se o limite estipulado foi ultrapassado. Se sim, providenciar a redução de atribuições, condicionais ou <i>branches</i> dos métodos identificados até que o valor da métrica seja menor ou igual ao valor estipulado. | 
-| Meta | O valor máximo da ABC <i>Metric</i> recomendado pela ferramenta Rubocop é 15.0. Logo, um método será considerado bom em relação a essa métrica caso seu valor ABC não ultrapasse 15.0. | 
+| **Objetivo da medição** | Garantir que o número de atribuições, condicionais e <i>branches</i> de métodos não sejam elevados, garantindo, então, um menor acoplamento de código ([fonte](http://www.softwarerenovation.com/ABCMetric.pdf)). A ferramenta Rubocop adaptou tal métrica para códigos Ruby. |
+| **Fórmula** | <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/abc_metric.png"  width="500"> <br/> sendo A o número de atribuições em um método, B o número de <i>branches</i> e C o número de condicionais. |
+| **Escala da medição** | Racional |
+| **Coleta** | <b>Responsável:</b> Lucas Mattioli <br/> <b>Periodicidade ou Evento:</b> <br/><i>Release 1:</i> Após a finalização dos casos de usos <br/><i>Release 2:</i> Ao final de cada sprint <br/> <b>Ferramenta:</b> Code Climate/Rubocop <br/> <b>Armazenamento:</b> Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
+| **Análise** | <b>Responsável:</b> Matheus Figueiredo <br/> <b>Procedimentos:</b> Verificar se o limite estipulado foi ultrapassado. Se sim, providenciar a redução de atribuições, condicionais ou <i>branches</i> dos métodos identificados até que o valor da métrica seja menor ou igual ao valor estipulado. | 
+|**Meta** | O valor máximo da ABC <i>Metric</i> recomendado pela ferramenta Rubocop é 15.0. Logo, um método será considerado bom em relação a essa métrica caso seu valor ABC não ultrapasse 15.0. | 
+
+| Métrica | M2.1.1 - Complexidade Ciclomática  | 
+| :---: | :---: |  
+| **Objetivo da medição** | Garantir que a testabilidade ([fonte](http://www.mccabe.com/pdf/mccabe-nist235r.pdf)) e a coesão ([fonte](http://thescipub.com/PDF/jcssp.2005.137.144.pdf)) do <i>software</i> estejam boas |
+| **Fórmula** | M = E - N + 2P, onde M é a complexidade ciclomática, E é o número de arestas do digrafo de fluxo de controle, N é o número de nós do digrafo e P é a quantidade de componentes fortemente conectados no digrafo |
+| **Escala da medição** | Nominal |
+| **Coleta** | <b>Responsável:</b> Lucas Mattioli <br/> <b>Periodicidade ou Evento:</b> <br/><i>Release 1:</i> Após a finalização dos casos de usos <br/><i>Release 2:</i> Ao final de cada sprint <br/> Ferramenta: Code Climate/Rubocop <br/> <b>Armazenamento:</b> Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
+| **Análise** | <b>Responsável:</b> Matheus Figueiredo <br/> <b>Procedimentos:</b> Analisar os pontos do código em que a complexidade está alta e agir para que tais pontos sejam refatorados. | 
+| **Meta** | Baseando-se nos [limites](http://mezuro.org/pt/kalibro_configurations/1/metric_configurations/2) da ferramenta Mezuro:<br/> Excelente - [0, 3) <br/> Bom - [3, 5) <br/> Regular - [5, 7) <br/> Ruim - [7, INF)| 
+
+| Métrica | M3.1.1 - Cobertura de teste  | 
+| :---: | :---: |  
+| **Objetivo da medição** | Garantir que produto mantenha no nível de desempenho nas condições estabelecidas |
+| **Fórmula** | Cobertura = Linhas testadas/Total de linhas de código |
+| **Escala da medição** | Racional |
+| **Coleta** | <b>Responsável:</b> Lucas Mattioli <br/> Periodicidade ou Evento: <br/><i>Release 1:</i> Após a finalização dos casos de usos <br/><i>Release 2:</i> Ao final de cada sprint <br/> <b>Ferramenta:</b> Coveralls <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
+| **Análise** | <b>Responsável:</b> Matheus Figueiredo <br/> <b>Procedimentos:</b> Fazer um histórico de porcentagem de testes das histórias e buscar entender padrões e causas de desvio da meta. | 
+| **Meta** | <i>Release 01:</i> <br/> Esperado: > 30% <br/> <i>Release 02:</i> <br/> Esperado > 90% | 
+
 
 # 5. Ferramentas
 
