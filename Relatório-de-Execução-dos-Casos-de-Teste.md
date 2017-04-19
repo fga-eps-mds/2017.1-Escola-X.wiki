@@ -41,4 +41,46 @@ Exemplo:<b>123.456.789-10<b>
 
  (10+18+…+24+18) = <b>210<b>
 
- 
+ ![Processo Partes Interessadas](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/mds.png)
+
+|1 | 2   | 3   | 4  | 5| 6| 7| 8| 9|0 |  
+|--|-----|-----|----|--|--|--|--|--|--|
+|11| 10   | 9   | 8  | 7| 6|5 |4 |3 | 2 |
+|11| 20  |27   | 32 | 35| 36 |35  |32  | 27 |0  |
+
+# 2. TFUC01 - Login de Usuário 
+
+## 2.1 Classes de Equivalência
+| CT |  Entrada  |  Classes de Equivalência Válidas  |  Classes de Equivalência Inválidas  |  
+|---|:---:|---|--- |
+|CT01 |Matrícula/CPF |Matrícula com 5 ou 6 caracteres numéricos.
+CPF válido de 11 dígitos.|Matrícula com número de caracteres menor que 5 ou maior que 6, ou não numérico.
+CPF inválido ou com número de caracteres diferente de 11.|
+|CT02 |Senha |Senha com no mínimo 8 caracteres.|senha com menos de 8 caracteres|
+
+## 2.2 Análise de Resultados
+
+### 2.2.3 Aluno
+
+| CT |  Entrada  |  Resultado Esperado  |  Resultado obtido  | Status|  
+|---|:---:|---|--- |
+|CT01 |Matrícula válida |Usuário logar|Usuário logou| Ok  |
+|CT02 |Matrícula inválida |Usuário não logar|Usuário não foi logado pois não possui Matrícula válida| Ok  |
+|CT03 |senha válida |Usuário logar |Usuário logou| Ok  |
+|CT04 |senha inválida |Usuário não logar |Usuário não foi logado pois não possui senha válida| Ok  |
+
+### 2.2.4 Parente
+
+| CT |  Entrada  |  Resultado Esperado  |  Resultado obtido  | Status|  
+|---|:---:|---|--- |
+|CT01 |Matrícula válido |Usuário logar|Usuário logou| Ok  |
+|CT02 |Matrícula inválido |Usuário não logar|Usuário não foi logado pois não possui Matrícula válida| Ok  |
+|CT03 |senha válida |Usuário logar |Usuário logou| Ok  |
+|CT04 |senha inválida |Usuário não logar |Usuário não foi logado pois não possui senha válida| Ok  |
+
+### 2.2.5 Diretor
+
+| CT |  Entrada  |  Resultado Esperado  |  Resultado obtido  | Status|  
+|---|:---:|---|--- |
+
+
