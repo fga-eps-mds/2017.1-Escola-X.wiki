@@ -163,21 +163,14 @@ _Diagrama de casos de uso._
 
 ## 5.1 Pacotes de design Significativos do Ponto de Vista da Arquitetura
 
-### 5.1.1 Controller
+### 5.1.1 Classe 
 
-![Controller](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ControllerDiagramv3.jpg)
-[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ControllerDiagramv3.jpg)
+![Classe](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ClassDiagram.png)
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ClassDiagram.png)
 
 _Diagrama de classe da Controller._
 
-### 5.1.2 Model
-
-![Model](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ModelDiagramv4.jpg)
-[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ModelDiagramv4.jpg)
-
-_Diagrama de classe da Model._
-
-### 5.1.3 Pacotes
+### 5.1.2 Pacotes
 
 ![Packages](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DiagramPack.jpg)
 [Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DiagramPack.jpg)
