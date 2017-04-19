@@ -108,10 +108,10 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 <p align = "justify"> <b>Portabilidade</b> - Capacidade do produto de software de ser transferido de um ambiente para outro.
 <p align = "justify"> <b>Manutenibilidade</b> - Capacidade do produto de software de ser modificado. As modificações podem incluir correções, melhorias ou adaptações do software devido a mudanças no ambiente e nos seus requisitos ou especificações funcionais.
 
-* <b>Analisabilidade</b> - Capacidade do produto de software de permitir o diagnóstico de deficiências ou causas de falhas no software, ou a identificação de partes a serem modificadas.
-* <b> Modificabilidade </b> - Capacidade do produto de software de permitir que uma modificação especificada seja implementada. (NOTA: Implementação inclui modificações no código, projeto e documentação.)
-* <b> Estabilidade</b> - Capacidade do produto de software de evitar efeitos inesperados decorrentes de modificações no software.
-* <b> Testabilidade</b> - Capacidade do produto de software de permitir que o software, quando modificado, seja validado.
+* <p align = "justify"> <b>Analisabilidade</b> - Capacidade do produto de software de permitir o diagnóstico de deficiências ou causas de falhas no software, ou a identificação de partes a serem modificadas.
+* <p align = "justify">  <b> Modificabilidade </b> - Capacidade do produto de software de permitir que uma modificação especificada seja implementada. (NOTA: Implementação inclui modificações no código, projeto e documentação.)
+* <p align = "justify">  <b> Estabilidade</b> - Capacidade do produto de software de evitar efeitos inesperados decorrentes de modificações no software.
+* <p align = "justify">  <b> Testabilidade</b> - Capacidade do produto de software de permitir que o software, quando modificado, seja validado.
 
 # 3. Métricas de Qualidade
 
