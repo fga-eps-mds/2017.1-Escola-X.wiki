@@ -150,7 +150,7 @@
 
 ## 3.4 Ambiente de usuário
 
-<p align="justify"> O _software_ será usado em todos os navegadores, tendo seu uso otimizado para o Google chrome versão 56.0.2924.87 devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.</p>
+<p align="justify"> O <i>software</i> será usado em todos os navegadores, tendo seu uso otimizado para o Google chrome versão 56.0.2924.87 devido a sua performance e por ter a maior base instalada dentre os outros navegadores WEB.</p>
 
 ## 3.5 Perfis das partes interessadas
 
