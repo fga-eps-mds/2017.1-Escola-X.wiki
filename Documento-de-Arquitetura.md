@@ -179,8 +179,8 @@ _Diagrama de classe da Model._
 
 ### 5.1.3 Pacotes
 
-![Packages](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Pacotes.jpg)
-[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Pacotes.jpg)
+![Packages](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DiagramPack.jpg)
+[Clique aqui para visualizar a imagem maior](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DiagramPack.jpg)
 
 _Diagrama de Pacotes._
 
