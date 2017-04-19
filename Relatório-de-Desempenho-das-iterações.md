@@ -158,6 +158,8 @@ Como descrito na secção [<i>Análise Tempo X Orçamento</i>](https://github.co
 
 ### Descrição
 
+<p align = "justify"> A Iteração 3 teve início no dia <b>02/04/2017</b> e término no dia <b>19/04/2017</b>. O propósito dessa iteração foi, pra equipe de GPP, confeccionar todos os documentos restantes, pagar os débitos da iteração anterior além de ajudar a equipe de MDS a desenvolverem o produto e testar, e, para a equipe de MDS, desenvolver e testar a aplicação.<p>
+
 ### Indicadores e Custos
 
 | Tempo Planejado |  Tempo Cumprido  |  
@@ -173,7 +175,6 @@ Como descrito na secção [<i>Análise Tempo X Orçamento</i>](https://github.co
 | 761,05 | 2.270,14 | 1,11 | 1.443572496 |
 
 ### Análise de Indicadores
-
 
 <p align = "justify"> A iteração 3 foi a melhor etapa do projeto, em relação ao custo e ao prazo. O <i>IDC</i> ficou em <b>1,11</b>, o que significa que o projeto teve o custo mais baixo que o planejado. E o <i>IDP</i> ficou em torno de <b>1,44</b>, o que significa que o projeto estava adiantado. O <i>IDP</i> teve esse valor tão bom devido a realização de atividades que não foram planejadas no começo (Desenvolvimento e Teste de mais um <b>Caso de Uso</b>), isso agregou mais valor ao projeto, porém afetou significativamente o custo real do projeto no final.</p>
 
