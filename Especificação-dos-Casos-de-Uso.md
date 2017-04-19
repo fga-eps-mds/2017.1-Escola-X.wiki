@@ -18,7 +18,7 @@
 1. [Introdução](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso#1-introdu%C3%A7%C3%A3o)
 2. [UC01 - Manter Aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno)
 3. [UC02 - Login Usuário](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC-02-Login-Usu%C3%A1rio)
-3. [UC03 - Manter Responsavel]https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC-03-Manter-Responsavel)
+3. [UC03 - Manter Responsavel](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC-03-Manter-Responsavel)
 
 ***
 
