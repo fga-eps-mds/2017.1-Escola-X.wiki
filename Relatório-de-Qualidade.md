@@ -194,7 +194,7 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | :---: | :---: |  
 | Q1. O quão fácil é diagnosticar eventuais problemas e identificar as causas das falhas? <br/> Q2. Qual a capacidade de se testar sistema modificado?  <br/> Q3. O produto se mantém no nível de desempenho nas condições estabelecidas?   | - Aumentar consideravelmente a quantidade de usuários do sistema. <br/> - Aumentar consideravelmente a quantidade de usuários usando o sistema simultaneamente. <br/> - Sistema estar sempre se modificando muito rápido ao passo que haja tempo para terminar de rodar os teste. <br/> - O sistema ser escrito de um modo muito complexo e confuso. |
 | **Hipóteses de Baselines** | **Impacto na Hipótese de Baselines**  |
-| Q1.1. Alta coesão <br/>Q1.2. Baixo acoplamento  <br/> Q2.1. Complexidade ciclomática (0-3 MEZURO)  <br/>Q3.1 Release 1: Cobertura de teste > 30% e Release 2: Cobertura de teste > 90%   | melhorar |
+| Q1.1. Alta coesão <br/>Q1.2. Baixo acoplamento  <br/> Q2.1. Complexidade ciclomática (0-3 MEZURO)  <br/>Q3.1 Release 1: Cobertura de teste > 30% e Release 2: Cobertura de teste > 90%   | - Cobertura de teste na Release 1 não alcançar 30% aumenta tempo gasto em testes para a Release2. <br/> - Falta de conhecimento do time de GPP em ruby on rails pode atrapalhar na coesão, acoplamento <br/> - Falta de conhecimento em teste no ruby on rails pode dificultar a realização dos testes e aumentar o tempo gasto em testes. |
 
 | **Foco da Qualidade** | **Fatores de Variação**  | 
 | :---: | :---: |  
