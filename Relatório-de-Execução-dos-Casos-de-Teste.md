@@ -12,11 +12,11 @@
 
 ## 1.1 Propósito
 
-Este documento tem como objetivo relatar e documentar os testes realizados no desenvolver da solução do software Escola X durante a primeira fase de desenvolvimento.
+<p align="justify"> Este documento tem como objetivo relatar e documentar os testes realizados no desenvolver da solução do software Escola X durante a primeira fase de desenvolvimento.
 
 ## 1.2 Definições, acrônimos e abreviações
 
-Alguns dos acrônimos, definições e abreviações usados neste documento são:
+<p align="justify"> Alguns dos acrônimos, definições e abreviações usados neste documento são:
 
 * TFUC - Teste Funcional de Caso de Uso.
 * CT - Caso de Teste.
@@ -25,11 +25,11 @@ Alguns dos acrônimos, definições e abreviações usados neste documento são:
 
 ## 1.3 Referências
 
-Este documento referência informações disponíveis no documento de Especificação de Casos de Uso. É extremamente recomendada a leitura do referente documento para melhor compreensão deste relatório.
+<p align="justify"> Este documento referência informações disponíveis no documento de Especificação de Casos de Uso. É extremamente recomendada a leitura do referente documento para melhor compreensão deste relatório.
 
 ## 1.4 Validação de CPF
 
-A validação de CPF é feita em alguns passos específicos,para que um CPF seja válido , primeiramente, é necessário que tenha um número igual a 11 caracteres. Depois de ser verificado a quantidade de caracteres o validador recebe os 9 primeiros dígitos e os alocam em 10 colunas diferentes,multiplicam os valores de cada coluna pelo seu respectivo número e os somam,depois da soma o valor é dividido por 11 e deve se obter o resto da divisão e subtrair por 11 ,se o valor da subtração for maior que 9 o dígito verificador é Zero,caso o contrário o dígito verificador é o resultado dessa subtração.
+<p align="justify"> A validação de CPF é feita em alguns passos específicos,para que um CPF seja válido , primeiramente, é necessário que tenha um número igual a 11 caracteres. Depois de ser verificado a quantidade de caracteres o validador recebe os 9 primeiros dígitos e os alocam em 10 colunas diferentes,multiplicam os valores de cada coluna pelo seu respectivo número e os somam,depois da soma o valor é dividido por 11 e deve se obter o resto da divisão e subtrair por 11 ,se o valor da subtração for maior que 9 o dígito verificador é Zero,caso o contrário o dígito verificador é o resultado dessa subtração.
 Para calcular o segundo dígito, o processo é feito de forma análoga ao primeiro, o que muda é que agora colocaremos 11 colunas e as multiplicaremos da mesma forma que para calcular o primeiro dígito verificador.
 
 Exemplo:<b>123.456.789-10<b>
