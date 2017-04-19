@@ -35,7 +35,7 @@
 
 ### Pontos Fortes
 
-* <h1 style="font-size: 5000px">Integração entre todos os membros da equipe</h1>
+* [Integração entre todos os membros da equipe](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/amigolate.jpeg)
 * 
 
 ### Pontos Fracos
