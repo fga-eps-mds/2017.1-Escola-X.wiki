@@ -36,8 +36,8 @@
   &nbsp;&nbsp;&nbsp;&nbsp;5.1.3. [Pacotes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#523-pacotes)  
 6. [Visão de Implementação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#6-vis%C3%A3o-de-implementa%C3%A7%C3%A3o)      
 7. [Visão de Dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#7-vis%C3%A3o-de-dados)       
-  7.1. [MER - Modelo Entidade Relação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#71-der)    
-  7.2. [DER - Diagrama Entidade Relação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#71-der)
+  7.1. [DER - Diagrama Entidade Relação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#71-der)    
+  7.2. [Modelo lógico](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#71-der)
 8. [Tamanho e Desempenho](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#8-tamanho-e-desempenho)
 ***
 
@@ -193,12 +193,12 @@ _Diagrama de Pacotes._
 <p align="justify">O pacote Controller é responsável por fazer a integração entre o pacote View e Model. Em RoR a camada Controller é representada pelo pacote ActionController que faz o controle de dados entre a ActionRecord e ActionView.</p>
 
 # 7. Visão de Dados
-## 7.1 MER
+## 7.1 DER
 ![MER](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER_EscolaX.png)    
-[Clique aqui para visualizar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER_EscolaX.png)
-## 7.2 DER
+[Clique aqui para visualizar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/MER.png)
+## 7.2 Modelo lógico
 ![DER](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/MER_EscolaX.png)    
-[Clique aqui para visualizar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/MER_EscolaX.png)
+[Clique aqui para visualizar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER.png)
 
 # 8. Tamanho e Desempenho
 
