@@ -223,7 +223,7 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | Escala da medição | Racional |
 | Coleta | Responsável: Lucas Mattioli <br/> Periodicidade ou Evento: <br/>Release 1: Após a finalização dos casos de usos <br/>Release 2: Ao final de cada sprint <br/> Ferramenta: Code Climate/Rubocop <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
 | Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Analisar os pontos do código em que a complexidade está alta e agir para que tais pontos sejam refatorados. | 
-| Meta | Baseando-se nos [limites](http://mezuro.org/pt/kalibro_configurations/1/metric_configurations/2) da ferramenta Mezuro:<br/> Excelente - [0, 3) <br/> Bom - [3, 5) <br/> Regular - [5, 7) <br/> [7, INF)| 
+| Meta | Baseando-se nos [limites](http://mezuro.org/pt/kalibro_configurations/1/metric_configurations/2) da ferramenta Mezuro:<br/> Excelente - [0, 3) <br/> Bom - [3, 5) <br/> Regular - [5, 7) <br/> Ruim - [7, INF)| 
 
 # 5. Ferramentas
 
