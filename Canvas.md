@@ -5,11 +5,19 @@
 ## Sumário 
 
 1. [O que é]()
+2. [Canvas]()
 3. [Referência Bibliográfica]()
 
 # 1. O que é
 
 <p align="justify"> O Business Model Canvas, mais conhecido como Canvas, é uma ferramenta de planejamento estratégico, que permite desenvolver e esboçar modelos de negócio novos ou existentes.</p>
+
+<p align="justify">As ideias são representadas em nove blocos que formam a conceitualização do seu negócio, ou seja, a forma como você irá operar e gerar valor ao mercado, definindo seus principais fluxos e processos, permitindo uma análise e visualização do seu modelo de atuação no mercado.</p>
+
+<p align="justify"> O Canvas pode ser subdividido em duas grandes dimensões, sendo a dimensão mais à direita os elementos mais subjetivos e "emocionais" e os elementos da parte esquerda os mais estruturais e lógicos. Sugere-se preencher o Canvas da direita para a esquerda, pois assim é possível conhecer primeiro os anseios e desejos dos envolvidos para, em seguida, começar a defini-los de forma mais concreta.</p>
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/canvas.jpg" >
+
 
 * <p align="justify"> <b>Proposta de valor</b>: o que sua empresa vai oferecer para o mercado que realmente terá valor para os clientes;
 * <p align="justify"> <b>Segmento de clientes</b>: quais segmentos de clientes serão foco da sua empresa;
@@ -21,20 +29,16 @@
 * <p align="justify"> <b>Fontes de receita</b>: são as formas de obter receita por meio de propostas de valor.
 * <p align="justify"> <b>Estrutura de custos</b>: São os custos relevantes necessários para que a estrutura proposta possa funcionar.
 
-<p align="justify">As ideias representadas nos nove blocos formam a conceitualização do seu negócio, ou seja, a forma como você irá operar e gerar valor ao mercado, definindo seus principais fluxos e processos, permitindo uma análise e visualização do seu modelo de atuação no mercado.</p>
 
-<p align="justify"> O Canvas, que apresentamos preenchido na figura abaixo, pode ser subdividido em duas grandes dimensões, sendo a dimensão mais à direita os elementos mais subjetivos e "emocionais" e os elementos da parte esquerda os mais estruturais e lógicos. Sugere-se preencher o Canvas da direita para a esquerda, pois assim é possível conhecer primeiro os anseios e desejos dos envolvidos para, em seguida, começar a defini-los de forma mais concreta.</p>
-
-
-
+# 2. Canvas
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/canvas1.png" >
 
 [Clique aqui para visualizar a imagem ampliada](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/canvas1.png)
 
 
-3. Referência Bibliográfica
+# 3. Referência Bibliográfica
 
 * Disponível em <[http://www.sebraepr.com.br/PortalSebrae/artigos/Canvas:-como-estruturar-seu-modelo-de-neg%C3%B3cio#0](http://www.sebraepr.com.br/PortalSebrae/artigos/Canvas:-como-estruturar-seu-modelo-de-neg%C3%B3cio#0)> Acesso em 18/04/2017
 
-* https://www.infoq.com/br/articles/business-model-canvas-introducao
+* REBELO, Paulo. Business Model Canvas, passo a passo. 2012. Disponível em <[https://www.infoq.com/br/articles/business-model-canvas-introducao](https://www.infoq.com/br/articles/business-model-canvas-introducao)>. Acesso em 19/04/2017
