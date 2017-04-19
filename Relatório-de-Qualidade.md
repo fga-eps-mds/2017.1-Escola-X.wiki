@@ -206,9 +206,6 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 
 ## 4.3. Métricas
-As métricas a serem medidas no projeto são: <b>Tamanho de Bloco</b>, <b>Tamanho de Classe</b>, <b>Complexidade Ciclomática</b> e <b>Tamanho de Método</b>. Abaixo segue o detalhamento de cada uma das ditas métricas.
-
-
 
 | Métrica | M3.1.1 - Cobertura de teste  | 
 | :---: | :---: |  
@@ -219,14 +216,14 @@ As métricas a serem medidas no projeto são: <b>Tamanho de Bloco</b>, <b>Tamanh
 | Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Fazer um histórico de porcentagem de testes das histórias e buscar entender padrões e causas de desvio da meta. | 
 | Meta | Release 01: <br/> Esperado: > 30% <br/> Release 02: <br/> Esperado > 90% | 
 
-### 4.3.1. Tamanho de Bloco
-TODO
-### 4.3.2. Tamanho de Classe
-TODO
-### 4.3.3. Complexidade Ciclómatica
-TODO
-### 4.3.4. Tamanho de Método
-TODO
+| Métrica | M2.1.1 - Complexidade Ciclomática  | 
+| :---: | :---: |  
+| Objetivo da medição | Garantir que a testabilidade ([fonte](http://www.mccabe.com/pdf/mccabe-nist235r.pdf)) e a coesão ([fonte](http://thescipub.com/PDF/jcssp.2005.137.144.pdf)) do <i>software</i> estejam boas |
+| Fórmula | M = E - N + 2P, onde M é a complexidade ciclomática, E é o número de arestas do digrafo de fluxo de controle, N é o número de nós do digrafo e P é a quantidade de componentes fortemente conectados no digrafo |
+| Escala da medição | Racional |
+| Coleta | Responsável: Lucas Mattioli <br/> Periodicidade ou Evento: <br/>Release 1: Após a finalização dos casos de usos <br/>Release 2: Ao final de cada sprint <br/> Ferramenta: Code Climate/Rubocop <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
+| Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Analisar os pontos do código em que a complexidade está alta e agir para que tais pontos sejam refatorados. | 
+| Meta | Baseando-se nos [limites](http://mezuro.org/pt/kalibro_configurations/1/metric_configurations/2) da ferramenta Mezuro:<br/> Excelente - [0, 3) <br/> Bom - [3, 5) <br/> Regular - [5, 7) <br/> [7, INF)| 
 
 # 5. Ferramentas
 
