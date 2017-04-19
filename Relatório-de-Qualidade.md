@@ -116,11 +116,6 @@
     <td align = "center"> 500,00 <br></td>
   </tr>
  <tr>
-    <th>Inspeção</th>
-    <td align = "center"> 30 h</td>
-    <td align = "center"> 500,00 <br></td>
-  </tr>
- <tr>
     <th>Valor </th>
     <td align = "center"> 300 h</td>
     <td align = "center"> 5000,00 <br></td>
@@ -175,29 +170,19 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 | Analisar | código produzido  | 
 | :---: | :---: |  
-| Com o propósito de | melhorar |
-| Com respeito a | manutenibilidade do software |
-| Sob o ponto de vista da | equipe do projeto |
-| No contexto | projeto Escola X | 
+| **Com o propósito de** | entender e melhorar |
+| **Com respeito a** | manutenibilidade do software |
+| **Sob o ponto de vista da** | equipe do projeto |
+| **No contexto** | projeto Escola X | 
 
 
 ## 4.2. Questões
-
-## manutenibilidade Qual a facilidade do sistema ser modificado?
-<ul> <li>Coffee</li>   <li>Tea</li>   <li>Milk</li> </ul>
 
 | **Foco da Qualidade** | **Fatores de Variação**  | 
 | :---: | :---: |  
 | Q1. O quão fácil é diagnosticar eventuais problemas e identificar as causas das falhas? <br/> Q2. Qual a capacidade de se testar sistema modificado?  <br/> Q3. O produto se mantém no nível de desempenho nas condições estabelecidas?   | melhorar |
 | **Hipóteses de Baselines** | **Impacto na Hipótese de Baselines**  |
 | Q1.1. Alta coesão <br/>Q1.2. Baixo acoplamento  <br/> Q2.1. Complexidade ciclomática (0-3 MEZURO)  <br/>Q3.1 Release 1: Cobertura de teste > 30% e Release 2: Cobertura de teste > 90%   | melhorar |
-
-| **Foco da Qualidade** | **Fatores de Variação**  | 
-| :---: | :---: |  
-| <br/> Q3. O produto se mantém no nível de desempenho nas condições estabelecidas?   | melhorar |
-| **Hipóteses de Baselines** | **Impacto na Hipótese de Baselines**  |
-| <br/>Q3.1 Release 1: Cobertura de teste > 30% e Release 2: Cobertura de teste > 90%   | melhorar |
-
 
 ## 4.3. Métricas
 
