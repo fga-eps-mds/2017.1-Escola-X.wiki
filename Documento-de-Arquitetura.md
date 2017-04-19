@@ -31,9 +31,8 @@
 5. [Visão Lógica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#5-vis%C3%A3o-l%C3%B3gica)       
   5.1. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 ](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)    
-  &nbsp;&nbsp;&nbsp;&nbsp;5.1.1. [Controller](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#521-controller)   
-  &nbsp;&nbsp;&nbsp;&nbsp;5.1.2. [Model](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#522-model)  
-  &nbsp;&nbsp;&nbsp;&nbsp;5.1.3. [Pacotes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#523-pacotes)  
+  &nbsp;&nbsp;&nbsp;&nbsp;5.1.1. [Classe](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#521-controller)    
+  &nbsp;&nbsp;&nbsp;&nbsp;5.1.2. [Pacotes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#523-pacotes)  
 6. [Visão de Implementação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#6-vis%C3%A3o-de-implementa%C3%A7%C3%A3o)      
 7. [Visão de Dados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura#7-vis%C3%A3o-de-dados)       
   7.1. [MER - Modelo Entidade Relação](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Documento-de-Arquitetura/_edit#71-der)    
