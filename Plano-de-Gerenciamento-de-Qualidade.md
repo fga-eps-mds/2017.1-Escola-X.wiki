@@ -142,7 +142,7 @@ Capacidade do produto de software de permitir que o software, quando modificado,
 
 * PMI. *Um guia do conhecimento em gerenciamento de projetos.* Guia PMBOK® 5a. ed. - EUA: Project Management Institute, 2013
 
-* SARAIVA, A. V. UTILIZAÇÃO DA ABORDAGEM GOAL-QUESTION-METRICS (GQM) NA ELABORAÇÃO E EXECUÇÃO DE PLANOS DE AVALIAÇÃO DE USABILIDADE DE SOFTWARE : UM ESTUDO EMPÍRICO SOBRE UM SOFTWARE AGROPECUÁRIO. 2006
+* SARAIVA, A. V. UTILIZAÇÃO DA ABORDAGEM GOAL-QUESTION-METRICS (GQM) NA ELABORAÇÃO E EXECUÇÃO DE PLANOS DE AVALIAÇÃO DE USABILIDADE DE SOFTWARE : UM ESTUDO EMPÍRICO SOBRE UM SOFTWARE AGROPECUÁRIO. 2006 . Disponível em <[https://www.unimep.br/phpg/bibdig/pdfs/2006/UMDUFNGFPULJ.pdf](https://www.unimep.br/phpg/bibdig/pdfs/2006/UMDUFNGFPULJ.pdf)>. Acesso em 19/04/2017.
 
 * BUILDER, Project. Ciclo PDCA: uma ferramenta imprescindível ao gerente de projetos!.
  Disponível em <[http://www.projectbuilder.com.br/blog-home/entry/pratica/ciclo-pdca-uma-ferramenta-imprescindivel-ao-gerente-de-projetos](http://www.projectbuilder.com.br/blog-home/entry/pratica/ciclo-pdca-uma-ferramenta-imprescindivel-ao-gerente-de-projetos)>. Acesso em 14/04/2017.
