@@ -225,6 +225,15 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Analisar os pontos do código em que a complexidade está alta e agir para que tais pontos sejam refatorados. | 
 | Meta | Baseando-se nos [limites](http://mezuro.org/pt/kalibro_configurations/1/metric_configurations/2) da ferramenta Mezuro:<br/> Excelente - [0, 3) <br/> Bom - [3, 5) <br/> Regular - [5, 7) <br/> Ruim - [7, INF)| 
 
+| Métrica | M2.1.2 - Tamanho de Classe  | 
+| :---: | :---: |  
+| Objetivo da medição | Garantir que a coesão do código esteja boa |
+| Fórmula | Total de linhas da classe |
+| Escala da medição | Ordinal |
+| Coleta | Responsável: Lucas Mattioli <br/> Periodicidade ou Evento: <br/>Release 1: Após a finalização dos casos de usos <br/>Release 2: Ao final de cada sprint <br/> Ferramenta: Code Climate/Rubocop <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
+| Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Verificar se o limite estipulado foi ultrapassado. Se sim, providenciar refatoração da classe | 
+| Meta | O número máximo de linhas de uma classe recomendado pelo Rubocop é 100. Logo, uma dada classe será considerada boa em relação a essa métrica caso seu tamanho não ultrapasse 100.| 
+
 # 5. Ferramentas
 
 **Logo** |  **Ferramenta**  |                           **Propósito**                               |
@@ -354,3 +363,7 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 * Disponível em <[https://blog.guilhermegarnier.com/2014/11/ferramentas-para-avaliacao-de-qualidade-de-codigo-ruby/](https://blog.guilhermegarnier.com/2014/11/ferramentas-para-avaliacao-de-qualidade-de-codigo-ruby/)>. Acesso em 15/04/2017
 
 * Disponível em <[https://docs.codeclimate.com/v1.0/docs/list-of-engines](https://docs.codeclimate.com/v1.0/docs/list-of-engines)>. Acesso em 15/04/2017
+
+* Disponível em <[http://www.mccabe.com/pdf/mccabe-nist235r.pdf](http://www.mccabe.com/pdf/mccabe-nist235r.pdf)>. Acesso em 18/04/2017
+
+* Disponível em <[http://thescipub.com/PDF/jcssp.2005.137.144.pdf](http://thescipub.com/PDF/jcssp.2005.137.144.pdf)>. Acesso em 18/04/2017
