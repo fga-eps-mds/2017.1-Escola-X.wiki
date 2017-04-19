@@ -21,13 +21,14 @@
 ## 1.2. ABC Metric
 
 <p align="justify"> Como definido no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">relatório de qualidade</a> o valor máximo da ABC Metric é 15.0. E um método só é considerado bom caso não ultrapasse esse valor. O Rubocop inspecionou 79 arquivos e foram encontrados 3 ofensas nas controllers em 2 arquivos como mostra a imagem. </p>
+<p align="justify"> Como ação para a próxima release irá diminuir o acoplamento criando classes mais coesas. </b>
 
 
 
 ## 1.3. Complexidade ciclomática
 
 <p align="justify"> Como definido no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">relatório de qualidade</a> os limites da complexidade ciclomática para se alcançar o <b>excelente</b> os valores encontrados devem estar entre 0 e 3. E ao inspecionar 79 arquivos foram encontrados 3 arquivos com valores acima de 3. Dois arquivos com a complexidade ciclimática 7 e um 9, regular e ruim respectivamente.</p>
-
+<p align="justify"> 
 
 ## 1.4. Cobertura de teste
 
