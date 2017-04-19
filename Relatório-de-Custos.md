@@ -34,6 +34,10 @@
 
 ## Considerações
 
+* Todas as imagens podem ser visualizadas em tamanho maior no link do nosso *Drive*.
+* As 2 últimas atividades relatadas na planilha de Valor Agregado foram atividades não planejadas, contudo foi necessário atribuir valores ao planejamento delas para que assim ela emitisse valor agregado para o cliente, e para isso, os valores atribuídos foram de um caso de uso similar (**Manter Aluno**).
+* A linha de valor agregado ultrapassou a linha de valor planejado por conta das atividades feitas porém não planejadas.
+
 ## Planilha Completa de Custos
 
 A planilha completa de custos feita pode ser encontrada no nosso *Drive* acessado pelo link [Planilha de Custos](https://drive.google.com/open?id=1ITHRbZTwAj2IPA8qPYTSt6RcRUDaBT0GZIsA5mM1iCA).
