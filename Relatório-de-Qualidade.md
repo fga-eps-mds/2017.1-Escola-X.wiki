@@ -237,7 +237,7 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | Métrica | M1.2.1 - ABC Metric  | 
 | :---: | :---: |  
 | Objetivo da medição | Garantir que o número de atribuições, condicionais e <i>branches</i> de métodos não sejam elevados, garantindo, então, um menor acoplamento de código ([fonte](http://www.softwarerenovation.com/ABCMetric.pdf)). A ferramenta Rubocop adaptou tal métrica para códigos Ruby. |
-| Fórmula | $2$ |
+| Fórmula | <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/abc_metric.png"  width="500"> <br/> sendo A o número de atribuições em um método, B o número de <i>branches</i> e C o número de condicionais. |
 | Escala da medição | Racional |
 | Coleta | Responsável: Lucas Mattioli <br/> Periodicidade ou Evento: <br/>Release 1: Após a finalização dos casos de usos <br/>Release 2: Ao final de cada sprint <br/> Ferramenta: Code Climate/Rubocop <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
 | Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Verificar se o limite estipulado foi ultrapassado. Se sim, providenciar a redução de atribuições, condicionais ou <i>branches</i> dos métodos identificados até que o valor da métrica seja menor ou igual ao valor estipulado. | 
