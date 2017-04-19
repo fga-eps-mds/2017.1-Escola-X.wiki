@@ -194,10 +194,10 @@ _Diagrama de Pacotes._
 
 # 7. Visão de Dados
 ## 7.1 DER
-![MER](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER_EscolaX.png)    
+![MER](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/MER.png)    
 [Clique aqui para visualizar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/MER.png)
 ## 7.2 Modelo lógico
-![DER](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/MER_EscolaX.png)    
+![DER](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER.png)    
 [Clique aqui para visualizar a imagem](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/DER.png)
 
 # 8. Tamanho e Desempenho
