@@ -80,33 +80,28 @@
   </tr>
  <tr>
     <th>Treinamento</th>
-    <td align = "center"> 30 h</th>
-    <td align = "center"> 500,00 <br></th>
+    <td align = "center"> 181 h 43 m</th>
+    <td align = "center"> R$ 2.780,27 <br></th>
   </tr>
  <tr>
     <th>Ambiente</th>
-    <td align = "center">30 h</th>
-    <td align = "center"> 500,00 <br></th>
-  </tr>
- <tr>
-    <th>Equipamento</th>
-    <td align = "center"> 30 h</th>
-    <td align = "center"> 500,00 <br></th>
+    <td align = "center"> 15 h</th>
+    <td align = "center"> R$ 229,5 <br></th>
   </tr>
  <tr>
     <th>Documentação</th>
-    <td align = "center"> 30 h</th>
-    <td align = "center"> 500,00 <br></th>
+    <td align = "center"> 293 h 52 m</th>
+    <td align = "center"> R$ 4.496,16 <br></th>
   </tr>
  <tr>
     <th>Desenvolvimento</th>
-    <td align = "center"> 30 h</td>
-    <td align = "center"> 500,00 <br></td>
+    <td align = "center"> 211 h 49 m</td>
+    <td align = "center"> R$ 3.240,80 <br></td>
   </tr>
  <tr>
     <th>Valor </th>
-    <td align = "center"> 300 h</td>
-    <td align = "center"> 5000,00 <br></td>
+    <td align = "center"> 702 h 24 m</td>
+    <td align = "center"> R$ 10.746,72 <br></td>
   </tr>
  <tr>
     <th colspan="3"></th>
@@ -116,43 +111,17 @@
   </tr>
  <tr>
     <th>Testes</th>
-    <td align = "center"> 30 h</td>
-    <td align = "center"> 500,00 <br></td>
+    <td align = "center"> 39 h 21 m </td>
+    <td align = "center"> R$ 602,10 <br></td>
   </tr>
  <tr>
     <th>Valor </th>
-    <td align = "center"> 300 h</td>
-    <td align = "center"> 5000,00 <br></td>
+    <td align = "center"> 39 h 21 m</td>
+    <td align = "center"> R$ 602,10 <br></td>
   </tr> 
 </table>
 
 Dinheiro gasto durante o projeto <b>para evitar falhas</b>
-
-<table>
-  <tr>
-    <th colspan="3">Custo da falta de Conformidade</th>
-  </tr>
- <tr>
-    <th colspan="3">Custos de falha interna</th>
-  </tr>
- <tr>
-    <th></th>
-    <th>Horas Gastas</th>
-    <th>Valor<br></th>
-  </tr>
- <tr>
-    <th>Refatoração</th>
-    <td align = "center"> 30 h</th>
-    <td align = "center"> 500,00 <br></th>
-  </tr>
- <tr>
-    <th>Valor</th>
-    <td align = "center">30 h</th>
-    <td align = "center"> 500,00 <br></th>
-  </tr>
-</table>
-
-Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 ## 2.2. Release 2
 
