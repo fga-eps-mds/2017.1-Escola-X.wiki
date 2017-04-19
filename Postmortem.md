@@ -14,19 +14,33 @@
 <p align="justify"> No Postmortem é comum que as experiências e os aprendizados de todos da equipe sejam demonstrados, porém há muitas pessoas na equipe e conciliar todas as opiniões é algo complicado de se realizar, por isso fora feito um questionário com 10 itens onde cada pessoa votaria entre 1 e 10, onde <b>1</b> significaria que a pessoa não gostou do item ou que o mesmo não ocorreu durante o projeto, já <b>10</b> representa que a pessoa concorda totalmente com o item e que ele ocorreu sem obstruções durante o desenvolvimento do projeto.</p>
 
 
-<p align="justify"> Após todos os integrantes terem atribuído as suas notas em relação a equipe fora feita uma média entre todas as notas obtidas foram: </p>
-
+<p align="justify"> Após todos os integrantes terem atribuído as suas notas em relação a equipe fora feita uma média entre todas as notas obtidas, e o resultado final foi: </p>
 
 | Elemento | Nota |
 | :---: | :---: |
-| Comprometimento | 1.0 |
-| Integração | 1.0 |
-| Comunicação | 1.0 |
-| Desempenho de MDS | 1.0 |
-| Desempenho de GPP | 1.0 |
-| Produtividade | 1.0 |
-| Ajuda dos Coaches | 1.0 |
-| Metodologia RUP | 1.0 |
-| Disciplina (Ponto de Vista de MDS) | 1.0 |
-| Disciplina (Ponto de Vista de GPP) | 1.0 |
-| Ruby/Rails | 1.0 |
+| Comprometimento | 8 |
+| Integração | 9 |
+| Comunicação | 8 |
+| Desempenho de MDS | 8 |
+| Desempenho de GPP | 8 |
+| Produtividade | 8 |
+| Ajuda dos Coaches | 8 |
+| Metodologia RUP (Ponto de Vista de MDS) | 6 |
+| Metodologia RUP (Ponto de Vista de GPP) | 8 |
+| Disciplina| 9 |
+| Ruby/Rails | 6 |
+
+
+<p align="justify"> Com os valores obtidos e com as experiências vividas e relatadas individualmente por alguns membros da equipe, houve: </p>
+
+### Pontos Fortes
+
+* <h1 style="font-size: 5000px">Integração entre todos os membros da equipe</h1>
+* 
+
+### Pontos Fracos
+
+
+
+### Melhorias pra R2
+
