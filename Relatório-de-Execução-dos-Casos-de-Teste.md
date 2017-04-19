@@ -82,5 +82,26 @@ CPF inválido ou com número de caracteres diferente de 11.|
 
 | CT |  Entrada  |  Resultado Esperado  |  Resultado obtido  | Status|  
 |---|:---:|---|--- |
+ 
 
+
+
+## 3.2 Análise de Resultados
+
+| CT |  Entrada  |  Resultado Esperado  |   Resultado Obtido  |  Status |
+|---|:---:|---|--- | ---| 
+|CT01|CPF válido|Usuário ser cadastrado|Usuário foi cadastrado| OK |
+|CT02|CPF inválido|Usuário não ser cadastrado|Usuário foi cadastrado| OK |
+|CT03|Nome válido|Usuário ser cadastrado|Usuário não foi cadastrado| OK |
+|CT04|Nome inválido|Usuário não ser cadastrado|Usuário não foi cadastrado| OK |
+|CT05|Sexo válido|Usuário ser cadastrado|Usuário foi cadastrado| OK |
+|CT06|Sexo inválido|Usuário não ser cadastrado|Usuário não foi cadastrado| OK |
+|CT07|Endereço Válido|Usuário ser cadastrado|Usuário foi cadastrado| OK |
+|CT08|Endereço inválido|Usuário não ser cadastrado|Usuário não foi cadastrado| OK |
+|CT09|Telefone Válido|Usuário ser cadastrado|Usuário foi cadastrado| OK |
+|CT10|Telefone inválido|Usuário não ser cadastrado|Usuário não foi cadastrado| OK |
+|CT11|Senhha válida|Usuário ser cadastrado|Usuário foi cadastrado| OK |
+|CT12|Senha inválida|Usuário não ser cadastrado|Usuário não foi cadastrado| OK |
+|CT13|Data de nascimento válido|Usuário ser cadastrado|Usuário foi cadastrado| OK |
+|CT14|Data de nascimento válido|Usuário não ser cadastrado|Usuário não foi cadastrado| OK |
 

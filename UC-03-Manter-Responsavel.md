@@ -115,9 +115,9 @@ Ao final do caso de uso:
 | Campo | Formato | Obrigatoriedade | Valor |
 | --- | --- | --- | --- |
 | Senha | String de até 20 caracteres | Sim |    |
-| Nome do responsável | String de até 64 caracteres | Sim |   |
-| Endereço do responsável | String de até 20 caracteres | Não |   |
-| Telefone do responsável | String de até 11 caracteres | Sim | 61999999999 |
+| Nome do responsável | String de 5 até 64 caracteres | Sim |   |
+| Endereço do responsável | String de 5 até 64 caracteres | Não |   |
+| Telefone do responsável | String de 10 até 11 caracteres | Sim | 61999999999 |
 | Data de Nascimento do responsável | String de até 10 caracteres | Sim | dd/mm/yyyy |
 | Sexo do responsável | String de até 1 caractere | Sim | M ou F |
 | CPF do responsável | Inteiro de até 11 caracteres | Sim | 77788899920 |
