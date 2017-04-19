@@ -28,7 +28,7 @@
 ## 1.3. Complexidade ciclomática
 
 <p align="justify"> Como definido no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">relatório de qualidade</a> os limites da complexidade ciclomática para se alcançar o <b>excelente</b> os valores encontrados devem estar entre 0 e 3. E ao inspecionar 79 arquivos foram encontrados 3 arquivos com valores acima de 3. Dois arquivos com a complexidade ciclimática 7 e um 9, regular e ruim respectivamente.</p>
-<p align="justify"> 
+<p align="justify"> Como ação para a release serão pensados lógicas menores e mais simples.</b>
 
 ## 1.4. Cobertura de teste
 
