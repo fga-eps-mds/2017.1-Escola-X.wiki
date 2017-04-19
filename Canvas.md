@@ -4,9 +4,9 @@
 
 ## Sumário 
 
-1. [O que é]()
-2. [Canvas]()
-3. [Referência Bibliográfica]()
+1. [O que é](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Canvas#1-o-que-%C3%A9)
+2. [Canvas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Canvas#2-canvas)
+3. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Canvas#3-refer%C3%AAncia-bibliogr%C3%A1fica)
 
 # 1. O que é
 
