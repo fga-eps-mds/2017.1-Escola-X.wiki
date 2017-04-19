@@ -83,6 +83,12 @@ CPF inválido ou com número de caracteres diferente de 11.|
 | CT |  Entrada  |  Resultado Esperado  |  Resultado obtido  | Status|  
 |---|:---:|---|--- |
  
+|CT01|Matrícula válida|Usuário logar|Usuário logou|OK|
+|CT02|Matrícula inválida|Usuário não logar|Usuário não foi logado pois não possui Matrícula válida|Ok|
+|CT03|senha válida|Usuário logar|Usuário logou|OK|
+|CT04|senha inválida|Usuário não logar|Usuário não foi logado pois não possui senha válida|OK|
+
+
 
 
 
