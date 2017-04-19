@@ -180,12 +180,6 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | Sob o ponto de vista da | equipe do projeto |
 | No contexto | projeto Escola X | 
 
-| Analisar | produto  | 
-| :---: | :---: |  
-| Com o propósito de | entender e melhorar |
-| Com respeito a | confiabilidade do sistema  |
-| Sob o ponto de vista da | equipe do projeto |
-| No contexto | projeto Escola X | 
 
 ## 4.2. Questões
 
