@@ -7,6 +7,7 @@
 | 14/04/2017 | 0.3 | Tópicos 2,3,4 | Naiara Andrade |
 | 14/04/2017 | 1.0 | Finalização do documento | Naiara Andrade |    
 | 15/04/2017 | 1.1 | Revisão do plano de qualidade | Leonardo Arthur |
+| 19/04/2017 | 2.0 | Tópico 2.5 e finalização do documento | Naiara Andrade |
 
 ## Sumário
 
@@ -16,7 +17,7 @@
   2.2. [Custo da Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#22-custo-da-qualidade-cdq)    
   2.3. [Benchmarking](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#23-benchmarking)    
   2.4. [GQM](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#24-gqm)        
-  2.5. [ISO 9126]() 
+  2.5. [ISO 9126](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#25-iso-9126) 
 3. [Métricas de Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#3-m%C3%A9tricas-de-qualidade)
 4. [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#4-monitoramento-e-controle)
 5. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#5-refer%C3%AAncias-bibliogr%C3%A1ficas)
@@ -98,6 +99,7 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/iso9126.png">
+
 
 <p align = "justify"> <b>Funcionalidade</b> - Capacidade do produto de software de prover funções que atendam às necessidades explícitas e implícitas, quando o software estiver sendo utilizado sob condições especificadas.
 <p align = "justify"> <b>Confiabilidade</b> - Capacidade do produto de software de manter um nível de desempenho especificado, quando usado em condições especificadas.
