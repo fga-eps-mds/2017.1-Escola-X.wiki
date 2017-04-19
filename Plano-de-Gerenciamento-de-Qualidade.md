@@ -15,7 +15,8 @@
   2.1. [Ciclo PDCA](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#21-ciclo-pdca)    
   2.2. [Custo da Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#22-custo-da-qualidade-cdq)    
   2.3. [Benchmarking](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#23-benchmarking)    
-  2.4. [GQM](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#24-gqm)     
+  2.4. [GQM](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#24-gqm)        
+  2.5. [ISO 9126]() 
 3. [Métricas de Qualidade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#3-m%C3%A9tricas-de-qualidade)
 4. [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#4-monitoramento-e-controle)
 5. [Referência Bibliográfica](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Plano-de-Gerenciamento-de-Qualidade#5-refer%C3%AAncias-bibliogr%C3%A1ficas)
@@ -91,39 +92,24 @@ O ciclo PDCA é assim chamado devido ao nome em inglês de cada uma das etapas q
 
 ## 2.5 ISO 9126
 
+<p align = "justify"> A norma NBR ISO/IEC 9126 representa a atual padronização mundial para a qualidade de produtos de software baseadas no níveis de características e subcaracterísticas. As características de qualidade do produto de software definidas na ISO 9126 podem ser usadas para especificar requisitos funcionais e não-funcionais do cliente e do usuário. Este descreve um modelo de qualidade do produto de software, composto de duas partes: <i>qualidade interna e qualidade externa</i> e <i>qualidade em uso</i>. </p>
 
-A norma NBR ISO/IEC 9126 representa a atual padronização mundial para a qualidade de produtos de software baseadas no níveis de características e subcaracterísticas. As características de qualidade do produto de software definidas na ISO 9126 podem ser usadas para especificar requisitos funcionais e não-funcionais do cliente e do usuário. Este descreve um modelo de qualidade do produto de software, composto de duas partes: <i>qualidade interna e qualidade externa</i> e <i>qualidade em uso</i>. A primeira parte do modelo especifica seis características para qualidade interna e externa, as quais são por sua vez subdivididas em subcaracterísticas. Estas subcaracterísticas são manifestadas externamente, quando o software é utilizado como parte de um sistema computacional, e são resultantes de atributos internos do software. As características definidas são aplicáveis a todo tipo de software. As características e subcaracterísticas fornecem terminologia consistente para tratar de qualidade do produto de software. 
-
-
-6.1 Funcionalidade
-Capacidade do produto de software de prover funções que atendam às necessidades explícitas e implícitas, quando o software estiver sendo utilizado sob condições especificadas.
-
-6.2 Confiabilidade
-Capacidade do produto de software de manter um nível de desempenho especificado, quando usado em condições especificadas.
-
-6.3 Usabilidade
-Capacidade do produto de software de ser compreendido, aprendido, operado e atraente ao usuário, quando usado sob condições especificadas.
-
-6.4 Eficiência
-Capacidade do produto de software de apresentar desempenho apropriado, relativo à quantidade de recursos usados, sob condições especificadas
-
-6.6 Portabilidade
-Capacidade do produto de software de ser transferido de um ambiente para outro.
+<p align = "justify"> A primeira parte do modelo especifica seis características para qualidade interna e externa, as quais são por sua vez subdivididas em subcaracterísticas. Estas subcaracterísticas são manifestadas externamente, quando o software é utilizado como parte de um sistema computacional, e são resultantes de atributos internos do software. As características definidas são aplicáveis a todo tipo de software. As características e subcaracterísticas fornecem terminologia consistente para tratar de qualidade do produto de software. </p>
 
 
-6.5 Manutenibilidade
-Capacidade do produto de software de ser modificado. As modificações podem incluir correções, melhorias ou adaptações do software devido a mudanças no ambiente e nos seus requisitos ou especificações funcionais.
-6.5.1 Analisabilidade
-Capacidade do produto de software de permitir o diagnóstico de deficiências ou causas de falhas no software, ou a identificação de partes a serem modificadas.
-6.5.2 Modificabilidade
-Capacidade do produto de software de permitir que uma modificação especificada seja implementada.
-NOTAS
-1 Implementação inclui modificações no código, projeto e documentação.
-2 Se o software for modificável pelo usuário final, a modificabilidade pode afetar a operacionalidade.
-6.5.3 Estabilidade
-Capacidade do produto de software de evitar efeitos inesperados decorrentes de modificações no software.
-6.5.4 Testabilidade
-Capacidade do produto de software de permitir que o software, quando modificado, seja validado.
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/iso9126.png">
+
+<p align = "justify"> <b>Funcionalidade</b> - Capacidade do produto de software de prover funções que atendam às necessidades explícitas e implícitas, quando o software estiver sendo utilizado sob condições especificadas.
+<p align = "justify"> <b>Confiabilidade</b> - Capacidade do produto de software de manter um nível de desempenho especificado, quando usado em condições especificadas.
+<p align = "justify"> <b>Usabilidade</b> - Capacidade do produto de software de ser compreendido, aprendido, operado e atraente ao usuário, quando usado sob condições especificadas.
+<p align = "justify"> <b>Eficiência</b> - Capacidade do produto de software de apresentar desempenho apropriado, relativo à quantidade de recursos usados, sob condições especificadas
+<p align = "justify"> <b>Portabilidade</b> - Capacidade do produto de software de ser transferido de um ambiente para outro.
+<p align = "justify"> <b>Manutenibilidade</b> - Capacidade do produto de software de ser modificado. As modificações podem incluir correções, melhorias ou adaptações do software devido a mudanças no ambiente e nos seus requisitos ou especificações funcionais.
+
+* <b>Analisabilidade</b> - Capacidade do produto de software de permitir o diagnóstico de deficiências ou causas de falhas no software, ou a identificação de partes a serem modificadas.
+* <b> Modificabilidade </b> - Capacidade do produto de software de permitir que uma modificação especificada seja implementada. (NOTA: Implementação inclui modificações no código, projeto e documentação.)
+* <b> Estabilidade</b> - Capacidade do produto de software de evitar efeitos inesperados decorrentes de modificações no software.
+* <b> Testabilidade</b> - Capacidade do produto de software de permitir que o software, quando modificado, seja validado.
 
 # 3. Métricas de Qualidade
 
