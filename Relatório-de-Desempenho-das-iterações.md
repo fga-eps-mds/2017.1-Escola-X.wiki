@@ -95,15 +95,15 @@ Como descrito na secção [<i>Análise Tempo X Orçamento</i>](https://github.co
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-| R$ 2.776,95 | R$ 2.011,55 | R$ 2.510,40 | 
+| R$ 2.776,95 | R$ 2.077,85| R$ 2.537,89 | 
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-| 498,85 | -266,55 | 1,25 | 0,904011708 |
+| 460,04 | -239,06 | 1,22 | 0,9139118457 |
 
 ### Análise de Indicadores
 
-<p align = "justify"> O <i>IDC</i> ficou em <b>1,25</b>, o que significa que o projeto, novamente, teve o custo mais baixo que o planejado. Já o <i>IDP</i> ficou em torno de <b>0,90</b>, o que significa que o projeto está em atraso. Ou seja, mesmo com um índice bom relacionado ao custo, o projeto está em atraso. Por isso que na avaliação encontrada no quadro é inconclusiva e requer mais dados.</p>
+<p align = "justify"> O <i>IDC</i> ficou em <b>1,22</b>, o que significa que o projeto, novamente, teve o custo mais baixo que o planejado. Já o <i>IDP</i> ficou em torno de <b>0,91</b>, o que significa que o projeto está em atraso. Ou seja, mesmo com um índice bom relacionado ao custo, o projeto está em atraso. Por isso que na avaliação encontrada no quadro é inconclusiva e requer mais dados.</p>
 
 <p align = "justify"> O projeto realmente teve um atraso em suas entregas e que mesmo gastando menos, o fato de não entregar todos os artefatos planejados já acrescenta mais itens a serem feitos na próxima iteração, ocasionando uma mudança nos custos. </p>
 
@@ -133,17 +133,17 @@ Como descrito na secção [<i>Análise Tempo X Orçamento</i>](https://github.co
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-| R$ 3.564,90 | R$ 3.268,01 | R$ 3.237,38 | 
+| R$ 3.725,55 | R$ 3.769,67 | R$ 3.285,68 | 
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-| -30,62 | -327,52 | 0,99 | 0.9081276824 |
+| -483,99 | -439,88 | 0,87 | 0,8819301848 |
 
 ### Análise de Indicadores
 
-<p align = "justify"> Diferente das iterações anteriores, a iteração 2 foi aquele que teve os piores índices. O <i>IDC</i> ficou em <b>0,99</b>, o que significa que o projeto teve o custo mais alto que o planejado. Já o <i>IDP</i> ficou em torno de <b>0,90</b> novamente, o que significa que o projeto ainda está em atraso. </p>
+<p align = "justify"> Diferente das iterações anteriores, a iteração 2 foi aquele que teve os piores índices. O <i>IDC</i> ficou em <b>0,87</b>, o que significa que o projeto teve o custo mais alto que o planejado. Já o <i>IDP</i> ficou em torno de <b>0,88</b> novamente, o que significa que o projeto ainda está em atraso. </p>
 
-<p align = "justify"> Em relação aos custos, mesmo estando ele abaixo do planejado, não o vemos como um risco muito alto, já que o mesmo ficou muito próximo de <b>1</b> e o tempo que fora gasto a mais foi tempo gasto com treinamentos e estudos da tecnologia. Já em relação ao prazo, não conseguimos melhorar o índice da iteração passada para essa, conseguimos apenas não piorá-lo. Isso devido a não elaboração de todos os artefatos planejados. Portanto, estando tanto custo como prazo fora do planejado, o projeto, nessa iteração, foi considerado <i>ruim</i>. </p>
+<p align = "justify"> Em relação aos custos, mesmo estando ele abaixo do planejado, não o vemos como um risco muito alto, já que o tempo que fora gasto a mais foi tempo gasto com treinamentos e estudos da tecnologia. Já em relação ao prazo, não conseguimos melhorar o índice da iteração passada para essa. Isso devido a não elaboração de todos os artefatos planejados. Portanto, estando tanto custo como prazo fora do planejado, o projeto, nessa iteração, foi considerado <i>ruim</i>. </p>
 
 ![Iteração 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Iteracao3.png)
 
@@ -161,15 +161,15 @@ Como descrito na secção [<i>Análise Tempo X Orçamento</i>](https://github.co
 
 | Tempo Planejado |  Tempo Cumprido  |  
 |:---:|:---:|
-| 44 horas e 37 minutos | 44 horas e 37 minutos |
+| 423 horas e 43 minutos | 591 horas e 10 minutos |
 
 | Valor Planejado |  Valor Real  |  Valor Agregado  |  
 |:---:|:---:|:---:|
-|XXX| XXX | XXX | 
+| R$ 5.117,85 | R$ 6.626,94 | R$ 7.387,99 | 
 
 | Variação de Custos |  Variação de Prazos  |  Índice de Desempenho de Custos  | Índice de Desempenho de Prazos 
 |:---:|:---:|:---:| :---: |
-|XXX| XXX | XXX | XXX |
+| 761,05 | 2.270,14 | 1,11 | 1.443572496 |
 
 ### Análise de Indicadores
 
