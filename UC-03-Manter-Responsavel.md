@@ -1,6 +1,6 @@
 ## Sumário
 
-1. [UC03 - Manter Responsavel](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC03---Manter-Responsavel#3-uc03---manter-responsavel)          
+1. [UC03 - Manter Responsavel](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC-03-Manter-Responsavel#1-uc03---manter-responsavel)          
   1.1. [Breve Descrição](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC-03-Manter-Responsavel#11-breve-descri%C3%A7%C3%A3o)  
   1.2. [Ator principal](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC-03-Manter-Responsavel#12-ator-principal)   
 2. [Fluxo de Eventos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC-03-Manter-Responsavel#2-fluxo-de-eventos)  
