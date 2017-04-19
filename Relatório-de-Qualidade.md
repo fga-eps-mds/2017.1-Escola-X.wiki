@@ -196,12 +196,6 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | **Hipóteses de Baselines** | **Impacto na Hipótese de Baselines**  |
 | Q1.1. Alta coesão <br/>Q1.2. Baixo acoplamento  <br/> Q2.1. Complexidade ciclomática (0-3 MEZURO)  <br/>Q3.1 Release 1: Cobertura de teste > 30% e Release 2: Cobertura de teste > 90%   | - Cobertura de teste na Release 1 não alcançar 30% aumenta tempo gasto em testes para a Release2. <br/> - Falta de conhecimento do time de GPP em ruby on rails pode atrapalhar na coesão, acoplamento <br/> - Falta de conhecimento em teste no ruby on rails pode dificultar a realização dos testes e aumentar o tempo gasto em testes. |
 
-| **Foco da Qualidade** | **Fatores de Variação**  | 
-| :---: | :---: |  
-| <br/> Q3. O produto se mantém no nível de desempenho nas condições estabelecidas?   | melhorar |
-| **Hipóteses de Baselines** | **Impacto na Hipótese de Baselines**  |
-| <br/>Q3.1 Release 1: Cobertura de teste > 30% e Release 2: Cobertura de teste > 90%   | melhorar |
-
 
 ## 4.3. Métricas
 
