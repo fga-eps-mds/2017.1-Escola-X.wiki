@@ -48,7 +48,7 @@ Exemplo:<b>123.456.789-10<b>
 ## 3.2 Análise de Resultados
 
 | CT |  Entrada  |  Resultado Esperado  |   Resultado Obtido  |  Status |
-|---|:---:|---|--- |
+|---|:---:|---|--- | ---| 
 |CT01|CPF válido|Usuário ser cadastrado|Usuário foi cadastrado| OK |
 |CT02|CPF inválido|Usuário não ser cadastrado|Usuário foi cadastrado| OK |
 |CT03|Nome válido|Usuário ser cadastrado|Usuário não foi cadastrado| OK |
