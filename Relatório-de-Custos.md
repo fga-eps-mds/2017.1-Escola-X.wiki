@@ -7,12 +7,12 @@
 ## Sumário
 
 
-1. [Planilha de Valor Agregado]()
-2. [Gráfico Planejado x Real x Agregado]()
-3. [Gráfico VC x VP]()
-4. [Gráfico IDC x IDP]()
-5. [Considerações]()
-6. [Planilha Completa de Custos]()
+1. [Planilha de Valor Agregado](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos#valor-agregado)
+2. [Gráfico Planejado x Real x Agregado](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos#planejado-x-real-x-agregado)
+3. [Gráfico VC x VP](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos#vc-x-vp)
+4. [Gráfico IDC x IDP](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos#idc-x-idp)
+5. [Considerações](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos#considera%C3%A7%C3%B5es)
+6. [Planilha Completa de Custos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Custos#planilha-completa-de-custos)
 
 ## Valor Agregado
 
