@@ -63,7 +63,7 @@ CPF inválido ou com número de caracteres diferente de 11.|
 ### 2.2.3 Aluno
 
 | CT |  Entrada  |  Resultado Esperado  |  Resultado obtido  | Status|  
-|---|:---:|---|--- |
+|---|:---:|---|--- | --- |
 |CT01 |Matrícula válida |Usuário logar|Usuário logou| Ok  |
 |CT02 |Matrícula inválida |Usuário não logar|Usuário não foi logado pois não possui Matrícula válida| Ok  |
 |CT03 |senha válida |Usuário logar |Usuário logou| Ok  |
@@ -72,7 +72,7 @@ CPF inválido ou com número de caracteres diferente de 11.|
 ### 2.2.4 Parente
 
 | CT |  Entrada  |  Resultado Esperado  |  Resultado obtido  | Status|  
-|---|:---:|---|--- |
+|---|:---:|---|--- | --- |
 |CT01 |Matrícula válido |Usuário logar|Usuário logou| Ok  |
 |CT02 |Matrícula inválido |Usuário não logar|Usuário não foi logado pois não possui Matrícula válida| Ok  |
 |CT03 |senha válida |Usuário logar |Usuário logou| Ok  |
@@ -81,8 +81,7 @@ CPF inválido ou com número de caracteres diferente de 11.|
 ### 2.2.5 Diretor
 
 | CT |  Entrada  |  Resultado Esperado  |  Resultado obtido  | Status|  
-|---|:---:|---|--- |
- 
+|---|:---:|---|--- | ---|  
 |CT01|Matrícula válida|Usuário logar|Usuário logou|OK|
 |CT02|Matrícula inválida|Usuário não logar|Usuário não foi logado pois não possui Matrícula válida|Ok|
 |CT03|senha válida|Usuário logar|Usuário logou|OK|
