@@ -29,11 +29,11 @@ Diretor.
 
 ## 2.1 Fluxo Básico
 
-Esse fluxo se inicia quando o diretor pretende cadastrar um novo responsavel no sistema.
+Esse fluxo se inicia quando o diretor pretende cadastrar um novo responsável no sistema.
 
-1-O diretor seleciona a opção &quot;cadastrar responsavel&quot;.
+1-O diretor seleciona a opção &quot;cadastrar responsável&quot;.
 
-2-Na página de cadastro de responsavel são requeridos os campos:cpf, nome, sexo, endereço(opcional), telefone, data de nascimento.
+2-Na página de cadastro de responsável são requeridos os campos: cpf, nome, sexo, endereço(opcional), telefone, data de nascimento.
 
 3-O diretor preenche os campos.
 
@@ -43,11 +43,11 @@ Esse fluxo se inicia quando o diretor pretende cadastrar um novo responsavel no 
 
 ## 2.2 Fluxos Alternativos
 
-#### Esse Fluxo é iniciado quando o diretor pretende alterar o cadastro de um responsavel.
+#### Esse Fluxo é iniciado quando o diretor pretende alterar o cadastro de um responsável.
 
-1- O diretor pesquisa o responsavel.
+1- O diretor pesquisa o responsável.
 
-2-Na página do responsavel o diretor seleciona &quot;alterar cadastro&quot; e é redirecionado para a página de cadastro do responsavel.
+2-Na página do responsável o diretor seleciona &quot;alterar cadastro&quot; e é redirecionado para a página de cadastro do responsável.
 
 3-O diretor altera as informações nos campos desejados.
 
@@ -55,15 +55,15 @@ Esse fluxo se inicia quando o diretor pretende cadastrar um novo responsavel no 
 
 5-O cadastro é atualizado com sucesso.
 
-#### Esse Fluxo se inicia quando o diretor pretende excluir o cadastro de um responsavel.
+#### Esse Fluxo se inicia quando o diretor pretende excluir o cadastro de um responsável.
 
-1- O diretor pesquisa o responsavel.
+1- O diretor pesquisa o responsável.
 
-2- Na página do responsavel o diretor seleciona a opção &quot;excluir cadastro&quot;.
+2- Na página do responsável o diretor seleciona a opção &quot;excluir cadastro&quot;.
 
 3- O diretor confirma a exclusão.
 
-4- O cadastro do responsavel é excluído com sucesso.
+4- O cadastro do responsável é excluído com sucesso.
 
 ## 2.3 Fluxo de Exceção
 
@@ -79,9 +79,13 @@ No passo 3 do fluxo básico o diretor preenche o campo de nome de forma inválid
 
 No passo 3 do fluxo básico o diretor preenche o campo de telefone de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
 
-#### Validação da Data de Nascimento.
+#### Validação de Endereço.
 
-No passo 3 do fluxo básico o diretor preenche o campo de data de nascimento de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
+No passo 3 do fluxo básico o diretor preenche o campo de endereço de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
+
+#### Validação do Sexo.
+
+No passo 3 do fluxo básico o diretor preenche o campo de sexo de forma inválida ou não preenche. O sistema exibe uma mensagem de erro e retorna ao passo 3.
 
 #### Validação da Data de Nascimento.
 
@@ -98,30 +102,22 @@ No passo 3 do fluxo básico o diretor preenche o campo de data de nascimento de 
 
 Ao final do caso de uso:
 
-1. Um aluno será criado no sistema.
+1. Um responsável será criado no sistema.
 
-2. Os dados de um aluno existente será alterado.
+2. Os dados de um responsável existente será alterado.
 
-3. Um aluno existe será deletado.
+3. Um responsável existe será deletado.
 
 # 5. Regras de Negócio
 
-## 5.1 Criar aluno
+## 5.1 Criar Responsável
 
 | Campo | Formato | Obrigatoriedade | Valor |
 | --- | --- | --- | --- |
-| Matrícula | Inteiro de até \*\*\* caracteres | Sim |   |
 | Senha | String de até 20 caracteres | Sim |    |
-| Nome do aluno | String de até 64 caracteres | Sim |   |
-| Turma do aluno | String de até 1 caractere | Sim | A, B, C, etc. |
-| Turno do aluno | String de até 1 caractere | Sim | M ou V |
-| Endereço do aluno | String de até 20 caracteres | Não |   |
-| Telefone do aluno | String de até 11 caracteres | Sim | 61999999999 |
-| Data de Nascimento do aluno | String de até 10 caracteres | Sim | dd/mm/yyyy |
-| Sexo do aluno | String de até 1 caractere | Sim | M ou F |
-| CPF do responsável | Inteiro de até 11 caracteres | Sim | 77788899920 |
 | Nome do responsável | String de até 64 caracteres | Sim |   |
-| Endereço do responsável | String de até 20 caracteres | Sim |   |
+| Endereço do responsável | String de até 20 caracteres | Não |   |
 | Telefone do responsável | String de até 11 caracteres | Sim | 61999999999 |
+| Data de Nascimento do responsável | String de até 10 caracteres | Sim | dd/mm/yyyy |
 | Sexo do responsável | String de até 1 caractere | Sim | M ou F |
-| RG do responsável | String de até 7 caracteres | Sim | 9999999 |
+| CPF do responsável | Inteiro de até 11 caracteres | Sim | 77788899920 |
