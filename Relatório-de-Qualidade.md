@@ -225,7 +225,7 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Analisar os pontos do código em que a complexidade está alta e agir para que tais pontos sejam refatorados. | 
 | Meta | Baseando-se nos [limites](http://mezuro.org/pt/kalibro_configurations/1/metric_configurations/2) da ferramenta Mezuro:<br/> Excelente - [0, 3) <br/> Bom - [3, 5) <br/> Regular - [5, 7) <br/> Ruim - [7, INF)| 
 
-| Métrica | M2.1.2 - Tamanho de Classe  | 
+| Métrica | M1.1.1 - Tamanho de Classe  | 
 | :---: | :---: |  
 | Objetivo da medição | Garantir que a coesão do código esteja boa |
 | Fórmula | Total de linhas da classe |
@@ -233,6 +233,15 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 | Coleta | Responsável: Lucas Mattioli <br/> Periodicidade ou Evento: <br/>Release 1: Após a finalização dos casos de usos <br/>Release 2: Ao final de cada sprint <br/> Ferramenta: Code Climate/Rubocop <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
 | Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Verificar se o limite estipulado foi ultrapassado. Se sim, providenciar refatoração da classe | 
 | Meta | O número máximo de linhas de uma classe recomendado pelo Rubocop é 100. Logo, uma dada classe será considerada boa em relação a essa métrica caso seu tamanho não ultrapasse 100.| 
+
+| Métrica | M1.2.1 - ABC Metric  | 
+| :---: | :---: |  
+| Objetivo da medição | Garantir que o número de atribuições, condicionais e <i>branches</i> de métodos não sejam elevados, garantindo, então, um menor acoplamento de código ([fonte](http://www.softwarerenovation.com/ABCMetric.pdf)). A ferramenta Rubocop adaptou tal métrica para códigos Ruby. |
+| Fórmula | $2$ |
+| Escala da medição | Racional |
+| Coleta | Responsável: Lucas Mattioli <br/> Periodicidade ou Evento: <br/>Release 1: Após a finalização dos casos de usos <br/>Release 2: Ao final de cada sprint <br/> Ferramenta: Code Climate/Rubocop <br/> Armazenamento: Os dados ficarão armazenados em planilha excel disponível no google drive do projeto para consultas futuras e cruzamento de dados. | 
+| Análise | Responsável: Matheus Figueiredo <br/> Procedimentos: Verificar se o limite estipulado foi ultrapassado. Se sim, providenciar a redução de atribuições, condicionais ou <i>branches</i> dos métodos identificados até que o valor da métrica seja menor ou igual ao valor estipulado. | 
+| Meta | O valor máximo da ABC <i>Metric</i> recomendado pela ferramenta Rubocop é 15.0. Logo, um método será considerado bom em relação a essa métrica caso seu valor ABC não ultrapasse 15.0. | 
 
 # 5. Ferramentas
 
