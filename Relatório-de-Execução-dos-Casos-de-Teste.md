@@ -33,4 +33,7 @@ A validação de CPF é feita em alguns passos específicos,para que um CPF seja
 Para calcular o segundo dígito, o processo é feito de forma análoga ao primeiro, o que muda é que agora colocaremos 11 colunas e as multiplicaremos da mesma forma que para calcular o primeiro dígito verificador.
 
 Exemplo:<b>123.456.789-10<b>
- 
+
+|1 | 2   | 3   | 4  | 5| 6| 7| 8| 9|  
+|--|-----|-----|----|--|--|--|--|--|
+|  |     |     |    |  |  |  |  |  |
