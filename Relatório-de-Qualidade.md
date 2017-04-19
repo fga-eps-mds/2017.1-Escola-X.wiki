@@ -18,6 +18,9 @@
   2.2. [Release 2](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#22-release-2)    
 3. [Benchmarking](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#3-benchmarking)    
 4. [GQM](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#4-gqm)     
+  4.1. [Objetivos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#41-objetivos)    
+  4.2. [Questões](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#42-quest%C3%B5es)    
+  4.3. [Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas)   
 5. [Ferramentas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#5-ferramentas)    
   5.1. [CodeClimate](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#51-codeclimate)   
   5.2. [Travis CI](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#52-travis)   
@@ -181,9 +184,9 @@ Dinheiro gasto durante e após o projeto <b>devido a falhas</b>
 
 | **Foco da Qualidade** | **Fatores de Variação**  | 
 | :---: | :---: |  
-| Q1. O quão fácil é diagnosticar eventuais problemas e identificar as causas das falhas? <br/> Q2. Qual a capacidade de se testar sistema modificado?  <br/> Q3. O produto se mantém no nível de desempenho nas condições estabelecidas?   | - O código se torner complexo a nível dos desenvolvedores não conseguirem dar manutenção <br/> - Ferramentas para debuggar código não estarem funcionando <br/> - Ocorrerem mudanças continuamente no projeto de modo que não seja possível terminar de rodar os testes. <br/> - O volume de acessos simultâneos no banco de dados aumentar .<br/> - O volume de usuários aumentar consideravelmente no sistema.<br/> |
+| <b>Q1.</b> O quão fácil é diagnosticar eventuais problemas e identificar as causas das falhas? <br/> ,b>Q2.</b> Qual a capacidade de se testar sistema modificado?  <br/> <b>Q3.</b> O produto se mantém no nível de desempenho nas condições estabelecidas?   | - O código se torner complexo a nível dos desenvolvedores não conseguirem dar manutenção <br/> - Ferramentas para debuggar código não estarem funcionando <br/> - Ocorrerem mudanças continuamente no projeto de modo que não seja possível terminar de rodar os testes. <br/> - O volume de acessos simultâneos no banco de dados aumentar .<br/> - O volume de usuários aumentar consideravelmente no sistema.<br/> |
 | **Hipóteses de Baselines** | **Impacto na Hipótese de Baselines**  |
-| <b>Q1.1.</b> Alta coesão <br/><b>Q1.2.</b> Baixo acoplamento  <br/> <b>Q2.1.</b> Complexidade ciclomática (0-3 MEZURO)  <br/><b>Q3.1.</b> <i>Release 1:</i> Cobertura de teste > 30% e <i>Release 2:</i> Cobertura de teste > 90%   | - Falta de conhecimento da equipe para aplicar os padrões GRASP diminuirá coesão e aumentará acoplamento.<br/> - Falta de conhecimento da equipe de GPP em ruby on rails poderá diminuir coesão e acoplamento no código<br/> - A cobertura de testes não alcançar 30% na release 1 demandará mais tempo do time para testes. <br/> - Falta de conhecimento da equipe em testes demandará um esforço maior e tempo em testes. <br/> |
+| <b>Q1.1.</b> Alta coesão <br/><b>Q1.2.</b> Baixo acoplamento  <br/> <b>Q2.1.</b> Complexidade ciclomática <br/>  Excelente - [0, 3) <br/> Bom - [3, 5) <br/> Regular - [5, 7) <br/> Ruim - [7, INF) <br/><b>Q3.1.</b> <i>Release 1:</i> Cobertura de teste > 30% e <i>Release 2:</i> Cobertura de teste > 90%   | - Falta de conhecimento da equipe para aplicar os padrões GRASP diminuirá coesão e aumentará acoplamento.<br/> - Falta de conhecimento da equipe de GPP em ruby on rails poderá diminuir coesão e acoplamento no código<br/> - A cobertura de testes não alcançar 30% na release 1 demandará mais tempo do time para testes. <br/> - Falta de conhecimento da equipe em testes demandará um esforço maior e tempo em testes. <br/> |
 
 ## 4.3. Métricas
 
