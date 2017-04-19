@@ -2,7 +2,7 @@
 
 **Data** | **Versão** | **Descrição** | **Autor(es)**
 ---------|------------|---------------|---------------
-19/04/2017 | 0.1      | Inicio do TAP | Lucas Mattioli
+19/04/2017 | 1.0      | Relatório de acompanhamento de métricas | Lucas Mattioli
 
 ## Sumário
  
