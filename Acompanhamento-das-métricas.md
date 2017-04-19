@@ -29,9 +29,8 @@
 <p align="justify"> Como definido no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">relatório de qualidade</a> os limites da complexidade ciclomática para se alcançar o <b>excelente</b> os valores encontrados devem estar entre 0 e 3. E ao inspecionar 79 arquivos foram encontrados 3 arquivos com valores acima de 3. Dois arquivos com a complexidade ciclimática 7 e um 9, regular e ruim respectivamente.</p>
 
 
-
 ## 1.4. Cobertura de teste
 
-<p align="justify">A cobertura de teste mínima planejada para a <i>Release 1</i> é de 30%, </p>
+<p align="justify">A cobertura de teste mínima planejada para a <i>Release 1</i> é de 30%, e o projeto até então tem cobertura de aproximadamente 75%. </p>
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coveralls1.png">
