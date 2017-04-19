@@ -11,7 +11,7 @@
   3.1. [Logar](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#31-logar)  
 4. [Condições Posteriores](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#4-condi%C3%A7%C3%B5es-posteriores)  
 5. [Regras de Negócio](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#5-regras-de-neg%C3%B3cio)  
-  5.1. [Criar aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#51-criar-aluno)
+  5.1. [Criar responsável](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/UC01---Manter-Aluno#51-criar-aluno)
 
 [Voltar](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
 
