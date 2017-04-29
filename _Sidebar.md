@@ -1,5 +1,7 @@
 ![Escola X Logo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Logo_Escola_X.jpg)
 
+### Release 02
+
 ### Release 01
 
 * [[Folha de Estilo]]
