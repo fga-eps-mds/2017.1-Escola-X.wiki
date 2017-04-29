@@ -13,9 +13,9 @@
 * [Planejamento da Release]()
 * [Apresentação R2]()
 
-#### Sprint
+##### Sprints
 
-#### 1.<b>Sprint 1</b>
+###### 1.<b>Sprint 1</b>
 ### Release 01
 
 * [[Folha de Estilo]]
