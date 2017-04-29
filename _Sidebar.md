@@ -6,6 +6,19 @@
   - [Backlog do Produto]()
   - [Padrões de Qualidade]()
 
+* [Agile EVM]()
+
+* [Scrum, XP e Kanban]()
+
+* [Refatorações]()
+
+* [Release Notes]()
+
+* [Postmortem]()
+
+* [Planejamento da Release]()
+
+* [Apresentações]()
 ### Release 01
 
 * [[Folha de Estilo]]
