@@ -1,8 +1,10 @@
 # Planejamento da Sprint
 
-## Período
-
-**Duração**: 29/04 à 02/05
+**Data da sprint**: 29/04 à 02/05    
+**Duração**: Uma semana    
+**Pontos planejados**: XX pontos    
+**Pontos adicionados**: XX pontos    
+**Pontuação total**: XX pontos    
 
 ## Reunião 
 
@@ -35,6 +37,7 @@
    * US - Registrar advertência/notificação
 
 **Total**: XX pontos
+
 
 ## Pareamento
 
