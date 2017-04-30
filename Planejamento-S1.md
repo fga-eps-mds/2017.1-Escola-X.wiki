@@ -11,7 +11,7 @@
 
 ## Sprint 01
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/s1.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/s1.jpg" widht="60">
 
 ## Reunião 
 
