@@ -10,7 +10,6 @@
 * [[Refatorações]]
 * [[Release Notes]]
 * [[Postmortem]]
-* [[Planejamento da Release]]
 * [[Apresentação R2]]
 
 ##### **Sprints**
