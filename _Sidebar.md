@@ -2,16 +2,16 @@
 
 ### Release 02
 
-* [Planejamento da Release]()
-  - [Backlog do Produto]()
-  - [Padrões de Qualidade]()
-* [Agile EVM]()
-* [Scrum, XP e Kanban]()
-* [Refatorações]()
-* [Release Notes]()
-* [Postmortem]()
-* [Planejamento da Release]()
-* [Apresentação R2]()
+* [[Planejamento da Release]]
+  - [[Backlog do Produto]]
+  - [[Padrões de Qualidade]]
+* [[Agile EVM]]
+* [[Scrum, XP e Kanban]]
+* [[Refatorações]]
+* [[Release Notes]]
+* [[Postmortem]]
+* [[Planejamento da Release]]
+* [[Apresentação R2]]
 
 ##### **Sprints**
 
@@ -21,30 +21,30 @@
 * **Sprint 1**
   - [[Planejamento]]
   - [[Resultados]]
-* [Sprint 2]()
-  - [Planejamento]()
-  - [Resultados]()
-* [Sprint 3]()
-  - [Planejamento]()
-  - [Resultados]()
-* [Sprint 4]()
-  - [Planejamento]()
-  - [Resultados]() 
-* [Sprint 5]()
-  - [Planejamento]()
-  - [Resultados]()
-* [Sprint 6]()
-  - [Planejamento]()
-  - [Resultados]()
-* [Sprint 7]()
-  - [Planejamento]()
-  - [Resultados]()
-* [Sprint 8]()
-  - [Planejamento]()
-  - [Resultados]()
-* [Sprint 9]()
-  - [Planejamento]()
-  - [Resultados]()
+* **Sprint 2**
+  - [[Planejamento]]
+  - [[Resultados]]
+* **Sprint 3**
+  - [[Planejamento]]
+  - [[Resultados]]
+* **Sprint 4**
+  - [[Planejamento]]
+  - [[Resultados]]
+* **Sprint 5**
+  - [[Planejamento]]
+  - [[Resultados]]
+* **Sprint 6**
+  - [[Planejamento]]
+  - [[Resultados]]
+* **Sprint 7**
+  - [[Planejamento]]
+  - [[Resultados]]
+* **Sprint 8**
+  - [[Planejamento]]
+  - [[Resultados]]
+* **Sprint 9**
+  - [[Planejamento]]
+  - [[Resultados]]
 
 ### Release 01
 
