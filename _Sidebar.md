@@ -16,7 +16,7 @@
 ##### **Sprints**
 
 * **Sprint 0**
-  - [[Planejamento]]
+  - [Planejamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S0)
   - [[Resultados]]
 * **Sprint 1**
   - [[Planejamento]]
