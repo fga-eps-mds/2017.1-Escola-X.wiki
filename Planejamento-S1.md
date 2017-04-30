@@ -1,4 +1,4 @@
-
+# Planejamento da Sprint
 
 [Resumo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S1#sprint-01)    
 [Reunião](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S1#reuni%C3%A3o)    
@@ -17,7 +17,7 @@
 <p align = "justify"><b>Data</b>: 21/04
 <p align = "justify"><b>Local</b>: Casa da Naiara
 <p align = "justify"><b>Horário</b>: 14h00 às 22h00
-<p align = "justify"><b>Descrição</b>: A reunião semanal ocorreu na sexta-feira por não ter outro dia disponível pela maioria dos membros. Na reunião se foi passado para a equipe de MDS ágeis e como aconteceria a R2. Foi passado sobre histórias de usuários e todos começaram a fazer as histórias, mas ficou para terminar em casa e ser revisado durante a semana.</p>
+<p align = "justify"><b>Descrição</b>: </p>
 
 ## Papéis
 
@@ -43,6 +43,9 @@
 
 ## Pareamento
 
+<p align = "justify"> O pareamento é baseado no quadro de conhecimentos. </p>
+
+~ img 
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/pareamentos1.png">
 
