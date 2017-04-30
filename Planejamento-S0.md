@@ -14,10 +14,10 @@
 
 * <p align = "justify"> Por pendência da R1, ficou para a Sprint 0 a automatização de testes de aceitação e o estudo da tecnologia para GPP e de testes para todos (MDS/GPP).
 
-## 1.1 Papéis
+## 1.4 Papéis
 
 <p align = "justify"> Não se teve papel definido para essa Sprint, já que o foco foi o entendimento da ferramenta de testes e o estudo da equipe de GPP para o alinhamento da equipe.
 
-## 1.2 Pareamento
+## 1.5 Pareamento
 
 <p align = "justify"> O pareamento chegou a ser realizado por meio do quadro de conhecimentos, entretanto não ocorreu pelos objetivos da semana.
