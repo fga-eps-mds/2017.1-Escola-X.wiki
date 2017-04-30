@@ -1,4 +1,4 @@
-# Planejamento da Sprint
+
 
 [Resumo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S1#sprint-01)    
 [Reunião](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S1#reuni%C3%A3o)    
