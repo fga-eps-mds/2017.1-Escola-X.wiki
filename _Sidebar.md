@@ -7,8 +7,6 @@
   - [[Padrões de Qualidade]]
 * [[Agile EVM]]
 * [[Scrum, XP e Kanban]]
-* [[Refatorações]]
-* [[Release Notes]]
 * [[Postmortem]]
 * [[Apresentação R2]]
 
