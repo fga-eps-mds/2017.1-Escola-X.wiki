@@ -1,10 +1,25 @@
 # Planejamento da Sprint
 
+## Sumário
+
+[Resumo]()    
+[Reunião]()    
+[Papéis]()    
+[Backlog]()    
+[Pareamento]()    
+[Presença]()    
+
+## Sprint 01
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/s1.jpeg">
+
+
 **Data da sprint**: 29/04 à 02/05    
 **Duração**: Uma semana    
 **Pontos planejados**: XX pontos    
 **Pontos adicionados**: XX pontos    
 **Pontuação total**: XX pontos    
+
 
 ## Reunião 
 
@@ -15,11 +30,7 @@
 
 ## Papéis
 
-**Product Owner** - Victor Hugo
-
-**Scrum Master** - Leonardo Oliveira
-
-**Tracking** - Matheus Figueiredo
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/pareamentos1.jpeg">
 
 
 ## Backlog
