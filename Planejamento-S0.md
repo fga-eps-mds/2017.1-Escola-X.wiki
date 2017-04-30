@@ -9,7 +9,7 @@
 <p align = "justify"><b>Data</b>: 21/04
 <p align = "justify"><b>Local</b>: FGA-UNB
 <p align = "justify"><b>Horário</b>: 14h00 às 16h30
-<p align = "justify"><b>Descrição</b>: A reunião semanal ocorreu na sexta-feira por não ter outro dia disponível pela maioria dos membros. Na reunião deu-se uma explicação para MDS sobre o conceito das metodologias ágeis, e como elas seriam aplicadas na <i>Release 2</i>. Foi passado o conceito de <i>estórias de usuário</i>, algumas estórias já foram feitas,contudo, o término das mesmas ficou para ser feita em casa e revisado durante a semana. Fora feito também o quadro de conhecimentos inicial de todos os membros da equipe.</p>
+<p align = "justify"><b>Descrição</b>: A reunião semanal ocorreu na sexta-feira por não ter outro dia disponível pela maioria dos membros. Na reunião deu-se uma explicação para MDS sobre o conceito das metodologias ágeis, e como elas seriam aplicadas na <i>Release 2</i>. Foi passado o conceito de <i>estórias de usuário</i>, algumas estórias já foram feitas, contudo, o término das mesmas ficou para ser feita em casa e revisado durante a semana. Fora feito também o quadro de conhecimentos inicial de todos os membros da equipe.</p>
 
 ## Backlog
 
