@@ -7,7 +7,7 @@
   - [[Padrões de Qualidade]]
 * [[Agile EVM]]
 * [[Scrum, XP e Kanban]]
-* [[Postmortem]]
+* Postmortem
 * [[Apresentação R2]]
 
 ##### **Sprints**
