@@ -40,6 +40,12 @@
 | TS01   | Eu como desenvolvedor desejo refatorar o banco de dados para que seja possível o melhor entendimento sobre o mesmo,além de realizar a migração do banco de dados sqlite 3 para o postgresql. | 55 | Matheus Batista e Naiara |
 | TS02   | Eu como desenvolvedor quero configurar e implantar o leitor de código de barras no meu sistema. | 34 | Leonardo e Felipe |
 
+** Critérios de Aceitação das Histórias de Usuário **
+
+| **ID** | **Critérios de Aceitação** |
+| ------ | ------------ |
+| US01   | * Somente o diretor e o corpo docente poderá registrar uma notificação.|
+
 **Total**: XX pontos
 
 
