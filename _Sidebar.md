@@ -6,8 +6,8 @@
   - [[Backlog do Produto]]
   - [[Padrões de Qualidade]]
 * [[Agile EVM]]
-* [[Metodologias Utilizadas]]
-* Postmortem
+* [Metodologias Utilizadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas)
+* [[Postmortem]]
 * [[Apresentação R2]]
 
 ##### **Sprints**
