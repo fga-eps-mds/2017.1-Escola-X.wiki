@@ -44,7 +44,7 @@
 
 **ID** | **Critérios de Aceitação**
 ------------|------------
-**US001** | <ul><li>No mapa devem ser mostrados somente USs da região, excluindo clínicas e outros que não sejam de cunho emergencial</li><li>A rota deve ser feita para a US mais próxima do usuário, excluindo as demais que se encontram na região.</li><li>O Google Maps deve ser aberto com a rota traçada até a US de destino.</li></ul>
+**US001** | <ul><li>Somente o diretor e o corpo docente poderá registrar uma notificação.</li><li>Na parte superior de cada perfil, deverá existir o campo que permita registrar uma notificação.</li><li>Quando clicado neste campo de notificação, na próxima página deverá ser mostrado os campos que especifiquem o tipo da notificação (advertência,suspensão ou eventos escolares).</li></ul>
 
 **Total**: XX pontos
 
