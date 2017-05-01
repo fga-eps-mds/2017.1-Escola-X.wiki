@@ -12,7 +12,7 @@
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/s1.jpg" >
 
 
-## Reunião 
+## Reunião
 
 <p align = "justify"><b>Data</b>: 21/04
 <p align = "justify"><b>Local</b>: Casa da Naiara
@@ -29,14 +29,10 @@
 
  <p align = "justify"> As histórias técnicas planejadas para esta sprint estão listadas a seguir, de acordo com seus respectivos épicos:
 
-* EP01 - 
-   * TS01 - Refatorar banco
-   * TS05 - Configurar leitor de código de barras
-   * TS03 - Refatorar feedback do login
-   * US - Registrar Notificação
-   * US - Manter professor
-   * US - Manter secretária
-   * US - Registrar advertência/notificação
+* EP01 -
+| **ID** | **História** | **Pontuação** | **Responsáveis** |
+| ------ | ------------ | ------------- | ---------------- |
+| US01   | Eu como corpo docente/diretor desejo registrar notificações para informar um dos responsáveis e os próprios alunos. |  | André e Lucas |
 
 **Total**: XX pontos
 
@@ -45,7 +41,7 @@
 
 <p align = "justify"> O pareamento é baseado no quadro de conhecimentos. </p>
 
-~ img 
+~ img
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/pareamentos1.png">
 
