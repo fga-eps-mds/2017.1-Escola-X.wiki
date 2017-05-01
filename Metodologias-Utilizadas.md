@@ -1,14 +1,14 @@
-* [[Scrum]]
-   * [[Papéis]]
-   * [[Product Backlog]]
-   * [[Sprint Planning]]
-   * [[Daily Scrum]]
-   * [[Sprint Review]]
-   * [[Sprint Retrospective]]
-* [[XP]]
-   * [[Pareamento]]
-   * [[Integração Contínua]]
-* [[Kanban]]
+* [Scrum](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas#scrum)
+   * [Papéis](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas#pap%C3%A9is)
+   * [Product Backlog](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas#product-backlog)
+   * [Sprint Planning](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas#sprint-planning)
+   * [Daily Scrum](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas#daily-scrum)
+   * [Sprint Review](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas#sprint-review)
+   * [Sprint Retrospective](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas#sprint-retrospective)
+* [XP](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas#xp)
+   * [Pareamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas#pareamento)
+   * [Integração Contínua](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas#integra%C3%A7%C3%A3o-cont%C3%ADnua)
+* [Kanban](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas#kanban)
 ***
 
 # Scrum
@@ -25,6 +25,7 @@
 | Desenvolvedor| É responsável pela concepção, construção e testes da aplicação proposta. | <ul> <li>Desenvolver as estórias.</li> <li>Testar as funcionalidades feitas.</li> </ul> |
 
 ## Product Backlog
+## Sprint Planning
 ## Daily Scrum
 ## Sprint Review
 ## Sprint Retrospective
