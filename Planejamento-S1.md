@@ -44,23 +44,7 @@
 
 **ID** | **Critérios de Aceitação**
 ------------|------------
-**US01** | <ul>
-              <li>Somente o diretor e o corpo docente poderá registrar uma notificação.</li>
-              <li>Na parte superior de cada perfil, deverá existir o campo que permita registrar uma notificação.</li>
-              <li>Quando clicado neste campo de notificação, na próxima página deverá ser mostrado os campos que especifiquem o tipo da notificação (advertência,suspensão ou eventos escolares).</li>
-              <li>Toda notificação de advertência ou suspensão deve ser registrada com o nome do aluno, matrícula do mesmo e o motivo desta notificação.</li>
-              <li>Toda notificação realizada deve ser salva no perfil do aluno, para que o mesmo e seus responsáveis possam visualizar essas notificações.</li>
-              <li>Toda notificação quando realizada com sucesso, deverá mostrar uma mensagem alertando o responsável que realizou a ação de notificar sobre o sucesso desta notificação.</li>
-              <li>Toda notificação quando não realizada com sucesso, deverá ser mostrados os campos que impossibilitaram a realização da mesma.</li>
-              <li>Somente o diretor poderá registrar uma suspensão.</li>
-              <li>Nenhuma notificação poderá ser registrada com os campos de nome do aluno,matrícula e o responsável pela notificação em branco.</li>
-              <li>O diretor poderá editar advertências e suspensões, além de poder excluir-las.</li>
-              <li>O corpo docente poderá editar somente advertências, além de poder excluir-las.</li>
-              <li>As alterações de alteração e exclusão de advertências e suspensões devem ser atualizadas no perfil de cada estudante.</li>
-              <li>Toda notificação do tipo de eventos escolares deve ser enviada para todos os alunos e seus responsáveis.</li>
-              <li>Quando clicado para ver a notificação, deverá aparecer o nome do responsável pela notificação, a data e o motivo da notificação.</li>
-            </ul>
-**US002.** |<ul><li>Para cadastrar as informações deve ser exibido um formulário  com os campos necessários.</li></ul>
+**US001** | <ul><li>No mapa devem ser mostrados somente USs da região, excluindo clínicas e outros que não sejam de cunho emergencial</li><li>A rota deve ser feita para a US mais próxima do usuário, excluindo as demais que se encontram na região.</li><li>O Google Maps deve ser aberto com a rota traçada até a US de destino.</li></ul>
 
 **Total**: XX pontos
 
