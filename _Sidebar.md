@@ -6,7 +6,7 @@
   - [[Backlog do Produto]]
   - [[Padrões de Qualidade]]
 * [[Agile EVM]]
-* [[Scrum, XP e Kanban]]
+* [[Metodologias Utilizadas]]
 * Postmortem
 * [[Apresentação R2]]
 
