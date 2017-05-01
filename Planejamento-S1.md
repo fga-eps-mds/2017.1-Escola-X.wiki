@@ -30,9 +30,10 @@
  <p align = "justify"> As histórias técnicas planejadas para esta sprint estão listadas a seguir, de acordo com seus respectivos épicos:
 
 * EP01 -
+
 | **ID** | **História** | **Pontuação** | **Responsáveis** |
 | ------ | ------------ | ------------- | ---------------- |
-| US01   | Eu como corpo docente/diretor desejo registrar notificações para informar um dos responsáveis e os próprios alunos. |  | André e Lucas |
+| US01   | Eu como corpo docente/diretor desejo registrar notificações para informar um dos responsáveis e os próprios alunos. | X | André e Lucas |
 
 **Total**: XX pontos
 
