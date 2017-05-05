@@ -12,7 +12,7 @@
 | <b><i>US08</i></b> | Eu como responsável desejo visualizar o(s) boletim(ns) do(s) aluno(s) na qual sou responsável. | 5 |
 | <b><i>US09</i></b> | Eu como professor desejo visualizar as notas dos alunos dos quais leciono. | 3 |
 | <b><i>US010</i></b> | Eu como secretário desejo poder visualizar os boletins dos alunos para verificar se as informações estão corretas. | 5 |
-| <b><i>US011</i></b> | Eu como professor/diretor desejo realizar advertências para advertir os alunos. | 8 |
+| <b><i>US011</i></b> | Eu como professor/diretor desejo registrar advertências para advertir os alunos. | 8 |
 | <b><i>US012</i></b> | Eu como diretor desejo registrar suspensões para suspender os alunos. | 5 |
 | <b><i>US013</i></b> | Eu como funcionário da escola desejo visualizar os dados das faltas de um aluno para me manter informado sobre a frequência acadêmica do mesmo. | 13 |
 | <b><i>US014</i></b> | Eu como aluno desejo visualizar os meus dados de faltas para me manter informado sobre a minha frequência acadêmica. | 8 |
