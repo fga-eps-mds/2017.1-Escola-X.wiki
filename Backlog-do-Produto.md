@@ -32,7 +32,7 @@
 | <b><i>TS02</i></b> |Eu como desenvolvedor desejo refatorar o código para que seja mais fácil uma possível manutenção sobre o mesmo.  | 3 |
 | <b><i>TS03</i></b> | Eu como desenvolvedor desejo refatorar o feedback para que seja mais visível os erros e sucessos na realização do login. | 1 |
 | <b><i>TS04</i></b> | Eu como desenvolvedor desejo colocar a opção de inserir uma imagem no cadastro dos alunos. | 8 |
-| <b><i>TS05</i></b> | Eu como desenvolvedor quero configurar e implantar o leitor de código de barras no meu sistema. | 21 |
+| <b><i>TS05</i></b> | Eu como desenvolvedor quero configurar o leitor de código de barras no meu sistema. | 21 |
 | <b><i>TS06</i></b> | Eu como desenvolvedor quero realizar a migração do banco de dados sqlite 3 para o postgresql. | 1 |
 | <b><i>TS07</i></b> | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 |
 | <b><i>TS08</i></b> | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 8 |
