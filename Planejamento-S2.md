@@ -7,16 +7,14 @@
 [Pareamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S1#pareamento)    
 [Presença](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S1#presen%C3%A7a)    
 
-## Sprint 01
-
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/s1.jpg" >
+## Sprint 02
 
 
 ## Reunião
 
-<p align = "justify"><b>Data</b>: 21/04
+<p align = "justify"><b>Data</b>: 06/05
 <p align = "justify"><b>Local</b>: Casa da Naiara
-<p align = "justify"><b>Horário</b>: 14h00 às 22h00
+<p align = "justify"><b>Horário</b>: 14h00 às 18h00
 <p align = "justify"><b>Descrição</b>: </p>
 
 ## Papéis
