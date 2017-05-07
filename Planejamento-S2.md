@@ -62,4 +62,17 @@
 
 ## Presença
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/presencas1.png">
+Aluno | Presente 
+:-----: | :--------:
+André Filho | :x: 
+Emanoel França | :white_check_mark: 
+Filipe Barcelos | :white_check_mark: 
+Guilherme Araújo | :white_check_mark: 
+Igor Sousa | :white_check_mark: 
+Leonardo Oliveira | :white_check_mark: 
+Lucas Mattioli | :white_check_mark:
+Matheus Batista | :white_check_mark: 
+Matheus Pimenta | :x: 
+Naiara Andrade | :white_check_mark: 
+Victor Hugo Mota | :white_check_mark:
+Vinicius Carvalho | :white_check_mark: 
