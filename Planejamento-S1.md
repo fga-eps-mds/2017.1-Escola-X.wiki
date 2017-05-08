@@ -52,14 +52,12 @@
 **TS01** | <ul><li>Criar um banco de dados relacional que permita um melhor entendimento para todos os membros do grupo.</li></ul>
 **TS05** | <ul><li>Configurar o leitor de código de barras do CEM 01 do Gama para que seja possível realizar o processo de entrada e saída dos alunos.</li><ul>
 
-**Total**: XX pontos
+**Total**: 64 pontos
 
 
 ## Pareamento
 
 <p align = "justify"> O pareamento é baseado no quadro de conhecimentos. </p>
-
-~ img
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/pareamentos1.png">
 
