@@ -3,7 +3,7 @@
 
 **Integrante** | **Dom** | **Seg** | **Ter**|**Quar**|**Quin**|**Sex**|
 ----|:---:|:---:|:---:|:---:|:---:|:---:|
-André | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: |:heavy_check_mark:  |:heavy_check_mark:   |:heavy_check_mark:   | 
+André | :heavy_check_mark:  | :x:  | :heavy_check_mark: |:heavy_check_mark:  |:heavy_check_mark:   |:heavy_check_mark:   | 
 Emanoel |  :heavy_check_mark:  | :x:  |  |  |   |   | 
 Filipe |  :heavy_check_mark:  | :heavy_check_mark:  |  |  |   |   | 
 Guilherme |  :heavy_check_mark:  | :heavy_check_mark:  |  |  |   |   | 
