@@ -25,9 +25,17 @@
 | Desenvolvedor| É responsável pela concepção, construção e testes da aplicação proposta. | <ul> <li>Desenvolver as estórias.</li> <li>Testar as funcionalidades feitas.</li> </ul> |
 
 ## Product Backlog
+Todas as funcionalidades que serão desenvolvidas durante a *Release 2* estão disponíveis no [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Backlog-do-Produto).
+
+As funcionalidades estão divididas em *User Stories* e foram pontuadas com a medida de tamanho *Story Point* através do *Planning Poker*.
+
 ## Sprint Planning
 ## Daily Scrum
+As reuniões diárias serão feitas conforme o quadro abaixo, tendo seu horário definido pelo **Scrum Master** da *Sprint* em questão:
+
 ## Sprint Review
+A revisão da *Sprint* ocorrerá sempre nas reuniões aos Sábados (dia de fechamento da *Sprint*). Sua duração será de no máximo **2 hr** e nela será verificado quais *User Stories* foram feitas e realizar a adaptação das novas funcionalidades com as antigas.
+
 ## Sprint Retrospective
 
 # XP
@@ -36,5 +44,4 @@
 ## Integração Contínua
 
 # Kanban
-
 
