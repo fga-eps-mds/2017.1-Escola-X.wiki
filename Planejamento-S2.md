@@ -25,8 +25,8 @@
 | ------ | ------------ | ------------- | ---------------- |
 | US05   | Eu como diretor desejo registrar suspensões para suspender os alunos. | 5 | Victor e Vinicius |
 | US06   | Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. |13 | Leonardo e Felipe |
-| US07   | Eu como diretor desejo manter disciplinas para gerenciar as disciplinas que são ofertadas por turma. | 8 | Matheus Batista e Naiara |
-| US08   | Eu como funcionário da escola desejo consultar alunos por nome ou matrícula para visualizar seus dados. | 5 | Matheus Figueiredo e Igor  |
+| US07   | Eu como diretor desejo manter disciplinas para gerenciar as disciplinas que são ofertadas por turma. | 8 | Batista e Naiara |
+| US08   | Eu como funcionário da escola desejo consultar alunos por nome ou matrícula para visualizar seus dados. | 5 | Figueiredo e Igor  |
 | US09   | Eu como aluno desejo visualizar os meus dados de faltas para me manter informado sobre a minha frequência acadêmica. | 8 | Lucas e André |
 | US10   | Eu como funcionário da escola desejo visualizar os dados das faltas de um aluno para me manter informado sobre a frequência acadêmica do mesmo. | 13 | Lucas e André |
 | US11   | Eu como diretor desejo manter turmas para organizar os alunos devidamente em suas turmas. | 8 | Guilheme e Emanoel Nukdown |
