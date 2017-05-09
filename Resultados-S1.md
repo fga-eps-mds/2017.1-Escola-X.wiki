@@ -7,7 +7,8 @@ André | :heavy_check_mark:  | :x:  | :heavy_check_mark: |:heavy_check_mark:  |:
 Emanoel |  :heavy_check_mark:  | :heavy_check_mark:  |:heavy_check_mark:  |:heavy_check_mark:  |:heavy_check_mark:   |:x:   | 
 Filipe |  :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: |:heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | 
 Guilherme |  :heavy_check_mark:  | :x:  |:heavy_check_mark:  |:heavy_check_mark:  | :x:  | :heavy_check_mark:  | 
-Igor | :x:    | :x:  | :heavy_check_mark: | :x: | :heavy_check_mark:  | :x:  | 
+Igor | :x:    | :x:  | :heavy_check_mark: | :x: | :heavy_check_mark:  | :x:  |     
+Leonardo | :heavy_check_mark:  |  :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark:  | 
 Lucas | :heavy_check_mark:  | :x:  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark:  | 
 Matheus Batista |  :heavy_check_mark:  | :x:  | :heavy_check_mark: |:heavy_check_mark:  | :heavy_check_mark:  | :x:  | 
 Matheus Figueiredo |  :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  | :x:  | 
