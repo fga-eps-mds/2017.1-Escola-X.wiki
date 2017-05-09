@@ -17,7 +17,7 @@
   - [Resultados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S0)
 * **Sprint 1**
   - [Planejamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S1)
-  - [[Resultados]]
+  - [Resultados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1)
 * **Sprint 2**
   - [Planejamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S2)
   - [Resultados](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S2)
