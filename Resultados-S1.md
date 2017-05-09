@@ -9,7 +9,7 @@ Filipe |  :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: |:heavy
 Guilherme |  :heavy_check_mark:  | :x:  |:heavy_check_mark:  |:heavy_check_mark:  | :x:  | :heavy_check_mark:  | 
 Igor | :x:    | :x:  | :heavy_check_mark: | :x: | :heavy_check_mark:  | :x:  | 
 Lucas | :heavy_check_mark:  | :x:  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark:  | 
-Matheus Batista |  :heavy_check_mark:  | :x:  | :heavy_checkmark: |:heavy_check_mark:  | :heavy_check_mark:  | :x:  | 
+Matheus Batista |  :heavy_check_mark:  | :x:  | :heavy_check_mark: |:heavy_check_mark:  | :heavy_check_mark:  | :x:  | 
 Matheus Figueiredo |  :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  | :x:  | 
 Naiara |  :heavy_check_mark:  | :h:  |  |  |   |   | 
 Victor |  :heavy_check_mark:  | :heavy_check_mark:  |  |  |   |   | 
