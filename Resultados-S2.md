@@ -14,4 +14,4 @@ Matheus Batista |  :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark
 Matheus Figueiredo |  :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:   |   | 
 Naiara |  :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:   |   | 
 Victor |  :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:   |   | 
-Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  |   |   | 
+Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :x:  |   | 
