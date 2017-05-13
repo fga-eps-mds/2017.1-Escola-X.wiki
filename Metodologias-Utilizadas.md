@@ -31,7 +31,11 @@
 
 ## Sprint Planning
 ## Daily Scrum
-<p align="justify"> As reuniões diárias serão feitas conforme o quadro abaixo, tendo seu horário definido pelo <b>Scrum Master</b> da <i>Sprint</i> em questão: </p> <img>
+<p align="justify"> As reuniões diárias serão feitas conforme o quadro abaixo, tendo seu horário definido pelo <b>Scrum Master</b> da <i>Sprint</i> em questão: </p> 
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Daily.png">
+    
+
 <p align="justify">As terças e quintas o daily será presencial na troca de horários entre MDS e GPP. E nos dias restantes será online, não tendo um horário fixo.</p>
 
 ## Sprint Review
