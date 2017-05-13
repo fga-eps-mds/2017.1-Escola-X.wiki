@@ -8,7 +8,13 @@
 
 # Épicos e Histórias
 
-* **EP01** - [Sistema de Gerenciamento de alunos](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/25)
-* **EP02** - [Sistema de Controlador de Presença e Notificação dos Pais](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/26)
+* **EP01** - [Gerenciamento de alunos](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/25)    
+   * **FT01** - [Manter aluno]()    
+   * **FT02** - [Manter responsável]()     
+   * **FT03** - [Manter funcionário]()    
+   * **FT04** - [Gerenciar turma]()    
+* **EP02** - [Controle de Presença e Notificação dos Pais](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/26)     
+   * **FT05** - [Registrar entrada/saída de aluno]()    
+   * **FT06** - [Gerenciar notificação]()    
 
 # RoadMap
