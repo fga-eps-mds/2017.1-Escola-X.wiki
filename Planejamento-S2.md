@@ -51,7 +51,7 @@
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Pareamento1.jpg">
 
 ***
-**Observação:** Fora decidido manter as mesmas duplas de pareamento da *Sprint* anterior já que metade das estórias de usuários não foram entregues, e a mudança de duplas poderia ocasionar em perda de produtividade.
+<p align = "justify"> <b>Observação:</b> Fora decidido manter as mesmas duplas de pareamento da <i>Sprint</i> anterior já que metade das estórias de usuários não foram entregues, e a mudança de duplas poderia ocasionar em perda de produtividade.</p>
 
 ## Presença
 
