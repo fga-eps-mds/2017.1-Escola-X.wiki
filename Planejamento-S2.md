@@ -30,7 +30,7 @@
 | US09   | Eu como aluno desejo visualizar os meus dados de faltas para me manter informado sobre a minha frequência acadêmica. | 8 | Lucas e André |
 | US11   | Eu como diretor desejo manter turmas para organizar os alunos devidamente em suas turmas. | 8 | Guilheme e Emanoel Nukdown |
 
-**Critérios de Aceitação das Histórias de Usuário**
+### Critérios de Aceitação das Histórias de Usuário
 
 **ID** | **Critérios de Aceitação**
 ------------|------------
@@ -41,7 +41,7 @@
 **US09** | <ul><li>O aluno (e seu respectivo responsável) deve ter acesso a uma página particular com as informações de suas presenças na escola.</li><li>Para todo dia letivo do ano, deve-se manter o registro de presença ou falta por parte do aluno.</li><li>Na página de presenças, deverá ser mostrada a porcentagem de presença em aulas por parte do aluno (considerando apenas as aulas que aconteceram até aquele momento), para que o mesmo possa estar ciente dos 75% de presença que são obrigatórios.</li><li>A computação da (falta de) presença será feita automaticamente pelo próprio sistema, quando a carteirinha for passada pelo leitor no colégio; portanto, um funcionário não deve ser capaz de criar presenças.</li><li>As informações das presenças não podem ser editáveis.</li><li>A cobertura de teste para a união dos arquivos/métodos/classes referentes a essa estória deve ser maior ou igual a 90%.
 **US11** | <ul><li>Apenas um diretor poderá criar turmas.</li><li>Na criação de uma turma, deverão ser preenchidos: seu nome e seu turno. Além desses atributos, deve ser possível adicionar alunos à turma; para isso, deve haver um campo (em que a matrícula do aluno será inserida) e um botão ao lado chamado "Inserir Aluno". Caso o aluno exista e não esteja em nenhuma outra turma, a operação deve ser completada e a mensagem "Aluno inserido com sucesso" deve ser retornada para o usuário; caso o aluno exista e já esteja em outra turma, a operação não deve ser completada e a mensagem "O aluno já está em outra turma" deve ser retornada para o usuário; caso o aluno com a dada matrícula não exista, a operação não deve ser concluída e a mensagem "Aluno inexistente" deve ser retornada para o usuário.</li><li>Apenas um diretor poderá editar turmas.</li><li>Na edição de uma turma, podem ser alterados os seguintes atributos: nome da turma e turno da turma. Além disso, alunos podem ser inseridos, seguindo as condições do critério acima, e removidos da turma, também seguindo as condições do critério acima.</li><li>Quando um aluno estiver inserido em uma turma, a mesma deve aparecer como um atributo do perfil do aluno.</li><li>Apenas um diretor poderá excluir turmas.</li><li>Na página de visualização de uma turma (a qual só pode ser acessada por funcionários), devem ser dispostos: seu nome, seu turno e a lista de alunos presentes naquela turma.</li><li>A cobertura de teste para a união dos arquivos/métodos/classes referentes a essa estória deve ser maior ou igual a 90%.
 
-**Total**: XX pontos
+**Total**: 47 pontos
 
 
 ## Pareamento
