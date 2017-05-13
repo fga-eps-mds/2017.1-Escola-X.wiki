@@ -20,3 +20,8 @@ Vinícius | :heavy_check_mark:  | :x:  | :heavy_check_mark: | :heavy_check_mark:
 ## Quadro de conhecimentos 
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimentoSprint1.jpg">
+
+
+## Retrospectiva
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retroS1.jpg">
