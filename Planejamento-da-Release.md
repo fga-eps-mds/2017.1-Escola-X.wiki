@@ -12,3 +12,5 @@
 
 * **EP01** - [Sistema de Gerenciamento de alunos](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/25)
 * **EP02** - [Sistema de Controlador de Presença e Notificação dos Pais](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/26)
+
+# RoadMap
