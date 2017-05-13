@@ -19,8 +19,8 @@
 | <b><i>US015</i></b> | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos. | 8 | :running_man: |
 | <b><i>US016</i></b> | Eu como funcionário da escola desejo registrar notificações para informar os responsáveis e os próprios alunos. | 13 | :heavy_check_mark: |
 | <b><i>US017</i></b> | Eu como funcionário da escola desejo visualizar advertência(s)/suspensão(ões) para saber a situação de determinado aluno. | 3 | :running_man:  |
-| <b><i>US018</i></b> | Eu como aluno desejo visualizar advertência(s)/suspensão(ões) para saber a minha situação. | 1 | |
-| <b><i>US019</i></b> | Eu como responsável desejo visualizar advertência(s)/suspensão(ões) para saber a situação do(s) aluno(s) sob minha responsabilidade. | 1 | |
+| <b><i>US018</i></b> | Eu como aluno desejo visualizar advertência(s)/suspensão(ões) para saber a minha situação. | 1 | :running_man: |
+| <b><i>US019</i></b> | Eu como responsável desejo visualizar advertência(s)/suspensão(ões) para saber a situação do(s) aluno(s) sob minha responsabilidade. | 1 | :running_man:  |
 | <b><i>US020</i></b> | Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. | 13 | :heavy_check_mark: :running_man: |
 | <b><i>US021</i></b> | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 | |
 
