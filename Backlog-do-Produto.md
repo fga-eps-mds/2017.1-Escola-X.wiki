@@ -1,41 +1,41 @@
 ## Estórias de Usuário
 
-| Identificador | Estória | Pontuação |
-| :---: | --- |  :---: |
-| <b><i>US01</i></b> | Eu como diretor desejo manter turmas para organizar os alunos devidamente em suas turmas. | 8 |
-| <b><i>US02</i></b> | Eu como diretor desejo manter disciplinas para gerenciar as disciplinas que são ofertadas.| 8 |
-| <b><i>US03</i></b> | Eu como funcionário da escola desejo consultar alunos para visualizar seus dados. | 5 |
-| <b><i>US04</i></b> | Eu como diretor desejo manter os professores para melhor administração dos alunos. | 5 |
-| <b><i>US05</i></b> | Eu como diretor desejo manter secretários para melhor administração dos alunos e responsáveis. | 8 |
-| <b><i>US06</i></b> | Eu como diretor desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 13 |
-| <b><i>US07</i></b> | Eu como aluno desejo visualizar o meu boletim a fim de acompanhar meu rendimento acadêmico. | 5 |
-| <b><i>US08</i></b> | Eu como responsável desejo visualizar o(s) boletim(ns) do(s) aluno(s) na qual sou responsável. | 5 |
-| <b><i>US09</i></b> | Eu como professor desejo visualizar as notas dos alunos dos quais leciono. | 3 |
-| <b><i>US010</i></b> | Eu como secretário desejo poder visualizar os boletins dos alunos para verificar se as informações estão corretas. | 5 |
-| <b><i>US011</i></b> | Eu como professor/diretor desejo registrar advertências para advertir os alunos. | 8 |
-| <b><i>US012</i></b> | Eu como diretor desejo registrar suspensões para suspender os alunos. | 5 |
-| <b><i>US013</i></b> | Eu como funcionário da escola desejo visualizar os dados das faltas de um aluno para me manter informado sobre a frequência acadêmica do mesmo. | 13 |
-| <b><i>US014</i></b> | Eu como aluno desejo visualizar os meus dados de faltas para me manter informado sobre a minha frequência acadêmica. | 8 |
-| <b><i>US015</i></b> | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos. | 8 |
-| <b><i>US016</i></b> | Eu como funcionário da escola desejo registrar notificações para informar os responsáveis e os próprios alunos. | 13 |
-| <b><i>US017</i></b> | Eu como funcionário da escola desejo visualizar advertência(s)/suspensão(ões) para saber a situação de determinado aluno. | 3 |
-| <b><i>US018</i></b> | Eu como aluno desejo visualizar advertência(s)/suspensão(ões) para saber a minha situação. | 1 |
-| <b><i>US019</i></b> | Eu como responsável desejo visualizar advertência(s)/suspensão(ões) para saber a situação do(s) aluno(s) sob minha responsabilidade. | 1 |
-| <b><i>US020</i></b> | Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. | 13 |
-| <b><i>US021</i></b> | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 |
+| Identificador | Estória | Pontuação | Check |
+| :---: | --- |  :---: | :---: |
+| <b><i>US01</i></b> | Eu como diretor desejo manter turmas para organizar os alunos devidamente em suas turmas. | 8 | :heavy_check_mark: |
+| <b><i>US02</i></b> | Eu como diretor desejo manter disciplinas para gerenciar as disciplinas que são ofertadas.| 8 | :heavy_check_mark: |
+| <b><i>US03</i></b> | Eu como funcionário da escola desejo consultar alunos para visualizar seus dados. | 5 | :heavy_check_mark: |
+| <b><i>US04</i></b> | Eu como diretor desejo manter os professores para melhor administração dos alunos. | 5 | :heavy_check_mark:  |
+| <b><i>US05</i></b> | Eu como diretor desejo manter secretários para melhor administração dos alunos e responsáveis. | 8 | :heavy_check_mark: |
+| <b><i>US06</i></b> | Eu como diretor desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 13 | |
+| <b><i>US07</i></b> | Eu como aluno desejo visualizar o meu boletim a fim de acompanhar meu rendimento acadêmico. | 5 | |
+| <b><i>US08</i></b> | Eu como responsável desejo visualizar o(s) boletim(ns) do(s) aluno(s) na qual sou responsável. | 5 | |
+| <b><i>US09</i></b> | Eu como professor desejo visualizar as notas dos alunos dos quais leciono. | 3 | |
+| <b><i>US010</i></b> | Eu como secretário desejo poder visualizar os boletins dos alunos para verificar se as informações estão corretas. | 5 | |
+| <b><i>US011</i></b> | Eu como professor/diretor desejo registrar advertências para advertir os alunos. | 8 | |
+| <b><i>US012</i></b> | Eu como diretor desejo registrar suspensões para suspender os alunos. | 5 | :heavy_check_mark: |
+| <b><i>US013</i></b> | Eu como funcionário da escola desejo visualizar os dados das faltas de um aluno para me manter informado sobre a frequência acadêmica do mesmo. | 13 | |
+| <b><i>US014</i></b> | Eu como aluno desejo visualizar os meus dados de faltas para me manter informado sobre a minha frequência acadêmica. | 8 | :heavy_check_mark: |
+| <b><i>US015</i></b> | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos. | 8 | |
+| <b><i>US016</i></b> | Eu como funcionário da escola desejo registrar notificações para informar os responsáveis e os próprios alunos. | 13 | :heavy_check_mark: |
+| <b><i>US017</i></b> | Eu como funcionário da escola desejo visualizar advertência(s)/suspensão(ões) para saber a situação de determinado aluno. | 3 | |
+| <b><i>US018</i></b> | Eu como aluno desejo visualizar advertência(s)/suspensão(ões) para saber a minha situação. | 1 | |
+| <b><i>US019</i></b> | Eu como responsável desejo visualizar advertência(s)/suspensão(ões) para saber a situação do(s) aluno(s) sob minha responsabilidade. | 1 | |
+| <b><i>US020</i></b> | Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. | 13 | |
+| <b><i>US021</i></b> | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 | |
 
 ## Estórias Técnicas
 
-| Identificador | Estória | Pontuação |
-| :---: | --- |  :---: |
-| <b><i>TS01</i></b> | Eu como desenvolvedor desejo refatorar o banco de dados para que seja possível o melhor entendimento sobre o mesmo. | 8 |
-| <b><i>TS02</i></b> |Eu como desenvolvedor desejo refatorar o código para que seja mais fácil uma possível manutenção sobre o mesmo.  | 3 |
-| <b><i>TS03</i></b> | Eu como desenvolvedor desejo refatorar o feedback para que seja mais visível os erros e sucessos na realização do login. | 1 |
-| <b><i>TS04</i></b> | Eu como desenvolvedor desejo colocar a opção de inserir uma imagem no cadastro dos alunos. | 8 |
-| <b><i>TS05</i></b> | Eu como desenvolvedor quero configurar o leitor de código de barras no meu sistema. | 21 |
-| <b><i>TS06</i></b> | Eu como desenvolvedor quero realizar a migração do banco de dados sqlite 3 para o postgresql. | 1 |
-| <b><i>TS07</i></b> | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 |
-| <b><i>TS08</i></b> | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 8 |
+| Identificador | Estória | Pontuação | Check |
+| :---: | --- |  :---: | :---: |
+| <b><i>TS01</i></b> | Eu como desenvolvedor desejo refatorar o banco de dados para que seja possível o melhor entendimento sobre o mesmo. | 8 | :heavy_check_mark:  |
+| <b><i>TS02</i></b> |Eu como desenvolvedor desejo refatorar o código para que seja mais fácil uma possível manutenção sobre o mesmo.  | 3 | |
+| <b><i>TS03</i></b> | Eu como desenvolvedor desejo refatorar o feedback para que seja mais visível os erros e sucessos na realização do login. | 1 | |
+| <b><i>TS04</i></b> | Eu como desenvolvedor desejo colocar a opção de inserir uma imagem no cadastro dos alunos. | 8 | |
+| <b><i>TS05</i></b> | Eu como desenvolvedor quero configurar o leitor de código de barras no meu sistema. | 21 | :heavy_check_mark:  |
+| <b><i>TS06</i></b> | Eu como desenvolvedor quero realizar a migração do banco de dados sqlite 3 para o postgresql. | 1 | |
+| <b><i>TS07</i></b> | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 | |
+| <b><i>TS08</i></b> | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 8 | |
 
 ## Pontuação Final
 
