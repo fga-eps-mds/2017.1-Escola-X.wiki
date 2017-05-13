@@ -1,10 +1,10 @@
 # Planejamento da Release
 
-**Data de início:** 22 Abril
+**Data de início:** 22 Abril    
 **Data de término:** 24 Junho
 
-**Quantidade de Sprints:** 9 sprints
-**Duração da Sprint:** 1 semana
+**Quantidade de Sprints:** 9 sprints     
+**Duração da Sprint:** 1 semana  
 
 # Épicos e Histórias
 
