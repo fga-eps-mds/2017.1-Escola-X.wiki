@@ -25,23 +25,31 @@
 | Desenvolvedor| É responsável pela concepção, construção e testes da aplicação proposta. | <ul> <li>Desenvolver as estórias.</li> <li>Testar as funcionalidades feitas.</li> </ul> |
 
 ## Product Backlog
-Todas as funcionalidades que serão desenvolvidas durante a *Release 2* estão disponíveis no [Backlog do Produto](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Backlog-do-Produto).
+<p align="justify"> Todas as funcionalidades que serão desenvolvidas durante a <i>Release 2</i> estão disponíveis no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Backlog-do-Produto">Backlog do Produto </a>. </p>
 
-As funcionalidades estão divididas em *User Stories* e foram pontuadas com a medida de tamanho *Story Point* através do *Planning Poker*.
+<p align="justify"> As funcionalidades estão divididas em <i>User Stories</i> e foram pontuadas com a medida de tamanho <i>Story Point</i> através do <i>Planning Poker</i>. </p>
 
 ## Sprint Planning
 ## Daily Scrum
-As reuniões diárias serão feitas conforme o quadro abaixo, tendo seu horário definido pelo **Scrum Master** da *Sprint* em questão:
+<p align="justify"> As reuniões diárias serão feitas conforme o quadro abaixo, tendo seu horário definido pelo <b>Scrum Master</b> da <i>Sprint</i> em questão: </p>
 
 ## Sprint Review
-A revisão da *Sprint* ocorrerá sempre nas reuniões aos Sábados (dia de fechamento da *Sprint*). Sua duração será de no máximo **2 hr** e nela será verificado quais *User Stories* foram feitas e realizar a adaptação das novas funcionalidades com as antigas.
+<p align="justify"> A revisão da <i>Sprint</i> ocorrerá sempre nas reuniões aos Sábados (dia de fechamento da <i>Sprint</i>). Sua duração será de no máximo <b>2 hr</b> e nela será verificado quais <i>User Stories</i> foram feitas e realizar a adaptação das novas funcionalidades com as antigas.</p>
 
 ## Sprint Retrospective
 
+<p align="justify">A retrospectiva acontece nas reuniões de sábado no dia do fechamento da <i>Sprint</i>, acontece nas duas primeiras horas que é dedicada para finalizar a semana da atual <i>sprint</i>. E a retrospectiva adotada pelo grupo foi de todos os integrantes falarem sobre os <b>pontos positivos</b>, <b>pontos negativos</b> e <b>pontos a melhorar</b> na <i>sprint</i> seguida.</p>
+
+<p align="justify">Todos os integrantes escrevem em papéis individuais sua opinião quanto ao desenvolvimento da equipe durante a semana sem se identificar. Depois é lido para todos e discutido os pontos mais citados e planejado as ações de melhoria para a próxima semana.</p>
+
 # XP
+<p align="justify"></p>
 
 ## Pareamento
+<p align="justify"></p>
+
 ## Integração Contínua
+<p align="justify"></p>
 
 # Kanban
-
+<p align="justify"></p>
