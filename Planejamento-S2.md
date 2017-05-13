@@ -19,6 +19,8 @@
 
 ## Papéis
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/papeisS2.jpg">
+
 ## Backlog
 
 | **ID** | **História** | **Pontuação** | **Responsáveis** |
@@ -46,11 +48,10 @@
 
 ## Pareamento
 
-<p align = "justify"> O pareamento é baseado no quadro de conhecimentos. </p>
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Pareamento1.jpg">
 
-
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/pareamentos1.png">
-
+***
+**Observação:** Fora decidido manter as mesmas duplas de pareamento da *Sprint* anterior já que metade das estórias de usuários não foram entregues, e a mudança de duplas poderia ocasionar em perda de produtividade.
 
 ## Presença
 
