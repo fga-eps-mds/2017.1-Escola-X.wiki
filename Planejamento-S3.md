@@ -59,7 +59,7 @@
 
 Aluno | Presente 
 :-----: | :--------:
-André Filho | :white_check_mark: : 
+André Filho | :white_check_mark: 
 Emanoel França | :white_check_mark: 
 Filipe Barcelos | :x:  
 Guilherme Araújo | :white_check_mark: 
