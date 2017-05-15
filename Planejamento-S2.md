@@ -1,8 +1,5 @@
 # Planejamento da Sprint
 
-
-### Sumário
-
 * [Resumo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S2#sprint-02)    
    * [Reunião](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S2#reuni%C3%A3o)    
    * [Papéis](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S2#pap%C3%A9is)    
