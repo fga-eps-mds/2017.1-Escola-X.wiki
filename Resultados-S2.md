@@ -45,6 +45,15 @@
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retrosS2.jpg">
 
+### Resultado das Sprint 1
+
+[Ações Tomadas Sprint 1](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#a%C3%A7%C3%B5es-tomadas)
+
+* <p align="justify">A equipe estudou teste e teve uma colaboração muito grande entre os membros que mais entendiam. Não restringindo apenas aos pares a troca de conhecimento, mas em grupos. 
+* <p align="justify">Melhorou um pouco a participação dos membros.
+* <p align="justify">GPP atualizou um pouco mais a wiki, mas ainda não está como deveria.
+
+
 ### Ações Tomadas
 
 * <p align="justify">Os horários das dailys ocorrerá mais cedo, ou de maneira que a maioria possa participar.</p>
