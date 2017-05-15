@@ -93,6 +93,7 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ## Evolução do Conhecimento
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimentoSprint2.jpg">
 
 ## Análise do <i>Scrum Master</i>
 
