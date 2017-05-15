@@ -1,5 +1,3 @@
-***
-
 * [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#monitoramento-e-controle)
    * [Status das Estórias no Fim da Sprint](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#status-das-est%C3%B3rias-no-fim-da-sprint)
    * [Burndown](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#burndown)
@@ -75,11 +73,35 @@ Vinícius | :heavy_check_mark:  | :x:  | :heavy_check_mark: | :heavy_check_mark:
 
 ## ABC Metric
 
+### Saída da Ferramenta
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ABCSprint1.png">
+
+### Gráfico Comparativo
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graABCSprint1.png">
+
 ## Complexidade Ciclomática
+
+### Saída da Ferramenta
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/complexidadeSprint1.png">
+
+### Gráfico Comparativo
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graComplexidadeSprint1.png">
 
 ## Tamanho das Classes
 
+### Saída da Ferramenta
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/tamanhoSprint1.png">
+
+### Gráfico Comparativo
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graTamanhoSprint1.png">
+
 ## Cobertura de Testes
+
+### Saída da Ferramenta
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coberturaSprint1.png">
+
+### Gráfico Comparativo
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graCoberturaSprint1.png">
 
 ## Análise do <i>Tracker</i>
 
