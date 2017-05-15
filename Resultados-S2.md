@@ -101,6 +101,8 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ## ABC Metric
 
+Ao analisar o [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) e observando as seguintes imagens sobre de saída da ferramenta e o gráfico comparativo, nessa sprint 2 essa métrica está dentro do considerado como bom, possuindo o seu valor inferior a <b>15</b> dentro do projeto inteiro. Na imagem sobre a Saída da ferramenta, foram encontrados 6 arquivos que não estão com o estipulado anteriormente. O gráfico comparativo mostra que a porcentagem considerado como <b>bons</b> diminuiu em comparação a sprint 1.
+
 ### Saída da Ferramenta
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/abcMetricSprint2.png">
@@ -110,6 +112,8 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graficoAbcMetricSprint2.png">
 
 ## Complexidade Ciclomática
+
+
 
 ### Saída da Ferramenta
 
