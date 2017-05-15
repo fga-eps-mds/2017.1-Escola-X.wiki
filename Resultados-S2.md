@@ -43,9 +43,7 @@
 
 ## Retrospectiva
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retroS2.jpg">
-
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retroS21.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retroS.jpg">
 
 ### Ações Tomadas
 
