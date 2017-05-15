@@ -92,6 +92,8 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ## Análise do <i>Scrum Master</i>
 
+<p align="justify">O pareamento da semana ocorreu melhor que na <i>sprint</i> anterior. A presença nas dailys melhorou um pouco, mas ainda foi um ponto criticado por conta dos horários. Quanto aos impedimentos, alguns deles foram resolvidos, e outros continuam pendentes como o cucumber e o travis.
+
 ## Análise do <i>Product Owner</i>
 
 ***
