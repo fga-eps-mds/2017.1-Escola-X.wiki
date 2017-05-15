@@ -29,6 +29,10 @@
 
 ## Status das Estórias no Fim da Sprint
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/statusSprint1.png">
+
+**Pontos Concluídos:** 42
+
 ## Burndown
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/burndownSprint1.png">
