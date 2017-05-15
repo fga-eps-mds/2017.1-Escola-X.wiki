@@ -27,8 +27,25 @@
 
 ***
 
-# Daily
+# Monitoramento e Controle
 
+## Status das Estórias no Fim da Sprint
+
+## Burndown
+
+## Velocity
+
+## Retrospectiva
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retroS1.jpg">
+
+### Ações Tomadas
+
+## Sentimentos
+
+## Produtividade
+
+## Dailys
 
 **Integrante** | **Dom** | **Seg** | **Ter**|**Qua**|**Qui**|**Sex**|
 ----|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -45,12 +62,36 @@ Naiara |  :heavy_check_mark:  | :heavy_check_mark:  | :x: | :heavy_check_mark: |
 Victor |  :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark:  | :x:  | 
 Vinícius | :heavy_check_mark:  | :x:  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark:  | 
 
-
-## Quadro de conhecimentos 
+## Evolução do Conhecimento
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimentoSprint1.jpg">
 
+## Análise do <i>Scrum Master</i>
 
-## Retrospectiva
+## Análise do <i>Product Owner</i>
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retroS1.jpg">
+***
+# Indicadores de Qualidade de Código
+
+## ABC Metric
+
+## Complexidade Ciclomática
+
+## Tamanho das Classes
+
+## Análise do <i>Product Owner</i>
+
+## Análise do <i>Tracker</i>
+
+***
+# EVM
+
+## Gráficos
+
+### Valor Planejado x Custo Real x Valor Agregado
+
+### Variação de Custos x Variação de Prazos
+
+### Índices de Desempenho
+
+## Análise do <i>Tracker</i>
