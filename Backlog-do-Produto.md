@@ -11,18 +11,18 @@
 | <b><i>US07</i></b> | Eu como aluno desejo visualizar o meu boletim a fim de acompanhar meu rendimento acadêmico. | 5 | |
 | <b><i>US08</i></b> | Eu como responsável desejo visualizar o(s) boletim(ns) do(s) aluno(s) na qual sou responsável. | 5 | |
 | <b><i>US09</i></b> | Eu como professor desejo visualizar as notas dos alunos dos quais leciono. | 3 | |
-| <b><i>US010</i></b> | Eu como secretário desejo poder visualizar os boletins dos alunos para verificar se as informações estão corretas. | 5 | |
-| <b><i>US011</i></b> | Eu como professor/diretor desejo registrar advertências para advertir os alunos. | 8 | |
-| <b><i>US012</i></b> | Eu como diretor desejo registrar suspensões para suspender os alunos. | 5 | :heavy_check_mark: |
-| <b><i>US013</i></b> | Eu como funcionário da escola desejo visualizar os dados das faltas de um aluno para me manter informado sobre a frequência acadêmica do mesmo. | 13 | :running_man:  |
-| <b><i>US014</i></b> | Eu como aluno desejo visualizar os meus dados de faltas para me manter informado sobre a minha frequência acadêmica. | 8 | :heavy_check_mark: |
-| <b><i>US015</i></b> | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos. | 8 | :running_man: |
-| <b><i>US016</i></b> | Eu como funcionário da escola desejo registrar notificações para informar os responsáveis e os próprios alunos. | 13 | :heavy_check_mark: |
-| <b><i>US017</i></b> | Eu como funcionário da escola desejo visualizar advertência(s)/suspensão(ões) para saber a situação de determinado aluno. | 3 | :running_man:  |
-| <b><i>US018</i></b> | Eu como aluno desejo visualizar advertência(s)/suspensão(ões) para saber a minha situação. | 1 | :running_man: |
-| <b><i>US019</i></b> | Eu como responsável desejo visualizar advertência(s)/suspensão(ões) para saber a situação do(s) aluno(s) sob minha responsabilidade. | 1 | :running_man:  |
-| <b><i>US020</i></b> | Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. | 13 | :heavy_check_mark: :running_man: |
-| <b><i>US021</i></b> | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 | |
+| <b><i>US10</i></b> | Eu como secretário desejo poder visualizar os boletins dos alunos para verificar se as informações estão corretas. | 5 | |
+| <b><i>US11</i></b> | Eu como professor/diretor desejo registrar advertências para advertir os alunos. | 8 | |
+| <b><i>US12</i></b> | Eu como diretor desejo registrar suspensões para suspender os alunos. | 5 | :heavy_check_mark: |
+| <b><i>US13</i></b> | Eu como funcionário da escola desejo visualizar os dados das faltas de um aluno para me manter informado sobre a frequência acadêmica do mesmo. | 13 | :running_man:  |
+| <b><i>US14</i></b> | Eu como aluno desejo visualizar os meus dados de faltas para me manter informado sobre a minha frequência acadêmica. | 8 | :heavy_check_mark: |
+| <b><i>US15</i></b> | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos. | 8 | :running_man: |
+| <b><i>US16</i></b> | Eu como funcionário da escola desejo registrar notificações para informar os responsáveis e os próprios alunos. | 13 | :heavy_check_mark: |
+| <b><i>US17</i></b> | Eu como funcionário da escola desejo visualizar advertência(s)/suspensão(ões) para saber a situação de determinado aluno. | 3 | :running_man:  |
+| <b><i>US18</i></b> | Eu como aluno desejo visualizar advertência(s)/suspensão(ões) para saber a minha situação. | 1 | :running_man: |
+| <b><i>US19</i></b> | Eu como responsável desejo visualizar advertência(s)/suspensão(ões) para saber a situação do(s) aluno(s) sob minha responsabilidade. | 1 | :running_man:  |
+| <b><i>US20</i></b> | Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. | 13 | :heavy_check_mark: :running_man: |
+| <b><i>US21</i></b> | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 | |
 
 ## Estórias Técnicas
 
