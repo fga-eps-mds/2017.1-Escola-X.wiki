@@ -77,11 +77,18 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ## ABC Metric
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/abcMetricSprint2.png">
+
 ## Complexidade Ciclomática
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/.png">
 
 ## Tamanho das Classes
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/tamanhoDasClassesSprint2.png">
+
 ## Cobertura de Testes
+
 
 ## Análise do <i>Tracker</i>
 
