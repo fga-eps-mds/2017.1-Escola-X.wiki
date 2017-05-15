@@ -43,6 +43,11 @@
 
 ### Ações Tomadas
 
+* <p align="justify">Para o <i>conhecimento de testes</i> foi conversado com todos do equipe para que tomassem algumas iniciativas: primeiro pesquisar na internet sobre testes (já que alguns ainda não tinham ao menos procurado sobre), ver se alguém da equipe pode sanar alguma dúvida ou explicar sobre testes, e caso ainda estivessem com dúvidas procurassem o coache. (E para caso as dúvidas fossem pertinentes de vários membros, um dojô de teste seria uma alternativa) </p>
+* <p align="justify">Para os horários dos dailys procurar uma maneira mais eficiente para que todos os membros participem, ajudando a minimizar o gap de comunicação.
+* <p align="justify">GPP ter o compromisso de atualizar a wiki e manter up-to-date.</p>
+
+
 ## Sentimentos
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/sentimentoSprint1.jpg">
