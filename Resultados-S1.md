@@ -134,6 +134,8 @@ Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com
 
 ## Análise do <i>Tracker</i>
 
+<p align = "justify"> Todas as métricas colhidas pela ferramenta, ou melhoraram em relação ao projeto todo (<b>ABC Metric</b> e <b>Complexidade Ciclomática</b>) ou continuaram excelente (<b>Tamanho das Classes</b>). A <b>Cobertura de Testes</b> mesmo aumentando consideravelmente, ainda está abaixo do aceitável pela disciplina, que é <b>90%</b>. Para que esse indicador melhore ainda mais, o estudo de testes em <i>Rails</i> será intensificado. </p>
+
 ***
 # EVM
 
