@@ -33,7 +33,8 @@
 
 ## Burndown
 
-<img src= >
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/burndownSprint2.jpg">
+
 ## Velocity
 
 ## Retrospectiva
@@ -65,7 +66,6 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ## Evolução do Conhecimento
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimentoSprint1.jpg">
 
 ## Análise do <i>Scrum Master</i>
 
