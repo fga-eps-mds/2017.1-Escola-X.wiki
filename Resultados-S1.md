@@ -81,6 +81,8 @@ Vinícius | :heavy_check_mark:  | :x:  | :heavy_check_mark: | :heavy_check_mark:
 
 ## Análise do <i>Product Owner</i>
 
+A maior parte das histórias foram entregues, os critérios de aceitação auxiliaram a equipe de desenvolvimento com a implementação das histórias, contudo algumas histórias importantes não foram implementadas, ficando como débitos para a próxima sprint.
+
 ***
 # Indicadores de Qualidade de Código
 
