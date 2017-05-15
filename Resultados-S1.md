@@ -73,13 +73,18 @@ Vinícius | :heavy_check_mark:  | :x:  | :heavy_check_mark: | :heavy_check_mark:
 
 ## ABC Metric
 
+Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) para ser considerado bom, um arquivo deve ter o valor abaixo de **15**. Segundo a *Saída da Ferramenta*, 2 arquivos não estão de acordo com o estipulado. No *Gráfico Comparativo* é possível ver que a porcentagem de arquivos considerados **bons** no projeto aumentou em relação a *Release 1*.
+
 ### Saída da Ferramenta
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/ABCSprint1.png">
 
 ### Gráfico Comparativo
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graABCSprint1.png">
 
+
 ## Complexidade Ciclomática
+
+Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) para ser considerado excelente, um arquivo deve ter o valor até no máximo **3**. Segundo a *Saída da Ferramenta*, 2 arquivos não estão de acordo com o estipulado. No *Gráfico Comparativo* é possível ver que a porcentagem de arquivos considerados **excelentes** no projeto aumentou em relação a *Release 1*.
 
 ### Saída da Ferramenta
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/complexidadeSprint1.png">
@@ -89,6 +94,8 @@ Vinícius | :heavy_check_mark:  | :x:  | :heavy_check_mark: | :heavy_check_mark:
 
 ## Tamanho das Classes
 
+Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) para ser considerado bom, um arquivo deve ter o valor até no máximo **100**. Segundo a *Saída da Ferramenta*, todos os arquivos estão de acordo com o estipulado. No *Gráfico Comparativo* é possível ver que a porcentagem de arquivos considerados **bons** no projeto continuou **100%**.
+
 ### Saída da Ferramenta
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/tamanhoSprint1.png">
 
@@ -96,6 +103,9 @@ Vinícius | :heavy_check_mark:  | :x:  | :heavy_check_mark: | :heavy_check_mark:
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graTamanhoSprint1.png">
 
 ## Cobertura de Testes
+
+
+Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) para ser considerado bom, o projeto deve ter no mínimo 90% de cobertura de testes. Segundo a *Saída da Ferramenta*, o projeto está com **80.68%** de cobertura. E no *Gráfico Comparativo* é possível ver que a cobertura aumentou em relação a *Release 1*.
 
 ### Saída da Ferramenta
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coberturaSprint1.png">
