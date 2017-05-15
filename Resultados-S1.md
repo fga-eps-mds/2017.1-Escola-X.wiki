@@ -126,6 +126,8 @@ Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com
 ***
 # EVM
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evmSprint1.png">
+
 ## Gráficos
 
 ### Valor Planejado x Custo Real x Valor Agregado
