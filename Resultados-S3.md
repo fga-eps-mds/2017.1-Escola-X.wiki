@@ -8,7 +8,7 @@
       * [[Ações Tomadas]]
    * [[Sentimentos]]
    * [[Produtividade]]
-   * [[Dailys]]
+   * [[Daily]]
    * [[Evolução do Conhecimento]]
    * [[Análise do <i>Scrum Master</i>]]
    * [[Análise do <i>Product Owner</i>]]
@@ -26,3 +26,20 @@
    * [[Análise do <i>Tracker</i>]]
 
 ***
+
+## Daily
+
+**Integrante** | **Dom** | **Seg** | **Ter**|**Quar**|**Quin**|**Sex**|
+----|:---:|:---:|:---:|:---:|:---:|:---:|
+André | :heavy_minus_sign: | | | |  |  | 
+Emanoel |  :heavy_minus_sign: |   |   |   |    |  | 
+Filipe |  :heavy_minus_sign: | | | | | | 
+Guilherme |  :heavy_minus_sign: |  |  |  | |  | 
+Igor |  :heavy_minus_sign: |  |  |   |    |   |     
+Leonardo |  :heavy_minus_sign:  |   |   |   |    |   | 
+Lucas |  :heavy_minus_sign: |  | |  |   |  | 
+Batista |  :heavy_minus_sign: |  |  |  |   |  | 
+Figueiredo |  :heavy_minus_sign: |  |  |  |    |    | 
+Naiara |  :heavy_minus_sign: |  |  |  |   | |
+Victor |   :heavy_minus_sign: |   |  |  |   |  | 
+Vinícius |  :heavy_minus_sign:  |  |  |  |   | | 
