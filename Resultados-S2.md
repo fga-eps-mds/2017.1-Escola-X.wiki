@@ -43,9 +43,15 @@
 
 ## Retrospectiva
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retroS.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retrosS2.jpg">
 
 ### Ações Tomadas
+
+* <p align="justify">Os horários das dailys ocorrerá mais cedo, ou de maneira que a maioria possa participar.</p>
+* <p align="justify">GPP atualizar os débitos da wiki, para que seja mais fácil manter up-to-date.</p>
+* <p align="justify">Conscientizar todos os membros que a reunião de sábado não é para tentar terminar as histórias, já que é time-in-box e o foco da reunião não é esse.
+* <p align="justify">GPP terminar as análises antes da reunião, ou na reunião desde que não atrase a retrospectiva.
+* <p align="justify">Conscientizar membros quanto às brincadeiras fora de hora, evitando assim os membros dispersos para que a reunião seja produtiva e eficiente (talvez até mais rápida).
 
 ## Sentimentos
 
