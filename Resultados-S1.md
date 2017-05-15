@@ -1,3 +1,32 @@
+***
+
+* [[Monitoramento e Controle]]
+   * [[Status das Estórias no Fim da Sprint]]
+   * [[Burndown]]
+   * [[Velocity]]
+   * [[Retrospectiva]]
+      * [[Ações Tomadas]]
+   * [[Sentimentos]]
+   * [[Produtividade]]
+   * [[Dailys]]
+   * [[Evolução do Conhecimento]]
+   * [[Análise do <i>Scrum Master</i>]]
+   * [[Análise do <i>Product Owner</i>]]
+* [[Indicadores de Qualidade do Código]]
+   * [[ABC Metric]]
+   * [[Complexidade Ciclomática]]
+   * [[Tamanho das Classes]]
+   * [[Cobertura de Testes]]
+   * [[Análise do <i>Tracker</i>]]
+* [[EVM]]
+   * [[Gráficos]]
+      * [[Valor Planejado x Custo Real x Valor Agregado]]
+      * [[Variação de Custos x Variação de Prazos]]
+      * [[Índices de Desempenho]]
+   * [[Análise do <i>Tracker</i>]]
+
+***
+
 # Daily
 
 
@@ -10,8 +39,8 @@ Guilherme |  :heavy_check_mark:  | :x:  |:heavy_check_mark:  |:heavy_check_mark:
 Igor | :x:    | :x:  | :heavy_check_mark: | :x: | :heavy_check_mark:  | :x:  |     
 Leonardo | :heavy_check_mark:  |  :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark:  | 
 Lucas | :heavy_check_mark:  | :x:  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark:  | 
-Matheus Batista |  :heavy_check_mark:  | :x:  | :heavy_check_mark: |:heavy_check_mark:  | :heavy_check_mark:  | :x:  | 
-Matheus Figueiredo |  :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  | :x:  | 
+Batista |  :heavy_check_mark:  | :x:  | :heavy_check_mark: |:heavy_check_mark:  | :heavy_check_mark:  | :x:  | 
+Figueiredo |  :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  | :x:  | 
 Naiara |  :heavy_check_mark:  | :heavy_check_mark:  | :x: | :heavy_check_mark: | :x:  | :x:  | 
 Victor |  :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark:  | :x:  | 
 Vinícius | :heavy_check_mark:  | :x:  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark:  | 
