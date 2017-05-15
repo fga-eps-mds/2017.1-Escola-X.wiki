@@ -81,7 +81,7 @@ Vinícius | :heavy_check_mark:  | :x:  | :heavy_check_mark: | :heavy_check_mark:
 
 ## Análise do <i>Product Owner</i>
 
-A maior parte das histórias foram entregues, os critérios de aceitação auxiliaram a equipe de desenvolvimento com a implementação das histórias, contudo algumas histórias importantes não foram implementadas, ficando como débitos para a próxima sprint.
+A maior parte das histórias foram entregues, os critérios de aceitação auxiliaram a equipe de desenvolvimento com a implementação das histórias, contudo algumas histórias importantes não foram implementadas, ficando como débitos para a próxima sprint. Os critérios de aceitação foram validados com o cliente e auxiliaram este a entender como funciona os critérios de aceitação e que toda semana será entregue um incremento de software a ele, tendo assim uma funcionalidade nova ao fim de cada sprint.
 
 ***
 # Indicadores de Qualidade de Código
