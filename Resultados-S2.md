@@ -77,15 +77,28 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ## ABC Metric
 
+### Saída da Ferramenta
+
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/abcMetricSprint2.png">
+
+### Gráfico Comparativo
 
 ## Complexidade Ciclomática
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/.png">
+### Saída da Ferramenta
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/complexidade.png">
+
+### Gráfico Comparativo
+
 
 ## Tamanho das Classes
 
+### Saída da Ferramenta
+
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/tamanhoDasClassesSprint2.png">
+
+### Gráfico Comparativo
 
 ## Cobertura de Testes
 
