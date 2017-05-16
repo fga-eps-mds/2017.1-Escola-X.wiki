@@ -161,7 +161,7 @@ O tamanho das classes se manteve constando em seu valor <b>100%</b>, já a ABC M
 ***
 # EVM
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evmSprint2.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evmSprint2.png">
 
 ## Gráficos
 
