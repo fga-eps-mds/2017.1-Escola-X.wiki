@@ -101,6 +101,8 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ## Análise do <i>Product Owner</i>
 
+<p align="justify">Todos os critérios de aceitação definidos para as estórias desta <i>sprint</i> foram aceitos pelo diretor, em reunião presencial. Todas as estórias, com exceção da <b>US 20</b>, foram concluídas, passando em todos os critérios definidos. A estória <b>US 20</b> requer um pouco mais de esforço do que as outras definidas para esta sprint, pois um pequeno sistema deve ser feito à parte para que seja possível ler/armazenar/registrar as presenças dos alunos quando esses entram no colégio; por isso, a mesma não foi terminada nesta <i>sprint</i>.
+
 ***
 # Indicadores de Qualidade de Código
 
