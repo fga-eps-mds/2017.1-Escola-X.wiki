@@ -31,15 +31,17 @@
 
 **Integrante** | **Dom** | **Seg** | **Ter**|**Quar**|**Quin**|**Sex**|
 ----|:---:|:---:|:---:|:---:|:---:|:---:|
-André | :heavy_minus_sign: | | | |  |  | 
-Emanoel |  :heavy_minus_sign: |   |   |   |    |  | 
-Filipe |  :heavy_minus_sign: | | | | | | 
-Guilherme |  :heavy_minus_sign: |  |  |  | |  | 
-Igor |  :heavy_minus_sign: |  |  |   |    |   |     
-Leonardo |  :heavy_minus_sign:  |   |   |   |    |   | 
-Lucas |  :heavy_minus_sign: |  | |  |   |  | 
-Batista |  :heavy_minus_sign: |  |  |  |   |  | 
-Figueiredo |  :heavy_minus_sign: |  |  |  |    |    | 
-Naiara |  :heavy_minus_sign: |  |  |  |   | |
-Victor |   :heavy_minus_sign: |   |  |  |   |  | 
-Vinícius |  :heavy_minus_sign:  |  |  |  |   | | 
+André | :heavy_minus_sign: |:heavy_check_mark: | | |  |  | 
+Emanoel |  :heavy_minus_sign: |  :heavy_check_mark: |   |   |    |  | 
+Filipe |  :heavy_minus_sign: | :heavy_check_mark:| | | | | 
+Guilherme |  :heavy_minus_sign: |:heavy_check_mark:  |  |  | |  | 
+Igor |  :heavy_minus_sign: | :heavy_check_mark: |  |   |    |   |     
+Leonardo |  :heavy_minus_sign:  | :heavy_check_mark:  |   |   |    |   | 
+Lucas |  :heavy_minus_sign: |:heavy_check_mark:  | |  |   |  | 
+Batista |  :heavy_minus_sign: |:heavy_check_mark:  |  |  |   |  | 
+Figueiredo |  :heavy_minus_sign: |:heavy_check_mark:  |  |  |    |    | 
+Naiara |  :heavy_minus_sign: |:heavy_check_mark:  |  |  |   | |
+Victor |   :heavy_minus_sign: | :heavy_check_mark:  |  |  |   |  | 
+Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: |  |  |   | | 
+
+<p align = "justify"> <b>Obs:</b> A Daily não ocorreu no dia <i>14/05/2017</i> por uma decisão do Scrum Master da semana, observando a ineficiência das Dailys nos domingos nas <i>Sprints</i> passadas e por ser <b>Dia das Mães</b>. </p>
