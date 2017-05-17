@@ -51,10 +51,34 @@
 <p align="justify"></p>
 
 ## Pareamento
-<p align="justify"></p>
+
+<p align="justify">Programação em par é uma das práticas mais conhecidas e polêmicas utilizadas pelos que adotam o <i>Extreme Programmin</i>. É sugerido que todo e qualquer código produzido no projeto sera sempre implementado por duas pessoas juntas, diante do mesmo computador, revezando-se no teclado.</p>
+
+<p align="justify">Baseadas em um conjunto de práticas coeso que pode ser eficaz em inúmeros projetos. A programação em par é uma destas práticas e tem grande potencial para resolver diversos problemas que afetam os projetos de software, embora não todos, naturalmente. Um dos principais benefícios da programação em par é a permanente <b>inspeção de código</b> que ocorre durante seu uso. </p>
+
+<p align="justify">A programação em par é uma forma eficaz de <b>reduzir a incidência de bugs</b> em um sistema. Isso se deve em grande parte às visões complementares que atuam durante o uso dessa prática. 
+
+Equipes que trabalham em par conseguem reduzir drasticamente a inserção de defeitos em seus códigos.
+
+A programação em par ajuda os desenvolvedores a criarem soluções mais simples, mais rápidas de implementar e mais fáceis de manter. Isso ocorre em grande parte devido à oportunidade de dialogar e trocar idéias sobre programas que estejam sendo desenvolvidos.
+
+A programação em par produz um efeito conhecido como pressão do par que faz com que os desenvolvedores tenham maior foco na atividade e faz com que isso se mantenha por mais tempo.
+
+Uma das características mais marcantes da programação em par é a sua capacidade de disseminação de conhecimento, especialmente em projetos xp, nos quais os desenvolvedores sempre trocam de pares, fazendo com que haja maior compartilhamento de informações ao longo do projeto. 
+
+A programação em par também é uma forma de fazer com que o desenvolvedor tenha mais confiança no código que produz. Afinal, o código foi produzido por ele e mais outra pessoa que o ajudou a revisá-lo.
+
+O conjunto de características apresentadas acima faz com que a programação em par acelere o desenvolvimento significativamente, embora à primeira vista pareça o contrário. Em função da redução de bugs (e conseqüente redução no tempo de depuração), pressão do par, maior simplicidade das soluções, disseminação do conhecimento, maior confiança nas soluções, entre outros efeitos que a programação em par produz, uma atividade feita em par normalmente é encerrada mais rapidamente que outra feita por um programador solitário.
 
 ## Integração Contínua
 <p align="justify"></p>
 
 # Kanban
 <p align="justify"></p>
+
+
+
+
+# Referências 
+
+http://www.desenvolvimentoagil.com.br/xp/praticas/programacao_par
