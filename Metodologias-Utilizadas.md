@@ -31,7 +31,7 @@
 
 ## Sprint Planning 
 
-<p align = "justify"> O *Sprint Planning* será sempre realizada junto ao *Sprint Review* e terá duração de no máximo **2hr**. Nela serão definidos os **papéis** da *Sprint*, quais estórias serão realizadas, o quadro de conhecimentos é atualizado e são geradas as duplas para o **pareamento**.</p>
+<p align = "justify"> O <i>Sprint Planning</i> será sempre realizada junto ao <i>Sprint Review<,i> e terá duração de no máximo <b>2hr</b>. Nela serão definidos os <b>papéis</b> da <i>Sprint</i>, quais estórias serão realizadas, o quadro de conhecimentos é atualizado e são geradas as duplas para o <b>pareamento</b>.</p>
 
 ## Daily Scrum
 <p align="justify"> As reuniões diárias serão feitas conforme o quadro abaixo, tendo seu horário definido pelo <b>Scrum Master</b> da <i>Sprint</i> em questão: </p> 
