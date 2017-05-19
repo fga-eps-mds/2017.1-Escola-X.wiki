@@ -1,11 +1,11 @@
 # Planejamento da Sprint
 
-* [Resumo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S2#sprint-02)    
-   * [Reunião](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S2#reuni%C3%A3o)    
-   * [Papéis](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S2#pap%C3%A9is)    
-   * [Backlog](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S2#backlog)    
-   * [Pareamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S2#pareamento)    
-   * [Presença](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S2#presen%C3%A7a)    
+* [Resumo](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S3#sprint-03)    
+   * [Reunião](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S3#reuni%C3%A3o)    
+   * [Papéis](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S3#pap%C3%A9is)    
+   * [Backlog](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S3#backlog)    
+   * [Pareamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S3#pareamento)    
+   * [Presença](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S3#presen%C3%A7a)    
 
 ## Sprint 03
 
