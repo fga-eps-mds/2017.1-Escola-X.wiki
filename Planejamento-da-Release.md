@@ -20,3 +20,8 @@
 # RoadMap
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/roadmaptest.png" >
+
+# Conhecimento Inicial
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimentoInicial.png" >
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/legendaConhecimento.png" >
