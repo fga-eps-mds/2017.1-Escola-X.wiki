@@ -13,19 +13,19 @@
 
 ## Estórias
 
-<p justify="align">Na reunião do dia 21/04 não teve tempo para se finalizar todas as estórias, então ficou a finalização destas durante a <i>sprint 0</i>. As estórias foram refeitas e retrabalhadas durante a semana, com a ajuda dos coaches. Mas as estórias ficaram de ser pontuadas na reunião da <i>Sprint 1</i>.</p>
+<p align = "justify">Na reunião do dia 21/04 não teve tempo para se finalizar todas as estórias, então ficou a finalização destas durante a <i>sprint 0</i>. As estórias foram refeitas e retrabalhadas durante a semana, com a ajuda dos coaches. Mas as estórias ficaram de ser pontuadas na reunião da <i>Sprint 1</i>.</p>
 
 ## Sentimentos
 
-<p justify="align">Foi decidido fazer a análise do sentimento baseado no livro "Scrum: a arte de fazer o dobro do trabalho na metade do tempo" de Jeff Sutherland. No qual o autor mostra que a felicidade influencia nas entregas, assim como outros sentimentos que envolvem a "falta de felicidade" atrapalha as entregas. É uma tentativa da análise da correlação entre estes fatores.</p>
+<p align = "justify">Foi decidido fazer a análise do sentimento baseado no livro "Scrum: a arte de fazer o dobro do trabalho na metade do tempo" de Jeff Sutherland. No qual o autor mostra que a felicidade influencia nas entregas, assim como outros sentimentos que envolvem a "falta de felicidade" atrapalha as entregas. É uma tentativa da análise da correlação entre estes fatores.</p>
 
-<p justify="align">O acompanhamento dos sentimentos também é um <b>indicador</b> qualitativo para saber como estão os membros estão se sentindo. E a partir disso outros membros do grupo podem oferecer ajuda, seja relacionado a matéria ou não. </p>
+<p align = "justify">O acompanhamento dos sentimentos também é um <b>indicador</b> qualitativo para saber como estão os membros estão se sentindo. E a partir disso outros membros do grupo podem oferecer ajuda, seja relacionado a matéria ou não. </p>
 
-<p justify="align">Foi definido a utilização de 5 possíveis post-its para a representação do sentimento no dia. Que varia entre empolgação, êxtase, zen, calmo a estressado, irritado.</p> 
+<p align = "justify">Foi definido a utilização de 5 possíveis post-its para a representação do sentimento no dia. Que varia entre empolgação, êxtase, zen, calmo a estressado, irritado.</p> 
 
 ## Daily
 
-<p justify="align">Não se realizou dailys nessa <i>Sprint</i>, já que ela foi focada para o estudo de testes e alinhamento de conhecimento dos membros de GPP com a linguagem.</p>
+<p align = "justify">Não se realizou dailys nessa <i>Sprint</i>, já que ela foi focada para o estudo de testes e alinhamento de conhecimento dos membros de GPP com a linguagem.</p>
 
 ## Evolução do Conhecimento
 
@@ -33,8 +33,8 @@
 
 ## Análise do Scrum Master
 
-<p justify="align">Não se teve papéis nessa Sprint.</p>
+<p align = "justify">Não se teve papéis nessa Sprint.</p>
 
 ## Análise do Product Owner
 
-<p justify="align">Não se teve papéis nessa Sprint.</p>
+<p align = "justify">Não se teve papéis nessa Sprint.</p>
