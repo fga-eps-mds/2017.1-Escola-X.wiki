@@ -13,9 +13,9 @@
 
 ## Reunião
 
-<p align = "justify"><b>Data</b>: 21/04
+<p align = "justify"><b>Data</b>: 29/04
 <p align = "justify"><b>Local</b>: Casa da Naiara
-<p align = "justify"><b>Horário</b>: 14h00 às 22h00
+<p align = "justify"><b>Horário</b>: 14h00 às 18h00
 <p align = "justify"><b>Descrição</b>: </p>
 
 ## Papéis
