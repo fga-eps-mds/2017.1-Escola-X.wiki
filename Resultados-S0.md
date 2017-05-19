@@ -1,10 +1,10 @@
-* [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#monitoramento-e-controle)
-   * [Estórias](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#status-das-est%C3%B3rias-no-fim-da-sprint)
-   * [Sentimentos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#sentimentos)
-   * [Daily](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#daily)
-   * [Evolução do Conhecimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#evolu%C3%A7%C3%A3o-do-conhecimento)
-   * [Análise do <i>Scrum Master</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#an%C3%A1lise-do-scrum-master)
-   * [Análise do <i>Product Owner</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#an%C3%A1lise-do-product-owner)
+* [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S0#monitoramento-e-controle)
+   * [Estórias](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S0#est%C3%B3rias)
+   * [Sentimentos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S0#sentimentos)
+   * [Daily](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S0#daily)
+   * [Evolução do Conhecimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S0#evolu%C3%A7%C3%A3o-do-conhecimento)
+   * [Análise do <i>Scrum Master</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S0#an%C3%A1lise-do-scrum-master)
+   * [Análise do <i>Product Owner</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S0#an%C3%A1lise-do-product-owner)
 
 
 ***
