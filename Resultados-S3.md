@@ -79,6 +79,8 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ## Análise do <i>Product Owner</i>
 
+<p align="justify">A maioria dos critérios de aceitação definidos para as estórias desta sprint foram aceitos pelo diretor, em reunião presencial. Alguns foram corrigidos na própria reunião. </p>
+
 ***
 # Indicadores de Qualidade de Código
 
