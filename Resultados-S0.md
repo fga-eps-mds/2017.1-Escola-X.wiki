@@ -1,32 +1,38 @@
 * [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#monitoramento-e-controle)
-   * [Status das Estórias no Fim da Sprint](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#status-das-est%C3%B3rias-no-fim-da-sprint)
-   * [Burndown](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#burndown)
-   * [Velocity](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#velocity)
-   * [Retrospectiva](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#retrospectiva)
-      * [Ações Tomadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#a%C3%A7%C3%B5es-tomadas)
+   * [Estórias](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#status-das-est%C3%B3rias-no-fim-da-sprint)
    * [Sentimentos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#sentimentos)
-   * [Produtividade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#produtividade)
    * [Daily](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#daily)
    * [Evolução do Conhecimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#evolu%C3%A7%C3%A3o-do-conhecimento)
    * [Análise do <i>Scrum Master</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#an%C3%A1lise-do-scrum-master)
    * [Análise do <i>Product Owner</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#an%C3%A1lise-do-product-owner)
-* [Indicadores de Qualidade do Código](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#indicadores-de-qualidade-de-c%C3%B3digo)
-   * [ABC Metric](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#abc-metric)
-   * [Complexidade Ciclomática](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#complexidade-ciclom%C3%A1tica)
-   * [Tamanho das Classes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#tamanho-das-classes)
-   * [Cobertura de Testes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#cobertura-de-testes)
-   * [Análise do <i>Tracker</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#an%C3%A1lise-do-tracker)
-* [EVM](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#evm)
-   * [Gráficos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#gr%C3%A1ficos)
-      * [Valor Planejado x Custo Real x Valor Agregado](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#valor-planejado-x-custo-real-x-valor-agregado)
-      * [Variação de Custos x Variação de Prazos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#varia%C3%A7%C3%A3o-de-custos-x-varia%C3%A7%C3%A3o-de-prazos)
-      * [Índices de Desempenho](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#%C3%8Dndices-de-desempenho)
-   * [Análise do <i>Tracker</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S1#an%C3%A1lise-do-tracker-1)
+
 
 ***
 
 # Monitoramento e Controle
 
+## Estórias
+
+## Sentimentos
+
+<p justify="align">Foi decidido fazer a análise do sentimento baseado no livro "Scrum: a arte de fazer o dobro do trabalho na metade do tempo" de Jeff Sutherland. No qual o autor mostra que a felicidade influencia nas entregas, assim como outros sentimentos que envolvem a "falta de felicidade" atrapalha as entregas. É uma tentativa da análise da correlação entre estes fatores.</p>
+
+<p justify="align">O acompanhamento dos sentimentos também é um <b>indicador</b> qualitativo para saber como estão os membros estão se sentindo. E a partir disso outros membros do grupo podem oferecer ajuda, seja relacionado a matéria ou não. </p>
+
+<p justify="align">Foi definido a utilização de 5 possíveis post-its para a representação do sentimento no dia. Que varia entre empolgação, êxtase, zen, calmo a estressado, irritado.</p> 
+
+## Daily
+
+<p justify="align">Não se realizou dailys nessa <i>Sprint</i>, já que ela foi focada para o estudo de testes e alinhamento de conhecimento dos membros de GPP com a linguagem.</p>
+
 ## Evolução do Conhecimento
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimentoSprint0.jpg" >
+
+## Análise do Scrum Master
+
+<p justify="align">Não se teve papéis nessa Sprint.</p>
+
+## Análise do Product Owner
+
+<p justify="align">Não se teve papéis nessa Sprint.</p>
