@@ -13,6 +13,8 @@
 
 ## Estórias
 
+<p justify="align">Na reunião do dia 21/04 não teve tempo para se finalizar todas as estórias, então ficou a finalização destas durante a <i>sprint 0</i>. As estórias foram refeitas e retrabalhadas durante a semana, com a ajuda dos coaches. Mas as estórias ficaram de ser pontuadas na reunião da <i>Sprint 1</i>.</p>
+
 ## Sentimentos
 
 <p justify="align">Foi decidido fazer a análise do sentimento baseado no livro "Scrum: a arte de fazer o dobro do trabalho na metade do tempo" de Jeff Sutherland. No qual o autor mostra que a felicidade influencia nas entregas, assim como outros sentimentos que envolvem a "falta de felicidade" atrapalha as entregas. É uma tentativa da análise da correlação entre estes fatores.</p>
