@@ -28,19 +28,16 @@
   - [Planejamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S4)
   - [[Resultados]]
 * **Sprint 5**
-  - [[Planejamento]]
+  - [Planejamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S5)
   - [[Resultados]]
 * **Sprint 6**
-  - [[Planejamento]]
+  - [Planejamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S6)
   - [[Resultados]]
 * **Sprint 7**
-  - [[Planejamento]]
+  - [Planejamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S7)
   - [[Resultados]]
 * **Sprint 8**
-  - [[Planejamento]]
-  - [[Resultados]]
-* **Sprint 9**
-  - [[Planejamento]]
+  - [Planejamento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Planejamento-S8)
   - [[Resultados]]
 
 ### Release 01
