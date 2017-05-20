@@ -51,7 +51,7 @@
 <p align="justify">Todos os integrantes escrevem em papéis individuais sua opinião quanto ao desenvolvimento da equipe durante a semana sem se identificar. Depois é lido para todos e discutido os pontos mais citados e planejado as ações de melhoria para a próxima semana.</p>
 
 # XP
-<p align="justify"></p>
+<p align="justify">A Extreme Programming (XP) é uma Metodologia Ágil para equipes pequenas e médias que desenvolvem software baseado em requisitos vagos e que se modificam rapidamente. Entre as principais diferenças da XP em relação às Metodologias Clássicas estão o feedback constante, a abordagem incremental e o encorajamento da comunicação entre as pessoas.</p>
 
 ## Pareamento
 
