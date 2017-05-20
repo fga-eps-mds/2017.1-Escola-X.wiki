@@ -24,11 +24,15 @@
 
 | **ID** | **História** | **Pontuação** | **Responsáveis** |
 | ------ | ------------ | ------------- | ---------------- |
-| US06   | Eu como diretor desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 13 | Victor e Igor |
-| TS08   | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 8 | Lucas e Guilherme |
-| TS07  | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 | Batista e Emanoel |
-| US15   | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos.  | 8 | Figueiredo e Naiara  |
-| US13   | Eu como funcionário da escola desejo visualizar os dados das faltas de um aluno para me manter informado sobre a frequência acadêmica do mesmo. | 13 | André e Vinicius |
+| US06   | Eu como diretor desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 13 |  |
+| TS07  | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 |  |
+| US15   | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos.  | 8 | Matheus Batista e Guilherme  |
+| US21  | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 |  |
+| TS02  | Eu como desenvolvedor desejo refatorar o código para que seja mais fácil uma possível manutenção sobre o mesmo. | 3  |   |
+| TS04  | Eu como desenvolvedor desejo colocar a opção de inserir uma imagem no cadastro dos alunos. | 8 | |
+| TS09  | Eu como desenvolvedor desejo converter testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. | 8 |   |
+
+
 
 
 ### Critérios de Aceitação das Histórias de Usuário
@@ -55,11 +59,11 @@ Aluno | Presente
 :-----: | :--------:
 André Filho | :white_check_mark: 
 Emanoel França | :white_check_mark: 
-Filipe Barcelos | :x:  
+Filipe Barcelos | :white_check_mark:  
 Guilherme Araújo | :white_check_mark: 
-Igor Sousa | :x: 
-Leonardo Oliveira | :x: 
-Lucas Mattioli | :x:
+Igor Sousa | :white_check_mark: 
+Leonardo Oliveira | :white_check_mark: 
+Lucas Mattioli | :white_check_mark:
 Matheus Batista | :white_check_mark: 
 Matheus Pimenta | :white_check_mark:  
 Naiara Andrade | :white_check_mark: 
