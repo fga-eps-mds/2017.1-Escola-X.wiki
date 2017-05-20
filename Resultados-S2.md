@@ -103,14 +103,14 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ## Análise do <i>Product Owner</i>
 
-<p align="justify">Todos os critérios de aceitação definidos para as estórias desta <i>sprint</i> foram aceitos pelo diretor, em reunião presencial. Todas as estórias, com exceção da <b>US 20</b>, foram concluídas, passando em todos os critérios definidos. A estória <b>US 20</b> requer um pouco mais de esforço do que as outras definidas para esta sprint, pois um pequeno sistema deve ser feito à parte para que seja possível ler/armazenar/registrar as presenças dos alunos quando esses entram no colégio; por isso, a mesma não foi terminada nesta <i>sprint</i>.
+<p align="justify">Todos os critérios de aceitação definidos para as estórias desta <i>sprint</i> foram aceitos pelo diretor, em reunião presencial. Todas as estórias, com exceção da <b>US 20</b>, foram concluídas, passando em todos os critérios definidos. A estória <b>US 20</b> requer um pouco mais de esforço do que as outras definidas para esta sprint, pois um pequeno sistema deve ser feito à parte para que seja possível ler/armazenar/registrar as presenças dos alunos quando esses entram no colégio; por isso, a mesma não foi terminada nesta <i>sprint</i>.</p>
 
 ***
 # Indicadores de Qualidade de Código
 
 ## ABC Metric
 
-Ao analisar o [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) e observando as seguintes imagens sobre de saída da ferramenta e o gráfico comparativo, nessa sprint 2 essa métrica está dentro do considerado como bom, possuindo o seu valor inferior a <b>15</b> dentro do projeto inteiro. Na imagem sobre a Saída da Ferramenta, foram encontrados 6 arquivos que não estão com o estipulado anteriormente. O gráfico comparativo mostra que a porcentagem considerado como <b>bons</b> diminuiu em comparação a sprint 1.
+<p align="justify"> Ao analisar o [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) e observando as seguintes imagens sobre de saída da ferramenta e o gráfico comparativo, nessa sprint 2 essa métrica está dentro do considerado como bom, possuindo o seu valor inferior a <b>15</b> dentro do projeto inteiro. Na imagem sobre a Saída da Ferramenta, foram encontrados 6 arquivos que não estão com o estipulado anteriormente. O gráfico comparativo mostra que a porcentagem considerado como <b>bons</b> diminuiu em comparação a sprint 1.</p>
 
 ### Saída da Ferramenta
 
@@ -122,7 +122,7 @@ Ao analisar o [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Es
 
 ## Complexidade Ciclomática
 
-Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) para ser considerado excelente, um arquivo deve ter o valor até no máximo <b>3</b>. Na imagem sobre a Saída da Ferramenta, foram encontrados 11 arquivos que não estão dentro do estipulado anteriormente. Conforme a imagem a seguir, é possível verificar os campos que a complexidade aumentou. O gráfico comparativo mostra a porcentagem considerado como <b>bons</b> diminiu em comparação a sprint 1.
+<p align="justify"> Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) para ser considerado excelente, um arquivo deve ter o valor até no máximo <b>3</b>. Na imagem sobre a Saída da Ferramenta, foram encontrados 11 arquivos que não estão dentro do estipulado anteriormente. Conforme a imagem a seguir, é possível verificar os campos que a complexidade aumentou. O gráfico comparativo mostra a porcentagem considerado como <b>bons</b> diminiu em comparação a sprint 1. </p>
 
 ### Saída da Ferramenta
 
@@ -134,7 +134,7 @@ Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com
 
 ## Tamanho das Classes
 
-Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) bom, um arquivo deve ter o valor até no máximo <b>100</b>. Segundo a Saída da Ferramenta, todos os arquivos estão de acordo com o estipulado. No Gráfico Comparativo é possível ver que a porcentagem de arquivos considerados <b>bons</b> no projeto continuou <b>100%</b>.
+<p align="justify"> Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) bom, um arquivo deve ter o valor até no máximo <b>100</b>. Segundo a Saída da Ferramenta, todos os arquivos estão de acordo com o estipulado. No Gráfico Comparativo é possível ver que a porcentagem de arquivos considerados <b>bons</b> no projeto continuou <b>100%</b>.</p>
 
 ### Saída da Ferramenta
 
@@ -146,7 +146,7 @@ Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com
 
 ## Cobertura de Testes
 
-Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) para ser considerado bom, o projeto deve ter no mínimo 90% de cobertura de testes. Segundo a Saída da Ferramenta, o projeto está com <b>93.36%</b> de cobertura. E no Gráfico Comparativo é possível ver que a cobertura aumentou em relação a sprint 1, aumentando em <b>12,68%</b>.
+<p align="justify"> Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) para ser considerado bom, o projeto deve ter no mínimo 90% de cobertura de testes. Segundo a Saída da Ferramenta, o projeto está com <b>93.36%</b> de cobertura. E no Gráfico Comparativo é possível ver que a cobertura aumentou em relação a sprint 1, aumentando em <b>12,68%</b>.</p>
 
 ### Saída da Ferramenta
 
@@ -158,9 +158,9 @@ Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com
 
 ## Análise do <i>Tracker</i>
 
-As classes de sessões, aluno, advertências, suspensões, matéria e de secretária aumentaram a complexidade ciclomática pois a maioria dessas classes possuir uma certa dependência de uma classe para outra, o que levou a essa métrica a sair do estipulado no relatório de métricas. O que pode ser levado como proposta de melhoria para a próxima sprint, é tentar diminuir a dependência entre essas classes e a quantidade de caminhos possíveis entre eles. 
+<p align="justify"> As classes de sessões, aluno, advertências, suspensões, matéria e de secretária aumentaram a complexidade ciclomática pois a maioria dessas classes possuir uma certa dependência de uma classe para outra, o que levou a essa métrica a sair do estipulado no relatório de métricas. O que pode ser levado como proposta de melhoria para a próxima sprint, é tentar diminuir a dependência entre essas classes e a quantidade de caminhos possíveis entre eles. </p> 
 
-O tamanho das classes se manteve constando em seu valor <b>100%</b>, já a ABC Metric diminiuiu um pouco, contudo mas ainda está dentro do estipulado inicialmente no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas).
+<p align="justify"> O tamanho das classes se manteve constando em seu valor <b>100%</b>, já a ABC Metric diminiuiu um pouco, contudo mas ainda está dentro do estipulado inicialmente no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas).</p>
 
 ***
 # EVM
@@ -177,4 +177,4 @@ O tamanho das classes se manteve constando em seu valor <b>100%</b>, já a ABC M
 
 ## Análise do <i>Tracker</i>
 
-<p align="justify"> Em consideração a Sprint 1 foram feitos mais pontos do que o planejado por causa do débito técnico da mesma sprint. Sendo planejados 52 pontos e entregues 60. Não foram entregues todas as histórias da Sprint 1, mesmo estando na Sprint 2, então ainda teve história que ficou como débito técnico para a próxima sprint. O Valor real entre a Sprint 1 e a Sprint 2 se manteve o mesmo, mas teve um aumento no valor do custo agregado, por que nessa Sprint 2 foram entregues todas as histórias da Sprint, com acréscimo de algumas histórias da Sprint 1, logo o valor agregado foi maior que o valor real. A variação dos custos se manteve positivo nessa sprint e o índice de desempenho de custos teve um valor acima de 1, já que foram entregues todas as histórias da Sprint 2 e com um certo bônus da Sprint 1.
+<p align="justify"> Em consideração a Sprint 1 foram feitos mais pontos do que o planejado por causa do débito técnico da mesma sprint. Sendo planejados 52 pontos e entregues 60. Não foram entregues todas as histórias da Sprint 1, mesmo estando na Sprint 2, então ainda teve história que ficou como débito técnico para a próxima sprint. O Valor real entre a Sprint 1 e a Sprint 2 se manteve o mesmo, mas teve um aumento no valor do custo agregado, por que nessa Sprint 2 foram entregues todas as histórias da Sprint, com acréscimo de algumas histórias da Sprint 1, logo o valor agregado foi maior que o valor real. A variação dos custos se manteve positivo nessa sprint e o índice de desempenho de custos teve um valor acima de 1, já que foram entregues todas as histórias da Sprint 2 e com um certo bônus da Sprint 1.</p>
