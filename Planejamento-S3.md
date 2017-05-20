@@ -19,6 +19,7 @@
 
 ## Papéis
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/papeisS3.jpg">
 
 ## Backlog
 
@@ -47,10 +48,7 @@
 
 ## Pareamento
 
-
-
-
-<p align = "justify"> </p>
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Pareamento2.jpg">
 
 ## Presença
 
