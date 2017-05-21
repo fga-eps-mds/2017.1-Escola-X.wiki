@@ -26,8 +26,7 @@
 | **ID** | **História** | **Pontuação** | **Responsáveis** |
 | ------ | ------------ | ------------- | ---------------- |
 | US06   | Eu como diretor e secretário desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 8 |  |
-| US15   | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos.  | 13 | Matheus Batista e Guilherme  |
-| TS07  | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 |  |
+| US15   | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos.  | 13 | Batista e Guilherme  |
 | US21  | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 |  |
 | TS02  | Eu como desenvolvedor desejo refatorar o código para que seja mais fácil uma possível manutenção sobre o mesmo. | 3  |   |
 | TS04  | Eu como desenvolvedor desejo colocar a opção de inserir uma imagem no cadastro dos alunos. | 8 | Victor e Naiara |
