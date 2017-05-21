@@ -27,14 +27,16 @@
 | ------ | ------------ | ------------- | ---------------- |
 | US06   | Eu como diretor e secretário desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 8 |  |
 | US15   | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos.  | 13 | Matheus Batista e Guilherme  |
+| ------ | ------------ | :---: | :---: |
+| US06   | Eu como diretor desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 13 |  |
+| TS07  | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 |  |
+| US15   | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos.  | 8 |Batista e Guilherme  |
+>>>>>>> 28c7549b9cdcf9ccf02489c9b8431e1fa341dd32
 | US21  | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 |  |
 | TS02  | Eu como desenvolvedor desejo refatorar o código para que seja mais fácil uma possível manutenção sobre o mesmo. | 3  |   |
 | TS04  | Eu como desenvolvedor desejo colocar a opção de inserir uma imagem no cadastro dos alunos. | 8 | Victor e Naiara |
 | TS07  | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 |  |
 | TS09  | Eu como desenvolvedor desejo converter testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. | 8 |   |
-
-
-
 
 ### Critérios de Aceitação das Histórias de Usuário
 
@@ -56,14 +58,13 @@
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Pareamento3.jpg">
 
-
 <p align = "justify"> </p>
 
 ## Presença
 
 Aluno | Presente 
 :-----: | :--------:
-André Filho | :white_check_mark: 
+André Filho | :x:  
 Emanoel França | :white_check_mark: 
 Filipe Barcelos | :white_check_mark:  
 Guilherme Araújo | :white_check_mark: 
