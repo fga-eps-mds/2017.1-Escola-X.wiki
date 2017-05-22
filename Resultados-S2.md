@@ -171,9 +171,15 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ### Valor Planejado x Custo Real x Valor Agregado
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra1S2.png">
+
 ### Variação de Custos x Variação de Prazos
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra2S2.png">
+
 ### Índices de Desempenho
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra3S2.png">
 
 ## Análise do <i>Tracker</i>
 
