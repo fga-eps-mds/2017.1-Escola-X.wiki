@@ -81,7 +81,11 @@ Vinícius | :heavy_check_mark:  | :x:  | :heavy_check_mark: | :heavy_check_mark:
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimentoSprint1.jpg">
 
-## Análise do <i>Scrum Master</i>
+## Análise do <i>Scrum Master</i>    
+    
+As reuniões aconteceram todos os dias da semana e teve lista de presença para saber quem estava presente. De 64 pontos planejados foram entregues 42, onde nem todos os grupos conseguiram entregar suas histórias, deixando de débito para a sprint 2.    
+Percebeu-se que o valor agregado foi menor que o custo planejado portanto os índices de custo e prazo estão negativos.    
+A cobertura de teste aumentou em relação à release anterior, isso se deu pelos integrantes estarem motivados. A produtividade do time aumentou muito a partir da sexta feira, próximo à data da reunião.
 
 ## Análise do <i>Product Owner</i>
 
