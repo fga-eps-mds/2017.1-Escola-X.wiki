@@ -122,7 +122,7 @@ Custo Estimado|                           |                      |             |
 
 <p align = "justify"> O custo existente no projeto relativo aos equipamentos e serviços refere-se à todo e qualquer equipamento ou serviço utilizado para o desenvolvimento do mesmo. </p>
 
-<p align = "justify"> Fora estimado que cada membro irá utilizar um Notebook com todas as ferramentas necessárias para o desenvolvimento do projeto, que custa R$ 2.000,00. Fora estimado também que haveria um plano de Banda Larga de 10Mb por integrante durante 16 semanas (4 meses).</p>
+<p align = "justify"> Fora estimado que cada membro irá utilizar um Notebook com todas as ferramentas necessárias para o desenvolvimento do projeto, que custa R$ 2.000,00. Fora estimado também que haveria um plano de Banda Larga de 20Mb por integrante durante 16 semanas (4 meses).</p>
 
 <p align = "justify"> Há também o custo mensal de energia elétrica gasta. Para o seu cálculo foi considerado que o preço do kWh seria de aproximadamente R$ 0,589. Como cada Notebook tem potência em torno de 80W e cada integrante irá trabalhar por 13 horas semanais, o gasto individual com energia elétrica mensal fica da seguinte forma:</p>
 
