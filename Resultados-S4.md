@@ -63,7 +63,7 @@ André | :heavy_check_mark: |:heavy_check_mark: | | |  |  |
 Emanoel |  :heavy_check_mark: | :heavy_check_mark:  || ||  | 
 Filipe |  :x: | :heavy_check_mark:| || | | 
 Guilherme |  :heavy_check_mark: |:heavy_check_mark: | | | |  | 
-Igor |  :heavy_check_mark: | :heavy_check_mark: |  |||   |     
+Igor |  :heavy_check_mark: | :x: : |  |||   |     
 Leonardo |  :heavy_check_mark:| :x:||||  | 
 Lucas |  :heavy_check_mark: |:heavy_check_mark:||||  | 
 Batista |  :heavy_check_mark: |:heavy_check_mark:  |  | | |  | 
