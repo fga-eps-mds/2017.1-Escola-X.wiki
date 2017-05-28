@@ -110,7 +110,7 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ## ABC Metric
 
-<p align="justify"> Ao analisar o [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) e observando as seguintes imagens sobre de saída da ferramenta e o gráfico comparativo, nessa sprint 2 essa métrica está dentro do considerado como bom, possuindo o seu valor inferior a <b>15</b> dentro do projeto inteiro. Na imagem sobre a Saída da Ferramenta, foram encontrados 6 arquivos que não estão com o estipulado anteriormente. O gráfico comparativo mostra que a porcentagem considerado como <b>bons</b> diminuiu em comparação a sprint 1.</p>
+<p align="justify"> Ao analisar o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a> e observando as seguintes imagens sobre de saída da ferramenta e o gráfico comparativo, nessa sprint 2 essa métrica está dentro do considerado como bom, possuindo o seu valor inferior a <b>15</b> dentro do projeto inteiro. Na imagem sobre a Saída da Ferramenta, foram encontrados 6 arquivos que não estão com o estipulado anteriormente. O gráfico comparativo mostra que a porcentagem considerado como <b>bons</b> diminuiu em comparação a sprint 1.</p>
 
 ### Saída da Ferramenta
 
@@ -122,7 +122,7 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ## Complexidade Ciclomática
 
-<p align="justify"> Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) para ser considerado excelente, um arquivo deve ter o valor até no máximo <b>3</b>. Na imagem sobre a Saída da Ferramenta, foram encontrados 11 arquivos que não estão dentro do estipulado anteriormente. Conforme a imagem a seguir, é possível verificar os campos que a complexidade aumentou. O gráfico comparativo mostra a porcentagem considerado como <b>bons</b> diminiu em comparação a sprint 1. </p>
+<p align="justify"> Segundo os parâmetros descritos no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a> para ser considerado excelente, um arquivo deve ter o valor até no máximo <b>3</b>. Na imagem sobre a Saída da Ferramenta, foram encontrados 11 arquivos que não estão dentro do estipulado anteriormente. Conforme a imagem a seguir, é possível verificar os campos que a complexidade aumentou. O gráfico comparativo mostra a porcentagem considerado como <b>bons</b> diminiu em comparação a sprint 1. </p>
 
 ### Saída da Ferramenta
 
@@ -134,7 +134,7 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ## Tamanho das Classes
 
-<p align="justify"> Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) bom, um arquivo deve ter o valor até no máximo <b>100</b>. Segundo a Saída da Ferramenta, todos os arquivos estão de acordo com o estipulado. No Gráfico Comparativo é possível ver que a porcentagem de arquivos considerados <b>bons</b> no projeto continuou <b>100%</b>.</p>
+<p align="justify"> Segundo os parâmetros descritos no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a> bom, um arquivo deve ter o valor até no máximo <b>100</b>. Segundo a Saída da Ferramenta, todos os arquivos estão de acordo com o estipulado. No Gráfico Comparativo é possível ver que a porcentagem de arquivos considerados <b>bons</b> no projeto continuou <b>100%</b>.</p>
 
 ### Saída da Ferramenta
 
@@ -146,7 +146,7 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ## Cobertura de Testes
 
-<p align="justify"> Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) para ser considerado bom, o projeto deve ter no mínimo 90% de cobertura de testes. Segundo a Saída da Ferramenta, o projeto está com <b>93.36%</b> de cobertura. E no Gráfico Comparativo é possível ver que a cobertura aumentou em relação a sprint 1, aumentando em <b>12,68%</b>.</p>
+<p align="justify"> Segundo os parâmetros descritos no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a> para ser considerado bom, o projeto deve ter no mínimo 90% de cobertura de testes. Segundo a Saída da Ferramenta, o projeto está com <b>93.36%</b> de cobertura. E no Gráfico Comparativo é possível ver que a cobertura aumentou em relação a Sprint 1, aumentando em <b>12,68%</b>.</p>
 
 ### Saída da Ferramenta
 
@@ -158,9 +158,9 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ## Análise do <i>Tracker</i>
 
-<p align="justify"> As classes de sessões, aluno, advertências, suspensões, matéria e de secretária aumentaram a complexidade ciclomática pois a maioria dessas classes possuir uma certa dependência de uma classe para outra, o que levou a essa métrica a sair do estipulado no relatório de métricas. O que pode ser levado como proposta de melhoria para a próxima sprint, é tentar diminuir a dependência entre essas classes e a quantidade de caminhos possíveis entre eles. </p> 
+<p align="justify"> As classes de sessões, aluno, advertências, suspensões, matéria e de secretária aumentaram a complexidade ciclomática pois a maioria dessas classes possuir uma certa dependência de uma classe para outra, o que levou a essa métrica a sair do estipulado no relatório de métricas. O que pode ser levado como proposta de melhoria para a próxima Sprint, é tentar diminuir a dependência entre essas classes e a quantidade de caminhos possíveis entre eles. </p> 
 
-<p align="justify"> O tamanho das classes se manteve constando em seu valor <b>100%</b>, já a ABC Metric diminiuiu um pouco, contudo mas ainda está dentro do estipulado inicialmente no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas).</p>
+<p align="justify"> O tamanho das classes se manteve constando em seu valor <b>100%</b>, já a ABC Metric diminiuiu um pouco, contudo mas ainda está dentro do estipulado inicialmente no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a>.</p>
 
 ***
 # EVM
