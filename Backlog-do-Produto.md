@@ -10,7 +10,7 @@
 | <b><i>US06</i></b> | Eu como diretor e secretário desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 8 | :heavy_check_mark:  |
 | <b><i>US07</i></b> | Eu como aluno desejo visualizar o meu boletim a fim de acompanhar meu rendimento acadêmico. | 5 | |
 | <b><i>US08</i></b> | Eu como responsável desejo visualizar o(s) boletim(ns) do(s) aluno(s) na qual sou responsável. | 5 | |
-| <b><i>US09</i></b> | Eu como professor desejo visualizar as notas dos alunos dos quais leciono. | 3 | |
+| <b><i>US09</i></b> | Eu como professor desejo visualizar as notas dos alunos dos quais leciono. | 3 |:running_man:|
 | <b><i>US10</i></b> | Eu como secretário desejo poder visualizar os boletins dos alunos para verificar se as informações estão corretas. | 5 | |
 | <b><i>US11</i></b> | Eu como professor/diretor desejo registrar advertências para advertir os alunos. | 8 | :heavy_check_mark: |
 | <b><i>US12</i></b> | Eu como diretor desejo registrar suspensões para suspender os alunos. | 5 | :heavy_check_mark: |
@@ -23,7 +23,7 @@
 | <b><i>US19</i></b> | Eu como responsável desejo visualizar advertência(s)/suspensão(ões) para saber a situação do(s) aluno(s) sob minha responsabilidade. | 1 | :heavy_check_mark:  |
 | <b><i>US20</i></b> | Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. | 13 | :heavy_check_mark: |
 | <b><i>US21</i></b> | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 | :running_man:  |
-| <b><i>US22</i></b> | Eu como responsável desejo gerar um relatório das informações acadêmicas para maior controle de sua vida acadêmica. | 13 |  |
+| <b><i>US22</i></b> | Eu como responsável desejo gerar um relatório das informações acadêmicas do(s) meu(s) filho(s) para maior controle de sua vida acadêmica. | 13 | :running_man: |
 
 ## Estórias Técnicas
 
@@ -38,11 +38,12 @@
 | <b><i>TS07</i></b> | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 | :heavy_check_mark:  |
 | <b><i>TS08</i></b> | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 8 |  :clock1:  |
 | <b><i>TS09</i></b> | Eu como desenvolvedor desejo converter testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. | 8 | :running_man:  |
+| <b><i>TS10</i></b> | Eu como desenvolvedor desejo refinar as permissões do aplicativo para que as informações sejam mostradas apenas às pessoas competentes. | 3 | :running_man:  |
 
 ## Pontuação Final
 
 | Tipo de Estória | Pontuação Geral |
 | :---: | :---: |
 | Usuário | 159 |
-| Técnica | 63 |
-| <b><i>Release 2</i></b> | 224 |
+| Técnica | 66 |
+| <b><i>Release 2</i></b> | 225 |
