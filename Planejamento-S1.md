@@ -30,7 +30,7 @@
 
 
 | **ID** | **História** | **Pontuação** | **Responsáveis** | Status |
-| ------ | ------------ | ------------- | ---------------- | :---:  |
+| ------ | ------------ |     :---:     | ---------------- | :---:  |
 | **US16**   | Eu como funcionário da escola desejo registrar notificações para informar os responsáveis e os próprios alunos. | 13 | André e Lucas | **Nova**
 | **US04**   | Eu como diretor desejo manter os professores para melhor administração dos alunos. | 5 | Victor e Vinicius | **Nova**
 | **US05**   | Eu como diretor desejo manter secretários para melhor administração dos alunos e responsáveis. | 8 | Figueiredo e Igor | **Nova**
