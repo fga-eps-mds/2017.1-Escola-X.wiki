@@ -19,7 +19,7 @@
 
 ## Papéis
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/papeisS4.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/papeisS5.jpg">
 
 ## Backlog
 
@@ -39,12 +39,12 @@
 |------------|---------------|
 
 
-**Total**: 53 pontos
+**Total**:  pontos
 
 
 ## Pareamento
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Pareamento3.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Pareamento4.jpg">
 
 <p align = "justify"> </p>
 
