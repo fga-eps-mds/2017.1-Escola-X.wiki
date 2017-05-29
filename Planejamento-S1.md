@@ -29,15 +29,15 @@
  <p align = "justify"> As histórias técnicas planejadas para esta sprint estão listadas a seguir, de acordo com seus respectivos épicos:
 
 
-| **ID** | **História** | **Pontuação** | **Responsáveis** |
-| ------ | ------------ | ------------- | ---------------- |
-| **US16**   | Eu como funcionário da escola desejo registrar notificações para informar os responsáveis e os próprios alunos. | 13 | André e Lucas |
-| **US04**   | Eu como diretor desejo manter os professores para melhor administração dos alunos. | 5 | Victor e Vinicius |
-| **US05**   | Eu como diretor desejo manter secretários para melhor administração dos alunos e responsáveis. | 8 | Figueiredo e Igor |
-| **US11**   | Eu como professor/diretor desejo registrar advertências para advertir os alunos. | 8 | Guilherme e Emanuel  |
-| **TS01**   | Eu como desenvolvedor desejo refatorar o banco de dados para que seja possível o melhor entendimento sobre o mesmo. | 8 | Batista e Naiara |
-| **TS06** | Eu como desenvolvedor quero realizar a migração do banco de dados sqlite 3 para o postgresql. | 1 | Batista e Naiara |
-| **TS05** | Eu como desenvolvedor quero configurar o leitor de código de barras no meu sistema. | 21 | Leonardo e Felipe |
+| **ID** | **História** | **Pontuação** | **Responsáveis** | Status |
+| ------ | ------------ | ------------- | ---------------- | :---:  |
+| **US16**   | Eu como funcionário da escola desejo registrar notificações para informar os responsáveis e os próprios alunos. | 13 | André e Lucas | **Nova**
+| **US04**   | Eu como diretor desejo manter os professores para melhor administração dos alunos. | 5 | Victor e Vinicius | **Nova**
+| **US05**   | Eu como diretor desejo manter secretários para melhor administração dos alunos e responsáveis. | 8 | Figueiredo e Igor | **Nova**
+| **US11**   | Eu como professor/diretor desejo registrar advertências para advertir os alunos. | 8 | Guilherme e Emanuel  | **Nova**
+| **TS01**   | Eu como desenvolvedor desejo refatorar o banco de dados para que seja possível o melhor entendimento sobre o mesmo. | 8 | Batista e Naiara | **Nova**
+| **TS06** | Eu como desenvolvedor quero realizar a migração do banco de dados sqlite 3 para o postgresql. | 1 | Batista e Naiara | **Nova**
+| **TS05** | Eu como desenvolvedor quero configurar o leitor de código de barras no meu sistema. | 21 | Leonardo e Felipe | **Nova**
 
 **Critérios de Aceitação das Histórias de Usuário**
 
