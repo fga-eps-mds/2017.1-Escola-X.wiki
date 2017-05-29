@@ -61,18 +61,18 @@
 
 **Integrante** | **Dom** | **Seg** | **Ter**|**Quar**|**Quin**|**Sex**|
 ----|:---:|:---:|:---:|:---:|:---:|:---:|
-André | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |  |  | 
-Emanoel |  :heavy_check_mark: | :heavy_check_mark:  |:x:| :heavy_check_mark:||  | 
-Filipe |  :x: | :heavy_check_mark:| :heavy_check_mark:|:x:| | | 
-Guilherme |  :heavy_check_mark: |:heavy_check_mark: |:x: |:heavy_check_mark: | |  | 
-Igor |  :heavy_check_mark: | :x: | :heavy_check_mark: |:x:||   |     
-Leonardo |  :heavy_check_mark:| :x:|:heavy_check_mark:|:x:||  | 
-Lucas |  :heavy_check_mark: |:heavy_check_mark:|:x:|:heavy_check_mark:||  | 
-Batista |  :heavy_check_mark: |:heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark:| |  | 
-Figueiredo |  :heavy_check_mark: |:heavy_check_mark:  |:heavy_check_mark:  |:x:||  | 
-Naiara |  :heavy_check_mark: |:x:  |:x: | :heavy_check_mark: || |
-Victor |   :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark:|:heavy_check_mark:||  | 
-Vinícius |  :x:  | :heavy_check_mark: | :heavy_check_mark: |  :x:|  | | 
+André | :heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |  :x: | 
+Emanoel |  :heavy_check_mark: | :heavy_check_mark:  |:x:| :heavy_check_mark:|:heavy_check_mark:| :heavy_check_mark: | 
+Filipe |  :x: | :heavy_check_mark:| :heavy_check_mark:|:x:|:heavy_check_mark: | :heavy_check_mark:| 
+Guilherme |  :heavy_check_mark: |:heavy_check_mark: |:x: |:heavy_check_mark: |:heavy_check_mark: |  :heavy_check_mark:| 
+Igor |  :heavy_check_mark: | :x: | :heavy_check_mark: |:x:|:x:|  :heavy_check_mark: |     
+Leonardo |  :heavy_check_mark:| :x:|:heavy_check_mark:|:x:|:heavy_check_mark:|  :heavy_check_mark:| 
+Lucas |  :heavy_check_mark: |:heavy_check_mark:|:x:|:heavy_check_mark:|:heavy_check_mark:|  | 
+Batista |  :heavy_check_mark: |:heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark:|  :heavy_check_mark:| 
+Figueiredo |  :heavy_check_mark: |:heavy_check_mark:  |:heavy_check_mark:  |:x:|:heavy_check_mark:|:heavy_check_mark:  | 
+Naiara |  :heavy_check_mark: |:x:  |:x: | :heavy_check_mark: |:x:| :x: |
+Victor |   :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:| :heavy_check_mark: | 
+Vinícius |  :x:  | :heavy_check_mark: | :heavy_check_mark: |  :x:| :x: | :heavy_check_mark:| 
 
 <p align = "justify"> <b>Obs:</b> A Daily não ocorreu no dia <i>20/05/2017</i> por uma decisão do Scrum Master da semana, visto que neste dia seria a reunião semanal, logo essa reunião não seria produtiva.</p>
 
