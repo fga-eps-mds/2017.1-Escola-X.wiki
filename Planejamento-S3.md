@@ -23,13 +23,14 @@
 
 ## Backlog
 
-| **ID** | **História** | **Pontuação** | **Responsáveis** |
-| ------ | ------------ | ------------- | ---------------- |
-| US06   | Eu como diretor desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 13 | Victor e Igor |
-| TS08   | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 8 | Lucas e Guilherme |
-| TS07  | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 | Batista e Emanoel |
-| US15   | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos.  | 8 | Figueiredo e Naiara  |
-| US13   | Eu como funcionário da escola desejo visualizar os dados das faltas de um aluno para me manter informado sobre a frequência acadêmica do mesmo. | 13 | André e Vinicius |
+| **ID** | **História** | **Pontuação** | **Responsáveis** | Status|
+| ------ | ------------ | ------------- | ---------------- | :---: |
+|**US06**| Eu como diretor desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 13 | Victor e Igor | **Nova**
+|**US13**| Eu como funcionário da escola desejo visualizar os dados das faltas de um aluno para me manter informado sobre a frequência acadêmica do mesmo. | 13 | André e Vinicius | **Nova**
+|**US15**| Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos.  | 8 | Figueiredo e Naiara  | **Nova**
+|**US20**| Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. |13 | Leonardo e Felipe | **Débito - S2**
+|**TS07**| Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 | Batista e Emanoel | **Nova**
+|**TS08**| Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 8 | Lucas e Guilherme | **Nova**
 
 
 ### Critérios de Aceitação das Histórias de Usuário
