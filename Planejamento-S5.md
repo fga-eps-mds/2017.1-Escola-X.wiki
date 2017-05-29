@@ -25,7 +25,7 @@
 
 | **ID** | **História** | **Pontuação** | **Responsáveis** | Status|
 | ------ | ------------ | :---: | ---------------- | :---: |
-|**US09**| Eu como professor desejo visualizar as notas dos alunos dos quais leciono. | 3 |   | **Nova** 
+|**US09**| Eu como professor desejo visualizar as notas dos alunos dos quais leciono. | 3 | Victor e Lucas  | **Nova** 
 |**US15**| Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos. | 13 | Filipe e Batista   | **Débito - S3**
 |**US21**| Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 |  | **Débito - S4** 
 |**US22**| Eu como responsável desejo gerar um relatório das informações acadêmicas do(s) meu(s) filho(s) para maior controle de sua vida acadêmica. | 13  |  | **Nova**
