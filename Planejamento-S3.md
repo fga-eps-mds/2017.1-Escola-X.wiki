@@ -24,7 +24,7 @@
 ## Backlog
 
 | **ID** | **História** | **Pontuação** | **Responsáveis** | Status|
-| ------ | ------------ | ------------- | ---------------- | :---: |
+| ------ | ------------ | :---:         | ---------------- | :---: |
 |**US06**| Eu como diretor desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 13 | Victor e Igor | **Nova**
 |**US13**| Eu como funcionário da escola desejo visualizar os dados das faltas de um aluno para me manter informado sobre a frequência acadêmica do mesmo. | 13 | André e Vinicius | **Nova**
 |**US15**| Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos.  | 8 | Figueiredo e Naiara  | **Nova**
