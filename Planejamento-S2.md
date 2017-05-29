@@ -26,15 +26,18 @@
 
 | **ID** | **História** | **Pontuação** | **Responsáveis** | Status|
 | ------ | ------------ |    :---:      | ---------------- | :---: |
-| **US04**   | Eu como diretor desejo manter os professores para melhor administração dos alunos. | 5 | Victor e Vinicius | **Débito - S1**
-| **US05**   | Eu como diretor desejo manter secretários para melhor administração dos alunos e responsáveis. | 8 | Figueiredo e Igor | **Débito - S1**
-| **US11**   | Eu como professor/diretor desejo registrar advertências para advertir os alunos. | 8 | Guilherme e Emanuel  | **Débito - S1**
-|**US12**| Eu como diretor desejo registrar suspensões para suspender os alunos. | 5 | Victor e Vinicius | **Nova**
-|**US20**| Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. |13 | Leonardo e Felipe | **Nova**
+|**US01**| Eu como diretor desejo manter turmas para organizar os alunos devidamente em suas turmas. | 8 | Guilherme e Emanoel  | **Nova**
 |**US02**| Eu como diretor desejo manter disciplinas para gerenciar as disciplinas que são ofertadas por turma. | 8 | Batista e Naiara | **Nova**
 |**US03**| Eu como funcionário da escola desejo consultar alunos para visualizar seus dados. | 5 | Figueiredo e Igor  | **Nova**
+|**US04**| Eu como diretor desejo manter os professores para melhor administração dos alunos. | 5 | Victor e Vinicius | **Débito - S1**
+|**US05**| Eu como diretor desejo manter secretários para melhor administração dos alunos e responsáveis. | 8 | Figueiredo e Igor | **Débito - S1**
+|**US11**| Eu como professor/diretor desejo registrar advertências para advertir os alunos. | 8 | Guilherme e Emanuel  | **Débito - S1**
+|**US12**| Eu como diretor desejo registrar suspensões para suspender os alunos. | 5 | Victor e Vinicius | **Nova**
 |**US14**| Eu como aluno desejo visualizar os meus dados de faltas para me manter informado sobre a minha frequência acadêmica. | 8 | Lucas e André | **Nova**
-|**US01**| Eu como diretor desejo manter turmas para organizar os alunos devidamente em suas turmas. | 8 | Guilherme e Emanoel Nukdown | **Nova**
+|**US17**| Eu como funcionário da escola desejo visualizar advertência(s)/suspensão(ões) para saber a situação de determinado aluno. | 3 | Figueiredo e Igor | **Nova**
+|**US18**| Eu como aluno desejo visualizar advertência(s)/suspensão(ões) para saber a minha situação. | 1 | Batista e Naiara | **Nova**
+|**US19**| Eu como responsável desejo visualizar advertência(s)/suspensão(ões) para saber a situação do(s) aluno(s) sob minha responsabilidade. | 1 | Lucas e André | **Nova**
+|**US20**| Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. |13 | Leonardo e Felipe | **Nova**
 
 ### Critérios de Aceitação das Histórias de Usuário
 
