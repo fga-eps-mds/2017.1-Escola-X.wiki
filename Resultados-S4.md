@@ -81,6 +81,8 @@ Vinícius |  :x:  | :heavy_check_mark: | :heavy_check_mark: |  :x:| :x: | :heavy
 
 ## Análise do <i>Scrum Master</i>
 
+<p align="justify">As reuniões diárias ocorreram todos os dias da semana, a presença da equipe foi constante no começo e no final da semana, contudo terça e quarta as dailys tiveram poucas presenças devido a impedimentos profissionais individuais de alguns integrantes. A entrega de estórias continuou sendo um ponto negativo desde a sprint passada, algumas equipes não finalizaram estórias por motivos técnicos.</p>
+
 ## Análise do <i>Product Owner</i>
 
 <p align="justify">A maioria dos critérios de aceitação definidos para as estórias desta sprint foram aceitos pelo diretor, em reunião presencial. Alguns foram corrigidos na própria reunião. </p>
