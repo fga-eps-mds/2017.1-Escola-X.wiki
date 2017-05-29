@@ -30,7 +30,7 @@
 |**US21**| Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 |  | **Débito - S4** 
 |**US22**| Eu como responsável desejo gerar um relatório das informações acadêmicas do(s) meu(s) filho(s) para maior controle de sua vida acadêmica. | 13  | André e Naiara | **Nova**
 |**TS09**| Eu como desenvolvedor desejo converter testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. | 8 | Emanoel e Figueiredo  | **Débito - S4**
-|**TS10**| Eu como desenvolvedor desejo refinar as permissões do aplicativo para que as informações sejam mostradas apenas às pessoas competentes. | 3 |   |**Nova**
+|**TS10**| Eu como desenvolvedor desejo refinar as permissões do aplicativo para que as informações sejam mostradas apenas às pessoas competentes. | 3 | Guilherme e Leonardo  |**Nova**
 
 
 ### Critérios de Aceitação das Histórias de Usuário
