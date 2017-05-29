@@ -24,14 +24,17 @@
 
 ## Backlog
 
-| **ID** | **História** | **Pontuação** | **Responsáveis** |
-| ------ | ------------ | ------------- | ---------------- |
-| US12   | Eu como diretor desejo registrar suspensões para suspender os alunos. | 5 | Victor e Vinicius |
-| US20   | Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. |13 | Leonardo e Felipe |
-| US02   | Eu como diretor desejo manter disciplinas para gerenciar as disciplinas que são ofertadas por turma. | 8 | Batista e Naiara |
-| US03   | Eu como funcionário da escola desejo consultar alunos para visualizar seus dados. | 5 | Figueiredo e Igor  |
-| US14   | Eu como aluno desejo visualizar os meus dados de faltas para me manter informado sobre a minha frequência acadêmica. | 8 | Lucas e André |
-| US01   | Eu como diretor desejo manter turmas para organizar os alunos devidamente em suas turmas. | 8 | Guilheme e Emanoel Nukdown |
+| **ID** | **História** | **Pontuação** | **Responsáveis** | Status|
+| ------ | ------------ |    :---:      | ---------------- | :---: |
+| **US04**   | Eu como diretor desejo manter os professores para melhor administração dos alunos. | 5 | Victor e Vinicius | **Débito - S1**
+| **US05**   | Eu como diretor desejo manter secretários para melhor administração dos alunos e responsáveis. | 8 | Figueiredo e Igor | **Débito - S1**
+| **US11**   | Eu como professor/diretor desejo registrar advertências para advertir os alunos. | 8 | Guilherme e Emanuel  | **Débito - S1**
+|**US12**| Eu como diretor desejo registrar suspensões para suspender os alunos. | 5 | Victor e Vinicius | **Nova**
+|**US20**| Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. |13 | Leonardo e Felipe | **Nova**
+|**US02**| Eu como diretor desejo manter disciplinas para gerenciar as disciplinas que são ofertadas por turma. | 8 | Batista e Naiara | **Nova**
+|**US03**| Eu como funcionário da escola desejo consultar alunos para visualizar seus dados. | 5 | Figueiredo e Igor  | **Nova**
+|**US14**| Eu como aluno desejo visualizar os meus dados de faltas para me manter informado sobre a minha frequência acadêmica. | 8 | Lucas e André | **Nova**
+|**US01**| Eu como diretor desejo manter turmas para organizar os alunos devidamente em suas turmas. | 8 | Guilherme e Emanoel Nukdown | **Nova**
 
 ### Critérios de Aceitação das Histórias de Usuário
 
