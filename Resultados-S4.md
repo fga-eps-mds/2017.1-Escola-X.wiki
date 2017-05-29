@@ -67,7 +67,7 @@ Filipe |  :x: | :heavy_check_mark:| :heavy_check_mark:|:x:|:heavy_check_mark: | 
 Guilherme |  :heavy_check_mark: |:heavy_check_mark: |:x: |:heavy_check_mark: |:heavy_check_mark: |  :heavy_check_mark:| 
 Igor |  :heavy_check_mark: | :x: | :heavy_check_mark: |:x:|:x:|  :heavy_check_mark: |     
 Leonardo |  :heavy_check_mark:| :x:|:heavy_check_mark:|:x:|:heavy_check_mark:|  :heavy_check_mark:| 
-Lucas |  :heavy_check_mark: |:heavy_check_mark:|:x:|:heavy_check_mark:|:heavy_check_mark:|  | 
+Lucas |  :heavy_check_mark: |:heavy_check_mark:|:x:|:heavy_check_mark:|:heavy_check_mark:|:x:| 
 Batista |  :heavy_check_mark: |:heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark:|  :heavy_check_mark:| 
 Figueiredo |  :heavy_check_mark: |:heavy_check_mark:  |:heavy_check_mark:  |:x:|:heavy_check_mark:|:heavy_check_mark:  | 
 Naiara |  :heavy_check_mark: |:x:  |:x: | :heavy_check_mark: |:x:| :x: |
