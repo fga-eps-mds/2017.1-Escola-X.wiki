@@ -7,7 +7,7 @@
 | <b><i>US03</i></b> | Eu como funcionário da escola desejo consultar alunos para visualizar seus dados. | 5 | :heavy_check_mark: |
 | <b><i>US04</i></b> | Eu como diretor desejo manter os professores para melhor administração dos alunos. | 5 | :heavy_check_mark:  |
 | <b><i>US05</i></b> | Eu como diretor desejo manter secretários para melhor administração dos alunos e responsáveis. | 8 | :heavy_check_mark: |
-| <b><i>US06</i></b> | Eu como diretor e secretário desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 8 | :heavy_check_mark:  |
+| <b><i>US06</i></b> | Eu como diretor e secretário desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 8 | :clock1:  |
 | <b><i>US07</i></b> | Eu como aluno desejo visualizar o meu boletim a fim de acompanhar meu rendimento acadêmico. | 5 | |
 | <b><i>US08</i></b> | Eu como responsável desejo visualizar o(s) boletim(ns) do(s) aluno(s) na qual sou responsável. | 5 | |
 | <b><i>US09</i></b> | Eu como professor desejo visualizar as notas dos alunos dos quais leciono. | 3 |:running_man:|
