@@ -7,8 +7,8 @@
 | <b><i>US03</i></b> | Eu como funcionário da escola desejo consultar alunos para visualizar seus dados. | 5 | :heavy_check_mark: |
 | <b><i>US04</i></b> | Eu como diretor desejo manter os professores para melhor administração dos alunos. | 5 | :heavy_check_mark:  |
 | <b><i>US05</i></b> | Eu como diretor desejo manter secretários para melhor administração dos alunos e responsáveis. | 8 | :heavy_check_mark: |
-| <b><i>US06</i></b> | Eu como diretor e secretário desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 8 | :running_man: |
-| <b><i>US07</i></b> | Eu como aluno desejo visualizar o meu boletim a fim de acompanhar meu rendimento acadêmico. | 5 | :running_man: |
+| <b><i>US06</i></b> | Eu como diretor e secretário desejo visualizar o boletim de qualquer aluno para acompanhar seu rendimento acadêmico. | 8 | :heavy_check_mark:  |
+| <b><i>US07</i></b> | Eu como aluno desejo visualizar o meu boletim a fim de acompanhar meu rendimento acadêmico. | 5 | |
 | <b><i>US08</i></b> | Eu como responsável desejo visualizar o(s) boletim(ns) do(s) aluno(s) na qual sou responsável. | 5 | |
 | <b><i>US09</i></b> | Eu como professor desejo visualizar as notas dos alunos dos quais leciono. | 3 | |
 | <b><i>US10</i></b> | Eu como secretário desejo poder visualizar os boletins dos alunos para verificar se as informações estão corretas. | 5 | |
@@ -18,24 +18,24 @@
 | <b><i>US14</i></b> | Eu como aluno desejo visualizar os meus dados de faltas para me manter informado sobre a minha frequência acadêmica. | 8 | :heavy_check_mark: |
 | <b><i>US15</i></b> | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos. | 13 | :running_man: |
 | <b><i>US16</i></b> | Eu como funcionário da escola desejo registrar notificações para informar os responsáveis e os próprios alunos. | 13 | :heavy_check_mark: |
-| <b><i>US17</i></b> | Eu como funcionário da escola desejo visualizar advertência(s)/suspensão(ões) para saber a situação de determinado aluno. | 3 | :running_man:  |
+| <b><i>US17</i></b> | Eu como funcionário da escola desejo visualizar advertência(s)/suspensão(ões) para saber a situação de determinado aluno. | 3 | :heavy_check_mark:   |
 | <b><i>US18</i></b> | Eu como aluno desejo visualizar advertência(s)/suspensão(ões) para saber a minha situação. | 1 | :heavy_check_mark: |
-| <b><i>US19</i></b> | Eu como responsável desejo visualizar advertência(s)/suspensão(ões) para saber a situação do(s) aluno(s) sob minha responsabilidade. | 1 | :running_man:  |
+| <b><i>US19</i></b> | Eu como responsável desejo visualizar advertência(s)/suspensão(ões) para saber a situação do(s) aluno(s) sob minha responsabilidade. | 1 | :heavy_check_mark:  |
 | <b><i>US20</i></b> | Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. | 13 | :heavy_check_mark: |
-| <b><i>US21</i></b> | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 | |
+| <b><i>US21</i></b> | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 | :running_man:  |
 
 ## Estórias Técnicas
 
 | Identificador | Estória | Pontuação | Check |
 | :---: | --- |  :---: | :---: |
 | <b><i>TS01</i></b> | Eu como desenvolvedor desejo refatorar o banco de dados para que seja possível o melhor entendimento sobre o mesmo. | 8 | :heavy_check_mark:  |
-| <b><i>TS02</i></b> |Eu como desenvolvedor desejo refatorar o código para que seja mais fácil uma possível manutenção sobre o mesmo.  | 3 | :running_man:|
+| <b><i>TS02</i></b> |Eu como desenvolvedor desejo refatorar o código para que seja mais fácil uma possível manutenção sobre o mesmo.  | 3 | :heavy_check_mark: |
 | <b><i>TS03</i></b> | Eu como desenvolvedor desejo mostrar um feedback para que seja mais visível os erros e sucessos na realização de ações. | 1 | |
-| <b><i>TS04</i></b> | Eu como desenvolvedor desejo colocar a opção de inserir uma imagem no cadastro dos alunos. | 8 | |
+| <b><i>TS04</i></b> | Eu como desenvolvedor desejo colocar a opção de inserir uma imagem no cadastro dos alunos. | 8 |:heavy_check_mark:  |
 | <b><i>TS05</i></b> | Eu como desenvolvedor quero configurar o leitor de código de barras no meu sistema. | 21 | :heavy_check_mark:  |
-| <b><i>TS06</i></b> | Eu como desenvolvedor quero realizar a migração do banco de dados sqlite 3 para o postgresql. | 1 | :running_man:  |
-| <b><i>TS07</i></b> | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 | :running_man: |
-| <b><i>TS08</i></b> | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 8 | :running_man:  |
+| <b><i>TS06</i></b> | Eu como desenvolvedor quero realizar a migração do banco de dados sqlite 3 para o postgresql. | 1 | :clock1:   |
+| <b><i>TS07</i></b> | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 | :heavy_check_mark:  |
+| <b><i>TS08</i></b> | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 8 |  :clock1:  |
 | <b><i>TS09</i></b> | Eu como desenvolvedor desejo converter testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. | 8 | :running_man:  |
 
 ## Pontuação Final
