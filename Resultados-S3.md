@@ -1,18 +1,18 @@
 ***
 
-* [[Monitoramento e Controle]]
-   * [[Status das Estórias no Fim da Sprint]]
-   * [[Burndown]]
-   * [[Velocity]]
-   * [[Retrospectiva]]
-      * [[Ações Tomadas]]
-   * [[Sentimentos]]
-   * [[Produtividade]]
-   * [[Daily]]
-   * [[Evolução do Conhecimento]]
-   * [[Análise do <i>Scrum Master</i>]]
-   * [[Análise do <i>Product Owner</i>]]
-* [[Indicadores de Qualidade do Código]]
+* [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#monitoramento-e-controle)
+   * [Status das Estórias no Fim da Sprint](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#status-das-est%C3%B3rias-no-fim-da-sprint)
+   * [Burndown](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#burndown)
+   * [Velocity](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#velocity)
+   * [Retrospectiva](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#retrospectiva)
+      * [Ações Tomadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#a%C3%A7%C3%B5es-tomadas)
+   * [Sentimentos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#sentimentos)
+   * [Produtividade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#produtividade)
+   * [Daily](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#daily)
+   * [Evolução do Conhecimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#evolu%C3%A7%C3%A3o-do-conhecimento)
+   * [Análise do <i>Scrum Master</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#an%C3%A1lise-do-scrum-master)
+   * [Análise do <i>Product Owner</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#an%C3%A1lise-do-product-owner)
+* [Indicadores de Qualidade do Código](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#indicadores-de-qualidade-de-c%C3%B3digo)
    * [[ABC Metric]]
    * [[Complexidade Ciclomática]]
    * [[Tamanho das Classes]]
@@ -41,7 +41,7 @@
 
 ## Velocity
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/valocitys3.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/velocitys3.png">
 
 ## Retrospectiva
 
