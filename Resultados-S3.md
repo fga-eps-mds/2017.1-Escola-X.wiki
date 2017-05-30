@@ -37,7 +37,11 @@
 
 ## Burndown
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/burns3.png">
+
 ## Velocity
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/valocitys3.png">
 
 ## Retrospectiva
 
