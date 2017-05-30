@@ -37,7 +37,11 @@
 
 ## Burndown
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/burns4.png">
+
 ## Velocity
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/velocitys4.png">
 
 ## Retrospectiva
 
@@ -55,7 +59,11 @@
 
 ## Sentimentos
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/sentimentos4.jpg">
+
 ## Produtividade
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/produtividades4.png">
 
 ## Daily
 
