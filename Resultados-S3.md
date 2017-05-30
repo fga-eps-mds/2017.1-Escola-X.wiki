@@ -61,6 +61,8 @@
 
 ## Produtividade
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/produtividades3.png">
+
 ## Daily
 
 **Integrante** | **Dom** | **Seg** | **Ter**|**Quar**|**Quin**|**Sex**|
