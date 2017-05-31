@@ -101,6 +101,8 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ## ABC Metric
 
+Seis ofensas foram encontradas pelo ferramenta Rubocop considerando a métrica ABC. Os métodos mostrados na imagem a seguir serão investigados para que possíveis correções possam ser tomadas. Analisando o gráfico comparativo, verifica-se que 96.18% dos métodos estão nos limites estipulados para tal métrica.
+
 ### Saída da Ferramenta
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/abc_sprint3.jpg">
@@ -111,15 +113,19 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ## Complexidade Ciclomática
 
+É possível verificar que a complexidade ciclomática está elevada em 11 métodos do projeto. Os mesmos serão analisados para que medidas possam ser tomadas. Ainda assim, 92.99% dos métodos do projeto estão dentro do limite estipulado.
+
 ### Saída da Ferramenta
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cyclomatic_sprint3.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/complexidade.png">
 
 ### Gráfico Comparativo
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_cylomatic_sprint3.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_cyclomatic_sprint3.jpg">
 
 ## Tamanho das Classes
+
+A métrica <b>Tamanho de Classes</b> continua dentro do limite estipulado. É possível visualizar no gráfico comparativo que em todas as <i>sprints</i> até agora tal métrica esteve nos 100%.
 
 ### Saída da Ferramenta
 
@@ -130,6 +136,8 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_class_length_sprint3.jpg">
 
 ## Cobertura de Testes
+
+Segundo a saída da ferramenta, o projeto está com 93.38% de cobertura; esta porcentagem é praticamente a mesma da <i>sprint</i> passada, dado a pouca quantidade estórias entregues. Dessa forma, a cobertura está acima do limite estipulado de 90%.
 
 ### Saída da Ferramenta
 
@@ -159,4 +167,4 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra3S3.png">
 
-## Análise do <i>Tracker</i>
+## Análise do <i>Tracker</i>a
