@@ -127,6 +127,8 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ### Saída da Ferramenta
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coverage_sprint3.jpg">
+
 ### Gráfico Comparativo
 
 ## Análise do <i>Tracker</i>
