@@ -13,17 +13,17 @@
    * [Análise do <i>Scrum Master</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#an%C3%A1lise-do-scrum-master)
    * [Análise do <i>Product Owner</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#an%C3%A1lise-do-product-owner)
 * [Indicadores de Qualidade do Código](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#indicadores-de-qualidade-de-c%C3%B3digo)
-   * [[ABC Metric]]
-   * [[Complexidade Ciclomática]]
-   * [[Tamanho das Classes]]
-   * [[Cobertura de Testes]]
-   * [[Análise do <i>Tracker</i>]]
-* [[EVM]]
-   * [[Gráficos]]
-      * [[Valor Planejado x Custo Real x Valor Agregado]]
-      * [[Variação de Custos x Variação de Prazos]]
-      * [[Índices de Desempenho]]
-   * [[Análise do <i>Tracker</i>]]
+   * [ABC Metric](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#abc-metric)
+   * [Complexidade Ciclomática](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#complexidade-ciclom%C3%A1tica)
+   * [Tamanho das Classes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#tamanho-das-classes)
+   * [Cobertura de Testes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#cobertura-de-testes)
+   * [Análise do <i>Tracker</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#an%C3%A1lise-do-tracker)
+* [EVM](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#evm)
+   * [Gráficos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#gr%C3%A1ficos)
+      * [Valor Planejado x Custo Real x Valor Agregado](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#valor-planejado-x-custo-real-x-valor-agregado)
+      * [Variação de Custos x Variação de Prazos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#varia%C3%A7%C3%A3o-de-custos-x-varia%C3%A7%C3%A3o-de-prazos)
+      * [Índices de Desempenho](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#%C3%8Dndices-de-desempenho)
+   * [Análise do <i>Tracker</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#an%C3%A1lise-do-tracker-1)
 
 ***
 
@@ -59,7 +59,11 @@
 
 ## Sentimentos
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/sentimentoSprint3.jpeg">
+
 ## Produtividade
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/produtividades3.png">
 
 ## Daily
 
@@ -84,6 +88,8 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ## Evolução do Conhecimento
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimentoSprint3.jpeg">
+
 ## Análise do <i>Scrum Master</i>
 
 ## Análise do <i>Product Owner</i>
@@ -97,26 +103,41 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ### Saída da Ferramenta
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/abc_sprint3.jpg">
+
 ### Gráfico Comparativo
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_abc_sprint3.jpg">
 
 ## Complexidade Ciclomática
 
 ### Saída da Ferramenta
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cyclomatic_sprint3.jpg">
 
 ### Gráfico Comparativo
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_cylomatic_sprint3.jpg">
 
 ## Tamanho das Classes
 
 ### Saída da Ferramenta
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/class_length_sprint3.jpg">
+
 ### Gráfico Comparativo
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_class_length_sprint3.jpg">
 
 ## Cobertura de Testes
 
 ### Saída da Ferramenta
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coverage_sprint3.jpg">
+
 ### Gráfico Comparativo
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_coverage_sprint3.jpg">
 
 ## Análise do <i>Tracker</i>
 
