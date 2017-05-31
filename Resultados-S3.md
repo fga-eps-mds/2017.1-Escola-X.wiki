@@ -149,7 +149,7 @@ Segundo a saída da ferramenta, o projeto está com 93.38% de cobertura; esta po
 
 ## Análise do <i>Tracker</i>
 
-
+Como poucas estórias foram entregues nessa <i>sprint</i>, as ofensas encontradas foram exatamentes as mesmas da passada. Ainda assim, é necessário analisar os métodos que estão sendo afetados pela alta complexidade ciclomática e pela alta métrica ABC para que ações remediadoras possam ser tomadas.
 ***
 # EVM
 
@@ -167,4 +167,4 @@ Segundo a saída da ferramenta, o projeto está com 93.38% de cobertura; esta po
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra3S3.png">
 
-## Análise do <i>Tracker</i>a
+## Análise do <i>Tracker</i>
