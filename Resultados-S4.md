@@ -47,9 +47,9 @@
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retroS3.jpg">
 
-### Resultado da Sprint 2
+### Resultado da Sprint 3
 
-[Ações Tomadas Sprint 2](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S2#a%C3%A7%C3%B5es-tomadas)
+[Ações Tomadas Sprint 3](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S2#a%C3%A7%C3%B5es-tomadas)
 
 * <p align="justify"></p>
 * <p align="justify"></p>
