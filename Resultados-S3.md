@@ -107,6 +107,8 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ### Gráfico Comparativo
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_abc_sprint3.jpg">
+
 ## Complexidade Ciclomática
 
 ### Saída da Ferramenta
@@ -114,6 +116,8 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cyclomatic_sprint3.jpg">
 
 ### Gráfico Comparativo
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_cylomatic_sprint3.jpg">
 
 ## Tamanho das Classes
 
@@ -123,6 +127,8 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ### Gráfico Comparativo
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_class_length_sprint3.jpg">
+
 ## Cobertura de Testes
 
 ### Saída da Ferramenta
@@ -130,6 +136,8 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coverage_sprint3.jpg">
 
 ### Gráfico Comparativo
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_coverage_sprint3.jpg">
 
 ## Análise do <i>Tracker</i>
 
