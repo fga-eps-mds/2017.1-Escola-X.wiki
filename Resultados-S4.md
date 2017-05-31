@@ -134,9 +134,15 @@ Vinícius |  :x:  | :heavy_check_mark: | :heavy_check_mark: |  :x:| :x: | :heavy
 
 ### Saída da Ferramenta
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/coberturaS4.png">
+
 ### Gráfico Comparativo
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/coberturaMetricaS4.png">
+
 ## Análise do <i>Tracker</i>
+
+<p align="justify"> As métricas ABC Metric e Complexidade continuaram as mesmas da <i>sprint</i> anterior por conta da complexidade do sistema quanto a validação de usuários por exemplo. O tamanho das classes permanece no esperado, não ultrapassando ou exigindo melhorias até então. Em relação a cobertura de teste, aumento para 97% a <i>branch</i> <b>development</b> que é atualmente a <i>branch</i> mais atualizada. A cobertura já satisfaz o mínimo exigido pela disciplina, exigindo que permaneça no intervalo aceito de 90 e 100% de cobertura.</p>
 
 
 ***
