@@ -102,20 +102,33 @@ Vinícius |  :x:  | :heavy_check_mark: | :heavy_check_mark: |  :x:| :x: | :heavy
 
 ### Saída da Ferramenta
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/abc_sizeS4.png">
+
 ### Gráfico Comparativo
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/abcMetricS4.png">
 
 ## Complexidade Ciclomática
 
 ### Saída da Ferramenta
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cyclomatic_complexityS41.png">
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cyclomatic_complexityS42.png">
 
 ### Gráfico Comparativo
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/complexidadeS4.png">
 
 ## Tamanho das Classes
 
 ### Saída da Ferramenta
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/class_leghtS4.png">
+
 ### Gráfico Comparativo
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/tamanhoClasseS4.png">
 
 ## Cobertura de Testes
 
