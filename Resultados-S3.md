@@ -59,6 +59,8 @@
 
 ## Sentimentos
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/sentimentoSprint3.jpeg">
+
 ## Produtividade
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/produtividades3.png">
@@ -85,6 +87,8 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 <p align = "justify"> <b>Obs1:</b> A Daily não ocorreu no dia <i>19/05/2017</i> porque nesse dia ocorreu a reunião semanal, já que no dia seguinte mais da metade da equipe não poderia comparecer, logo a reunião seria improdutiva. </p>
 
 ## Evolução do Conhecimento
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimentoSprint3.jpeg">
 
 ## Análise do <i>Scrum Master</i>
 
