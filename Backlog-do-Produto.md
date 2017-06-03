@@ -22,7 +22,7 @@
 | <b><i>US18</i></b> | Eu como aluno desejo visualizar advertência(s)/suspensão(ões) para saber a minha situação. | 1 | :heavy_check_mark: |
 | <b><i>US19</i></b> | Eu como responsável desejo visualizar advertência(s)/suspensão(ões) para saber a situação do(s) aluno(s) sob minha responsabilidade. | 1 | :heavy_check_mark:  |
 | <b><i>US20</i></b> | Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. | 13 | :heavy_check_mark: |
-| <b><i>US21</i></b> | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 | :running_man:  |
+| <b><i>US21</i></b> | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 | :x:  |
 | <b><i>US22</i></b> | Eu como responsável desejo gerar um relatório das informações acadêmicas do(s) meu(s) filho(s) para maior controle de sua vida acadêmica. | 13 | :running_man: |
 
 ## Estórias Técnicas
