@@ -49,13 +49,16 @@
 
 ### Resultado da Sprint 4
 
-[Ações Tomadas Sprint 4](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#status-das-est%C3%B3rias-no-fim-da-sprint)
+[Ações Tomadas Sprint 4](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#a%C3%A7%C3%B5es-tomadas)
 
-* <p align="justify">Não realização de <strong>daily meeting</strong> no Domingo.</p>
 * <p align="justify"></p>
 * <p align="justify"></p>
+* <p align="justify"></p>
 
-## Ações Tomadas
+## Ações Tomadas  
+
+* <p align="justify">Estórias serão validadas pelo Product Owner até sexta, para que o merge possa ser realizado antes da retrospectiva com o objetivo de fazer o melhor uso do tempo durante a reunião.</p>  
+* <p align="justify">Conscientizar membros da equipe sobre importância da reunião de retrospectiva e planejamento.</p> 
 
 ## Sentimentos
 
