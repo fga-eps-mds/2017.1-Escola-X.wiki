@@ -148,6 +148,8 @@ Vinícius |  :x:  | :heavy_check_mark: | :heavy_check_mark: |  :x:| :x: | :heavy
 ***
 # EVM
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evmS4.png">
+
 ## Gráficos
 
 ### Valor Planejado x Custo Real x Valor Agregado
