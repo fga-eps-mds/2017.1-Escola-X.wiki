@@ -15,7 +15,7 @@
 <p align = "justify"><b>Data</b>: 03 de junho</p>
 <p align = "justify"><b>Local</b>: Casa do André - Taguatinga Norte</p>
 <p align = "justify"><b>Horário</b>: 13:30 às 18h00</p>
-<p align = "justify"><b>Descrição</b>: </p>
+<p align = "justify"><b>Descrição</b>: A reunião foi realizada em Taguatinga por conta da localização ser melhor para os integrantes que iriam participar da mesma.</p>
 
 ## Papéis
 
