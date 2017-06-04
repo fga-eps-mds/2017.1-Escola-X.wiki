@@ -33,7 +33,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/statusS4.png">
 
-**Pontos Concluídos:*16* 
+**Pontos Concluídos:** 16 
 
 ## Burndown
 
