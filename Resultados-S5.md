@@ -1,0 +1,164 @@
+***
+
+* [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#monitoramento-e-controle)
+   * [Status das Estórias no Fim da Sprint](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#status-das-est%C3%B3rias-no-fim-da-sprint)
+   * [Burndown](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#burndown)
+   * [Velocity](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#velocity)
+   * [Retrospectiva](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#retrospectiva)
+      * [Ações Tomadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#a%C3%A7%C3%B5es-tomadas)
+   * [Sentimentos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#sentimentos)
+   * [Produtividade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#produtividade)
+   * [Daily](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#daily)
+   * [Evolução do Conhecimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#evolu%C3%A7%C3%A3o-do-conhecimento)
+   * [Análise do <i>Scrum Master</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#an%C3%A1lise-do-scrum-master)
+   * [Análise do <i>Product Owner</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#an%C3%A1lise-do-product-owner)
+* [Indicadores de Qualidade do Código](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#indicadores-de-qualidade-de-c%C3%B3digo)
+   * [ABC Metric](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#abc-metric)
+   * [Complexidade Ciclomática](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#complexidade-ciclom%C3%A1tica)
+   * [Tamanho das Classes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#tamanho-das-classes)
+   * [Cobertura de Testes](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#cobertura-de-testes)
+   * [Análise do <i>Tracker</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#an%C3%A1lise-do-tracker)
+* [EVM](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#evm)
+   * [Gráficos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#gr%C3%A1ficos)
+      * [Valor Planejado x Custo Real x Valor Agregado](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#valor-planejado-x-custo-real-x-valor-agregado)
+      * [Variação de Custos x Variação de Prazos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#varia%C3%A7%C3%A3o-de-custos-x-varia%C3%A7%C3%A3o-de-prazos)
+      * [Índices de Desempenho](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#%C3%8Dndices-de-desempenho)
+   * [Análise do <i>Tracker</i>](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#an%C3%A1lise-do-tracker-1)
+
+***
+
+# Monitoramento e Controle
+
+## Status das Estórias no Fim da Sprint
+
+
+
+**Pontos Concluídos:** 
+
+## Burndown
+
+
+
+## Velocity
+
+
+
+## Retrospectiva
+
+
+
+### Resultado da Sprint 4
+
+[Ações Tomadas Sprint 4](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#status-das-est%C3%B3rias-no-fim-da-sprint)
+
+* <p align="justify">Não realização de <strong>daily meeting</strong> no Domingo.</p>
+* <p align="justify"></p>
+* <p align="justify"></p>
+
+## Ações Tomadas
+
+## Sentimentos
+
+
+
+## Produtividade
+
+
+
+## Daily Meetings
+
+**Integrante** | **Dom** | **Seg** | **Ter** | **Qua** | **Qui** | **Sex** |
+----|:---:|:---:|:---:|:---:|:---:|:---:|
+André   | - |:heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |  :heavy_check_mark:| 
+Emanoel | - | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |:heavy_check_mark:  | :x: | 
+Filipe  | - | :heavy_check_mark: | :heavy_check_mark: |:heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: | 
+Guilherme |  - | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: | :x: | 
+Igor |  - | :x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: |     
+Leonardo |  - | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x: | 
+Lucas |  - | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :x:  | :heavy_check_mark: | 
+Batista |  - | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
+Figueiredo |  - | :heavy_check_mark: | :heavy_check_mark: |:heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: | 
+Naiara |  - | :heavy_check_mark: | :heavy_check_mark: | :x: |:heavy_check_mark:  | :heavy_check_mark: |
+Victor |   - | :heavy_check_mark: | :heavy_check_mark: | :x: | :heavy_check_mark: | :heavy_check_mark: | 
+Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  | 
+
+<p align = "justify"> <b>Obs:</b> A Daily não ocorreu no dia 28/05/2017 por uma decisão do Scrum Master da semana, devido ao baixo rendimento das dailys no domingo.</p>
+
+
+## Evolução do Conhecimento
+
+## Análise do <i>Scrum Master</i>
+
+<p align="justify"></p>
+
+## Análise do <i>Product Owner</i>
+
+<p align="justify"></p>
+
+***
+# Indicadores de Qualidade de Código
+
+## ABC Metric
+
+### Saída da Ferramenta
+
+
+
+### Gráfico Comparativo
+
+
+
+## Complexidade Ciclomática
+
+### Saída da Ferramenta
+
+
+
+
+### Gráfico Comparativo
+
+
+
+## Tamanho das Classes
+
+### Saída da Ferramenta
+
+
+
+### Gráfico Comparativo
+
+
+
+## Cobertura de Testes
+
+### Saída da Ferramenta
+
+
+
+### Gráfico Comparativo
+
+
+
+## Análise do <i>Tracker</i>
+
+<p align="justify"> </p>
+
+
+***
+# EVM
+
+## Gráficos
+
+### Valor Planejado x Custo Real x Valor Agregado
+
+
+
+### Variação de Custos x Variação de Prazos
+
+
+
+### Índices de Desempenho
+
+
+
+## Análise do <i>Tracker</i>
