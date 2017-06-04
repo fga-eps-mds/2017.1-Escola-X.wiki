@@ -1,5 +1,3 @@
-***
-
 * [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#monitoramento-e-controle)
    * [Status das Estórias no Fim da Sprint](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#status-das-est%C3%B3rias-no-fim-da-sprint)
    * [Burndown](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#burndown)
@@ -149,6 +147,8 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 
 ***
 # EVM
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evmS5.png">
 
 ## Gráficos
 
