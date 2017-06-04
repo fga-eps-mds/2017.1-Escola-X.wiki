@@ -92,7 +92,7 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 
 ## Análise do <i>Scrum Master</i>
 
-<p align="justify"></p>
+<p align="justify">Houve um aumento significativo da produtividade da equipe, por conta disso todas as estórias foram entregues. Dívidas críticas de sprints anteriores foram pagas ou replanejadas. Testes automatizados foram implementados para garantir maior qualidade ao produto. Equipe amadureceu na resolução de problemas que surgem durante a sprint, tendo agora uma resposta rápida aos impedimentos. As dailys tornaram-se mais eficientes, pois os objetivos do evento ficaram claros para todos os membros, porém uma parte do time ainda não compreendeu a importância das reuniões de retrospectiva e planejamento. Houve uma mudança de requisitos por parte do cliente, o que dificulta a entrega do produto por conta da limitação de tempo.</p>
 
 ## Análise do <i>Product Owner</i>
 
