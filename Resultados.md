@@ -65,24 +65,24 @@
 
 
 
-## Daily
+## Daily Meetings
 
-**Integrante** | **Dom** | **Seg** | **Ter**|**Quar**|**Quin**|**Sex**|
+**Integrante** | **Dom** | **Seg** | **Ter** | **Qua** | **Qui** | **Sex** |
 ----|:---:|:---:|:---:|:---:|:---:|:---:|
-André | - |:heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :heavy_check_mark: |  :heavy_check_mark: | 
-Emanoel | - | :heavy_check_mark:  |:heavy_check_mark:| :heavy_check_mark:|:heavy_check_mark:| :x: | 
-Filipe |  - | :heavy_check_mark:| :heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: | :heavy_check_mark:| 
-Guilherme |  - |:heavy_check_mark: |:heavy_check_mark: |:heavy_check_mark: | :x: |  :x:| 
-Igor |  - | :x: | :heavy_check_mark: |:heavy_check_mark:|:heavy_check_mark:|  :x: |     
-Leonardo |  - | :heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|  :x:| 
-Lucas |  - |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:|:heavy_check_mark:| 
-Batista |  - |:heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark:|  :heavy_check_mark:| 
-Figueiredo |  - |:heavy_check_mark:  |:heavy_check_mark: | :heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:  | 
-Naiara |  - |:heavy_check_mark: | :heavy_check_mark: | :x: |:heavy_check_mark:| :heavy_check_mark: |
-Victor |   - | :heavy_check_mark:  |  :heavy_check_mark: |:x:|:heavy_check_mark:| :heavy_check_mark: | 
-Vinícius | -  | :x:  | :x: |  :heavy_check_mark:| :heavy_check_mark: | :x:| 
+André   | - |  |  |  |  |  | 
+Emanoel | - |  |  |  |  |  | 
+Filipe  | - |  |  |  |  |  | 
+Guilherme |  - |  |  |  |  |  | 
+Igor |  - |  |  |  |  |  |     
+Leonardo |  - |  |  |  |  |  | 
+Lucas |  - |  |  |  |  |  | 
+Batista |  - |  |  |  |  |  | 
+Figueiredo |  - |  |  |  |  |  | 
+Naiara |  - |  |  |  |  |  |
+Victor |   - |  |  |  |  |  | 
+Vinícius | -  |  |  |  |  |  | 
 
-<p align = "justify"> <b>Obs:</b> A Daily não ocorreu no dia <i>28/05/2017</i> por uma decisão do Scrum Master da semana, devido ao baixo rendimento das dailys no domingo.</p>
+<p align = "justify"> <b>Obs:</b> A Daily não ocorreu no domingo por decisão do Scrum Master. <strong>Motivo:</strong> baixo rendimento das reuniões ao domingo.</p>
 
 
 ## Evolução do Conhecimento
