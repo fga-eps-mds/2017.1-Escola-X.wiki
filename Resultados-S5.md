@@ -33,7 +33,7 @@
 
 
 
-**Pontos Concluídos:** 
+**Pontos Concluídos:** 41
 
 ## Burndown
 
