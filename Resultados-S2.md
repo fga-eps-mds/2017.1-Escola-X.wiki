@@ -165,7 +165,7 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 ***
 # EVM
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evmSprint2.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evmS2.png">
 
 ## Gráficos
 
