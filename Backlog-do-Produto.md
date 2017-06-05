@@ -24,8 +24,8 @@
 | <b><i>US20</i></b> | Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. | 13 | :heavy_check_mark: |
 | <b><i>US21</i></b> | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 | :x:  |
 | <b><i>US22</i></b> | Eu como responsável desejo gerar um relatório das informações acadêmicas do(s) meu(s) filho(s) para maior controle de sua vida acadêmica. | 13 | :heavy_check_mark:|            
-| <b><i>US23</i></b>| Eu como diretor desejo ter a opção de gerar um relatório em excel para visualizar informações dos alunos | 3 | :running_man:  |       
-| <b><i>US24</i></b> | eu como sistema android de mensagens desejo enviar uma sms em tempo real assim que for adicionada uma nova notificação em geral, advertência ou suspensão para que o responsável possa estar ciente dos acontecimentos no colégio | 13 | :running_man: |
+| <b><i>US23</i></b>| Eu como diretor desejo ter a opção de gerar um relatório em excel para visualizar informações dos alunos. | 3 | :running_man:  |       
+| <b><i>US24</i></b> | Eu como sistema android de mensagens desejo enviar uma sms em tempo real assim que for adicionada uma nova notificação em geral, advertência ou suspensão para que o responsável possa estar ciente dos acontecimentos no colégio. | 13 | :running_man: |
 
 ## Estórias Técnicas
 
