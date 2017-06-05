@@ -41,10 +41,10 @@
 | <b><i>TS08</i></b> | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 8 |  :clock1:  |
 | <b><i>TS09</i></b> | Eu como desenvolvedor desejo converter testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. | 8 | :heavy_check_mark:   |
 | <b><i>TS10</i></b> | Eu como desenvolvedor desejo refinar as permissões do aplicativo para que as informações sejam mostradas apenas às pessoas competentes. | 3 | :heavy_check_mark:  |        
-| <b><i>TS11</i></b>| Eu como site escola x, aplicação de enviar sms e leitor do colégio desejo consumir informações do mesmo banco de dados | 13 | :running_man: |           
-| <b><i>TS12</i></b>| Eu como sistema web escola x desejo ter banco de dados em produção, teste e desenvolvimento no post gre | 5 | :running_man: |          
-| <b><i>TS13</i></b> | Eu como sistema desejo ter uma refatoração do layout do sistema web para que fique intuitivo para o usuário do sistema | 5 | :running_man: |            
-| <b><i>TS14</i></b> | Eu como sistema de mensagens desejo ter uma interface intuitiva para poder facilitar o uso do usuário | 5 | :running_man: |
+| <b><i>TS11</i></b>| Eu como site escola x, aplicação de enviar sms e leitor do colégio desejo consumir informações do mesmo banco de dados para que haja o mínimo de redundância e mínimo de gasto de memória.| 13 | :running_man: |           
+| <b><i>TS12</i></b>| Eu como sistema web escola x desejo ter banco de dados em produção, teste e desenvolvimento no post gre. | 5 | :running_man: |          
+| <b><i>TS13</i></b> | Eu como sistema desejo ter uma refatoração do layout do sistema web para que fique intuitivo para o usuário do sistema. | 5 | :running_man: |            
+| <b><i>TS14</i></b> | Eu como sistema de mensagens desejo ter uma interface intuitiva para poder facilitar o uso do usuário. | 5 | :running_man: |
    
 
 
