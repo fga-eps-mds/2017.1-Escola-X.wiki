@@ -69,7 +69,7 @@
 
 **Integrante** | **Dom** | **Seg** | **Ter** | **Qua** | **Qui** | **Sex** |
 ----|:---:|:---:|:---:|:---:|:---:|:---:|
-André   | - |  |  |  |  |  | 
+André   | - | :white_check_mark: |  |  |  |  | 
 Emanoel | - |  |  |  |  |  | 
 Filipe  | - |  |  |  |  |  | 
 Guilherme |  - |  |  |  |  |  | 
