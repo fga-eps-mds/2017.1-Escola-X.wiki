@@ -36,9 +36,14 @@
 
 |ID   | Critérios de Aceitação |
 |:---:|------------------------|
-| * |  |
+| **US23** |  |        
+| **US24** |  |        
+| **TS11** |  |        
+| **TS12** |  |        
+| **TS13** |  |        
+| **TS14** |  |        
 
-**Total**:  pontos
+**Total**: 44 pontos
 
 
 ## Pareamento
