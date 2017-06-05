@@ -23,7 +23,9 @@
 | <b><i>US19</i></b> | Eu como responsável desejo visualizar advertência(s)/suspensão(ões) para saber a situação do(s) aluno(s) sob minha responsabilidade. | 1 | :heavy_check_mark:  |
 | <b><i>US20</i></b> | Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. | 13 | :heavy_check_mark: |
 | <b><i>US21</i></b> | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 | :x:  |
-| <b><i>US22</i></b> | Eu como responsável desejo gerar um relatório das informações acadêmicas do(s) meu(s) filho(s) para maior controle de sua vida acadêmica. | 13 | :heavy_check_mark:|
+| <b><i>US22</i></b> | Eu como responsável desejo gerar um relatório das informações acadêmicas do(s) meu(s) filho(s) para maior controle de sua vida acadêmica. | 13 | :heavy_check_mark:|            
+| <b><i>US23</i></b>| Eu como diretor desejo ter a opção de gerar um relatório em excel para visualizar informações dos alunos | 3 | :running_man:  |       
+| <b><i>US24</i></b> | eu como sistema android de mensagens desejo enviar uma sms em tempo real assim que for adicionada uma nova notificação em geral, advertência ou suspensão para que o responsável possa estar ciente dos acontecimentos no colégio | 13 | :running_man: |
 
 ## Estórias Técnicas
 
@@ -38,7 +40,13 @@
 | <b><i>TS07</i></b> | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 | :heavy_check_mark:  |
 | <b><i>TS08</i></b> | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 8 |  :clock1:  |
 | <b><i>TS09</i></b> | Eu como desenvolvedor desejo converter testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. | 8 | :heavy_check_mark:   |
-| <b><i>TS10</i></b> | Eu como desenvolvedor desejo refinar as permissões do aplicativo para que as informações sejam mostradas apenas às pessoas competentes. | 3 | :heavy_check_mark:  |
+| <b><i>TS10</i></b> | Eu como desenvolvedor desejo refinar as permissões do aplicativo para que as informações sejam mostradas apenas às pessoas competentes. | 3 | :heavy_check_mark:  |        
+| <b><i>TS11</i></b>| Eu como site escola x, aplicação de enviar sms e leitor do colégio desejo consumir informações do mesmo banco de dados | 13 | :running_man: |           
+| <b><i>TS12</i></b>| Eu como sistema web escola x desejo ter banco de dados em produção, teste e desenvolvimento no post gre | 5 | :running_man: |          
+| <b><i>TS13</i></b> | Eu como sistema desejo ter uma refatoração do layout do sistema web para que fique intuitivo para o usuário do sistema | 5 | :running_man: |            
+| <b><i>TS14</i></b> | Eu como sistema de mensagens desejo ter uma interface intuitiva para poder facilitar o uso do usuário | 5 | :running_man: |
+   
+
 
 ## Pontuação Final
 
