@@ -1,5 +1,3 @@
-***
-
 * [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#monitoramento-e-controle)
    * [Status das Estórias no Fim da Sprint](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#status-das-est%C3%B3rias-no-fim-da-sprint)
    * [Burndown](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#burndown)
@@ -154,14 +152,14 @@ Vinícius |  :x:  | :heavy_check_mark: | :heavy_check_mark: |  :x:| :x: | :heavy
 
 ### Valor Planejado x Custo Real x Valor Agregado
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra1S3.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra1S4.png">
 
 ### Variação de Custos x Variação de Prazos
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra2S3.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra2S4.png">
 
 ### Índices de Desempenho
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra3S3.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra3S4.png">
 
 ## Análise do <i>Tracker</i>
