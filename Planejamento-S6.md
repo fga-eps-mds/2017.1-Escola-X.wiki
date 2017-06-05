@@ -29,9 +29,8 @@
 | **US24** | Eu como sistema android de mensagens desejo enviar uma sms em tempo real assim que for adicionada uma nova notificação em geral, advertência ou suspensão para que o responsável possa estar ciente dos acontecimentos no colégio. | 13 | Emanuel e Victor |  **Nova** |         
 | **TS11** | Eu como site escola x, aplicação de enviar sms e leitor do colégio desejo consumir informações do mesmo banco de dados. | 13 |  Igor e Naiara |  **Nova** |         
 | **TS12** | Eu como sistema web escola x desejo ter banco de dados em produção, teste e desenvolvimento no post gre. | 5 |  Batista e Matioli |  **Nova** |        
-| **TS13** | Eu como sistema desejo ter uma refatoração do layout do sistema web para que fique intuitivo para o usuário do sistema.  | 5 | Figueiredo e Filipe |  **Nova** |         
-
-| **TS14** | Eu como sistema de mensagens desejo ter uma interface intuitiva para poder facilitar o uso do usuário.  | 5 | **Nova** |
+| **TS13** | Eu como sistema desejo ter uma refatoração do layout do sistema web para que fique intuitivo para o usuário do sistema.  | 5 | André e Guilherme |  **Nova** |         
+| **TS14** | Eu como sistema de mensagens desejo ter uma interface intuitiva para poder facilitar o uso do usuário.  | 5 | Figueiredo e Filipe | **Nova** |
 
 ### Critérios de Aceitação das Histórias de Usuário
 
