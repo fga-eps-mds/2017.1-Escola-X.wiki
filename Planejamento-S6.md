@@ -36,12 +36,12 @@
 
 |ID   | Critérios de Aceitação |
 |:---:|------------------------|
-| **US23** |  |        
-| **US24** |  |        
-| **TS11** |  |        
-| **TS12** |  |        
-| **TS13** |  |        
-| **TS14** |  |        
+| **US23** | <ul><li>cobertura de teste maior que 93%.</li><li>RELATÓRIO deve conter nome do aluno.</li> <li>matrícula do aluno.</li><li>RELATÓRIO deve conter ano e turma do aluno.</li><li>RELATÓRIO deve conter matérias do aluno.</li><li>RELATÓRIO deve conter notas do aluno (1, 2 , 3 , 4 semestre e nota final).</li><li>RELATÓRIO deve conter status (aprovado ou reprovado).</li><li>RELATÓRIO deve conter número de faltas no período.</li><li>RELATÓRIO deve conter número de advertências.</li><li>RELATÓRIO deve conter número de suspensões.</li><li>RELATÓRIO deve conter data do dia em que o relatório foi gerado.</li> </ul> |        
+| **US24** | <ul><li>cobertura de teste maior que 93%.</li><li>mensagem deve ser enviada para o número do responsável do aluno que recebeu a notificação geral, suspensão ou advertência.</li><li>mensagem deve conter o nome do aluno que recebeu a notificação geral, suspensão ou advertência.</li><li>mensagem deve conter o tipo (NOTIFICAÇÃO GERAL, SUSPENSÃO OU ADVERTÊNCIA).</li><li>em caso de suspensão deve conter a quantidade de dias de suspensão.</li><li>em caso de advertência ou suspensão deve conter o motivo do ocorrido.</li><li>em caso de notificação geral deve ser enviado o conteúdo da notificação (motivo de ocorrência).</li><li>mensagem deve conter a data do dia que foi enviado.</li><li>ao enviar a mensagem deve aparecer uma confirmação na tela do usuário avisando se foi ou não enviada.</li></ul> |
+| **TS11** | <ul><li>cobertura de teste maior que 93%.</li><li>toda alteração de um sistema no banco de dados deve ser refletida nos outros sistemas.</li><li>o banco de dados a ser utilizado pela aplicações deve ser o post gre.</li><li>todos os 3 sistemas devem ser capaz de retornar o mesmo resultado ao fazer a mesma busca.</li> </ul>  |        
+| **TS12** | <ul><li>cobertura de teste maior que 93%.</li><li>testes devem continuar passando.</li><li>para inserir, deletar, buscar e alterar informações deve continuar funcionando após a troca do banco de dados.</li><li>todas as tabelas existentes e seeds existentes no sqlite 3 devem estar também no post gre.</li></ul> |        
+| **TS13** | <ul><li>cobertura de teste maior que 93%.</li><li>botão de advertência deve ser vermelho.</li><li>botão de suspensão dever ser amarelo.</li><li>botões não podem ter cores iguais.</li><li>botões com bordas arredondadas.</li><li>cores devem ser visivelmente diferentes para não causar confusão.</li></ul> |        
+| **TS14** | <ul><li>cobertura de teste maior que 90%.</li><li>botões com bordas arredondadas.</i><li>aviso de sucesso ou falha ao enviar a mensagem deve aparecer no celular que enviou contendo nome do aluno, tipo de notificação (suspensão, advertência ou avisos gerais).</li> </ul> |        
 
 **Total**: 44 pontos
 
