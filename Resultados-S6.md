@@ -47,12 +47,12 @@
 
 
 
-### Resultado da Sprint 4
+### Resultado da Sprint 6
 
-[Ações Tomadas Sprint 4](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#status-das-est%C3%B3rias-no-fim-da-sprint)
+[Ações Tomadas Sprint 6](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S6#status-das-est%C3%B3rias-no-fim-da-sprint)
 
 * <p align="justify">Não realização de <strong>daily meeting</strong> no Domingo.</p>
-* <p align="justify"></p>
+* <p align="justify">Realização de um evento de integração entre a equipe no sábado com finalidade de motivar a equipe.</p>
 * <p align="justify"></p>
 
 ## Ações Tomadas
