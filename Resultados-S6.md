@@ -70,17 +70,17 @@
 **Integrante** | **Dom** | **Seg** | **Ter** | **Qua** | **Qui** | **Sex** |
 ----|:---:|:---:|:---:|:---:|:---:|:---:|
 André   | - | :white_check_mark: |  |  |  |  | 
-Emanoel | - |  |  |  |  |  | 
-Filipe  | - |  |  |  |  |  | 
-Guilherme |  - |  |  |  |  |  | 
-Igor |  - |  |  |  |  |  |     
-Leonardo |  - |  |  |  |  |  | 
-Lucas |  - |  |  |  |  |  | 
-Batista |  - |  |  |  |  |  | 
-Figueiredo |  - |  |  |  |  |  | 
-Naiara |  - |  |  |  |  |  |
-Victor |   - |  |  |  |  |  | 
-Vinícius | -  |  |  |  |  |  | 
+Emanoel | - | :x: |  |  |  |  | 
+Filipe  | - | :white_check_mark:  |  |  |  |  | 
+Guilherme |  - | :white_check_mark:  |  |  |  |  | 
+Igor |  - | :x:  |  |  |  |  |     
+Leonardo |  - | :white_check_mark:  |  |  |  |  | 
+Lucas |  - | :white_check_mark:  |  |  |  |  | 
+Batista |  - | :white_check_mark:  |  |  |  |  | 
+Figueiredo |  - | :white_check_mark:  |  |  |  |  | 
+Naiara |  - | :white_check_mark:  |  |  |  |  |
+Victor |   - | :x:  |  |  |  |  | 
+Vinícius | -  | :white_check_mark:  |  |  |  |  | 
 
 <p align = "justify"> <b>Obs:</b> A Daily não ocorreu no domingo por decisão do Scrum Master. <strong>Motivo:</strong> baixo rendimento das reuniões ao domingo.</p>
 
