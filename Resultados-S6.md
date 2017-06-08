@@ -69,18 +69,18 @@
 
 **Integrante** | **Dom** | **Seg** | **Ter** | **Qua** | **Qui** | **Sex** |
 ----|:---:|:---:|:---:|:---:|:---:|:---:|
-André   | - | :white_check_mark: | :white_check_mark: |  |  |  | 
-Emanoel | - | :x: | :white_check_mark: |  |  |  | 
-Filipe  | - | :white_check_mark:  | :white_check_mark: |  |  |  | 
-Guilherme |  - | :white_check_mark:  | :white_check_mark: |  |  |  | 
-Igor |  - | :x:  | :white_check_mark: |  |  |  |     
-Leonardo |  - | :white_check_mark:  | :white_check_mark: |  |  |  | 
-Lucas |  - | :white_check_mark:  | :white_check_mark: |  |  |  | 
-Batista |  - | :white_check_mark:  | :white_check_mark: |  |  |  | 
-Figueiredo |  - | :white_check_mark:  | :white_check_mark: |  |  |  | 
-Naiara |  - | :white_check_mark:  | :white_check_mark: |  |  |  |
-Victor |   - | :x:  | :white_check_mark: |  |  |  | 
-Vinícius | -  | :white_check_mark:  | :x: |  |  |  | 
+André   | - | :white_check_mark: | :white_check_mark: | :white_check_mark: |  |  | 
+Emanoel | - | :x: | :white_check_mark: | :white_check_mark: |  |  | 
+Filipe  | - | :white_check_mark:  | :white_check_mark: | :x:  |  |  | 
+Guilherme |  - | :white_check_mark:  | :white_check_mark: |  :white_check_mark:|  |  | 
+Igor |  - | :x:  | :white_check_mark: | :white_check_mark: |  |  |     
+Leonardo |  - | :white_check_mark:  | :white_check_mark: | :x:  |  |  | 
+Lucas |  - | :white_check_mark:  | :white_check_mark: | :white_check_mark: |  |  | 
+Batista |  - | :white_check_mark:  | :white_check_mark: | :white_check_mark: |  |  | 
+Figueiredo |  - | :white_check_mark:  | :white_check_mark: | :x:  |  |  | 
+Naiara |  - | :white_check_mark:  | :white_check_mark: | :x:  |  |  |
+Victor |   - | :x:  | :white_check_mark: | :white_check_mark: |  |  | 
+Vinícius | -  | :white_check_mark:  | :x: | :x:  |  |  | 
 
 <p align = "justify"> <b>Obs:</b> A Daily não ocorreu no domingo por decisão do Scrum Master. <strong>Motivo:</strong> baixo rendimento das reuniões ao domingo.</p>
 
