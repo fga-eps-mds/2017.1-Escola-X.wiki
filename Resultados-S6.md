@@ -80,7 +80,7 @@ Batista |  - | :white_check_mark:  | :white_check_mark: |  |  |  |
 Figueiredo |  - | :white_check_mark:  | :white_check_mark: |  |  |  | 
 Naiara |  - | :white_check_mark:  | :white_check_mark: |  |  |  |
 Victor |   - | :x:  | :white_check_mark: |  |  |  | 
-Vinícius | -  | :white_check_mark:  | :x: |  |  |  | 
+Vinícius | -  | :white_check_mark:  | :x: | :x:  |  |  | 
 
 <p align = "justify"> <b>Obs:</b> A Daily não ocorreu no domingo por decisão do Scrum Master. <strong>Motivo:</strong> baixo rendimento das reuniões ao domingo.</p>
 
