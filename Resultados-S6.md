@@ -49,13 +49,12 @@
 
 ### Resultado da Sprint 6
 
-[Ações Tomadas Sprint 6](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S6#status-das-est%C3%B3rias-no-fim-da-sprint)
+## Ações Tomadas
 
 * <p align="justify">Não realização de <strong>daily meeting</strong> no Domingo.</p>
 * <p align="justify">Realização de um evento de integração entre a equipe no sábado com finalidade de motivar a equipe.</p>
-* <p align="justify"></p>
-
-## Ações Tomadas
+* <p align="justify">Criação de um sistema de recompensas: para quem entregasse a US primeiro ganharia uma trufa.</p>
+* <p align="text-center">Sorteio de trufas para os presentes durante a reunião de quinta-feira.</p>
 
 ## Sentimentos
 
@@ -69,18 +68,18 @@
 
 **Integrante** | **Dom** | **Seg** | **Ter** | **Qua** | **Qui** | **Sex** |
 ----|:---:|:---:|:---:|:---:|:---:|:---:|
-André   | - | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |  | 
-Emanoel | - | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: |  | 
-Filipe  | - | :white_check_mark:  | :white_check_mark: | :x:  | :x:  |  | 
-Guilherme |  - | :white_check_mark:  | :white_check_mark: |  :white_check_mark:| :white_check_mark: |  | 
-Igor |  - | :x:  | :white_check_mark: | :white_check_mark: | :x:  |  |     
-Leonardo |  - | :white_check_mark:  | :white_check_mark: | :x:  | :white_check_mark: |  | 
-Lucas |  - | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :x:  |  | 
-Batista |  - | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :white_check_mark: |  | 
-Figueiredo |  - | :white_check_mark:  | :white_check_mark: | :x:  | :white_check_mark: |  | 
-Naiara |  - | :white_check_mark:  | :white_check_mark: | :x:  | :x:  |  |
-Victor |   - | :x:  | :white_check_mark: | :white_check_mark: | :white_check_mark: |  | 
-Vinícius | -  | :white_check_mark:  | :x: | :x:  | :x:  |  | 
+André   | - | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | 
+Emanoel | - | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:  | 
+Filipe  | - | :white_check_mark:  | :white_check_mark: | :x:  | :x:  | :white_check_mark:  | 
+Guilherme |  - | :white_check_mark:  | :white_check_mark: |  :white_check_mark:| :white_check_mark: | :white_check_mark:  | 
+Igor |  - | :x:  | :white_check_mark: | :white_check_mark: | :x:  | :white_check_mark:  |     
+Leonardo |  - | :white_check_mark:  | :white_check_mark: | :x:  | :white_check_mark: | :white_check_mark:  | 
+Lucas |  - | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :x:  | :white_check_mark:  | 
+Batista |  - | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | 
+Figueiredo |  - | :white_check_mark:  | :white_check_mark: | :x:  | :white_check_mark: | :white_check_mark:  | 
+Naiara |  - | :white_check_mark:  | :white_check_mark: | :x:  | :x:  | :x:  |
+Victor |   - | :x:  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:  | 
+Vinícius | -  | :white_check_mark:  | :x: | :x:  | :x:  | :white_check_mark:  | 
 
 <p align = "justify"> <b>Obs:</b> A Daily não ocorreu no domingo por decisão do Scrum Master. <strong>Motivo:</strong> baixo rendimento das reuniões ao domingo.</p>
 
