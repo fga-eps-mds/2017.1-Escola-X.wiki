@@ -55,6 +55,8 @@
 * <p align="justify">Realização de um evento de integração entre a equipe no sábado com finalidade de motivar a equipe.</p>
 * <p align="justify">Criação de um sistema de recompensas: para quem entregasse a US primeiro ganharia uma trufa.</p>
 * <p align="text-center">Sorteio de trufas para os presentes durante a reunião de trabalho na quinta-feira.</p>
+* <p align="text-center">Elaboração de um formulário online para fazer a revisão da sprint, para tentar aumentar a participação da equipe e poupar tempo durante a reunião de retrospectiva.</p>
+* <p align="text-center">Realocação de membros para a história de integração entre sistemas, conforme a finalização das histórias.</p>
 
 ## Sentimentos
 
@@ -87,6 +89,10 @@ Vinícius | -  | :white_check_mark:  | :x: | :x:  | :x:  | :white_check_mark:  |
 ## Evolução do Conhecimento
 
 ## Análise do <i>Scrum Master</i>
+
+<p align="justify">Houve uma baixa nos sentimentos de alguns integrantes da equipo, por conta de fatores pessoais ou  estresse devido à atividades extracurriculares, tivemos também um dos integrantes ausente durante parte da sprint por conta de ter sofrido um acidente e parte das US escolhidas estavam muito complexas para realização em uma sprint com duração de uma semana. Esses fatores influenciaram na produtividade de alguns membros e fizeram com que algumas das histórias não fossem entregues. A maior parte do time entendeu a importância das reuniões diárias e de retrospectiva/planejamento, porém ainda temos muitas faltas.</p>
+
+Houve um aumento significativo da produtividade da equipe, por conta disso todas as estórias foram entregues. Dívidas críticas de sprints anteriores foram pagas ou replanejadas. Testes automatizados foram implementados para garantir maior qualidade ao produto. Equipe amadureceu na resolução de problemas que surgem durante a sprint, tendo agora uma resposta rápida aos impedimentos. As dailys tornaram-se mais eficientes, pois os objetivos do evento ficaram claros para todos os membros, porém uma parte do time ainda não compreendeu a importância das reuniões de retrospectiva e planejamento. Houve uma mudança de requisitos por parte do cliente, o que dificulta a entrega do produto por conta da limitação de tempo.
 
 <p align="justify"></p>
 
