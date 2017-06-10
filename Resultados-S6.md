@@ -57,6 +57,7 @@
 * <p align="text-center">Sorteio de trufas para os presentes durante a reunião de trabalho na quinta-feira.</p>
 * <p align="text-center">Elaboração de um formulário online para fazer a revisão da sprint, para tentar aumentar a participação da equipe e poupar tempo durante a reunião de retrospectiva.</p>
 * <p align="text-center">Realocação de membros para a história de integração entre sistemas, conforme a finalização das histórias.</p>
+* <p align="text-center">Realização da reunião de encerramento da sprint de forma <i>on-line</i> por conta das dificuldades apresentadas para uma reunião presencial.</p>
 
 ## Sentimentos
 
