@@ -54,7 +54,7 @@
 * <p align="justify">Não realização de <strong>daily meeting</strong> no Domingo.</p>
 * <p align="justify">Realização de um evento de integração entre a equipe no sábado com finalidade de motivar a equipe.</p>
 * <p align="justify">Criação de um sistema de recompensas: para quem entregasse a US primeiro ganharia uma trufa.</p>
-* <p align="text-center">Sorteio de trufas para os presentes durante a reunião de quinta-feira.</p>
+* <p align="text-center">Sorteio de trufas para os presentes durante a reunião de trabalho na quinta-feira.</p>
 
 ## Sentimentos
 
