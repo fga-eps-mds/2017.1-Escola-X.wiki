@@ -33,13 +33,13 @@
 
 **Pontos Concluídos:** 41
 
-## Burndown
+## Burndown        
+        
 
 
-
-## Velocity
-
-
+## Velocity        
+        
+    
 
 ## Retrospectiva
 
