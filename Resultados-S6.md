@@ -31,9 +31,9 @@
 
 ## Status das Estórias no Fim da Sprint
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/statusS6.png">
 
-
-**Pontos Concluídos:** 
+**Pontos Concluídos:** 15
 
 ## Burndown
 
@@ -71,18 +71,18 @@
 
 **Integrante** | **Dom** | **Seg** | **Ter** | **Qua** | **Qui** | **Sex** |
 ----|:---:|:---:|:---:|:---:|:---:|:---:|
-André   | - | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | 
-Emanoel | - | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:  | 
-Filipe  | - | :white_check_mark:  | :white_check_mark: | :x:  | :x:  | :white_check_mark:  | 
-Guilherme |  - | :white_check_mark:  | :white_check_mark: |  :white_check_mark:| :white_check_mark: | :white_check_mark:  | 
-Igor |  - | :x:  | :white_check_mark: | :white_check_mark: | :x:  | :white_check_mark:  |     
-Leonardo |  - | :white_check_mark:  | :white_check_mark: | :x:  | :white_check_mark: | :white_check_mark:  | 
-Lucas |  - | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :x:  | :white_check_mark:  | 
-Batista |  - | :white_check_mark:  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:  | 
-Figueiredo |  - | :white_check_mark:  | :white_check_mark: | :x:  | :white_check_mark: | :white_check_mark:  | 
-Naiara |  - | :white_check_mark:  | :white_check_mark: | :x:  | :x:  | :x:  |
-Victor |   - | :x:  | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x:  | 
-Vinícius | -  | :white_check_mark:  | :x: | :x:  | :x:  | :white_check_mark:  | 
+André   | :heavy_minus_sign:  | :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | 
+Emanoel |  :heavy_minus_sign: | :x: |  :heavy_check_mark: |  :heavy_check_mark:: |  :heavy_check_mark: | :x:  | 
+Filipe  |  :heavy_minus_sign: | :heavy_check_mark: |  :heavy_check_mark: | :x:  | :x:  | :heavy_check_mark: | 
+Guilherme |   :heavy_minus_sign: |  :heavy_check_mark:| :heavy_check_mark:| :heavy_check_mark:|  :heavy_check_mark: |  :heavy_check_mark:  | 
+Igor |   :heavy_minus_sign: | :x:  | :heavy_check_mark:| :heavy_check_mark: | :x:  | :heavy_check_mark: |     
+Leonardo |   :heavy_minus_sign: | :heavy_check_mark:| :heavy_check_mark:| :x:  |  :heavy_check_mark:|  :heavy_check_mark: | 
+Lucas |   :heavy_minus_sign: | :heavy_check_mark:|  :heavy_check_mark:|  :heavy_check_mark: | :x:  |  :heavy_check_mark:| 
+Batista |   :heavy_minus_sign: | :heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark:|  :heavy_check_mark: |  :heavy_check_mark: | 
+Figueiredo |   :heavy_minus_sign: | :heavy_check_mark: | :heavy_check_mark: | :x:  | :heavy_check_mark:|  :heavy_check_mark: | 
+Naiara |   :heavy_minus_sign: |  :heavy_check_mark: | :heavy_check_mark: | :x:  | :x:  | :x:  |
+Victor |    :heavy_minus_sign: | :x:  | :heavy_check_mark:| :heavy_check_mark:|  :heavy_check_mark: | :x:  | 
+Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :x: | :x:  | :x:  |  :heavy_check_mark:  | 
 
 <p align = "justify"> <b>Obs:</b> A Daily não ocorreu no domingo por decisão do Scrum Master. <strong>Motivo:</strong> baixo rendimento das reuniões ao domingo.</p>
 
