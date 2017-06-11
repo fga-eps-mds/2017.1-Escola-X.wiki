@@ -56,10 +56,10 @@
 
 | Tipo de Estória | Pontuação Geral |
 | :---: | :---: |
-| Usuário | 175 |
+| Usuário | 178 |
 ||+|
-| Técnica | 94 |
+| Técnica | 120 |
 ||-|
-|Canceladas|8  |
+|Canceladas| 21 |
 ||=|
-| <b><i>Release 2</i></b> | 261 |
+| <b><i>Release 2</i></b> | 278 |
