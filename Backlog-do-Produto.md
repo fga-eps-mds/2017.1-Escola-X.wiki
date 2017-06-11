@@ -37,7 +37,7 @@
 | <b><i>TS03</i></b> | Eu como desenvolvedor desejo mostrar um feedback para que seja mais visível os erros e sucessos na realização de ações. | 1 |:heavy_check_mark:|
 | <b><i>TS04</i></b> | Eu como desenvolvedor desejo colocar a opção de inserir uma imagem no cadastro dos alunos. | 8 |:heavy_check_mark:  |
 | <b><i>TS05</i></b> | Eu como desenvolvedor quero configurar o leitor de código de barras no meu sistema. | 21 | :heavy_check_mark:  |
-| <b><i>TS06</i></b> | Eu como desenvolvedor quero realizar a migração do banco de dados sqlite 3 para o postgresql. | 1 | :running_man: |
+| <b><i>TS06</i></b> | Eu como desenvolvedor quero realizar a migração do banco de dados sqlite 3 para o postgresql. | 1 | :heavy_check_mark: |
 | <b><i>TS07</i></b> | Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega. | 5 | :heavy_check_mark:  |
 | <b><i>TS08</i></b> | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados. | 8 |  :clock1:  |
 | <b><i>TS09</i></b> | Eu como desenvolvedor desejo converter testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. | 8 | :heavy_check_mark:   |
