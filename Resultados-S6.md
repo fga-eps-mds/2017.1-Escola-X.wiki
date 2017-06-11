@@ -37,11 +37,11 @@
 
 ## Burndown
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/burndowns6.JPG">
 
 ## Velocity
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/velocitys6.JPG">
 
 ## Retrospectiva
 
@@ -149,7 +149,9 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :x: | :x:  | :x:  |  :he
 
 
 ***
-# EVM
+# EVM  
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evms6.JPG">
 
 ## Gráficos
 
