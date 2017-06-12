@@ -109,7 +109,8 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 
 
 ### Gráfico Comparativo
-
+        
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/grafico_abc_metric_s5.png">
 
 
 ## Complexidade Ciclomática
@@ -120,7 +121,8 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cyclomatic_output2.png">     
 
 ### Gráfico Comparativo
-
+        
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/grafico_cyclomatic_s5.png">
 
 
 ## Tamanho das Classes
@@ -129,19 +131,21 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
         
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/class_length_output.png">         
 
-### Gráfico Comparativo
-
-
+### Gráfico Comparativo        
+        
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/grafico_class_length_s5.png">
 
 ## Cobertura de Testes
 
-### Saída da Ferramenta
-
-
+### Saída da Ferramenta            
+        
+    
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coverals_s5_coverage.png">
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coverage_coveralls_s5.png">
+ 
 
 ## Análise do <i>Tracker</i>
 
