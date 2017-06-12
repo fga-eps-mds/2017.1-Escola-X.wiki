@@ -105,7 +105,7 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 
 ### Saída da Ferramenta
         
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/abc_size_output.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/abc_size_output.png">
 
 
 ### Gráfico Comparativo
@@ -116,8 +116,8 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 
 ### Saída da Ferramenta
         
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cyclomatic_output_1.jpg">   
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cyclomatic_output2.jpg">     
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cyclomatic_output_1.png">   
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cyclomatic_output2.png">     
 
 ### Gráfico Comparativo
 
@@ -127,7 +127,7 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 
 ### Saída da Ferramenta        
         
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/class_length_output.jpg">         
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/class_length_output.png">         
 
 ### Gráfico Comparativo
 
