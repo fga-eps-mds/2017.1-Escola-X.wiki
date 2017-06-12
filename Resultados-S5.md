@@ -1,10 +1,10 @@
-* [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#monitoramento-e-controle)
-   * [Status das Estórias no Fim da Sprint](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#status-das-est%C3%B3rias-no-fim-da-sprint)
-   * [Burndown](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#burndown)
-   * [Velocity](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#velocity)
-   * [Retrospectiva](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#retrospectiva)
-      * [Ações Tomadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#a%C3%A7%C3%B5es-tomadas)
-   * [Sentimentos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#sentimentos)
+* [Monitoramento e Controle](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S5#monitoramento-e-controle)
+   * [Status das Estórias no Fim da Sprint](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S5#status-das-est%C3%B3rias-no-fim-da-sprint)
+   * [Burndown](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S5#burndown)
+   * [Velocity](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S5#velocity)
+   * [Retrospectiva](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S5#retrospectiva)
+      * [Ações Tomadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S5#a%C3%A7%C3%B5es-tomadas)
+   * [Sentimentos](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S5#sentimentos)
    * [Produtividade](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#produtividade)
    * [Daily](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#daily)
    * [Evolução do Conhecimento](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#evolu%C3%A7%C3%A3o-do-conhecimento)
@@ -109,7 +109,8 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 
 
 ### Gráfico Comparativo
-
+        
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/grafico_abc_metric_s5.png">
 
 
 ## Complexidade Ciclomática
@@ -120,7 +121,8 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cyclomatic_output2.png">     
 
 ### Gráfico Comparativo
-
+        
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/grafico_cyclomatic_s5.png">
 
 
 ## Tamanho das Classes
@@ -129,19 +131,21 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
         
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/class_length_output.png">         
 
-### Gráfico Comparativo
-
-
+### Gráfico Comparativo        
+        
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/grafico_class_length_s5.png">
 
 ## Cobertura de Testes
 
-### Saída da Ferramenta
-
-
+### Saída da Ferramenta            
+        
+    
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coverals_s5_coverage.png">
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coverage_coveralls_s5.png">
+ 
 
 ## Análise do <i>Tracker</i>
 
