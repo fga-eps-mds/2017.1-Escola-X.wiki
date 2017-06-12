@@ -104,7 +104,8 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 ## ABC Metric
 
 ### Saída da Ferramenta
-
+        
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/abc_size_output.jpg">
 
 
 ### Gráfico Comparativo
@@ -114,9 +115,9 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 ## Complexidade Ciclomática
 
 ### Saída da Ferramenta
-
-
-
+        
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cyclomatic_output_1.jpg">   
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/cyclomatic_output2.jpg">     
 
 ### Gráfico Comparativo
 
@@ -124,9 +125,9 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 
 ## Tamanho das Classes
 
-### Saída da Ferramenta
-
-
+### Saída da Ferramenta        
+        
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/class_length_output.jpg">         
 
 ### Gráfico Comparativo
 
