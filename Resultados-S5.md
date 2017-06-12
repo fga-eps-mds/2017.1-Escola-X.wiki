@@ -64,7 +64,7 @@
 
 ## Produtividade
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/produtvidade_s5.png">
 
 ## Daily Meetings
 
@@ -86,7 +86,9 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 <p align = "justify"> <b>Obs:</b> A Daily não ocorreu no dia 28/05/2017 por uma decisão do Scrum Master da semana, devido ao baixo rendimento das dailys no domingo.</p>
 
 
-## Evolução do Conhecimento
+## Evolução do Conhecimento        
+        
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/quadro_evolucao_conhecimento_s5.jpg">
 
 ## Análise do <i>Scrum Master</i>
 
