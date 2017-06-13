@@ -115,7 +115,8 @@ Segundo o [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/grafico_abc_metric_s5.png">
 
 
-## Complexidade Ciclomática
+## Complexidade Ciclomática        
+Segundo o [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas), para um arquivo ser considerado como excelente o seu valor de complexidade ciclomática deve ser no máximo **3**. A saída da ferramenta indica que 17 arquivos estão ofendidos, ou seja, com complexidade ciclimática maior que 3. No gráfico comparativo é possível ver que a qualidade relacionada complexidade ciclomática diminuiu em relação à sprint passada. Para melhorar a quantidade de caminhos que o código percorre e melhorar a complexidade ciclomática será necessário modularizar mais os métodos.
 
 ### Saída da Ferramenta
         
