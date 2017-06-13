@@ -164,7 +164,7 @@ Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%
 ## Análise do <i>Tracker</i>
 
 <p align="justify">        
-Todas as métricas coletadas pelas ferramentas (<b>ABC metric, Complexidade ciclomática, Tamanho das classes e Cobertura de teste</b> caíram da sprint passada para essa semana. A cobertura de testes continua dentro da faixa aceitação especificada pela disciplina. Para a próxima sprint a equipe concentrará em não diminuir a qualidade do código.      
+As métricas coletadas pelas ferramentas foram <b>ABC metric, Complexidade ciclomática, Tamanho das classes e Cobertura de teste</b>. Todas as métricas coletadas caíram da sprint passada para essa semana. A cobertura de testes continua dentro da faixa aceitação especificada pela disciplina. Para a próxima sprint a equipe concentrará em não diminuir a qualidade do código.      
  </p>
 
 
