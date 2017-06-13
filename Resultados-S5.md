@@ -132,7 +132,10 @@ Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/grafico_cyclomatic_s5.png">
 
 
-## Tamanho das Classes
+## Tamanho das Classes        
+<p align="justify">            
+Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a>, para um arquivo ser considerado pelo rubocop como bom em relação à quantidade de linhas por classe, ele deve conter no máximo <b>100</b> linhas. Segundo a saída da ferramenta, 3 arquivos estão ofendendo a métrica de tamanho de classes. O gráfico comparativo mostra o percentual dos arquivos que estão com a qualidade boa em relação à tamanho de classes, é possível ver que os resultados pioraram em relação à sprint anterior.
+</p>
 
 ### Saída da Ferramenta        
         
@@ -142,7 +145,11 @@ Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%
         
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/grafico_class_length_s5.png">
 
-## Cobertura de Testes
+## Cobertura de Testes          
+<p align="justify">            
+Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a> o projeto deve ter cobertura maior que 90%. A partir da saída da ferramenta é possível ver que a cobertura cobertura é de <b>94%</b>. A partir do gráfico comparativo é possível ver que a cobertura diminuiu em relação à sprint passada, porém ainda permanece maior que 90%.
+</p>      
+
 
 ### Saída da Ferramenta            
         
