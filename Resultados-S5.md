@@ -103,7 +103,7 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 
 ## ABC Metric         
 <p align="justify">       
-Segundo o [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas), o valor máximo recomendado pela ferramenta rubocop para a métrica ABC metric é **15**, arquivos que apresentem resultado maior que 15 estarão ofendendo a qualidade do código. Segundo a saída da ferramenta nessa sprint 11 arquivos estão ofendendo a qualidade.No gráfico comparativo é possível ver o percentual de arquivos **bons** diminuiu em relação à sprint passada, as devidas medidas devem ser tomadas para melhorar os números desta métrica.          
+Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a>, o valor máximo recomendado pela ferramenta rubocop para a métrica ABC metric é <b>15</b>, arquivos que apresentem resultado maior que 15 estarão ofendendo a qualidade do código. Segundo a saída da ferramenta nessa sprint 11 arquivos estão ofendendo a qualidade.No gráfico comparativo é possível ver o percentual de arquivos **bons** diminuiu em relação à sprint passada, as devidas medidas devem ser tomadas para melhorar os números desta métrica.          
 </p> 
 
 
@@ -119,7 +119,7 @@ Segundo o [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola
 
 ## Complexidade Ciclomática          
 <p align="justify">       
-Segundo o [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas), para um arquivo ser considerado como excelente o seu valor de complexidade ciclomática deve ser no máximo **3**. A saída da ferramenta indica que 17 arquivos estão ofendidos, ou seja, com complexidade ciclimática maior que 3. No gráfico comparativo é possível ver que a qualidade relacionada complexidade ciclomática diminuiu em relação à sprint passada. Para melhorar a quantidade de caminhos que o código percorre e melhorar a complexidade ciclomática será necessário modularizar mais os métodos.        
+Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a>, para um arquivo ser considerado como excelente o seu valor de complexidade ciclomática deve ser no máximo <b>3</b>. A saída da ferramenta indica que 17 arquivos estão ofendidos, ou seja, com complexidade ciclimática maior que 3. No gráfico comparativo é possível ver que a qualidade relacionada complexidade ciclomática diminuiu em relação à sprint passada. Para melhorar a quantidade de caminhos que o código percorre e melhorar a complexidade ciclomática será necessário modularizar mais os métodos.        
 </p>
 
 ### Saída da Ferramenta
