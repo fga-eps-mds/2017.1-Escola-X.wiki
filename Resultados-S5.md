@@ -147,7 +147,7 @@ Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%
 
 ## Cobertura de Testes          
 <p align="justify">            
-Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a> o projeto deve ter cobertura maior que 90%. A partir da saída da ferramenta é possível ver que a cobertura cobertura é de <b>94%</b>. A partir do gráfico comparativo é possível ver que a cobertura diminuiu em relação à sprint passada, porém ainda permanece maior que 90%.
+Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a> o projeto deve ter cobertura maior que 90%. A partir da saída da ferramenta é possível ver que a cobertura é de <b>94%</b>. A partir do gráfico comparativo é possível ver que a cobertura diminuiu em relação à sprint passada, porém ainda permanece maior que 90%.
 </p>      
 
 
