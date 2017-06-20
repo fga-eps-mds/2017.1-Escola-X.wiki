@@ -12,7 +12,7 @@
 
 ## Reunião
 
-<p align = "justify"><b>Data</b>: 10/06</p>
+<p align = "justify"><b>Data</b>: 17/06</p>
 <p align = "justify"><b>Local</b>: Reunião online</p>
 <p align = "justify"><b>Horário</b>: 14:00 às 16:00 hrs</p>
 <p align = "justify"><b>Descrição</b>: </p>
@@ -57,15 +57,15 @@
 
 Aluno | Presente 
 :-----: | :--------:
-André Filho | 
-Emanoel França | 
-Filipe Barcelos | 
-Guilherme Araújo | 
-Igor Sousa |
-Leonardo Oliveira | 
-Lucas Mattioli | 
-Matheus Batista | 
-Matheus Pimenta |   
-Naiara Andrade | 
-Victor Hugo Mota | 
-Vinicius Carvalho | 
+André Filho | :x: |
+Emanoel França | :x: |
+Filipe Barcelos | :white_check_mark: |
+Guilherme Araújo | :white_check_mark: |
+Igor Sousa | :x: |
+Leonardo Oliveira |  :x: |
+Lucas Mattioli |  :white_check_mark: |
+Matheus Batista | :white_check_mark: |
+Matheus Pimenta |   :x: |
+Naiara Andrade |  :x: |
+Victor Hugo Mota |  :x: |
+Vinicius Carvalho | :x: |
