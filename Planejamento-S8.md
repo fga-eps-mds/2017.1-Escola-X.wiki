@@ -26,9 +26,9 @@
 | **ID** | **História** | **Pontuação** | **Responsáveis** | Status|
 | ------ | ------------ | :---: | ---------------- | :---: |      
 | **US24** | Eu como sistema android de mensagens desejo enviar uma sms em tempo real assim que for adicionada uma nova notificação em geral, advertência ou suspensão para que o responsável possa estar ciente dos acontecimentos no colégio. | 13 | Victor e Figueiredo |  **Débito - S6** |                              
-| **TS15** | Eu como desenvolvedor desejo integrar o sistema que utiliza o leitor de código de barras na aplicação web para realizar o controle dos alunos. | 8 |  Leonardo e Emanoel |  **Nova** |  
-| **TS16** | Eu como desenvolvedor desejo implementar uma API para alimentar a aplicação android com os dados do banco web | 13 |  Batista e Igor |  **Nova** |
-| **US25** | Eu como diretor desejo alterar minhas informações para manter os dados do sistema atualizados.  | 3 |  André e Filipe |  **Nova** |
+| **TS08** | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados.  | 3 |  André e Filipe |  **Débito - S3** |
+| **TSXX** | Eu como desenvolvedor desejo alterar a forma como o login é feito para atender aos critérios do cliente | 8 |  Leonardo e Emanoel |  **Nova** |  
+| **TSXX** | Eu como desenvolvedor desejo refatorar os botões da aplicação para facilitar a navegabilidade. | 13 |  Batista e Igor |  **Nova** |
 | **TS17** | Eu como desenvolvedor alterar os layouts do sistema web para atender os critérios do cliente.  | 5 |  Guilherme e Mattioli |  **Nova** |
   
 
