@@ -92,8 +92,6 @@ Naiara |   :heavy_minus_sign: |  :heavy_check_mark: | :heavy_check_mark: | :x:  
 Victor |    :heavy_minus_sign: | :x:  | :heavy_check_mark:| :heavy_check_mark:|  :heavy_check_mark: | :x:  | 
 Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :x: | :x:  | :x:  |  :heavy_check_mark:  | 
 
-<p align = "justify"> <b>Obs:</b> A Daily não ocorreu no domingo por decisão do Scrum Master. <strong>Motivo:</strong> baixo rendimento das reuniões ao domingo.</p>
-
 
 ## Evolução do Conhecimento
 
