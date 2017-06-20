@@ -31,33 +31,24 @@
 
 ## Status das Estórias no Fim da Sprint
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/statusS6.png">
 
 **Pontos Concluídos:** 15
 
 ## Burndown
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/burndowns6.JPG">
 
 ## Velocity
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/velocitys6.JPG">
 
 ## Retrospectiva
 
 
 
-### Resultado da Sprint 6
+### Resultado da Sprint 7
 
 ## Ações Tomadas
 
-* <p align="justify">Não realização de <strong>daily meeting</strong> no Domingo.</p>
-* <p align="justify">Realização de um evento de integração entre a equipe no sábado com finalidade de motivar a equipe.</p>
-* <p align="justify">Criação de um sistema de recompensas: para quem entregasse a US primeiro ganharia uma trufa.</p>
-* <p align="text-center">Sorteio de trufas para os presentes durante a reunião de trabalho na quinta-feira.</p>
-* <p align="text-center">Elaboração de um formulário online para fazer a revisão da sprint, para tentar aumentar a participação da equipe e poupar tempo durante a reunião de retrospectiva.</p>
-* <p align="text-center">Realocação de membros para a história de integração entre sistemas, conforme a finalização das histórias.</p>
-* <p align="text-center">Realização da reunião de encerramento da sprint de forma <i>on-line</i> por conta das dificuldades apresentadas para uma reunião presencial.</p>
+
 
 ## Sentimentos
 
@@ -68,6 +59,23 @@
 
 
 ## Daily Meetings
+
+
+ATUALIZAR
+
+A
+T
+T
+T
+U
+A
+L
+I
+Z
+A
+R
+
+@MATTIOLI
 
 **Integrante** | **Dom** | **Seg** | **Ter** | **Qua** | **Qui** | **Sex** |
 ----|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -91,7 +99,7 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :x: | :x:  | :x:  |  :he
 
 ## Análise do <i>Scrum Master</i>
 
-<p align="justify">Houve uma baixa nos sentimentos de alguns integrantes da equipe, por conta de fatores pessoais ou  estresse devido à atividades extracurriculares, tivemos também um dos integrantes ausente durante parte da sprint por conta de ter sofrido um acidente e parte das US escolhidas estavam muito complexas para realização em uma sprint com duração de uma semana. Esses fatores influenciaram na produtividade de alguns membros e fizeram com que algumas das histórias não fossem entregues. A maior parte do time entendeu a importância das reuniões diárias e de retrospectiva/planejamento, porém ainda temos muitas faltas. O formulário para feedback da sprint foi um sucesso e diminuiu em 1:20 min a reunião de backlog da sprint.</p>
+
 
 <p align="justify"></p>
 
@@ -151,7 +159,6 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :x: | :x:  | :x:  |  :he
 ***
 # EVM  
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evms6.JPG">
 
 ## Gráficos
 
