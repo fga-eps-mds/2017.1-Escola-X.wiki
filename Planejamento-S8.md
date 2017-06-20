@@ -29,7 +29,11 @@
 | **TS08** | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados.  | 3 |  André e Filipe |  **Débito - S3** |
 | **TSXX** | Eu como desenvolvedor desejo alterar a forma como o login é feito para atender aos critérios do cliente | 8 |  Leonardo e Emanoel |  **Nova** |  
 | **TSXX** | Eu como desenvolvedor desejo refatorar os botões da aplicação para facilitar a navegabilidade. | 13 |  Batista e Igor |  **Nova** |
-| **TS17** | Eu como desenvolvedor alterar os layouts do sistema web para atender os critérios do cliente.  | 5 |  Guilherme e Mattioli |  **Nova** |
+| **TSXX** | Eu como desenvolvedor desejo refatorar a opção de gerar um relatório em excel para visualizar informações dos alunos por turma.  | 5 |  Guilherme e Mattioli |  **Nova** |
+| **TSXX** | Eu como desenvolvedor desejo refatorar testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. | 5 |  Guilherme e Mattioli |  **Nova** |
+| **TSXX** | Eu como desenvolvedor desejo refatorar  | 5 |  Guilherme e Mattioli |  **Nova** |
+
+
   
 
 ### Critérios de Aceitação das Histórias de Usuário
