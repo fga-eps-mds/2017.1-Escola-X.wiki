@@ -13,9 +13,16 @@
    * **FT02** - [Manter responsável]()     
    * **FT03** - [Manter funcionário]()    
    * **FT04** - [Gerenciar turma]()    
-* **EP02** - [Controle de Presença e Notificação dos Pais](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/26)     
-   * **FT05** - [Registrar entrada/saída de aluno]()    
-   * **FT06** - [Gerenciar notificação]()    
+* **EP02** - [Controle de Presença e Notas](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/26)     
+   * **FT05** - [Registrar entrada/saída de aluno]()              
+   * **FT06** - [Gerar boletim]()    
+   * **FT07** - [Relatório Geral]()    
+* **EP03** - [Notificação aos Pais]()     
+   * **FT08** - [Manter notificação]()         
+   * **FT09** - [Manter suspensão]()         
+   * **FT10** - [Manter advertência]()    
+   * **FT11** - [Enviar SMS]()    
+  
 
 # RoadMap
 
