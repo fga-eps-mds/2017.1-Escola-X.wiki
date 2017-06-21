@@ -61,7 +61,7 @@
 
 ## Sentimentos
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/sentimentoss6.jpg">
 
 ## Produtividade
 
@@ -106,42 +106,42 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :x: | :x:  | :x:  |  :he
 
 ### Saída da Ferramenta
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metric_abcs6.png">
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_abcs6.png">
 
 ## Complexidade Ciclomática
 
 ### Saída da Ferramenta
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metric_clyclos6.png">
 
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_complexs6.png">
 
 ## Tamanho das Classes
 
 ### Saída da Ferramenta
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metric_classs6.png">
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_class_lengths6.png">
 
 ## Cobertura de Testes
 
 ### Saída da Ferramenta
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coverallss6.png">
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coberturas6.png">
 
 ## Análise do <i>Tracker</i>
 
