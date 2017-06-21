@@ -26,12 +26,13 @@
 | **ID** | **História** | **Pontuação** | **Responsáveis** | Status|
 | ------ | ------------ | :---: | ---------------- | :---: |      
 | **US24** | Eu como sistema android de mensagens desejo enviar uma sms em tempo real assim que for adicionada uma nova notificação em geral, advertência ou suspensão para que o responsável possa estar ciente dos acontecimentos no colégio. | 13 | Victor e Figueiredo |  **Débito - S6** |                              
-| **TS08** | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados.  | 3 |  André e Filipe |  **Débito - S3** |
-| **TSXX** | Eu como desenvolvedor desejo alterar a forma como o login é feito para atender aos critérios do cliente | 8 |  Leonardo e Emanoel |  **Nova** |  
-| **TSXX** | Eu como desenvolvedor desejo refatorar os botões da aplicação para facilitar a navegabilidade. | 13 |  Batista e Igor |  **Nova** |
-| **TSXX** | Eu como desenvolvedor desejo refatorar a opção de gerar um relatório em excel para visualizar informações dos alunos por turma.  | 5 |  Guilherme e Mattioli |  **Nova** |
-| **TSXX** | Eu como desenvolvedor desejo refatorar testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. | 5 |  Guilherme e Mattioli |  **Nova** |
-| **TSXX** | Eu como desenvolvedor desejo refatorar  | 5 |  Guilherme e Mattioli |  **Nova** |
+| **TS08** | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados.  |  |  André e Filipe |  **Débito - S3** |
+| **TSXX** | Eu como desenvolvedor desejo alterar a forma como o login é feito para atender aos critérios do cliente |  | Batista e Naiara |  **Nova** |  
+| **TSXX** | Eu como desenvolvedor desejo refatorar os botões da aplicação para facilitar a navegabilidade. | |  Emanoel e Leonardo  |  **Nova** |
+| **TSXX** | Eu como desenvolvedor desejo refatorar a opção de gerar um relatório em excel para visualizar informações dos alunos por turma.  |  | Guilherme e Vinícius |  **Nova** |
+| **TSXX** | Eu como desenvolvedor desejo refatorar testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. |  |   |  **Nova** |
+| **TSXX** | Eu como desenvolvedor desejo refatorar a pesquisa para professores e secretários para que a procura por aluno seja possível.  | | Filipe e Igor |  **Nova** |
+
 
 
   
