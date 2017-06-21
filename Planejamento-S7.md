@@ -7,7 +7,7 @@
    * [Pareamento]()    
    * [Presença]()    
 
-## Sprint 06
+## Sprint 07
 
 
 ## Reunião
