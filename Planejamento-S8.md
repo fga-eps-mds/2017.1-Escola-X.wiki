@@ -26,11 +26,11 @@
 | **ID** | **História** | **Pontuação** | **Responsáveis** | Status|
 | ------ | ------------ | :---: | ---------------- | :---: |      
 | **US24** | Eu como sistema android de mensagens desejo enviar uma sms em tempo real assim que for adicionada uma nova notificação em geral, advertência ou suspensão para que o responsável possa estar ciente dos acontecimentos no colégio. | 13 | Victor e Figueiredo |  **Débito - S6** |                              
-| **TS08** | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados.  | 8 |  |  **Débito - S3** |
+| **TS08** | Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados.  | 8 | André e Mattioli |  **Débito - S3** |
 | **TS18** | Eu como desenvolvedor desejo alterar a forma como o login é feito para atender aos critérios do cliente | 8 | Batista e Naiara |  **Nova** |  
 | **TS19** | Eu como desenvolvedor desejo refatorar os botões da aplicação para facilitar a navegabilidade. | 1 |  Emanoel e Leonardo  |  **Nova** |
 | **TS20** | Eu como desenvolvedor desejo refatorar a opção de gerar um relatório em excel para visualizar informações dos alunos por turma.  | 5 | Guilherme e Vinícius |  **Nova** |
-| **TS21** | Eu como desenvolvedor desejo refatorar testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. | 3 |   |  **Nova** |
+| **TS21** | Eu como desenvolvedor desejo refatorar testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. | 3 | Filipe e Igor |  **Nova** |
 
 ### Critérios de Aceitação das Histórias de Usuário
 
