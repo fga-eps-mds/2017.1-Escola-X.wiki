@@ -75,6 +75,8 @@ Naiara | :x: |  :x: |  :x: |  :heavy_check_mark: |
 Victor | :heavy_check_mark: |  :heavy_check_mark: |  :x: |  :x: |
 Vinícius | :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: | 
 
+<b>Obs:</b> Não houve reunião no domingo como padrão e não houve reunião na quarta-feira por ser véspera de feriado. 
+
 
 ## Evolução do Conhecimento
 
