@@ -49,6 +49,10 @@
 | <b><i>TS15</i></b> | Eu como desenvolvedor desejo integrar o sistema que utiliza o leitor de código de barras na aplicação web para realizar o controle dos alunos. | 8 | :running_man: |
 | <b><i>TS16</i></b> | Eu como desenvolvedor desejo implementar uma API para alimentar a aplicação android com os dados do banco web. | 13 | :running_man: |
 | <b><i>TS17</i></b> | Eu como desenvolvedor alterar os layouts do sistema web para atender os critérios do cliente. | 5 | :running_man: |
+| <b><i>TS18</i></b> | Eu como desenvolvedor desejo alterar a forma como o login é feito para atender aos critérios do cliente. | 8 | :running_man: |
+| <b><i>TS19</i></b> | Eu como desenvolvedor desejo refatorar os botões da aplicação para facilitar a navegabilidade. | 1 | :running_man: |
+| <b><i>TS20</i></b> | Eu como desenvolvedor desejo refatorar a opção de gerar um relatório em excel para visualizar informações dos alunos por turma. | 5 | :running_man: |
+| <b><i>TS21</i></b> | Eu como desenvolvedor desejo refatorar testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário. | 3 | :running_man: |
    
 
 
@@ -58,8 +62,8 @@
 | :---: | :---: |
 | Usuário | 178 |
 ||+|
-| Técnica | 120 |
+| Técnica | 137 |
 ||-|
 |Canceladas| 21 |
 ||=|
-| <b><i>Release 2</i></b> | 278 |
+| <b><i>Release 2</i></b> | 295 |
