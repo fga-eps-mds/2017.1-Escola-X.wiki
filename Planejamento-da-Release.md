@@ -9,19 +9,17 @@
 # Épicos e Histórias
 
 * **EP01** - [Gerenciamento de alunos](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/25)    
-   * **FT01** - [Manter aluno]()    
-   * **FT02** - [Manter responsável]()     
-   * **FT03** - [Manter funcionário]()    
-   * **FT04** - [Gerenciar turma]()    
+   * **FT01** - [Manter funcionário](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/47)    
+   * **FT02** - [Gerenciar turma](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/48)    
 * **EP02** - [Controle de Presença e Notas](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/26)     
-   * **FT05** - [Registrar entrada/saída de aluno]()              
-   * **FT06** - [Gerar boletim]()    
-   * **FT07** - [Relatório Geral]()    
-* **EP03** - [Notificação aos Pais]()     
-   * **FT08** - [Manter notificação]()         
-   * **FT09** - [Manter suspensão]()         
-   * **FT10** - [Manter advertência]()    
-   * **FT11** - [Enviar SMS]()    
+   * **FT03** - [Registrar entrada/saída de aluno](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/50)              
+   * **FT04** - [Gerar boletim](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/99)    
+   * **FT05** - [Relatório Geral](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/100)    
+* **EP03** - [Notificação aos Pais](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/98)     
+   * **FT06** - [Manter notificação](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/101)         
+   * **FT07** - [Manter suspensão](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/102)         
+   * **FT08** - [Manter advertência](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/103)    
+   * **FT09** - [Enviar SMS](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/105)    
   
 
 # RoadMap
