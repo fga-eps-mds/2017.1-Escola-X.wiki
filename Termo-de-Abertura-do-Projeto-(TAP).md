@@ -172,7 +172,7 @@ R$ 42.840,00                  |              R$ 28.912,67            |       R$ 
 | Nome |  Disciplina  |  E-mail  |   Github  |  
 |---|:---:|---|--- |
 |André de Sousa|MDS|andre.filho001@outlook.com|[@andre-filho](https://github.com/andre-filho)|  
-|Emanuel Belchior|MDS|belchior.emanoel@gmail.com|[@nukdown](https://github.com/nukdown)|  
+|Emanoel Belchior|MDS|belchior.emanoel@gmail.com|[@nukdown](https://github.com/nukdown)|  
 |Filipe Coelho|MDS|FilipeKN4@gmail.com|[@FilipeKN4](https://github.com/FilipeKN4)| 
 |Guilherme Willer|MDS|guilhermewiller@hotmail.com|[@guigawiller](https://github.com/guigawiller)|   
 |Igor Araujo|MDS|igotaraujo97@gmail.com|[@IgorAraujo10](https://github.com/zero101010)|
