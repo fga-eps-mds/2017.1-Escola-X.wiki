@@ -24,9 +24,9 @@
 | <b><i>US20</i></b> | Eu como sistema desejo registrar a hora entrada/saída dos alunos para poder informar os pais. | 13 | :heavy_check_mark: |
 | <b><i>US21</i></b> | Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança. | 8 | :x:  |
 | <b><i>US22</i></b> | Eu como responsável desejo gerar um relatório das informações acadêmicas do(s) meu(s) filho(s) para maior controle de sua vida acadêmica. | 13 | :heavy_check_mark:|            
-| <b><i>US23</i></b>| Eu como diretor desejo ter a opção de gerar um relatório em excel para visualizar informações dos alunos. | 3 | :running_man:  |       
+| <b><i>US23</i></b>| Eu como diretor desejo ter a opção de gerar um relatório em excel para visualizar informações dos alunos. | 3 | :heavy_check_mark:  |       
 | <b><i>US24</i></b> | Eu como diretor desejo enviar uma sms em tempo real assim que for adicionada uma nova notificação em geral, advertência ou suspensão para que o responsável possa estar ciente dos acontecimentos no colégio. | 13 | :running_man: |
-| <b><i>US25</i></b> | Eu como diretor desejo alterar minhas informações para manter os dados do sistema atualizados. | 3 | :running_man: |
+| <b><i>US25</i></b> | Eu como diretor desejo alterar minhas informações para manter os dados do sistema atualizados. | 3 | :heavy_check_mark: |
 
 ## Estórias Técnicas
 
@@ -46,9 +46,9 @@
 | <b><i>TS12</i></b>| Eu como desenvolvedor desejo ter banco de dados em produção, teste e desenvolvimento no postgre. | 5 | :heavy_check_mark: |          
 | <b><i>TS13</i></b> | Eu como desenvolvedor refatorar o layout do sistema web para que fique intuitivo para o usuário do sistema. | 5 | :heavy_check_mark: |            
 | <b><i>TS14</i></b> | Eu como desenvolvedor desejo que o sistema de mensagens tenha uma interface intuitiva para poder facilitar o uso do usuário. | 5 | :heavy_check_mark: |
-| <b><i>TS15</i></b> | Eu como desenvolvedor desejo integrar o sistema que utiliza o leitor de código de barras na aplicação web para realizar o controle dos alunos. | 8 | :running_man: |
-| <b><i>TS16</i></b> | Eu como desenvolvedor desejo implementar uma API para alimentar a aplicação android com os dados do banco web. | 13 | :running_man: |
-| <b><i>TS17</i></b> | Eu como desenvolvedor alterar os layouts do sistema web para atender os critérios do cliente. | 5 | :running_man: |
+| <b><i>TS15</i></b> | Eu como desenvolvedor desejo integrar o sistema que utiliza o leitor de código de barras na aplicação web para realizar o controle dos alunos. | 8 | :heavy_check_mark: |
+| <b><i>TS16</i></b> | Eu como desenvolvedor desejo implementar uma API para alimentar a aplicação android com os dados do banco web. | 13 | :heavy_check_mark: |
+| <b><i>TS17</i></b> | Eu como desenvolvedor alterar os layouts do sistema web para atender os critérios do cliente. | 5 | :heavy_check_mark: |
 | <b><i>TS18</i></b> | Eu como desenvolvedor desejo alterar a forma como o login é feito para atender aos critérios do cliente. | 8 | :running_man: |
 | <b><i>TS19</i></b> | Eu como desenvolvedor desejo refatorar os botões da aplicação para facilitar a navegabilidade. | 1 | :running_man: |
 | <b><i>TS20</i></b> | Eu como desenvolvedor desejo refatorar a opção de gerar um relatório em excel para visualizar informações dos alunos por turma. | 5 | :running_man: |
