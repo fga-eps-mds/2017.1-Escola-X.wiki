@@ -28,6 +28,26 @@ Sprint 02 [v0.1.2](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/e
 - [x] [US05](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/20) - Eu como diretor desejo manter secretários para melhor administração dos alunos e responsáveis.
 - [x] [US04](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/19) - Eu como diretor desejo manter os professores para melhor administração dos alunos.
 
+Sprint 03 [v0.1.3](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.1.3)
+
+- [x] [US13](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/34) - Eu como funcionário da escola desejo visualizar os dados das faltas de um aluno para me manter informado sobre a frequência acadêmica do mesmo.
+
+Sprint 04 [v0.1.4](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.1.4)
+
+- [x] [TS02](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/57) - Eu como desenvolvedor desejo refatorar o código para que seja mais fácil uma possível manutenção sobre o mesmo.
+- [x] [TS04](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/65) - Eu como desenvolvedor desejo colocar a opção de inserir uma imagem no cadastro dos alunos.
+- [x] [TS07](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/66) - Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega.
+
+Sprint 05 [v0.1.5](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.1.5)
+
+- [x] [US09](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/70) - Eu como professor desejo visualizar as notas dos alunos dos quais leciono.
+- [x] [US22](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/71) - Eu como responsável desejo gerar um relatório das informações acadêmicas do(s) meu(s) filho(s) para maior controle de sua vida acadêmica.
+- [x] [TS03]() - Eu como desenvolvedor desejo mostrar um feedback para que seja mais visível os erros e sucessos na realização de ações.
+- [x] [TS10](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/72) - Eu como desenvolvedor desejo refinar as permissões do aplicativo para que as informações sejam mostradas apenas às pessoas competentes.
+- [x] [US15](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/63) - Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos.
+- [x] [TS09](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/67) - Eu como desenvolvedor desejo converter testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário.
+
+
 # Issues Canceladas
 
 # Issues alteradas
