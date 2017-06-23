@@ -1,23 +1,21 @@
- [Descrições das Partes Interessadas e Usuários]()    
- [Issues Concluídas]()   
-  * [Release 01]()    
-  * [Release 02]()    
-  &nbsp;&nbsp;&nbsp;&nbsp;  [Sprint 01]()   
-  &nbsp;&nbsp;&nbsp;&nbsp;  [Sprint 02]()   
-
-
-
-* [Resumo]()    
-   * [Reunião]()    
-   * [Papéis]()    
-   * [Backlog]()    
-   * [Pareamento]()    
-   * [Presença]()   
-* [Release 01]    
-* [Release 02]    
+* [Funcionalidades]()    
+   * [Entregues]()    
+   * [Canceladas]()   
+   * [Adicionadas]()    
+   * [Pendentes]()        
 * [Issues Concluídas]()    
-   * [Reunião]()    
-   * [Papéis]()   
+   * [Sprint 01]()    
+   * [Sprint 02]()   
+   * [Sprint 03]()   
+   * [Sprint 04]()   
+   * [Sprint 05]()   
+   * [Sprint 06]()   
+   * [Sprint 07]()   
+   * [Sprint 08]()   
+* [Issues Canceladas]()  
+
+
+
 
 # Introdução
 
