@@ -14,9 +14,9 @@ Release 02
 
 [Sprint 01](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.1.1)
 
-- [x] [US16]() - Eu como corpo docente/diretor desejo registrar notificações para informar um dos responsáveis e os próprios alunos.
-- [x] [TS05]() - Eu como desenvolvedor quero configurar o leitor de código de barras no meu sistema.
-- [x] [TS01]() - Eu como desenvolvedor desejo refatorar o banco de dados para que seja possível o melhor entendimento sobre o mesmo.
+- [x] [US16](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/17) - Eu como corpo docente/diretor desejo registrar notificações para informar um dos responsáveis e os próprios alunos.
+- [x] [TS05](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/18) - Eu como desenvolvedor quero configurar o leitor de código de barras no meu sistema.
+- [x] [TS01](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/16) - Eu como desenvolvedor desejo refatorar o banco de dados para que seja possível o melhor entendimento sobre o mesmo.
 
 
 # Issues Canceladas
