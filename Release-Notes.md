@@ -23,17 +23,17 @@
 
 # Issues Concluídas
 
-Issues resolvidas em [0.1.0](https://github.com/fga-gpp-mds/2017.1-Escola-X/tree/escola_x-0.1.0)
+## Release 01 
 
-[Release 01](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.1.0)
+As Issues concluídas na Release 01, versão [v0.1.0](https://github.com/fga-gpp-mds/2017.1-Escola-X/tree/escola_x-0.1.0) foram:
 
 - [x] Realizar Login
 - [x] Manter Aluno
 - [x] Manter Responsável
 
-Release 02
+## Release 02
 
-## Sprint 01
+### Sprint 01
 
 [v0.1.1](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.1.1)
 
@@ -41,7 +41,7 @@ Release 02
 - [x] [TS05](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/18) - Eu como desenvolvedor quero configurar o leitor de código de barras no meu sistema.
 - [x] [TS01](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/16) - Eu como desenvolvedor desejo refatorar o banco de dados para que seja possível o melhor entendimento sobre o mesmo.
 
-## Sprint 02
+### Sprint 02
 
 [v0.1.2](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.1.2)
 
@@ -53,13 +53,13 @@ Release 02
 - [x] [US05](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/20) - Eu como diretor desejo manter secretários para melhor administração dos alunos e responsáveis.
 - [x] [US04](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/19) - Eu como diretor desejo manter os professores para melhor administração dos alunos.
 
-## Sprint 03 
+### Sprint 03 
 
 [v0.1.3](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.1.3)
 
 - [x] [US13](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/34) - Eu como funcionário da escola desejo visualizar os dados das faltas de um aluno para me manter informado sobre a frequência acadêmica do mesmo.
 
-## Sprint 04 
+### Sprint 04 
 
 [v0.1.4](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.1.4)
 
@@ -67,7 +67,7 @@ Release 02
 - [x] [TS04](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/65) - Eu como desenvolvedor desejo colocar a opção de inserir uma imagem no cadastro dos alunos.
 - [x] [TS07](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/66) - Eu como desenvolvedor desejo testar as funcionalidades da primeira entrega.
 
-## Sprint 05 
+### Sprint 05 
 
 [v0.1.5](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.1.5)
 
@@ -78,7 +78,7 @@ Release 02
 - [x] [US15](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/63) - Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos.
 - [x] [TS09](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/67) - Eu como desenvolvedor desejo converter testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário.
 
-## Sprint 06 
+### Sprint 06 
 
 [v0.1.6](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.1.6)
 
@@ -86,7 +86,7 @@ Release 02
 - [x] [TS13](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/115) - Eu como desenvolvedor refatorar o layout do sistema web para que fique intuitivo para o usuário do sistema.
 - [x] [TS14](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/116) - Eu como desenvolvedor desejo que o sistema de mensagens tenha uma interface intuitiva para poder facilitar o uso do usuário.
 
-## Sprint 07 
+### Sprint 07 
 
 [v0.1.7](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.1.7)
 
@@ -97,12 +97,14 @@ Release 02
 - [x] [US23](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/88) - Eu como diretor desejo ter a opção de gerar um relatório em CSV para visualizar informações dos alunos.
 
 
-
-## Sprint 08 
+### Sprint 08 
 
 [v0.2.0](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.2.0)
 
 
-# Issues Canceladas
+## Issues Canceladas
 
-# Issues alteradas
+- US21 - Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança.
+- TS11 - Eu como site escola x, aplicação de enviar sms e leitor do colégio desejo consumir informações do mesmo banco de dados para que haja o mínimo de redundância e mínimo de gasto de memória.
+
+## Issues alteradas
