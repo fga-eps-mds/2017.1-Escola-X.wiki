@@ -49,9 +49,8 @@
 
 [Ações Tomadas Sprint 5](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S5#a%C3%A7%C3%B5es-tomadas)
 
-* <p align="justify"></p>
-* <p align="justify"></p>
-* <p align="justify"></p>
+* <p align="justify">Com a história de um sistema <i>android</i>, a metade da equipe foi dividida para manter o sistema Escola X e o sistema <i>android</i>.</p>
+* <p align="justify">Para manter o nivelamento de conhecimentos, cada uma das duplas tinha um membro de GPP (que já teve experiência anterior com android) junto com membros de MDS.</p>
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retrospectiva/S6.jpg">
 
