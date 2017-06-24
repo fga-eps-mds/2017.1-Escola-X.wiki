@@ -45,18 +45,12 @@
 
 ## Retrospectiva
 
-[Ações Tomadas Sprint 7](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S7#a%C3%A7%C3%B5es-tomadas)
-
-* <p align="justify">A retrospectiva foi muito positiva pela participação e compreensão de todos quanto a importância da retrospectiva.</p> 
-* <p align="justify">Conscientização dos membros da equipe sobre importância da reunião de retrospectiva e planejamento.</p> 
-* <p align="justify">As <i>dailys</i> foram bem utilizadas como indicadores para que acontecesse uma maior integração e ajuda entre a própria equipe.</p>
-
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retrospectiva/S8.jpg">
 
-## Ações Tomadas  
+## Ações Tomadas 
 
-* <p align="justify">Estórias foram validadas pelo <i>Product Owner</i> na semana, para que o <i>merge</i> possa ser realizado antes da retrospectiva com o objetivo de fazer o melhor uso do tempo durante a reunião.</p>  
-* <p align="justify">Conscientizar membros da equipe sobre importância da reunião de retrospectiva e planejamento.</p> 
+* <p align="justify">Reunião presencial, por não ter tido na semana da Campus Party.</p>
+* <p align="justify">Atualização da wiki.</p>  
 
 ## Sentimentos
 
