@@ -31,17 +31,17 @@
 
 ## Status das Estórias no Fim da Sprint
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/statusS8.png">
 
-
-**Pontos Concluídos:** 15
+**Pontos Concluídos:** 25
 
 ## Burndown
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/burndown/S8.png">
 
 ## Velocity
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/velocity/S8.png">
 
 ## Retrospectiva
 
@@ -60,10 +60,12 @@
 
 ## Sentimentos
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/sentimento/S8.jpg">
 
 
 ## Produtividade
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/produtividade/S8.png">
 
 
 ## Daily Meetings
@@ -87,6 +89,9 @@ Vinícius |  :heavy_minus_sign:  | :x: | :heavy_check_mark: | :heavy_check_mark:
 
 
 ## Evolução do Conhecimento
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimento/S8.jpg">
+
 
 ## Análise do <i>Scrum Master</i>
 
