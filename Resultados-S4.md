@@ -169,3 +169,5 @@ Vinícius |  :x:  | :heavy_check_mark: | :heavy_check_mark: |  :x:| :x: | :heavy
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evm/gra3S4.png">
 
 ## Análise do <i>Tracker</i>
+
+<p align="justify">Comparado com as <i>sprints</i> anteriores a entrega foi menor, abaixando respectivamente o <i>velocity</i>. Ficou de débito estórias importantes para a <i>sprint</i> seguinte, e duas estórias de débito da <i>sprint</i> anterior (Sprint 03). O valor agregado entregue foi maior que o planejado. A variação dos custos se manteve positivo nessa Sprint e o índice de desempenho de custos teve um valor acima de 1. </p>
