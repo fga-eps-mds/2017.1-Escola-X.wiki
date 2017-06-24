@@ -104,7 +104,7 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ## ABC Metric
 
- <p align="justify">Seis ofensas foram encontradas pelo ferramenta Rubocop considerando a métrica ABC. Os métodos mostrados na imagem a seguir serão investigados para que possíveis correções possam ser tomadas. Analisando o gráfico comparativo, verifica-se que 96.18% dos métodos estão nos limites estipulados para tal métrica. </p>
+<p align="justify">Seis ofensas foram encontradas pelo ferramenta Rubocop considerando a métrica ABC. Os métodos mostrados na imagem a seguir serão investigados para que possíveis correções possam ser tomadas. Analisando o gráfico comparativo, verifica-se que 96.18% dos métodos estão nos limites estipulados para tal métrica. </p>
 
 ### Saída da Ferramenta
 
@@ -116,7 +116,7 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ## Complexidade Ciclomática
 
- <p align="justify">É possível verificar que a complexidade ciclomática está elevada em 11 métodos do projeto. Os mesmos serão analisados para que medidas possam ser tomadas. Ainda assim, 92.99% dos métodos do projeto estão dentro do limite estipulado.</p>
+<p align="justify">É possível verificar que a complexidade ciclomática está elevada em 11 métodos do projeto. Os mesmos serão analisados para que medidas possam ser tomadas. Ainda assim, 92.99% dos métodos do projeto estão dentro do limite estipulado.</p>
 
 ### Saída da Ferramenta
 
@@ -128,7 +128,7 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ## Tamanho das Classes
 
- <p align="justify">A métrica <b>Tamanho de Classes</b> continua dentro do limite estipulado. É possível visualizar no gráfico comparativo que em todas as <i>sprints</i> até agora tal métrica esteve nos 100%.</p>
+<p align="justify">A métrica <b>Tamanho de Classes</b> continua dentro do limite estipulado. É possível visualizar no gráfico comparativo que em todas as <i>sprints</i> até agora tal métrica esteve nos 100%.</p>
 
 ### Saída da Ferramenta
 
@@ -140,7 +140,7 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ## Cobertura de Testes
 
- <p align="justify">Segundo a saída da ferramenta, o projeto está com 93.38% de cobertura; esta porcentagem é praticamente a mesma da <i>sprint</i> passada, dado a pouca quantidade estórias entregues. Dessa forma, a cobertura está acima do limite estipulado de 90%.
+<p align="justify">Segundo a saída da ferramenta, o projeto está com 93.38% de cobertura; esta porcentagem é praticamente a mesma da <i>sprint</i> passada, dado a pouca quantidade estórias entregues. Dessa forma, a cobertura está acima do limite estipulado de 90%.
 
 ### Saída da Ferramenta
 
@@ -152,7 +152,7 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ## Análise do <i>Tracker</i>
 
-Como poucas estórias foram entregues nessa <i>sprint</i>, as ofensas encontradas foram exatamente as mesmas da passada. Ainda assim, é necessário analisar os métodos que estão sendo afetados pela alta complexidade ciclomática e pela alta métrica ABC para que ações remediadoras possam ser tomadas.
+<p align="justify">Como poucas estórias foram entregues nessa <i>sprint</i>, as ofensas encontradas foram exatamente as mesmas da passada. Ainda assim, é necessário analisar os métodos que estão sendo afetados pela alta complexidade ciclomática e pela alta métrica ABC para que ações remediadoras possam ser tomadas.</p>
 ***
 # EVM
 
