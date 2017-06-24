@@ -47,8 +47,7 @@
 
 [Ações Tomadas Sprint 4](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S4#a%C3%A7%C3%B5es-tomadas)
 
-* <p align="justify">A retrospectiva foi muito positiva pela participação e compreensão de todos quanto a importância da retrospectiva.</p>
-* <p align="justify">Estórias foram validadas pelo <i>Product Owner</i> na semana, para que o <i>merge</i> possa ser realizado antes da retrospectiva com o objetivo de fazer o melhor uso do tempo durante a reunião.</p>  
+* <p align="justify">A retrospectiva foi muito positiva pela participação e compreensão de todos quanto a importância da retrospectiva.</p> 
 * <p align="justify">Conscientização dos membros da equipe sobre importância da reunião de retrospectiva e planejamento.</p> 
 * <p align="justify">As <i>dailys</i> foram bem utilizadas como indicadores para que acontecesse uma maior integração e ajuda entre a própria equipe.</p>
 
@@ -58,6 +57,8 @@
 
 * <p align="justify">Estórias foram validadas pelo <i>Product Owner</i> na semana, para que o <i>merge</i> possa ser realizado antes da retrospectiva com o objetivo de fazer o melhor uso do tempo durante a reunião.</p>  
 * <p align="justify">Conscientizar membros da equipe sobre importância da reunião de retrospectiva e planejamento.</p> 
+* <p align="justify">Visitar e atualizar o cliente quanto a situação do projeto, com pelo menos a presença do PO.</p> 
+* <p align="justify">Resolver dívidas de <i>sprints</i> anteriores.</p> 
 
 ## Sentimentos
 
