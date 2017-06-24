@@ -110,7 +110,7 @@ Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com
 Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) para ser considerado excelente, um arquivo deve ter o valor até no máximo **3**. Segundo a *Saída da Ferramenta*, 2 arquivos não estão de acordo com o estipulado. No *Gráfico Comparativo* é possível ver que a porcentagem de arquivos considerados **excelentes** no projeto aumentou em relação a *Release 1*.
 
 ### Saída da Ferramenta
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/complexidadeSprint1.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cicloS1.png">
 
 ### Gráfico Comparativo
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cicloS1.png">
