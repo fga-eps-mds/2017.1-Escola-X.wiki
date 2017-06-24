@@ -1,7 +1,6 @@
 * [Funcionalidades]()    
    * [Entregues]()    
-   * [Canceladas]()   
-   * [Adicionadas]()    
+   * [Alteradas]()    
    * [Pendentes]()        
 * [Issues Concluídas]()    
    * [Sprint 01]()    
@@ -12,12 +11,33 @@
    * [Sprint 06]()   
    * [Sprint 07]()   
    * [Sprint 08]()   
-* [Issues Canceladas]()  
-
 
 
 
 # Introdução
+
+## Funcionalidades Entregues
+
+- [x] Gerenciamento de alunos
+- [x] Manter funcionário
+- [x] Gerenciar turma
+- [x] Controle de Presença e Notas
+- [x] Gerar boletim
+- [x] Relatório Geral
+- [x] Notificação aos Pais
+- [x] Manter notificação
+- [x] Manter suspensão
+- [x] Manter advertência
+
+## Funcionalidades Alteradas 
+
+- [x] Notificação aos Pais
+
+<p align="justify">O cliente mudou o contexto em que seria usado o envio de SMS aos responsáveis. Visto que o plano de mensagens também não funcionaria da maneira que o cliente queria, foi alterada a funcionalidade para que a notificação for enviada quando os alunos receberem notificações, suspensão ou advertência.</p>
+
+## Funcionalidades Pendentes
+
+- [ ] Enviar SMS
 
 # Issues Concluídas
 
@@ -104,5 +124,3 @@ As Issues concluídas na Release 01, versão [v0.1.0](https://github.com/fga-gpp
 
 - US21 - Eu como responsável desejo receber um SMS com a hora que meu(s) filho(s) entrar(em) e sair(em) da escola para maior controle da vida acadêmica e por questões de segurança.
 - TS11 - Eu como site escola x, aplicação de enviar sms e leitor do colégio desejo consumir informações do mesmo banco de dados para que haja o mínimo de redundância e mínimo de gasto de memória.
-
-## Issues alteradas
