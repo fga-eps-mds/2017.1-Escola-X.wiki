@@ -98,6 +98,8 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ## Análise do <i>Scrum Master</i>
 
+<p align="justify"> A <i>Sprint 3</i> teve uma boa participação dos membros nas Dailys, contudo considerando o quadro de sentimentos da semana, onde muitos membros estavam tristes/nervosos, a evolução das estórias não foi muito boa. Já que fora visto no quadro de produtividade que o humor semanal influenciou bastante cada indivíduo. Com isso apenas 2 estórias foram entregues. </p>
+
 ## Análise do <i>Product Owner</i>
 
 <p align="justify">A maioria dos critérios de aceitação definidos para as estórias desta sprint foram aceitos pelo diretor, em reunião presencial. Alguns foram corrigidos na própria reunião. </p>
