@@ -7,7 +7,7 @@
    * [Pareamento]()    
    * [Presença]()    
 
-## Sprint 06
+## Sprint 08
 
 
 ## Reunião
@@ -15,10 +15,10 @@
 <p align = "justify"><b>Data</b>: 17/06</p>
 <p align = "justify"><b>Local</b>: Reunião online</p>
 <p align = "justify"><b>Horário</b>: 14:00 às 16:00 hrs</p>
-<p align = "justify"><b>Descrição</b>: </p>
 
 ## Papéis
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/papeisS8.jpg">
 
 
 ## Backlog
