@@ -117,7 +117,14 @@ As Issues concluídas na Release 01, versão [v0.1.0](https://github.com/fga-gpp
 
 ### Sprint 08 
 
-[v0.2.0](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.2.0)
+[v0.2.0](https://github.com/fga-gpp-mds/2017.1-Escola-X/releases/tag/escola_x-0.2.0)  
+
+- [x] [TS08](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/58) - Eu como desenvolvedor desejo converter os dados dos alunos e do corpo docente para popular o banco de dados.
+- [x] [TS18](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/94) - Eu como desenvolvedor desejo alterar a forma como o login é feito para atender aos critérios do cliente
+- [x] [TS19](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/95) - Eu como desenvolvedor desejo refatorar os botões da aplicação para facilitar a navegabilidade.
+- [x] [TS20](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/96) - Eu como desenvolvedor desejo refatorar a opção de gerar um relatório em excel para visualizar informações dos alunos por turma.
+- [x] [TS21](https://github.com/fga-gpp-mds/2017.1-Escola-X/issues/97) - Eu como desenvolvedor desejo refatorar testes automatizados sobre a aplicação para que possa assim cumprir os critérios de aceitação de forma visual e garantir a qualidade do sistema para o usuário.
+
 
 
 ## Issues Canceladas
