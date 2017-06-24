@@ -47,17 +47,19 @@
 
 [Ações Tomadas Sprint 3](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#a%C3%A7%C3%B5es-tomadas)
 
-* <p align="justify"></p>
-* <p align="justify"></p>
-* <p align="justify"></p>
+* <p align="justify">Melhorou o conhecimento geral em testes automatizados com o dojô.</p>
+* <p align="justify">Ter MDS como <i>scrum master</i> foi muito positivo, além de ter realizado um bom trabalho.</p>
+* <p align="justify">Os critérios de aceitação não melhoraram.</p>
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retrospectiva/S4.jpg">
 
 ## Ações Tomadas
 
-* <p align="justify"></p>
-* <p align="justify"></p>
-* <p align="justify"></p>
+* <p align="justify">Transformar as inconsistências do sistema em histórias e corrigir.</p>
+* <p align="justify">Melhorar a descrição das estórias e os critérios de aceitação.</p>
+* <p align="justify">Ter reunião com cliente para esclarecimentos dos critérios.</p>
+* <p align="justify">Esclarecer a importância da <i>daily</i>.</p>
+* <p align="justify">Organizar o grupo para revolver um problema que estava impedindo a continuidade do projeto.</p>
 
 ## Sentimentos
 
