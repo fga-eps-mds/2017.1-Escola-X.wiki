@@ -108,7 +108,7 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :x: | :x:  | :x:  |  :he
 
 ### Saída da Ferramenta
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cobS6.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/ABCS6.png">
 
 ### Gráfico Comparativo
 
@@ -147,26 +147,27 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :x: | :x:  | :x:  |  :he
 
 ## Análise do <i>Tracker</i>
 
-<p align="justify"> </p>
+<p align="justify">As métricas ABC e complexidade ciclomática permaneceram as mesmas, assim como o tamanho das classes por conta de que somente histórias técnicas foram entregues, logo nenhuma funcionalidade nova foi criada. A cobertura de testes unitários aumentou em 0,22%, permanecendo acima dos 90%, satisfazendo o mínimo necessário para a disciplina.</p>
 
 
 ***
 # EVM  
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evms6.JPG">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evm/S6.png">
 
 ## Gráficos
 
 ### Valor Planejado x Custo Real x Valor Agregado
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evm/gra1S6.png">
 
 ### Variação de Custos x Variação de Prazos
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evm/gra2S6.png">
 
 ### Índices de Desempenho
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evm/gra3S6.png">
 
 ## Análise do <i>Tracker</i>
+
