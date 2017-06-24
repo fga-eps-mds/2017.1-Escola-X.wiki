@@ -120,7 +120,7 @@ Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com
 Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas) para ser considerado bom, um arquivo deve ter o valor até no máximo **100**. Segundo a *Saída da Ferramenta*, todos os arquivos estão de acordo com o estipulado. No *Gráfico Comparativo* é possível ver que a porcentagem de arquivos considerados **bons** no projeto continuou **100%**.
 
 ### Saída da Ferramenta
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/tamanhoS1.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/tamanhoS1.png">
 
 ### Gráfico Comparativo
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/tamanhoS1.png">
