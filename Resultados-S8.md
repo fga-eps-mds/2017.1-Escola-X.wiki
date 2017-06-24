@@ -102,32 +102,31 @@ Vinícius |  :heavy_minus_sign:  | :x: | :heavy_check_mark: | :heavy_check_mark:
 
 ### Saída da Ferramenta
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/ABCS8.png">
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/ABCS8.png">
 
 ## Complexidade Ciclomática
 
 ### Saída da Ferramenta
 
-
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cicloS8.png">
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cicloS8.png">
 
 ## Tamanho das Classes
 
 ### Saída da Ferramenta
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/tamanhoS8.png">
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/tamanhoS8.png">
 
 ## Cobertura de Testes
 
@@ -164,3 +163,5 @@ Vinícius |  :heavy_minus_sign:  | :x: | :heavy_check_mark: | :heavy_check_mark:
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evm/gra3S8.png">
 
 ## Análise do <i>Tracker</i>
+
+<p align="justify"> O projeto, no final, teve teve Variações (Custo e Prazos) e Índices (Custos e Prazos) positivas, o que indica que considerando todas as funcionalidades estavam em dia. Mesmo não entregando uma funcionalidade pedida inicialmente pelo cliente, outras funcionalidades foram feitas, e por fim, a porcentagem entregue ficou maior que a planejada. </p>

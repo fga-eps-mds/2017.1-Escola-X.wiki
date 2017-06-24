@@ -169,5 +169,6 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :x: | :x:  | :x:  |  :he
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evm/gra3S6.png">
 
-## Análise do <i>Tracker</i>
+## Análise do <i>Tracker</i>  
 
+<p align="justify">Foram planejados 44 pontos e entregues 15, o que afetou o velocity e os custos planejados. Na visão do cliente 99,5% do projeto estava concluído, mas para a equipe o projeto estava 76,63% concluído. </p>
