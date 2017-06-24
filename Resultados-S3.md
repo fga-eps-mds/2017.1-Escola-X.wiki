@@ -176,3 +176,5 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra3S3.png">
 
 ## Análise do <i>Tracker</i>
+
+Nessa Sprint 3 foram planejados 60 pontos, incluindo 13 pontos da Sprint anterior. Nessa Sprint foram entregues 26 pontos ao final da Sprint, o que impactou diretamente no velocity da equipe e nos custos planejados. Na visão do cliente o projeto possui 37,50% até este momento, contudo para a equipe o projeto está com 63,68%. Essa diferença é dada por que a porcentagem de 63,68% foi o que deveria estar feito ao longo do projeto, contudo desde a Sprint 1 não foram entregues todas as histórias, logo essa diferença entre as porcentagens.
