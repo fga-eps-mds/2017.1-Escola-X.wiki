@@ -45,9 +45,15 @@
 
 ## Retrospectiva
 
+### Resultado da Sprint 5
 
+[Ações Tomadas Sprint 5](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S5#a%C3%A7%C3%B5es-tomadas)
 
-### Resultado da Sprint 6
+* <p align="justify"></p>
+* <p align="justify"></p>
+* <p align="justify"></p>
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retrospectiva/S6.jpg">
 
 ## Ações Tomadas
 
