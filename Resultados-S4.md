@@ -35,33 +35,37 @@
 
 ## Burndown
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/burndownSprint4.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/burndown/S4.png">
 
 ## Velocity
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/velocitys4.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/velocity/S4.png">
 
 ## Retrospectiva
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retroS4.jpg">
-
 ### Resultado da Sprint 3
 
-[Ações Tomadas Sprint 3](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S2#a%C3%A7%C3%B5es-tomadas)
+[Ações Tomadas Sprint 3](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S3#a%C3%A7%C3%B5es-tomadas)
 
 * <p align="justify"></p>
 * <p align="justify"></p>
 * <p align="justify"></p>
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retrospectiva/S4.jpg">
 
 ## Ações Tomadas
 
+* <p align="justify"></p>
+* <p align="justify"></p>
+* <p align="justify"></p>
+
 ## Sentimentos
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/sentimentos4.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/sentimento/S4.jpg">
 
 ## Produtividade
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/produtividades4.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/produtividade/S4.png">
 
 ## Daily
 
@@ -87,7 +91,7 @@ Vinícius |  :x:  | :heavy_check_mark: | :heavy_check_mark: |  :x:| :x: | :heavy
 
 ## Análise do <i>Scrum Master</i>
 
-<p align="justify">As reuniões diárias ocorreram todos os dias da semana, a presença da equipe foi constante no começo e no final da semana, contudo terça e quarta as dailys tiveram poucas presenças devido a impedimentos profissionais individuais de alguns integrantes. A entrega de estórias continuou sendo um ponto negativo desde a sprint passada, algumas equipes não finalizaram estórias por motivos técnicos.</p>
+<p align="justify">As reuniões diárias ocorreram todos os dias da semana, a presença da equipe foi constante no começo e no final da semana, contudo terça e quarta as <i>dailys</i> tiveram poucas presenças devido a impedimentos profissionais individuais de alguns integrantes. A entrega de estórias continuou sendo um ponto negativo desde a <i>sprint</i> passada, algumas equipes não finalizaram estórias por motivos técnicos.</p>
 
 ## Análise do <i>Product Owner</i>
 
@@ -104,7 +108,7 @@ Vinícius |  :x:  | :heavy_check_mark: | :heavy_check_mark: |  :x:| :x: | :heavy
 
 ### Gráfico Comparativo
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/abcMetricS4.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/ABCS4.png">
 
 ## Complexidade Ciclomática
 
@@ -116,7 +120,7 @@ Vinícius |  :x:  | :heavy_check_mark: | :heavy_check_mark: |  :x:| :x: | :heavy
 
 ### Gráfico Comparativo
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/complexidadeS4.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cicloS4.png">
 
 ## Tamanho das Classes
 
@@ -126,7 +130,7 @@ Vinícius |  :x:  | :heavy_check_mark: | :heavy_check_mark: |  :x:| :x: | :heavy
 
 ### Gráfico Comparativo
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/tamanhoClasseS4.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/tamanhoS4.png">
 
 ## Cobertura de Testes
 
@@ -136,7 +140,7 @@ Vinícius |  :x:  | :heavy_check_mark: | :heavy_check_mark: |  :x:| :x: | :heavy
 
 ### Gráfico Comparativo
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/coberturaMetricaS4.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cobS4.png">
 
 ## Análise do <i>Tracker</i>
 
