@@ -94,6 +94,8 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :x: | :x:  | :x:  |  :he
 
 ## Evolução do Conhecimento
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimento/S6.jpeg">
+
 ## Análise do <i>Scrum Master</i>
 
 <p align="justify">Houve uma baixa nos sentimentos de alguns integrantes da equipe, por conta de fatores pessoais ou  estresse devido à atividades extracurriculares, tivemos também um dos integrantes ausente durante parte da sprint por conta de ter sofrido um acidente e parte das US escolhidas estavam muito complexas para realização em uma sprint com duração de uma semana. Esses fatores influenciaram na produtividade de alguns membros e fizeram com que algumas das histórias não fossem entregues. A maior parte do time entendeu a importância das reuniões diárias e de retrospectiva/planejamento, porém ainda temos muitas faltas. O formulário para feedback da sprint foi um sucesso e diminuiu em 1:20 min a reunião de backlog da sprint.</p>
