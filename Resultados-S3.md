@@ -43,17 +43,22 @@
 
 ## Retrospectiva
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retrospectiva/S3.jpg">
-
 ### Resultado da Sprint 2
 
 [Ações Tomadas Sprint 2](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S2#a%C3%A7%C3%B5es-tomadas)
 
-* <p align="justify"></p>
-* <p align="justify"></p>
-* <p align="justify"></p>
+* <p align="justify">Tirou a reunião do domingo porque não estava sendo produtivo. 
+* <p align="justify">Mudos os horários das <i>dailys</i>, para ter a maior participação do grupo.
+* <p align="justify">GPP atualizou um pouco mais a wiki, mas ainda não está como deveria.
+* <p align="justify">Funções e responsabilidades do <i>tracker</i> foram melhor explicadas.
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retrospectiva/S3.jpg">
 
 ## Ações Tomadas
+
+* <p align="justify"></p>
+* <p align="justify"></p>
+* <p align="justify"></p>
 
 ## Sentimentos
 
