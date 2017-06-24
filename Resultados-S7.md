@@ -129,7 +129,8 @@ Vinícius | :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :h
 
 ### Saída da Ferramenta
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cobS7.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cobS71.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cobS72.png">
 
 ### Gráfico Comparativo
 
