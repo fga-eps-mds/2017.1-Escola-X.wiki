@@ -151,7 +151,7 @@ Vinícius | :heavy_check_mark:  | :heavy_check_mark:  | :heavy_check_mark:  | :h
 
 ### Gráfico Comparativo
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cob2.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cobS2.png">
 
 ## Análise do <i>Tracker</i>
 
