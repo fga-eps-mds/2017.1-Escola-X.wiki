@@ -88,6 +88,7 @@ Vinícius | :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :h
 
 ## Análise do <i>Scrum Master</i>
 
+<p align="justify">As reuniões foram online a maioria dos dias por conta do feriado e por ter membros da equipe na Campus Party. A reunião de retrospectiva não foi eficiente por conta da quantidade de membros que participaram. O velocity manteve, entretanto, foram entregue mais estórias que na <i>sprint</i> anterior.</p>
 
 
 <p align="justify"></p>
