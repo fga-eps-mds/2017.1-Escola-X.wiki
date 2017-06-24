@@ -114,7 +114,9 @@ Vinícius |  :heavy_minus_sign:  | :x: | :heavy_check_mark: | :heavy_check_mark:
 
 ### Saída da Ferramenta
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cicloS8.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cicloS81.jpg">
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cicloS82.jpg">
 
 ### Gráfico Comparativo
 
@@ -124,7 +126,7 @@ Vinícius |  :heavy_minus_sign:  | :x: | :heavy_check_mark: | :heavy_check_mark:
 
 ### Saída da Ferramenta
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/tamanhoS8.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/tamanhoS8.jpg">
 
 ### Gráfico Comparativo
 
@@ -138,7 +140,7 @@ Vinícius |  :heavy_minus_sign:  | :x: | :heavy_check_mark: | :heavy_check_mark:
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cobS8.png">
 
 ## Análise do <i>Tracker</i>
 
