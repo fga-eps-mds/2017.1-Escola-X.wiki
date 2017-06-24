@@ -99,7 +99,7 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ## ABC Metric
 
-Seis ofensas foram encontradas pelo ferramenta Rubocop considerando a métrica ABC. Os métodos mostrados na imagem a seguir serão investigados para que possíveis correções possam ser tomadas. Analisando o gráfico comparativo, verifica-se que 96.18% dos métodos estão nos limites estipulados para tal métrica.
+ <p align="justify">Seis ofensas foram encontradas pelo ferramenta Rubocop considerando a métrica ABC. Os métodos mostrados na imagem a seguir serão investigados para que possíveis correções possam ser tomadas. Analisando o gráfico comparativo, verifica-se que 96.18% dos métodos estão nos limites estipulados para tal métrica. </p>
 
 ### Saída da Ferramenta
 
@@ -111,7 +111,7 @@ Seis ofensas foram encontradas pelo ferramenta Rubocop considerando a métrica A
 
 ## Complexidade Ciclomática
 
-É possível verificar que a complexidade ciclomática está elevada em 11 métodos do projeto. Os mesmos serão analisados para que medidas possam ser tomadas. Ainda assim, 92.99% dos métodos do projeto estão dentro do limite estipulado.
+ <p align="justify">É possível verificar que a complexidade ciclomática está elevada em 11 métodos do projeto. Os mesmos serão analisados para que medidas possam ser tomadas. Ainda assim, 92.99% dos métodos do projeto estão dentro do limite estipulado.</p>
 
 ### Saída da Ferramenta
 
@@ -123,7 +123,7 @@ Seis ofensas foram encontradas pelo ferramenta Rubocop considerando a métrica A
 
 ## Tamanho das Classes
 
-A métrica <b>Tamanho de Classes</b> continua dentro do limite estipulado. É possível visualizar no gráfico comparativo que em todas as <i>sprints</i> até agora tal métrica esteve nos 100%.
+ <p align="justify">A métrica <b>Tamanho de Classes</b> continua dentro do limite estipulado. É possível visualizar no gráfico comparativo que em todas as <i>sprints</i> até agora tal métrica esteve nos 100%.</p>
 
 ### Saída da Ferramenta
 
@@ -135,7 +135,7 @@ A métrica <b>Tamanho de Classes</b> continua dentro do limite estipulado. É po
 
 ## Cobertura de Testes
 
-Segundo a saída da ferramenta, o projeto está com 93.38% de cobertura; esta porcentagem é praticamente a mesma da <i>sprint</i> passada, dado a pouca quantidade estórias entregues. Dessa forma, a cobertura está acima do limite estipulado de 90%.
+ <p align="justify">Segundo a saída da ferramenta, o projeto está com 93.38% de cobertura; esta porcentagem é praticamente a mesma da <i>sprint</i> passada, dado a pouca quantidade estórias entregues. Dessa forma, a cobertura está acima do limite estipulado de 90%.
 
 ### Saída da Ferramenta
 
