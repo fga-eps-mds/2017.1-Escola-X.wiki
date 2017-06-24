@@ -89,13 +89,11 @@ Vinícius |  :heavy_minus_sign:  | :x: | :heavy_check_mark: | :heavy_check_mark:
 
 ## Análise do <i>Scrum Master</i>
 
-<p align="justify"</p>
-
-<p align="justify"></p>
+<p align="justify">A equipe foi proativa nas daily's, trabalhando para resolver os problemas. Todas as estórias foram entregues com exceção da US24, que veio de débito desde a Sprint 06. Essa estória deixou de ser entregue por uma dificuldade de trabalhar com WebService e SMS no android, mas principalmente por um erro da equipe de não priorizar essa funcionalidade corretamente. Muitos bugs foram encontrados no fim da Sprint, mas a maioria foi corrigido.</p>
 
 ## Análise do <i>Product Owner</i>
 
-<p align="justify"></p>
+<p align="justify">Todas as estórias foram entregues com exceção da US24, que era uma funcionalidade importante para o cliente, mas por conta de um erro de priorização de estórias da equipe não foi possível completar a funcionalidade.</p>
 
 ***
 # Indicadores de Qualidade de Código
