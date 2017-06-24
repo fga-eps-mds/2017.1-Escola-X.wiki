@@ -88,7 +88,9 @@ Vinícius | :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :h
 
 ## Análise do <i>Product Owner</i>
 
-<p align="justify"></p>
+<p align="justify">Todos os critérios de aceitação definidos para as estórias desta sprint foram aceitos pelo cliente. Todas as estórias, com exceção da US 24, foram concluídas, respeitando todos os critérios definidos. A estória US 24 requer mais esforço do que esperado pela equipe, ela continua de débito desde a Sprint 06.
+
+</p>
 
 ***
 # Indicadores de Qualidade de Código
