@@ -4,11 +4,10 @@
 
 * [[Planejamento da Release]]
   - [[Backlog do Produto]]
-  - [[Padrões de Qualidade]]
 * [[Agile EVM]]
 * [Metodologias Utilizadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas)
 * [[Release Notes]]
-* Postmortem
+* [Postmortem](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Postmortem-R2)
 * [[Apresentação R2]]
 
 ##### **Sprints**
