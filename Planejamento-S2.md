@@ -16,7 +16,6 @@
 <p align = "justify"><b>Data</b>: 06/05
 <p align = "justify"><b>Local</b>: Casa da Naiara
 <p align = "justify"><b>Horário</b>: 14h00 às 18h00
-<p align = "justify"><b>Descrição</b>: </p>
 
 ## Papéis
 
