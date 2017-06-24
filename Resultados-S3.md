@@ -111,7 +111,7 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ### Saída da Ferramenta
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/sprint/ABCS3.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/ABCS3.jpg">
 
 ### Gráfico Comparativo
 
@@ -156,10 +156,10 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 ## Análise do <i>Tracker</i>
 
 <p align="justify">Como poucas estórias foram entregues nessa <i>sprint</i>, as ofensas encontradas foram exatamente as mesmas da passada. Ainda assim, é necessário analisar os métodos que estão sendo afetados pela alta complexidade ciclomática e pela alta métrica ABC para que ações remediadoras possam ser tomadas.</p>
-***
-# EVM
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evm/evmS3.png">
+# EVM  
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evm/S3.png">
 
 ## Gráficos
 
