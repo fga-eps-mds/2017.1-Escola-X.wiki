@@ -183,3 +183,5 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra3S5.png">
 
 ## Análise do <i>Tracker</i>
+
+Na Sprint 5 foram planejados 59 pontos, incluindo 29 pontos de Sprints anteriores. Foram entregues 41 pontos ao final da Sprint. Na visão do cliente, o projeto deveria estar com 62,50% concluído e para a equipe já foram feitos 92,04% do projeto. Essa diferença é dada por acréscimos de funcionalidades por parte do cliente, então naturalmente o projeto passará dos 100% por acréscimos das funcionalidades.  
