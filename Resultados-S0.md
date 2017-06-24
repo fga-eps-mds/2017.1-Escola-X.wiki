@@ -23,11 +23,11 @@
 
 <p align = "justify">Foi definido a utilização de 5 possíveis post-its para a representação do sentimento no dia. Que varia entre empolgação, êxtase, zen, calmo a estressado, irritado.</p> 
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/legendaSentimentos.jpg" >
+
 ## Daily
 
 <p align = "justify">Não se realizou dailys nessa <i>Sprint</i>, já que ela foi focada para o estudo de testes e alinhamento de conhecimento dos membros de GPP com a linguagem.</p>
-
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/legendaSentimentos.jpg" >
 
 ## Evolução do Conhecimento
 
