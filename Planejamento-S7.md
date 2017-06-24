@@ -15,7 +15,7 @@
 <p align = "justify"><b>Data</b>: 10/06</p>
 <p align = "justify"><b>Local</b>: Reunião online</p>
 <p align = "justify"><b>Horário</b>: 14:00 às 16:00 hrs</p>
-<p align = "justify"><b>Descrição</b>: </p>
+<p align = "justify"><b>Descrição</b>: Por motivos de a reunião não poder ser presencial e muitos membros não poderem participar, a reunião foi online.</p>
 
 ## Papéis
 
