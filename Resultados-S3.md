@@ -35,15 +35,15 @@
 
 ## Burndown
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/burndownSprint3.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/burndown/S3.png">
 
 ## Velocity
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/velocitys3.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/velocity/S3.png">
 
 ## Retrospectiva
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retroS3.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retrospectiva/S3.jpg">
 
 ### Resultado da Sprint 2
 
@@ -57,11 +57,11 @@
 
 ## Sentimentos
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/sentimentoSprint3.jpeg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/sentimento/S3.jpeg">
 
 ## Produtividade
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/produtividades3.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/produtividade/S3.png">
 
 ## Daily
 
@@ -86,7 +86,7 @@ Vinícius |  :heavy_minus_sign:  | :heavy_check_mark: | :heavy_check_mark: | :x:
 
 ## Evolução do Conhecimento
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimentoSprint3.jpeg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimento/S3.jpeg">
 
 ## Análise do <i>Scrum Master</i>
 
@@ -107,7 +107,7 @@ Seis ofensas foram encontradas pelo ferramenta Rubocop considerando a métrica A
 
 ### Gráfico Comparativo
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_abc_sprint3.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/ABCS3.jpg">
 
 ## Complexidade Ciclomática
 
@@ -119,7 +119,7 @@ Seis ofensas foram encontradas pelo ferramenta Rubocop considerando a métrica A
 
 ### Gráfico Comparativo
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_cyclomatic_sprint3.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cicloS3.jpg">
 
 ## Tamanho das Classes
 
@@ -131,7 +131,7 @@ A métrica <b>Tamanho de Classes</b> continua dentro do limite estipulado. É po
 
 ### Gráfico Comparativo
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_class_length_sprint3.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/tamanhoS3.jpg">
 
 ## Cobertura de Testes
 
@@ -143,11 +143,11 @@ Segundo a saída da ferramenta, o projeto está com 93.38% de cobertura; esta po
 
 ### Gráfico Comparativo
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/graph_coverage_sprint3.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cobS3.jpg">
 
 ## Análise do <i>Tracker</i>
 
-Como poucas estórias foram entregues nessa <i>sprint</i>, as ofensas encontradas foram exatamentes as mesmas da passada. Ainda assim, é necessário analisar os métodos que estão sendo afetados pela alta complexidade ciclomática e pela alta métrica ABC para que ações remediadoras possam ser tomadas.
+Como poucas estórias foram entregues nessa <i>sprint</i>, as ofensas encontradas foram exatamente as mesmas da passada. Ainda assim, é necessário analisar os métodos que estão sendo afetados pela alta complexidade ciclomática e pela alta métrica ABC para que ações remediadoras possam ser tomadas.
 ***
 # EVM
 
