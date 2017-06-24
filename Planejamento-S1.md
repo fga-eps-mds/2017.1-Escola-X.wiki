@@ -16,15 +16,12 @@
 <p align = "justify"><b>Data</b>: 29/04
 <p align = "justify"><b>Local</b>: Casa da Naiara
 <p align = "justify"><b>Horário</b>: 14h00 às 18h00
-<p align = "justify"><b>Descrição</b>: </p>
 
 ## Papéis
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/papeisS1.jpg">
 
-
 ## Backlog
-
 
  <p align = "justify"> As histórias técnicas planejadas para esta sprint estão listadas a seguir, de acordo com seus respectivos épicos:
 
