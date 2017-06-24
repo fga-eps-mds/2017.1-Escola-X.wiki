@@ -29,7 +29,7 @@
 
 ## Evolução do Conhecimento
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimentoSprint0.jpg" >
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimento/S0.jpg" >
 
 ## Análise do Scrum Master
 
