@@ -144,7 +144,9 @@ Vinícius | :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :h
 
 ## Análise do <i>Tracker</i>
 
-<p align="justify"> </p>
+<p align="justify"> Como tivemos que adicionar mais classes, e observando separadamente cada métrica, é possível observar que o ABCMetric caiu um pouco se comparado a Sprint 6, mas ainda está dentro do planejado no <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a>. A Complexidade Cicĺomática foi um ponto positivo, pois diminuiu em relação a Sprint anterior. O tamanho das classes aumentou em relação a Sprint anterior, mas ainda está nos 3% esperados. </p>
+
+<p align="justify"> O que pode ser levado como proposta de melhoria para a próxima Sprint, é tentar diminuir a dependência entre essas classes e a quantidade de caminhos possíveis entre eles. </p> 
 
 
 ***
@@ -167,3 +169,5 @@ Vinícius | :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :h
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evm/gra3S7.png">
 
 ## Análise do <i>Tracker</i>
+
+<p align="justify"> Foram planejados ao todo 46 pontos e entregues 32 pontos, ficando 14 pontos para a próxima. Como dito na Sprint 5, com o cliente querendo mais funcionalidades, nós passamos dos 100% nessa Sprint, chegando a 115,42% na visão da equipe e para o cliente apenas 87,50%.</p>
