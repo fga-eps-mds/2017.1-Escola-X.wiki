@@ -136,7 +136,7 @@ Vinícius |  :heavy_minus_sign:  | :x: | :heavy_check_mark: | :heavy_check_mark:
 
 ### Saída da Ferramenta
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cobS8.png">
 
 ### Gráfico Comparativo
 
