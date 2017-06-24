@@ -149,15 +149,15 @@ Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com
 
 ### Valor Planejado x Custo Real x Valor Agregado
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra1S1.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evm/gra1S1.png">
 
 ### Variação de Custos x Variação de Prazos
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra2S1.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evm/gra2S1.png">
 
 ### Índices de Desempenho
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra3S1.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/evm/gra3S1.png">
 
 ## Análise do <i>Tracker</i>
 
