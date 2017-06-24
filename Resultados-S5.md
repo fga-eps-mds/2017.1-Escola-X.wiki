@@ -35,15 +35,13 @@
 
 ## Burndown        
         
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/burnDownS5.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/burndown/S5.png">
 
 ## Velocity        
         
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/velocity_s5v1.0.png">    
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/velocity/S5.png">    
 
 ## Retrospectiva
-
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retroS5.jpg">
 
 ### Resultado da Sprint 4
 
@@ -53,18 +51,20 @@
 * <p align="justify"></p>
 * <p align="justify"></p>
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retrospectiva/S5.jpg">
+
 ## Ações Tomadas  
 
-* <p align="justify">Estórias serão validadas pelo Product Owner até sexta, para que o merge possa ser realizado antes da retrospectiva com o objetivo de fazer o melhor uso do tempo durante a reunião.</p>  
+* <p align="justify">Estórias serão validadas pelo <i>Product Owner</i> até sexta, para que o <i>merge</i> possa ser realizado antes da retrospectiva com o objetivo de fazer o melhor uso do tempo durante a reunião.</p>  
 * <p align="justify">Conscientizar membros da equipe sobre importância da reunião de retrospectiva e planejamento.</p> 
 
 ## Sentimentos
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/quadro_sentimentos_s5.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/sentimentos/S5.jpg">
 
 ## Produtividade
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/produtividade_s5_tracker.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/produtividade/S5.png">
 
 ## Daily Meetings
 
@@ -88,11 +88,11 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 
 ## Evolução do Conhecimento        
         
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/quadro_evolucao_conhecimento_s5.jpg">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimento/S5.jpg">
 
 ## Análise do <i>Scrum Master</i>
 
-<p align="justify">Houve um aumento significativo da produtividade da equipe, por conta disso todas as estórias foram entregues. Dívidas críticas de sprints anteriores foram pagas ou replanejadas. Testes automatizados foram implementados para garantir maior qualidade ao produto. Equipe amadureceu na resolução de problemas que surgem durante a sprint, tendo agora uma resposta rápida aos impedimentos. As dailys tornaram-se mais eficientes, pois os objetivos do evento ficaram claros para todos os membros, porém uma parte do time ainda não compreendeu a importância das reuniões de retrospectiva e planejamento. Houve uma mudança de requisitos por parte do cliente, o que dificulta a entrega do produto por conta da limitação de tempo.</p>
+<p align="justify">Houve um aumento significativo da produtividade da equipe, por conta disso todas as estórias foram entregues. Dívidas críticas de <i>sprints</i> anteriores foram pagas ou replanejadas. Testes automatizados foram implementados para garantir maior qualidade ao produto. Equipe amadureceu na resolução de problemas que surgem durante a sprint, tendo agora uma resposta rápida aos impedimentos. As <i>dailys</i> tornaram-se mais eficientes, pois os objetivos do evento ficaram claros para todos os membros, porém uma parte do time ainda não compreendeu a importância das reuniões de retrospectiva e planejamento. Houve uma mudança de requisitos por parte do cliente, o que dificulta a entrega do produto por conta da limitação de tempo.</p>
 
 ## Análise do <i>Product Owner</i>
 
@@ -102,9 +102,7 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 # Indicadores de Qualidade de Código
 
 ## ABC Metric         
-<p align="justify">       
-Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a>, o valor máximo recomendado pela ferramenta rubocop para a métrica ABC metric é <b>15</b>, arquivos que apresentem resultado maior que 15 estarão ofendendo a qualidade do código. Segundo a saída da ferramenta nessa sprint 11 arquivos estão ofendendo a qualidade.No gráfico comparativo é possível ver o percentual de arquivos <b>bons</b> diminuiu em relação à sprint passada, as devidas medidas devem ser tomadas para melhorar os números desta métrica.          
-</p> 
+<p align="justify">Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a>, o valor máximo recomendado pela ferramenta rubocop para a métrica ABC metric é <b>15</b>, arquivos que apresentem resultado maior que 15 estarão ofendendo a qualidade do código. Segundo a saída da ferramenta nessa sprint 11 arquivos estão ofendendo a qualidade.No gráfico comparativo é possível ver o percentual de arquivos <b>bons</b> diminuiu em relação à sprint passada, as devidas medidas devem ser tomadas para melhorar os números desta métrica. </p> 
 
 
 ### Saída da Ferramenta
@@ -114,13 +112,12 @@ Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%
 
 ### Gráfico Comparativo
         
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/grafico_abc_metric_s5.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/ABCS5.png">
 
 
 ## Complexidade Ciclomática          
-<p align="justify">       
-Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a>, para um arquivo ser considerado como excelente o seu valor de complexidade ciclomática deve ser no máximo <b>3</b>. A saída da ferramenta indica que 17 arquivos estão ofendidos, ou seja, com complexidade ciclomática maior que 3. No gráfico comparativo é possível ver que a qualidade relacionada complexidade ciclomática diminuiu em relação à sprint passada. Para melhorar a quantidade de caminhos que o código percorre e melhorar a complexidade ciclomática será necessário modularizar mais os métodos.        
-</p>
+
+<p align="justify">Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a>, para um arquivo ser considerado como excelente o seu valor de complexidade ciclomática deve ser no máximo <b>3</b>. A saída da ferramenta indica que 17 arquivos estão ofendidos, ou seja, com complexidade ciclomática maior que 3. No gráfico comparativo é possível ver que a qualidade relacionada complexidade ciclomática diminuiu em relação à sprint passada. Para melhorar a quantidade de caminhos que o código percorre e melhorar a complexidade ciclomática será necessário modularizar mais os métodos.</p>
 
 ### Saída da Ferramenta
         
@@ -129,13 +126,12 @@ Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%
 
 ### Gráfico Comparativo
         
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/grafico_cyclomatic_s5.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cicloS5.png">
 
 
-## Tamanho das Classes        
-<p align="justify">            
-Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a>, para um arquivo ser considerado pelo rubocop como bom em relação à quantidade de linhas por classe, ele deve conter no máximo <b>100</b> linhas. Segundo a saída da ferramenta, 3 arquivos estão ofendendo a métrica de tamanho de classes. O gráfico comparativo mostra o percentual dos arquivos que estão com a qualidade boa em relação à tamanho de classes, é possível ver que os resultados pioraram em relação à sprint anterior.
-</p>
+## Tamanho das Classes
+        
+<p align="justify">Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a>, para um arquivo ser considerado pelo rubocop como bom em relação à quantidade de linhas por classe, ele deve conter no máximo <b>100</b> linhas. Segundo a saída da ferramenta, 3 arquivos estão ofendendo a métrica de tamanho de classes. O gráfico comparativo mostra o percentual dos arquivos que estão com a qualidade boa em relação à tamanho de classes, é possível ver que os resultados pioraram em relação à sprint anterior.</p>
 
 ### Saída da Ferramenta        
         
@@ -143,12 +139,11 @@ Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%
 
 ### Gráfico Comparativo        
         
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/grafico_class_length_s5.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/tamanhoS5.png">
 
 ## Cobertura de Testes          
-<p align="justify">            
-Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a> o projeto deve ter cobertura maior que 90%. A partir da saída da ferramenta é possível ver que a cobertura é de <b>94%</b>. A partir do gráfico comparativo é possível ver que a cobertura diminuiu em relação à sprint passada, porém ainda permanece maior que 90%.
-</p>      
+
+<p align="justify">Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%B3rio-de-Qualidade#43-m%C3%A9tricas">Relatório de Métricas</a> o projeto deve ter cobertura maior que 90%. A partir da saída da ferramenta é possível ver que a cobertura é de <b>94%</b>. A partir do gráfico comparativo é possível ver que a cobertura diminuiu em relação à <i>sprint</i> passada, porém ainda permanece maior que 90%.</p>      
 
 
 ### Saída da Ferramenta            
@@ -158,13 +153,12 @@ Segundo o <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Relat%C3%
 
 ### Gráfico Comparativo
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/coverage_coveralls_s5.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cobS5.png">
  
 
 ## Análise do <i>Tracker</i>
 
-<p align="justify">        
-As métricas coletadas pelas ferramentas foram <b>ABC metric, Complexidade ciclomática, Tamanho das classes e Cobertura de teste</b>. Todas as métricas coletadas caíram da sprint passada para essa semana. A cobertura de testes continua dentro da faixa aceitação especificada pela disciplina. Para a próxima sprint a equipe concentrará em não diminuir a qualidade do código.      
+<p align="justify">As métricas coletadas pelas ferramentas foram <b>ABC metric, Complexidade ciclomática, Tamanho das classes e Cobertura de teste</b>. Todas as métricas coletadas caíram da <i>sprint</i> passada para essa semana. A cobertura de testes continua dentro da faixa aceitação especificada pela disciplina. Para a próxima <i>sprint</i> a equipe concentrará em não diminuir a qualidade do código.      
  </p>
 
 
