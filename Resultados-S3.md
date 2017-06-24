@@ -56,9 +56,12 @@
 
 ## Ações Tomadas
 
-* <p align="justify"></p>
-* <p align="justify"></p>
-* <p align="justify"></p>
+* <p align="justify">Realização de dojô de testes automatizados.</p>
+* <p align="justify">O horário das <i>dailys</i> continuou no horário de maior aderência do grupo.</p>
+* <p align="justify">Explicação sobre o papel do <i>scrum</i>.</p>
+* <p align="justify">Teste de MDS com o papel de <i>scrum master</i>.</p>
+* <p align="justify">Realizar a análise do <i>tracker</i> antes da reunião.</p>
+* <p align="justify">Melhorar os critérios de aceitação do <i>product owner</i>.</p>
 
 ## Sentimentos
 
