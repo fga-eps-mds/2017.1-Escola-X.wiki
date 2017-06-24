@@ -99,42 +99,41 @@ Vinícius | :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :h
 
 ### Saída da Ferramenta
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cobS7.png">
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cobS7.png">
 
 ## Complexidade Ciclomática
 
 ### Saída da Ferramenta
 
-
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cicloS7.png">
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cicloS7.png">
 
 ## Tamanho das Classes
 
 ### Saída da Ferramenta
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/tamanhoS7.png">
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/tamanhoS7.png">
 
 ## Cobertura de Testes
 
 ### Saída da Ferramenta
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cobS7.png">
 
 ### Gráfico Comparativo
 
-
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/cobS7.png">
 
 ## Análise do <i>Tracker</i>
 
