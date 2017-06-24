@@ -33,7 +33,7 @@
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/statusS7.png">
 
-**Pontos Concluídos:** 15
+**Pontos Concluídos:** 32
 
 ## Burndown
 
@@ -47,22 +47,11 @@
 
 ## Retrospectiva
 
-### Resultado da Sprint 6
-
-[Ações Tomadas Sprint 6](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Resultados-S6#a%C3%A7%C3%B5es-tomadas)
-
-* <p align="justify">Com a história de um sistema <i>android</i>, a metade da equipe foi dividida para manter o sistema Escola X e o sistema <i>android</i>.</p>
-* <p align="justify">Para manter o nivelamento de conhecimentos, cada uma das duplas tinha um membro de GPP (que já teve experiência anterior com android) junto com membros de MDS.</p>
-
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/retrospectiva/S7.jpg">
 
 ## Ações Tomadas
 
-* <p align="justify">Não realização de <strong>daily meeting</strong> no Domingo.</p>
-* <p align="justify">Realização de um evento de integração entre a equipe no sábado com finalidade de motivar a equipe.</p>
-* <p align="justify">Criação de um sistema de recompensas: para quem entregasse a US primeiro ganharia uma trufa.</p>
-
-
+* <p align="justify">Compreensível com o horário das dailys.</p>
 
 ## Sentimentos
 
