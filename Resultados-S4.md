@@ -60,6 +60,7 @@
 * <p align="justify">Ter reunião com cliente para esclarecimentos dos critérios.</p>
 * <p align="justify">Esclarecer a importância da <i>daily</i>.</p>
 * <p align="justify">Organizar o grupo para revolver um problema que estava impedindo a continuidade do projeto.</p>
+* <p align="justify">Fazer a retrospectiva de forma correta.</p>
 
 ## Sentimentos
 
