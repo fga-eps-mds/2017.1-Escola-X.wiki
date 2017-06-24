@@ -109,7 +109,8 @@ Vinícius | :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :h
 
 ### Saída da Ferramenta
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cicloS7.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cicloS71.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cicloS72.png">
 
 ### Gráfico Comparativo
 
@@ -129,8 +130,7 @@ Vinícius | :heavy_check_mark: |  :heavy_check_mark: |  :heavy_check_mark: |  :h
 
 ### Saída da Ferramenta
 
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cobS71.png">
-<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cobS72.png">
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/metricas/print/cobS7.png">
 
 ### Gráfico Comparativo
 
