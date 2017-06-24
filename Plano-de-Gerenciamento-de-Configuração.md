@@ -89,4 +89,4 @@
 
 # 5. Deployment Automático
 
-<p align = "justify"> Toda alteração feita na <i>master</i> (via <i>pull requests</i>) é colocada automaticamente em um servidor de homologação, com o auxílio da plataforma <b>Heroku</b>. Com as revisões dos <i>pull requests</i> feitas pela equipe de GPP e o auxílio da ferramenta de integração contínua <b>Travis CI</b>, as <i>builds</i> colocadas em homologação estarão, muito provavelmente, estáveis. <a href="http://murmuring-mountain-86195.herokuapp.com/">Link</a> para o servidor de homologação. </p>
+<p align = "justify"> Toda alteração feita na <i>master</i> (via <i>pull requests</i>) é colocada automaticamente em um servidor de homologação, com o auxílio da plataforma <b>Heroku</b>. Com as revisões dos <i>pull requests</i> feitas pela equipe de GPP e o auxílio da ferramenta de integração contínua <b>Travis CI</b>, as <i>builds</i> colocadas em homologação estarão, muito provavelmente, estáveis. <a href="http://escolax.herokuapp.com/">Link</a> para o servidor de homologação. </p>
