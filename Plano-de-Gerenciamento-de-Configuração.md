@@ -31,7 +31,7 @@
 
 <p align = "justify"> Agora serão mostrados os comandos necessários para a instalação do Vagrant:</p>
 
-<p align = "justify"> **Observação: os comandos abaixo desde baixar o repositório até a instalação desta ferramenta, foram voltados para usuários que utilizam o sistema operacional Linux.**</p>
+<p align = "justify"> <b>Observação: os comandos abaixo desde baixar o repositório até a instalação desta ferramenta, foram voltados para usuários que utilizam o sistema operacional Linux.</b></p>
 
 <p align = "justify"> 1. O primeiro passo para a instalação do vagrant é baixar o repositório deste projeto, basta clicar nesse link: <a href="https://github.com/fga-gpp-mds/2017.1-Escola-X">Projeto Escola-X</a>.</p> 
 
