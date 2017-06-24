@@ -160,3 +160,5 @@ Segundo os parâmetros descritos no [Relatório de Métricas](https://github.com
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/gra3S1.png">
 
 ## Análise do <i>Tracker</i>
+
+Nessa primeira Sprint foram planejados 64 pontos e feitos apenas 42 pontos, passando assim 22 pontos para a próxima Sprint. O planejado para entregar para o cliente foi o total de 20,90% do projeto inteiro, como não foram entregues todos os pontos, foram entregues apenas 12,50% do projeto, um deficit de 8,40% que serão acrescentados a próxima Sprint.  
