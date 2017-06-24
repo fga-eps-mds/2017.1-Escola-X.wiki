@@ -98,7 +98,7 @@ Vinícius | -  | :x: | :x: | :heavy_check_mark: |:heavy_check_mark:  | :x:  |
 
 ## Análise do <i>Product Owner</i>
 
-<p align="justify"></p>
+<p align="justify">Todos os critérios de aceitação foram feitos e validados com o cliente. Levando em consideração as semanas anteriores, os critérios foram bem entendidos pela maioria dos integrantes, o que evitou o retrabalho de algumas funcionalidades. Houve uma estória retirada, já que a mesma </p>
 
 ***
 # Indicadores de Qualidade de Código
