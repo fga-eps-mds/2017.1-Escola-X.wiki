@@ -57,15 +57,15 @@
 
 Aluno | Presente 
 :-----: | :--------:
-André Filho | 
-Emanoel França | 
-Filipe Barcelos | 
-Guilherme Araújo | 
-Igor Sousa |
-Leonardo Oliveira | 
-Lucas Mattioli | 
-Matheus Batista | 
-Matheus Pimenta |   
-Naiara Andrade | 
-Victor Hugo Mota | 
-Vinicius Carvalho | 
+André Filho | :white_check_mark:
+Emanoel França | :white_check_mark:
+Filipe Barcelos | :white_check_mark:
+Guilherme Araújo | :white_check_mark:
+Igor Sousa | :x:
+Leonardo Oliveira | :white_check_mark:
+Lucas Mattioli | :white_check_mark:
+Matheus Batista | :white_check_mark:
+Matheus Pimenta | :white_check_mark:
+Naiara Andrade | :x:
+Victor Hugo Mota | :x:
+Vinicius Carvalho | :white_check_mark:
