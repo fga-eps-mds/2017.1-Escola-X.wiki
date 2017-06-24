@@ -4,7 +4,7 @@
 
 * [[Planejamento da Release]]
   - [[Backlog do Produto]]
-* [[Agile EVM]]
+* [Agile EVM](https://drive.google.com/open?id=1rxJ2lUHSHhMXa7NK6jFX3yFgjZLfF5IemJ6DDWWOvEo)
 * [Metodologias Utilizadas](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Metodologias-Utilizadas)
 * [[Release Notes]]
 * [Postmortem](https://github.com/fga-gpp-mds/2017.1-Escola-X/wiki/Postmortem-R2)
