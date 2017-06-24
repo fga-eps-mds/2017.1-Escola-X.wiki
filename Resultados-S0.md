@@ -27,6 +27,8 @@
 
 <p align = "justify">Não se realizou dailys nessa <i>Sprint</i>, já que ela foi focada para o estudo de testes e alinhamento de conhecimento dos membros de GPP com a linguagem.</p>
 
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/legendaSentimentos.jpg" >
+
 ## Evolução do Conhecimento
 
 <img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/conhecimento/S0.jpg" >
