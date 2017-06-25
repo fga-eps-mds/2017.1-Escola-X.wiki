@@ -1,0 +1,1 @@
+[Apresentação da R2](https://docs.google.com/presentation/d/1JeUqiAX25Dd35QB-Q4cOWZHffGke_Q1qfIuxRG_RtzQ/edit?usp=sharing)
