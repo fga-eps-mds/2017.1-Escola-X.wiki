@@ -27,7 +27,7 @@ Bem vindo à Wiki do Projeto do Centro de Ensino Médio 01 do Gama (CG)! Clique 
 |Matheus Batista|MDS|matheusbattista@hotmail.com|[@matheusbsilva](https://github.com/matheusbsilva)|   
 |Vinicius Oliveira|MDS|vinio.oliveira@gmail.com|[@viniciuscarv](https://github.com/viniciuscarv)|  
 
-## Coachess 
+## Coaches 
 
 
 | Nome | Disciplina |  E-mail  |   Github  |  
